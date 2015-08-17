@@ -3,7 +3,7 @@
 ## Shell helpers
 
 ### Get the last container ID
-alias docker-last="docker ps -l"
+    alias docker-last="docker ps -l"
 
 ### Get a container's IP
 alias docker-get-ip="docker inspect --format '{{ .NetworkSettings.IPAddress }}'"
