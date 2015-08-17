@@ -3,54 +3,77 @@
 ## Shell helpers
 
 ### Get the last container ID
-```alias docker-last="docker ps -l```
+```
+alias docker-last="docker ps -l
+```
 
 ### Get a container's IP
-    alias docker-get-ip="docker inspect --format '{{ .NetworkSettings.IPAddress }}'"
+```
+alias docker-get-ip="docker inspect --format '{{ .NetworkSettings.IPAddress }}'"
+```
 
 ### Get a container's image
-    alias docker-get-image="docker inspect --format '{{ .Image }}'"
+```
+alias docker-get-image="docker inspect --format '{{ .Image }}'"
+```
 
 ### Remove all exited docker containers
+``
 docker-rm-all() { docker rm $(docker ps -aq); }
+```
 
 ### Remove all untagged docker images
+```
 docker-rm-untagged-images() { docker rmi `docker images | awk '{if ($2 == "<none>") print $3}' | xargs`; }
+```
 
 ### Clean up all docker containers and untagged images
+```
 docker-clean() { docker-rm-all; docker-rm-untagged-images; }
+```
 
 ### Shorthand for docker build
+```
 db() { docker build -t="$1" .; }
-
----
-
-## Enable insecure local repository
-- `docker-machine ssh`
-- open `/var/lib/boot2docker/profile`, append ` --insecure-registry docker.local.sbcs.com:5000`` to EXTRA_ARGS
-- `/etc/init.d/docker restart`
+```
 
 ---
 
 ## boot2docker / docker-machine
 
+### Enable insecure local repository
+- `docker-machine ssh`
+- open `/var/lib/boot2docker/profile`, append ` --insecure-registry docker.local.sbcs.com:5000`` to EXTRA_ARGS
+- `/etc/init.d/docker restart`
+
 ### Adjust CPU and Memory
-    VBoxManage modifyvm himg-ncs --cpus=2 --memory=4096
+```
+VBoxManage modifyvm himg-ncs --cpus=2 --memory=4096
+```
 
 ### Add bridged interface
-    VBoxManage modifyvm himg-ncs --nic3 bridged --bridgeadapter3 eth0 # or en1 on Mac, for example
+```
+VBoxManage modifyvm himg-ncs --nic3 bridged --bridgeadapter3 eth0 # or en1 on Mac, for example
+```
 
 ### Update bridged interface
-    VBoxManage controlvm himg-ncs nic3 bridged eth0 # or en1 on Mac, for example
+```
+VBoxManage controlvm himg-ncs nic3 bridged eth0 # or en1 on Mac, for example
+```
 
 ### Run single command
-    docker-machine env
-    ssh docker@$(docker-machine ip) -i $DOCKER_CERT_PATH/id_rsa
+```
+docker-machine env
+ssh docker@$(docker-machine ip) -i $DOCKER_CERT_PATH/id_rsa
+```
     
 ### Mount home directory (linux)
-    VBoxManage sharedfolder add himg-ncs --name ncs_home --hostpath /home/ncs --automount
-    sudo mount -t vboxsf ncs_home /home/ncs
+```
+VBoxManage sharedfolder add himg-ncs --name ncs_home --hostpath /home/ncs --automount
+sudo mount -t vboxsf ncs_home /home/ncs
+```
     
 remove share
-    
-    VBoxManage sharedfolder remove himg-ncs --name ncs_home
+```
+VBoxManage sharedfolder remove himg-ncs --name ncs_home
+```
