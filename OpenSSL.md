@@ -1,0 +1,64 @@
+- `openssl genrsa -aes256 -out ca-key.pem 2048`
+- `openssl req -new -x509 -days 365 -key ca-key.pem -sha256 -out ca.pem`
+- `openssl genrsa -out server-key.pem 2048`
+- `openssl req -new -key server-key.pem -subj "/CN=localhost" -out server.csr`
+
+- `openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt`
+
+
+## Howto convert a PFX to a seperate .key/.crt file
+- Extract private key:
+  - `openssl pkcs12 -in [domain.pfx] -nocerts -nodes -out [domain.key]`
+- Extract the certificate:
+  - `openssl pkcs12 -in [domain.pfx] -clcerts -nokeys -out [domain.crt]`
+- Extract Certificate Authority (CA) certificate (optional?):
+  - `openssl pkcs12 -in [domain.pfx] -cacerts -nodes -nokeys -out [domain-ca.crt]`
+
+
+## Convert private key to PEM format
+- `openssl rsa -in [keyfile-encrypted.key] -outform PEM -out [keyfile-encrypted-pem.key]`
+
+## Adding trusted root certificates to the server
+
+### Mac OS X
+
+Add
+```
+sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain ~/new-root-certificate.crt
+```
+
+Remove
+```
+sudo security delete-certificate -c "<name of existing certificate>"
+```
+
+### Windows
+
+Add
+```
+certutil -addstore -f "ROOT" new-root-certificate.crt
+```
+
+Remove
+```
+certutil -delstore "ROOT" serial-number-hex
+```
+
+### Linux (Ubuntu, Debian)
+
+Add
+- Copy your CA to `/usr/local/share/ca-certificates`
+  - `sudo cp foo.crt /usr/local/share/ca-certificates/foo.crt`
+- Update the CA store: `sudo update-ca-certificates`
+
+Remove
+- Remove CA file from `/usr/local/share/ca-certificates`
+- Update the CA store: `sudo update-ca-certificates --fresh`
+
+
+Reference
+- https://www.markbrilman.nl/2011/08/howto-convert-a-pfx-to-a-seperate-key-crt-file/
+- http://stackoverflow.com/questions/8774574/how-can-i-convert-a-pfx-certificate-file-for-use-with-apache-on-a-linux-server
+- https://gist.github.com/ericharth/8334664
+- http://info.ssl.com/article.aspx?id=12149
+- http://kb.kerio.com/product/kerio-connect/server-configuration/ssl-certificates/adding-trusted-root-certificates-to-the-server-1605.html
