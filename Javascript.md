@@ -39,3 +39,29 @@ function getElementsWithStyle(styleName) {
 getElementsWithStyle('border.*radius');
 getElementsWithStyle('box-shadow');
 ```
+
+---
+
+## Convert JSON boolean strings ("true"/"false") to boolean values
+
+### Convert `undefined` to `false`
+```js
+JSON.parse(someVariable || false)
+```
+
+Returns
+  - `"true"` => `true`
+  - `"false"` => `false`
+  - `undefined` => `false`
+
+---
+
+### Retain `undefined` as `undefined`
+```js
+someVariable && JSON.parse(someVariable)
+```
+
+Returns
+  - `"true"` => `true`
+  - `"false"` => `false`
+  - `undefined` => `undefined`
