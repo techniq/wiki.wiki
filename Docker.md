@@ -18,7 +18,7 @@ alias docker-get-image="docker inspect --format '{{ .Image }}'"
 ```
 
 ### Remove all exited docker containers
-``
+```
 docker-rm-all() { docker rm $(docker ps -aq); }
 ```
 
