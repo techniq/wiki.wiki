@@ -6,10 +6,10 @@
     alias docker-last="docker ps -l"
 
 ### Get a container's IP
-alias docker-get-ip="docker inspect --format '{{ .NetworkSettings.IPAddress }}'"
+    alias docker-get-ip="docker inspect --format '{{ .NetworkSettings.IPAddress }}'"
 
 ### Get a container's image
-alias docker-get-image="docker inspect --format '{{ .Image }}'"
+    alias docker-get-image="docker inspect --format '{{ .Image }}'"
 
 ### Remove all exited docker containers
 docker-rm-all() { docker rm $(docker ps -aq); }
