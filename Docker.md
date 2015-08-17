@@ -2,31 +2,35 @@
 
 ## Shell helpers
 
-# Get the last container ID
+### Get the last container ID
 alias docker-last="docker ps -l"
 
-# Get a container's IP
+### Get a container's IP
 alias docker-get-ip="docker inspect --format '{{ .NetworkSettings.IPAddress }}'"
 
-# Get a container's image
+### Get a container's image
 alias docker-get-image="docker inspect --format '{{ .Image }}'"
 
-# Remove all exited docker containers
+### Remove all exited docker containers
 docker-rm-all() { docker rm $(docker ps -aq); }
 
-# Remove all untagged docker images
+### Remove all untagged docker images
 docker-rm-untagged-images() { docker rmi `docker images | awk '{if ($2 == "<none>") print $3}' | xargs`; }
 
-#clean up all docker containers and untagged images
+### Clean up all docker containers and untagged images
 docker-clean() { docker-rm-all; docker-rm-untagged-images; }
 
-# Shorthand for docker build
+### Shorthand for docker build
 db() { docker build -t="$1" .; }
+
+---
 
 ## Enable insecure local repository
 - `docker-machine ssh`
 - open `/var/lib/boot2docker/profile`, append ` --insecure-registry docker.local.sbcs.com:5000`` to EXTRA_ARGS
 - `/etc/init.d/docker restart`
+
+---
 
 ## boot2docker / docker-machine
 
