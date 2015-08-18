@@ -81,4 +81,7 @@ VBoxManage sharedfolder remove himg-ncs --name ncs_home
 ### Run ARM images
 Run `docker run --rm --privileged vicamo/binfmt-qemu:latest` to enable qemu binfmt support.
 
-See also https://hub.docker.com/r/mazzolino/qemu-arm-static/
+See also:
+- http://neophob.com/2014/10/run-arm-binaries-in-your-docker-container-using-boot2docker/
+- https://hub.docker.com/r/mazzolino/qemu-arm-static/
+- https://github.com/arm-dockerfiles/boot2docker-arm
