@@ -25,28 +25,28 @@
 
 ### Manually partition SD card (partition, format, and extract separate boot and root images)
 
-- Partition SD card with boot and root partitions
-  ```
-  # fdisk /dev/mmcblk0
-  o
-  p
+  - Partition SD card with boot and root partitions
+    ```
+    # fdisk /dev/mmcblk0
+    o
+    p
 
-  n
-  p
-  1
-  +64M
-  t
-  e
-  a
+    n
+    p
+    1
+    +64M
+    t
+    e
+    a
 
-  n
-  p
-  2
-  <enter>
-  <enter>
+    n
+    p
+    2
+    <enter>
+    <enter>
 
-  w
-  ```
+    w
+    ```
   - Format filesystems
     - Using `mkfs.vfat` and `mkfs.ext4` requires Linux.  Setup a Virtualbox/Vagrant box and configure a USB filter to pass the SD card to the VM
 
