@@ -25,55 +25,54 @@
 
 ### Manually partition SD card (partition, format, and extract separate boot and root images)
 
-#### Partition SD card with boot and root partitions
-```
-# fdisk /dev/mmcblk0
-o
-p
+- Partition SD card with boot and root partitions
+  ```
+  # fdisk /dev/mmcblk0
+  o
+  p
 
-n
-p
-1
-+64M
-t
-e
-a
+  n
+  p
+  1
+  +64M
+  t
+  e
+  a
 
-n
-p
-2
-<enter>
-<enter>
+  n
+  p
+  2
+  <enter>
+  <enter>
 
-w
-```
+  w
+  ```
+- Format filesystems
+  - Using `mkfs.vfat` and `mkfs.ext4` requires Linux.  Setup a Virtualbox/Vagrant box and configure a USB filter to pass the SD card to the VM
 
-#### Format filesystems
-Using `mkfs.vfat` and `mkfs.ext4` requires Linux.  Setup a Virtualbox/Vagrant box and configure a USB filter to pass the SD card to the VM
+    1. `vagrant init ubuntu/trusty64`
+    2. Plug in the card reader.
+    3. Run `VBoxManage list usbhost` and note the card reader's `VendorId` and `ProductId`.
+    4. Unplug the card reader.
+    3. Edit the `Vagrantfile` and add the following (being sure to update the vendorid and productid accordingly).  Also be sure to add a synced folder so the filesystem images can be accessed later (unless you download the images inside the VM)
+    ```
+    config.vm.synced_folder "/Users/smlynch", "/home/smlynch"
+    config.vm.provider "virtualbox" do |vb|
+        vb.customize ['modifyvm', :id, '--usb', 'on']
+        vb.customize ['usbfilter', 'add', '0', '--target', :id, '--name', 'Card Reader', '--vendorid', '0x0bda', '--productid', '0x0307']
+    end
+    ```
+    4. Turn on the VM: `vagrant up`
+    5. Plug in card reader
+    6. Run `dmesg` and look for the card readers device (ex. `/dev/sdb`)
+    7. Create the boot partition's fat16 filesystem: `mkfs.vfat -F 16 /dev/sdb1`
+    8. Create the root partition's ext4 filesystem: `mkfs.ext4 /dev/sdb2`
 
-1. `vagrant init ubuntu/trusty64`
-2. Plug in the card reader.
-3. Run `VBoxManage list usbhost` and note the card reader's `VendorId` and `ProductId`.
-4. Unplug the card reader.
-3. Edit the `Vagrantfile` and add the following (being sure to update the vendorid and productid accordingly).  Also be sure to add a synced folder so the filesystem images can be accessed later (unless you download the images inside the VM)
-```
-  config.vm.synced_folder "/Users/smlynch", "/home/smlynch"
-  config.vm.provider "virtualbox" do |vb|
-      vb.customize ['modifyvm', :id, '--usb', 'on']
-      vb.customize ['usbfilter', 'add', '0', '--target', :id, '--name', 'Card Reader', '--vendorid', '0x0bda', '--productid', '0x0307']
-  end
-```
-4. Turn on the VM: `vagrant up`
-5. Plug in card reader
-6. Run `dmesg` and look for the card readers device (ex. `/dev/sdb`)
-7. Create the boot partition's fat16 filesystem: `mkfs.vfat -F 16 /dev/sdb1`
-8. Create the root partition's ext4 filesystem: `mkfs.ext4 /dev/sdb2`
+  - To unmount the card reader and expose on the host instead of the VM guest
 
-To unmount the card reader and expose on the host instead of the VM guest
-
-1. `VBoxManage list runningvms` - Find the VMs UUID
-2. `VBoxManage list usbhost` - Find the card reader's UUID
-3. `VBoxManage controlvm <vm_uuid> usbdetach <usb_uuid>`
+    1. `VBoxManage list runningvms` - Find the VMs UUID
+    2. `VBoxManage list usbhost` - Find the card reader's UUID
+    3. `VBoxManage controlvm <vm_uuid> usbdetach <usb_uuid>`
 
 #### Extract filesystem images
 Download the BeagleBone bootloader tarball and extract the files onto the first partition of the SD card. These files contain the bootloaders needed to load the kernel. The file MLO needs to be the first file put onto the FAT partition, and extracting the tarball as-is should do this for you. If you have problems getting to U-Boot, re-format and place the files manually.
