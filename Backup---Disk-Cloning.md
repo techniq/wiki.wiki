@@ -27,3 +27,13 @@ Further reading
 - https://wiki.archlinux.org/index.php/USB_flash_installation_media
 - http://elinux.org/RPi_Easy_SD_Card_Setup
 - http://www.raspberrypi.org/documentation/installation/installing-images/mac.md
+
+
+- Backup SD card
+  - `sudo dd if=/dev/rdisk# conv=sync,noerror bs=4096 | pv | dd of=disk_2015-08-11.img`
+    - Note: While `bs=1m` will allow creating the image much faster (~24MB/s instead of 2MB/s), it appears to cause corruption of some files after writing back.  For example, `/boot/dtbs/4.1.2-bone12/` was a file instead of a directory (with 22 files within in).
+- Create SD card
+  - Put in new SD card
+  - `diskutil unmount /dev/disk#s1`
+    - Only if mounted
+  - `dd if=disk_2015-08-11.img | pv | sudo dd of=/dev/rdisk# bs=1m`
