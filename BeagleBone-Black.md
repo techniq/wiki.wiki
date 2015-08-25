@@ -116,7 +116,7 @@ Add the following to `~/.profile`
 - `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr3`
 
 ```
-echo 1 > /sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0
+echo 1 > /sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0/brightness
 ``` 
 
 http://beaglebone.cameon.net/home/using-the-user-leds
