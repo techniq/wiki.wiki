@@ -108,3 +108,15 @@ References
 Add the following to `~/.profile`
 - `export SLOTS=/sys/devices/platform/bone_capemgr/slots`
 - `export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins`
+
+### User LEDs
+- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0`
+- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr1`
+- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr2`
+- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr3`
+
+```
+echo 1 > /sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0
+``` 
+
+http://beaglebone.cameon.net/home/using-the-user-leds
