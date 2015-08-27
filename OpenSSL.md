@@ -18,6 +18,9 @@
 ## Convert private key to PEM format
 - `openssl rsa -in [keyfile-encrypted.key] -outform PEM -out [keyfile-encrypted-pem.key]`
 
+## Remove password from private key
+- ` openssl rsa -in original.key -out new.key`
+
 ## Adding trusted root certificates to the server
 
 ### Mac OS X
