@@ -19,7 +19,7 @@
 - `openssl rsa -in [keyfile-encrypted.key] -outform PEM -out [keyfile-encrypted-pem.key]`
 
 ## Remove password from private key
-- ` openssl rsa -in original.key -out new.key`
+- ` openssl rsa -in original.key -out new.key` then enter `original.key`'s password
 
 ## Adding trusted root certificates to the server
 
