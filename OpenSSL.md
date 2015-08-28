@@ -19,7 +19,14 @@
 - `openssl rsa -in [keyfile-encrypted.key] -outform PEM -out [keyfile-encrypted-pem.key]`
 
 ## Remove password from private key
-- ` openssl rsa -in original.key -out new.key` then enter `original.key`'s password
+- `openssl rsa -in original.key -out new.key` then enter `original.key`'s password
+
+
+## Create PKCS12 from public/private PEM certificates
+- `openssl pkcs12 -export -in cert.pem -inkey key.pem -out tomcat.p12 -name tomcat -CAfile cacert.pem -caname root -chain`
+
+## Convert PKCS12 to JKS
+- `keytool -importkeystore -srckeystore tomcat.p12 -srcstoretype PKCS12 -deststoretype JKS -destkeystore tomcat.jks`
 
 ## Adding trusted root certificates to the server
 
