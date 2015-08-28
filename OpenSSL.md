@@ -72,6 +72,7 @@ Reference
 - http://serverfault.com/questions/9708/what-is-a-pem-file-and-how-does-it-differ-from-other-openssl-generated-key-file
 - https://www.markbrilman.nl/2011/08/howto-convert-a-pfx-to-a-seperate-key-crt-file/
 - http://stackoverflow.com/questions/8774574/how-can-i-convert-a-pfx-certificate-file-for-use-with-apache-on-a-linux-server
+- http://shib.kuleuven.be/docs/ssl_commands.shtml
 - https://gist.github.com/ericharth/8334664
 - http://info.ssl.com/article.aspx?id=12149
 - http://kb.kerio.com/product/kerio-connect/server-configuration/ssl-certificates/adding-trusted-root-certificates-to-the-server-1605.html
