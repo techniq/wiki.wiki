@@ -85,3 +85,14 @@ See also:
 - http://neophob.com/2014/10/run-arm-binaries-in-your-docker-container-using-boot2docker/
 - https://hub.docker.com/r/mazzolino/qemu-arm-static/
 - https://github.com/arm-dockerfiles/boot2docker-arm
+
+### Change `docker0` interface IP
+- Edit `/etc/default/docker` and change `DOCKER_OPTS=` to include `--bip=10.1.1.1/24` (or any other subnet)
+- Stop the docker servicer `service docker stop`
+- Install bridge-utils `sudo apt-get install bridge-utils`
+- Shutdown the bridge `ip link set dev docker0 down`
+- Delete the bridge `brctl delbr docker0`
+- Start docker `service docker start`
+
+
+http://khornberg.github.io/articles/change-docker-ip/
