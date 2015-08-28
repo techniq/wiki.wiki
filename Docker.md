@@ -95,4 +95,7 @@ See also:
 - Start docker `service docker start`
 
 
-http://khornberg.github.io/articles/change-docker-ip/
+- http://khornberg.github.io/articles/change-docker-ip/
+- http://sexysexypenguins.com/2014/05/07/changing-the-ip-range-for-docker0/
+- https://support.zenoss.com/hc/en-us/articles/203582809-How-to-Change-the-Default-Docker-Subnet
+- https://docs.docker.com/articles/networking/#docker0
