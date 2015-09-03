@@ -43,3 +43,10 @@ nmap -p 80,22,21,111
 ```
 nmap -p "*" 192.168.1.10
 ```
+
+### List only IPs for machine with ssh open
+```
+nmap -PN -p 22 --open -oG - 192.168.*.* | awk '$NF~/ssh/{print $2}'
+```
+
+- http://stackoverflow.com/questions/18130022/output-ip-only-from-an-nmap-scan-on-open-port
