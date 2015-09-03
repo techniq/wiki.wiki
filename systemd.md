@@ -60,6 +60,21 @@ journalctl -e
 journalctl _PID=123
 ```
 
+### Filter logs by priority
+```
+journalctl -p err
+```
+
+id  | name
+--- | -----
+0   | emerg
+1   | alert
+2   | crit
+3   | err
+4   | warning
+5   | notice
+6   | info
+7   | debug
 
 - https://wiki.archlinux.org/index.php/systemd
 - http://www.freedesktop.org/wiki/Software/systemd/
