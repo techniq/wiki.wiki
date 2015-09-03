@@ -76,6 +76,7 @@ id  | name
 6   | info
 7   | debug
 
+- https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs
 - https://wiki.archlinux.org/index.php/systemd
 - http://www.freedesktop.org/wiki/Software/systemd/
 - http://www.freedesktop.org/software/systemd/man/
