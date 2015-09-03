@@ -76,6 +76,14 @@ id  | name
 6   | info
 7   | debug
 
+### Persistent logs
+```
+mkdir /var/log/journal
+systemctl restart systemd-journald
+```
+- http://unix.stackexchange.com/questions/159221/how-display-log-messages-from-previous-boots-under-centos-7
+
+### Reference
 - https://www.digitalocean.com/community/tutorials/how-to-use-journalctl-to-view-and-manipulate-systemd-logs
 - https://wiki.archlinux.org/index.php/systemd
 - http://www.freedesktop.org/wiki/Software/systemd/
