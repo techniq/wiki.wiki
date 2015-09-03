@@ -30,6 +30,7 @@ systemctl stop example.service
 ### Location of service files
 - `/lib/systemd/system/` - System services
 - `/etc/systemd/system/` - Custom services
+
 Need to run `systemctl daemon-reload` after making any changes
 
 ## journalctl
