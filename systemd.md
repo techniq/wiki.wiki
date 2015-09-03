@@ -21,10 +21,10 @@ systemctl enable example.service
 systemctl disable example.service
 ```
 
-### Enable service at startup
+### Start / stop a service
 ```
 systemctl start example.service
-systemctl status example.service
+systemctl stop example.service
 ```
 
 ### Location of service files
