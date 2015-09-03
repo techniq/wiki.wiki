@@ -1,17 +1,36 @@
 ## systemctl
+
+### List services
 ```
 systemctl list-units
 systemctl list-units ava*
 systemctl list-units type=target
-systemctl list-units --failed OR systemctl --failed OR systemctl --state=failed
-
-systemctl enable rinc.service
-systemctl start rinc.service
-systemctl status rinc.service
 ```
 
+### List failed services
+Any of these will work
+```
+systemctl list-units --failed
+systemctl --failed
+systemctl --state=failed
+```
+
+### Enable / disable service at startup
+```
+systemctl enable example.service
+systemctl disable example.service
+```
+
+### Enable service at startup
+```
+systemctl start example.service
+systemctl status example.service
+```
+
+### Location of service files
 - `/lib/systemd/system/` - System services
 - `/etc/systemd/system/` - Custom services
+Need to run `systemctl daemon-reload` after making any changes
 
 ## journalctl
 
@@ -36,13 +55,10 @@ journalctl -e
 ```
 
 ### Shows logs for process id
-journalctl -u rinc.service -b # Since last boot
-journalctl -u rinc.service -f # Follow
-journalctl -u rinc.service -e # Scroll to end
-journalctl _PID=177           # 
+```
+journalctl _PID=123
 ```
 
-`docker logs rinc -f`
 
 - https://wiki.archlinux.org/index.php/systemd
 - http://www.freedesktop.org/wiki/Software/systemd/
