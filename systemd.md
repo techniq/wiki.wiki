@@ -68,3 +68,4 @@ journalctl _PID=123
 - http://www.freedesktop.org/software/systemd/man/systemd.service.html
 - https://fedoraproject.org/wiki/How_to_debug_Systemd_problems
 - http://dynacont.net/documentation/linux/Useful_SystemD_commands/
+- http://0pointer.de/blog/projects/journalctl.html
