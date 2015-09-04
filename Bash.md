@@ -46,4 +46,6 @@ while ! ping -c 1 some_hostname.local; do echo -; done;
 ```
 
 ### Say "Internet is down" if unable to ping Google DNS
+```
 while true; do ping -t1 -c1 8.8.8.8 || say Internet is down; sleep 1; done
+```
