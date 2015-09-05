@@ -59,4 +59,4 @@ or shorthand for top-level properties
 
 ## Authorization with JSON Web Token (JWT)
 
-    curl http://localhost:8000 -H 'Authorization: Bearer JSONWEBTOKEN'
+    curl localhost -H 'Authorization: Bearer JSONWEBTOKEN'
