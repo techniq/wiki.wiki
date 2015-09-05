@@ -56,3 +56,7 @@ or shorthand for top-level properties
 ## Return response size
 
     curl -s http://www.whatsmyip.org/http-compression-test/ -w '%{size_download}' -o /dev/null
+
+## Authorization with JSON Web Token (JWT)
+
+    curl http://localhost:8000 -H 'Authorization: Bearer JSONWEBTOKEN'
