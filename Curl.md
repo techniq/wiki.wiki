@@ -36,6 +36,7 @@ Windows:
 ## Count number of returned objects using [jq](http://stedolan.github.io/jq/)
 
     curl -s localhost/api/foo | jq length
+    curl -s localhost/api/foo | jq '.[] | length'
     
 ## Return partial JSON properties using [jq](http://stedolan.github.io/jq/)
 
