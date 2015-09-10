@@ -1,3 +1,25 @@
+### Export variables for slots / pins
+Add the following to `~/.profile`
+- `export SLOTS=/sys/devices/platform/bone_capemgr/slots`
+- `export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins`
+
+### User LEDs
+- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0`
+- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr1`
+- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr2`
+- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr3`
+
+```
+echo 1 > /sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0/brightness
+``` 
+
+#### Turn off onboard flashing LEDs
+```
+for x in {0,1,2,3}; do echo 0 > /sys/class/leds/beaglebone\:green\:usr$x/brightness; done
+```
+
+http://beaglebone.cameon.net/home/using-the-user-leds
+
 ### Resize partition to expand 2GB image to full SD card size
   - Run `/opt/scripts/tools/grow_partition.sh` or
   - Manually repartition and resize filesystem
@@ -102,26 +124,3 @@ References
 - http://www.armhf.com/boards/beaglebone-black/bbb-sd-install/
 - http://archlinuxarm.org/platforms/armv7/ti/beaglebone-black
 - http://spin.atomicobject.com/2014/03/21/smartcard-virtualbox-vm/
-
-
-### Export variables for slots / pins
-Add the following to `~/.profile`
-- `export SLOTS=/sys/devices/platform/bone_capemgr/slots`
-- `export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins`
-
-### User LEDs
-- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0`
-- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr1`
-- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr2`
-- `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr3`
-
-```
-echo 1 > /sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0/brightness
-``` 
-
-#### Turn off onboard flashing LEDs
-```
-for x in {0,1,2,3}; do echo 0 > /sys/class/leds/beaglebone\:green\:usr$x/brightness; done
-```
-
-http://beaglebone.cameon.net/home/using-the-user-leds
