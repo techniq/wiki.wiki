@@ -1,22 +1,3 @@
-Find out what shell you are currently running
-=============================================
-    echo $0
-
-Pass output of command to another as argument
-=============================================
-using backtick (`)
-
-    somecommand `anothercommand`
-
-or using $()
-
-    somecommand $(anothercommand)
-
-or using xargs
-
-    anothercommand | xargs somecommand 
-
-
 'Tree' replacement using find/sed
 =================================
     find . -print | sed -e 's;[^/]*/;|____;g;s;____|; |;g'
