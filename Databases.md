@@ -3,7 +3,7 @@
 List databases      | `\l`        | `show databases;`
 Connect to database | `\c DBNAME` | `use DBNAME`
 List tables         | `\dt`       | `show tables;`
-Select vertical     |             | `select * from examples\G`
+Select vertical     |             | `select * from tablename\G`
 
 ## Postgres
 - http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/
