@@ -49,3 +49,21 @@ while ! ping -c 1 some_hostname.local; do echo -; done;
 ```
 while true; do ping -t1 -c1 8.8.8.8 || say Internet is down; sleep 1; done
 ```
+
+### Find out what shell you are currently running
+```
+    echo $0
+```
+
+### Pass output of command to another as argument
+using backtick (`)
+
+    somecommand `anothercommand`
+
+or using $()
+
+    somecommand $(anothercommand)
+
+or using xargs
+
+    anothercommand | xargs somecommand 
