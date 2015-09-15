@@ -1,10 +1,3 @@
-- [Backup / Disk Cloning](Backup---Disk-Cloning)
-- [BeagleBone Black / Green](BeagleBone-(Black-%7C-Green))
-
-- [[Databases]]
-
-- [[Javascript]]
-
 ## Command Line
   - [[bash]]
   - [[curl]]
@@ -21,6 +14,11 @@
 ## [[Mac]]
 ## [[Windows]]
 
+## Misc
+- [Backup / Disk Cloning](Backup---Disk-Cloning)
+- [BeagleBone Black / Green](BeagleBone-(Black-%7C-Green))
+- [[Databases]]
+- [[Javascript]]
 
 
 
