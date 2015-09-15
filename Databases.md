@@ -10,3 +10,7 @@ List tables         | `\dt`       | `show tables;`
 - http://www.petefreitag.com/cheatsheets/postgresql/
 - http://qosys.info/662/postgresql-cheat-sheet
 - [Postgres SQL Injection Cheat Sheet](http://pentestmonkey.net/cheat-sheet/sql-injection/postgres-sql-injection-cheat-sheet)
+
+## MySQL
+- https://en.wikibooks.org/wiki/MySQL/CheatSheet
+- http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
