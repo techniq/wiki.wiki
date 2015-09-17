@@ -18,3 +18,28 @@ caffeinate -u -t 3600
 ## Execute command at given time
 ```
 echo "ls -l" | at midnight
+```
+
+## Restart apps
+The Finder crashed:
+```
+killall -KILL Finder
+```
+(you can also restart the Finder by option (=alt) + rightclicking the Finder icon in the Dock and selecting Relaunch. It doesn't always work though.)
+
+The Dock crashed:
+```
+killall -KILL Dock
+```
+
+Spaces crashed:
+```
+killall -KILL Dock
+```
+
+The Menubar crashed/refuses to be clickable:
+```
+killall -KILL SystemUIServer
+```
+
+- http://www.mitchchn.me/2014/os-x-terminal/
