@@ -6,3 +6,7 @@ process.on('unhandledRejection', function(reason, p){
 });
 ```
 - https://gist.github.com/benjamingr/0237932cee84712951a2
+
+### Streams
+
+- https://github.com/sindresorhus/awesome-nodejs#streams
