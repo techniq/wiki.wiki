@@ -17,3 +17,4 @@ Packages:
 - https://github.com/stephenplusplus/jsonl - Transform a stream of JSON into a stream of Line Delimited JSON
 - https://github.com/maxogden/ndjson - streaming newline delimited json parser + serializer
 - https://github.com/CrowdProcess/newline-json - New line separated JSON streaming parser and stringifier
+- https://github.com/spion/promise-streams - A collection of node.js streams that work well with promises (through, map, reduce, etc...)
