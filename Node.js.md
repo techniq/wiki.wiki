@@ -9,4 +9,9 @@ process.on('unhandledRejection', function(reason, p){
 
 ### Streams
 
+Reference:
 - https://github.com/sindresorhus/awesome-nodejs#streams
+- https://github.com/stephenplusplus/stream-faqs
+
+Packages:
+- https://github.com/stephenplusplus/jsonl - Transform a stream of JSON into a stream of Line Delimited JSON
