@@ -10,6 +10,7 @@ process.on('unhandledRejection', function(reason, p){
 ### Streams
 
 Reference:
+- https://github.com/substack/stream-handbook
 - https://github.com/sindresorhus/awesome-nodejs#streams
 - https://github.com/stephenplusplus/stream-faqs
 
