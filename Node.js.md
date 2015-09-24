@@ -13,6 +13,7 @@ Reference:
 - https://github.com/substack/stream-handbook
 - https://github.com/sindresorhus/awesome-nodejs#streams
 - https://github.com/stephenplusplus/stream-faqs
+- http://bl.ocks.org/joyrexus/10026630
 
 Packages:
 - https://github.com/stephenplusplus/jsonl - Transform a stream of JSON into a stream of Line Delimited JSON
