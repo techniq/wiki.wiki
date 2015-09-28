@@ -15,10 +15,11 @@ Select vertical     |             | `select * from tablename\G`
 ## MySQL
 
 ### Drop all data
-```
+```sql
 DELETE FROM mytest.instance;
 ALTER TABLE mytest.instance AUTO_INCREMENT = 1;
 ```
+- http://stackoverflow.com/questions/5452760/truncate-foreign-key-constrained-table
 
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
