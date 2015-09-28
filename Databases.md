@@ -13,5 +13,12 @@ Select vertical     |             | `select * from tablename\G`
 - [Postgres SQL Injection Cheat Sheet](http://pentestmonkey.net/cheat-sheet/sql-injection/postgres-sql-injection-cheat-sheet)
 
 ## MySQL
+
+### Drop all data
+```
+DELETE FROM mytest.instance;
+ALTER TABLE mytest.instance AUTO_INCREMENT = 1;
+```
+
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
