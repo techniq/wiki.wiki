@@ -21,5 +21,25 @@ ALTER TABLE mytest.instance AUTO_INCREMENT = 1;
 ```
 - http://stackoverflow.com/questions/5452760/truncate-foreign-key-constrained-table
 
+### Export database
+```
+mysqldump database_name > database_exportname.sql
+```
+
+### Export all databases
+```
+mysqldump --all-databases > all_databases_export.sql
+```
+
+### Import database
+```
+mysql database_name < database_exportname.sql
+```
+
+### Import one database from all export
+```
+mysql --one-database database_name < all_databases_export.sql
+```
+
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
