@@ -1,3 +1,7 @@
+## Helpful links
+- [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
+
+## Quick command reference
                     | Postgres    | MySQL
 ------------------- | ----------- | -----------------
 List databases      | `\l`        | `show databases;`
