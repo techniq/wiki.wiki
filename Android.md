@@ -1,0 +1,4 @@
+- Enable Developer options
+- Enable `OEM unlocking` in Developer options
+- `adb reboot bootloader`
+- `fastboot oem unlock`
