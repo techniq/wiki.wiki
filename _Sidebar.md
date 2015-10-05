@@ -19,6 +19,7 @@
 - [BeagleBone Black / Green](BeagleBone-(Black-%7C-Green))
 - [[Databases]]
 - [[Javascript]]
+  - [[ES6]]
   - [[Node.js]]
 
 
