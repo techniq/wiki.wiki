@@ -63,6 +63,7 @@ SET GLOBAL time_zone = '+00:00';
 
 - https://dev.mysql.com/doc/refman/5.6/en/time-zone-support.html
 - https://dev.mysql.com/doc/refman/5.6/en/server-options.html#option_mysqld_default-time-zone
+- http://stackoverflow.com/questions/930900/how-to-set-time-zone-of-mysql
 
 
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
