@@ -45,5 +45,25 @@ mysql database_name < database_exportname.sql
 mysql --one-database database_name < all_databases_export.sql
 ```
 
+### Timezone
+Get global and connection time_zone
+```sql
+SELECT @@global.time_zone, @@session.time_zone;
+```
+
+Set per-connection time zone (ex. UTC)
+```sql
+SET time_zone = '+00:00';
+```
+
+Set global time zone (requires SUPER privilege)
+```sql
+SET GLOBAL time_zone = '+00:00';
+```
+
+- https://dev.mysql.com/doc/refman/5.6/en/time-zone-support.html
+- https://dev.mysql.com/doc/refman/5.6/en/server-options.html#option_mysqld_default-time-zone
+
+
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
