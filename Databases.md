@@ -62,7 +62,7 @@ SET GLOBAL time_zone = '+00:00';
 ```
 
 ### Processes
-```
+```sql
 show processlist;
 kill <process_id>
 ```
