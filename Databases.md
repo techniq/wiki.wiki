@@ -66,6 +66,7 @@ SET GLOBAL time_zone = '+00:00';
 show processlist;
 kill <process_id>
 ```
+timeouts - http://dba.stackexchange.com/questions/1558/how-long-is-too-long-for-mysql-connections-to-sleep
 
 - https://dev.mysql.com/doc/refman/5.6/en/time-zone-support.html
 - https://dev.mysql.com/doc/refman/5.6/en/server-options.html#option_mysqld_default-time-zone
