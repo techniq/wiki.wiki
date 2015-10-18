@@ -61,6 +61,7 @@ Set global time zone (requires SUPER privilege)
 SET GLOBAL time_zone = '+00:00';
 ```
 
+### Processes
 ```
 show processlist;
 kill <process_id>
