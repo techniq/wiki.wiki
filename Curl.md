@@ -61,3 +61,7 @@ or shorthand for top-level properties
 ## Authorization with JSON Web Token (JWT)
 
     curl localhost -H 'Authorization: Bearer JSONWEBTOKEN'
+
+## Send JSON in query string
+
+    curl -g 'http://localhost:8080/api/v1/events?where={"distance_kilometers":{">=":7.9,"<":8.1}}'
