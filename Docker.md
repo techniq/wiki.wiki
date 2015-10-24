@@ -19,12 +19,12 @@ alias docker-get-image="docker inspect --format '{{ .Image }}'"
 
 ### Remove all exited docker containers
 ```
-docker-rm-all() { docker rm $(docker ps -aq); }
+docker ps -aqf status=exited | xargs docker rm
 ```
 
 ### Remove all untagged docker images
 ```
-docker-rm-untagged-images() { docker rmi `docker images | awk '{if ($2 == "<none>") print $3}' | xargs`; }
+docker rmi `docker images | awk '{if ($2 == "<none>") print $3}' | xargs`
 ```
 
 ### Clean up all docker containers and untagged images
