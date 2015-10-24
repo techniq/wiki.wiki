@@ -20,7 +20,7 @@ Select vertical     |             | `select * from tablename\G`
 
 ### Create user
 ```sql
-CREATE USER 'testuser'@'localhost' IDENTIFIED BY 'test123test!';
+CREATE USER 'user123'@'localhost' IDENTIFIED BY 'password123';
 ```
 
 List all users
