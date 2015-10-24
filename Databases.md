@@ -18,6 +18,24 @@ Select vertical     |             | `select * from tablename\G`
 
 ## MySQL
 
+### Create user
+```sql
+CREATE USER 'testuser'@'localhost' IDENTIFIED BY 'test123test!';
+```
+
+List all users
+```sql
+SELECT User,Host FROM mysql.user;
+```
+
+Grant permissions to users
+```sql
+GRANT permission ON database.table TO 'user'@'localhost';
+```
+Permissions: `CREATE`, `DELETE`, `DROP`, `EXECUTE`, `GRANT OPTION`, `INSERT`, `SELECT`, `SHOW DATABASES`, `UPDATE`
+
+http://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
+
 ### Drop all data
 ```sql
 DELETE FROM mytest.instance;
