@@ -50,6 +50,10 @@ or shorthand for top-level properties
 
     curl -s localhost/api/foo | jq -c '.[] | { name }'
 
+## Only return object meeting criteria
+
+   curl -s localhost/api/foo | jq 'select(.arrayProperty | length > 0)'
+
 ## List Keys
     
     curl -s localhost/api/foo | jq '.[0] | keys'
