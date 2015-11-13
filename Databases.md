@@ -93,3 +93,30 @@ timeouts - http://dba.stackexchange.com/questions/1558/how-long-is-too-long-for-
 
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
+
+### Fast nearest-location finder (MySQL, PostgreSQL, SQL Server)
+```sql
+SELECT z.zip,
+        z.primary_city,
+        z.latitude, z.longitude,
+        p.distance_unit
+                 * DEGREES(ACOS(COS(RADIANS(p.latpoint))
+                 * COS(RADIANS(z.latitude))
+                 * COS(RADIANS(p.longpoint) - RADIANS(z.longitude))
+                 + SIN(RADIANS(p.latpoint))
+                 * SIN(RADIANS(z.latitude)))) AS distance_in_km
+  FROM zip AS z
+  JOIN (   /* these are the query parameters */
+        SELECT  42.81  AS latpoint,  -70.81 AS longpoint,
+                50.0 AS radius,      111.045 AS distance_unit
+    ) AS p ON 1=1
+  WHERE z.latitude
+     BETWEEN p.latpoint  - (p.radius / p.distance_unit)
+         AND p.latpoint  + (p.radius / p.distance_unit)
+    AND z.longitude
+     BETWEEN p.longpoint - (p.radius / (p.distance_unit * COS(RADIANS(p.latpoint))))
+         AND p.longpoint + (p.radius / (p.distance_unit * COS(RADIANS(p.latpoint))))
+  ORDER BY distance_in_km
+  LIMIT 15
+```
+http://www.plumislandmedia.net/mysql/haversine-mysql-nearest-loc/
