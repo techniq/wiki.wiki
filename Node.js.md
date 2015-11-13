@@ -16,11 +16,13 @@ Reference:
 - http://bl.ocks.org/joyrexus/10026630
 
 Packages:
-- [jsonl](https://github.com/stephenplusplus/jsonl) - Transform a stream of JSON into a stream of Line Delimited JSON
-- [ndjson](https://github.com/maxogden/ndjson) - streaming newline delimited json parser + serializer
-- https://github.com/CrowdProcess/newline-json - New line separated JSON streaming parser and stringifier
+- [through2](https://github.com/rvagg/through2) - A tiny wrapper around Node streams.Transform (Streams2) to avoid explicit subclassing noise
 - [promise-streams](https://github.com/spion/promise-streams) - A collection of node.js streams that work well with promises (through, map, reduce, etc...)
 - [mississippi](https://github.com/maxogden/mississippi) - A collection of useful stream utility modules
 - [duplexify](https://github.com/mafintosh/duplexify) - Turn a writeable and readable stream into a streams2 duplex stream with support for async initialization and streams1/streams2 input
 - [pump](https://github.com/mafintosh/pump) - pipe streams together and close all of them if one of them closes
 - [pumpify](https://github.com/mafintosh/pumpify) - Combine an array of streams into a single duplex stream using pump and duplexify
+- [split](https://github.com/dominictarr/split) - Break up a stream and reassemble it so that each line is a chunk. matcher may be a String, or a RegExp
+- [jsonl](https://github.com/stephenplusplus/jsonl) - Transform a stream of JSON into a stream of Line Delimited JSON
+- [ndjson](https://github.com/maxogden/ndjson) - streaming newline delimited json parser + serializer
+- https://github.com/CrowdProcess/newline-json - New line separated JSON streaming parser and stringifier
