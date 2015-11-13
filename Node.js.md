@@ -17,6 +17,7 @@ Reference:
 
 Packages:
 - [through2](https://github.com/rvagg/through2) - A tiny wrapper around Node streams.Transform (Streams2) to avoid explicit subclassing noise
+- [through2-concurrent](https://github.com/almost/through2-concurrent) - Simple Node.JS stream (streams2) Transform that runs the transform functions concurrently (with a set max concurrency)
 - [promise-streams](https://github.com/spion/promise-streams) - A collection of node.js streams that work well with promises (through, map, reduce, etc...)
 - [mississippi](https://github.com/maxogden/mississippi) - A collection of useful stream utility modules
 - [duplexify](https://github.com/mafintosh/duplexify) - Turn a writeable and readable stream into a streams2 duplex stream with support for async initialization and streams1/streams2 input
