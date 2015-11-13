@@ -26,3 +26,6 @@ Packages:
 - [jsonl](https://github.com/stephenplusplus/jsonl) - Transform a stream of JSON into a stream of Line Delimited JSON
 - [ndjson](https://github.com/maxogden/ndjson) - streaming newline delimited json parser + serializer
 - https://github.com/CrowdProcess/newline-json - New line separated JSON streaming parser and stringifier
+- [get-stream](https://github.com/sindresorhus/get-stream) - Get a stream as a string or buffer
+- [get-stdin](https://github.com/sindresorhus/get-stdin) - Get stdin as a string or buffer
+- [highland](http://highlandjs.org/) - The high-level streams library for Node.js and the browser.
