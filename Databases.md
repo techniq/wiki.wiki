@@ -29,6 +29,16 @@ MODIFY [COLUMN] col_name column_definition
 [FIRST | AFTER col_name]
 ```
 
+Create index
+```sql
+CREATE INDEX `index_name` ON `my_table` (`my_column`); # Requires an index name
+-- or
+ALTER TABLE `my_table` ADD INDEX (`my_column`);         # Index name optional, placed before (`my_column`)
+```
+- http://www.postgresql.org/docs/current/interactive/sql-createindex.html
+- http://dev.mysql.com/doc/refman/5.5/en/create-index.html
+- http://dev.mysql.com/doc/refman/5.5/en/alter-table.html
+
 ## Postgres
 - http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/
 - https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546
