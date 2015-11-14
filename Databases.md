@@ -9,27 +9,27 @@ Connect to database | `\c DBNAME` | `use DBNAME`
 List tables         | `\dt`       | `show tables;`
 Select vertical     |             | `select * from tablename\G`
 
-For adding/removing defaults on a column
+### For adding/removing defaults on a column
 ```sql
 ALTER TABLE table_name
 ALTER COLUMN col_name {SET DEFAULT literal | DROP DEFAULT}
 ```
 
-For renaming a column, changing it's data type and optionally changing the column order:
+### For renaming a column, changing it's data type and optionally changing the column order:
 ```sql
 ALTER TABLE table_name
 CHANGE [COLUMN] old_col_name new_col_name column_definition
 [FIRST|AFTER col_name]
 ```
 
-For changing a column's data type and optionally changing the column order:
+### For changing a column's data type and optionally changing the column order:
 ```sql
 ALTER TABLE table_name
 MODIFY [COLUMN] col_name column_definition
 [FIRST | AFTER col_name]
 ```
 
-Create index
+### Create an index
 ```sql
 CREATE INDEX `index_name` ON `my_table` (`my_column`); # Requires an index name
 -- or
