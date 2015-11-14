@@ -38,6 +38,7 @@ ALTER TABLE `my_table` ADD INDEX (`my_column`);         # Index name optional, p
 - http://www.postgresql.org/docs/current/interactive/sql-createindex.html
 - http://dev.mysql.com/doc/refman/5.5/en/create-index.html
 - http://dev.mysql.com/doc/refman/5.5/en/alter-table.html
+- https://dev.mysql.com/doc/innodb/1.1/en/innodb-create-index-examples.html
 
 ## Postgres
 - http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/
