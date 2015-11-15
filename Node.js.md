@@ -24,9 +24,11 @@ Packages:
 - [pump](https://github.com/mafintosh/pump) - pipe streams together and close all of them if one of them closes
 - [pumpify](https://github.com/mafintosh/pumpify) - Combine an array of streams into a single duplex stream using pump and duplexify
 - [split](https://github.com/dominictarr/split) - Break up a stream and reassemble it so that each line is a chunk. matcher may be a String, or a RegExp
+- [binary-split](https://github.com/maxogden/binary-split) - a fast newline (or any delimiter) splitter stream - like require('split') but faster
 - [jsonl](https://github.com/stephenplusplus/jsonl) - Transform a stream of JSON into a stream of Line Delimited JSON
 - [ndjson](https://github.com/maxogden/ndjson) - streaming newline delimited json parser + serializer
 - https://github.com/CrowdProcess/newline-json - New line separated JSON streaming parser and stringifier
 - [get-stream](https://github.com/sindresorhus/get-stream) - Get a stream as a string or buffer
 - [get-stdin](https://github.com/sindresorhus/get-stdin) - Get stdin as a string or buffer
 - [highland](http://highlandjs.org/) - The high-level streams library for Node.js and the browser.
+- [into-stream](https://github.com/sindresorhus/into-stream) - Convert a buffer/string/array/object into a stream
