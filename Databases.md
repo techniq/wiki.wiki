@@ -12,28 +12,26 @@ Select vertical     |             | `select * from tablename\G`
 ### For adding/removing defaults on a column
 ```sql
 ALTER TABLE table_name
-ALTER COLUMN col_name {SET DEFAULT literal | DROP DEFAULT}
+ALTER COLUMN column_name {SET DEFAULT literal | DROP DEFAULT}
 ```
 
 ### For renaming a column, changing it's data type and optionally changing the column order:
 ```sql
 ALTER TABLE table_name
-CHANGE [COLUMN] old_col_name new_col_name column_definition
-[FIRST|AFTER col_name]
+CHANGE [COLUMN] old_column_name new_column_name column_definition
+[FIRST|AFTER column_name]
 ```
 
 ### For changing a column's data type and optionally changing the column order:
 ```sql
-ALTER TABLE table_name
-MODIFY [COLUMN] col_name column_definition
-[FIRST | AFTER col_name]
+ALTER TABLE `table_name` MODIFY [COLUMN] `column_name` column_definition [FIRST | AFTER column_name]
 ```
 
 ### Create an index
 ```sql
-CREATE INDEX `index_name` ON `my_table` (`my_column`); # Requires an index name
+CREATE INDEX `index_name` ON `my_table` (`column_name`); # Requires an index name
 -- or
-ALTER TABLE `my_table` ADD INDEX (`my_column`);         # Index name optional, placed before (`my_column`)
+ALTER TABLE `my_table` ADD INDEX (`column_name`);        # Index name optional, placed before (`my_column`)
 ```
 - http://www.postgresql.org/docs/current/interactive/sql-createindex.html
 - http://dev.mysql.com/doc/refman/5.5/en/create-index.html
@@ -45,6 +43,18 @@ ALTER TABLE `my_table` ADD INDEX (`my_column`);         # Index name optional, p
 SHOW INDEX FROM `my_table`;
 ```
 - https://dev.mysql.com/doc/refman/5.7/en/show-index.html
+
+# Remove index
+```sql
+DROP INDEX 
+```
+
+# Add unique constraint
+```sql
+ALTER TABLE `table_name` ADD UNIQUE (`column_name`)
+-- or
+ALTER TABLE `table_name` ADD CONSTRAINT `constraint_name` UNIQUE (`column_name`)
+```
 
 ## Postgres
 - http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/
