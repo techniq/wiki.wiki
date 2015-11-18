@@ -50,13 +50,13 @@ SHOW INDEX FROM `table_name`;
 ```
 - https://dev.mysql.com/doc/refman/5.7/en/show-index.html
 
-# Remove index
+### Remove index
 ```sql
 DROP INDEX `index_name` ON `table_name`
 ```
 - https://dev.mysql.com/doc/refman/5.7/en/drop-index.html
 
-# Add unique constraint
+### Add unique constraint
 ```sql
 ALTER TABLE `table_name` ADD UNIQUE (`column_name`)
 -- or
