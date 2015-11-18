@@ -27,6 +27,11 @@ CHANGE [COLUMN] old_column_name new_column_name column_definition
 ALTER TABLE `table_name` MODIFY [COLUMN] `column_name` column_definition [FIRST | AFTER column_name]
 ```
 
+### Change a column to now allow null
+```sql
+ALTER TABLE `table_name` MODIFY [COLUMN] `column_name` column_definition NOT NULL;
+```
+
 ### Create an index
 ```sql
 CREATE INDEX `index_name` ON `my_table` (`column_name`); # Requires an index name
