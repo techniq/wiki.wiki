@@ -45,14 +45,15 @@ ALTER TABLE `my_table` ADD INDEX (`column_name`);        # Index name optional, 
 
 ### Show indexes
 ```sql
-SHOW INDEX FROM `my_table`;
+SHOW INDEX FROM `table_name`;
 ```
 - https://dev.mysql.com/doc/refman/5.7/en/show-index.html
 
 # Remove index
 ```sql
-DROP INDEX 
+DROP INDEX `index_name` ON `table_name`
 ```
+- https://dev.mysql.com/doc/refman/5.7/en/drop-index.html
 
 # Add unique constraint
 ```sql
