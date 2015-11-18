@@ -2,12 +2,13 @@
 - [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
 
 ## Quick command reference
-                    | Postgres    | MySQL
-------------------- | ----------- | -----------------
-List databases      | `\l`        | `show databases;`
-Connect to database | `\c DBNAME` | `use DBNAME`
-List tables         | `\dt`       | `show tables;`
-Select vertical     |             | `select * from tablename\G`
+                    | Postgres         | MySQL
+------------------- | ---------------- | -----------------
+List databases      | `\l`             | `show databases;`
+Connect to database | `\c DBNAME`      | `use DBNAME`
+List tables         | `\dt`            | `show tables;`
+Describe table      | `\dt table_name` | `describe table_name`
+Select vertical     |                  | `select * from table_name\G`
 
 ### For adding/removing defaults on a column
 ```sql
