@@ -10,25 +10,23 @@ List tables         | `\dt`            | `show tables;`
 Describe table      | `\dt table_name` | `describe table_name`
 Select vertical     |                  | `select * from table_name\G`
 
-### For adding/removing defaults on a column
+### Adding/removing defaults on a column
 ```sql
-ALTER TABLE table_name
-ALTER COLUMN column_name {SET DEFAULT literal | DROP DEFAULT}
+ALTER TABLE `table_name` ALTER COLUMN `column_name` {SET DEFAULT literal | DROP DEFAULT}
 ```
 
-### For renaming a column, changing it's data type and optionally changing the column order:
+### Renaming a column, changing it's data type and optionally changing the column order:
 ```sql
-ALTER TABLE table_name
-CHANGE [COLUMN] old_column_name new_column_name column_definition
+ALTER TABLE `table_name` CHANGE [COLUMN] `column_name` `new_column_name` column_definition
 [FIRST|AFTER column_name]
 ```
 
-### For changing a column's data type and optionally changing the column order:
+### Changing a column's data type and optionally changing the column order:
 ```sql
 ALTER TABLE `table_name` MODIFY [COLUMN] `column_name` column_definition [FIRST | AFTER column_name]
 ```
 
-### Change a column to now allow null
+### Change a column to not allow null
 ```sql
 ALTER TABLE `table_name` MODIFY [COLUMN] `column_name` column_definition NOT NULL;
 ```
