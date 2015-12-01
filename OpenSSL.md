@@ -7,6 +7,7 @@
   - `cat d008dc88914a2fb9.crt gd_bundle-g2-g1.crt > concat.crt`
 - Upload `www_example_com.key` and `concat.crt` to hosting via admin interface (ex. Google Cloud)
 
+Reference
 - https://cloud.google.com/appengine/docs/using-custom-domains-and-ssl?hl=en#obtaining_a_certificate
 - https://devcenter.heroku.com/articles/ssl-endpoint#acquire-ssl-certificate
 - https://www.godaddy.com/help/generating-a-certificate-signing-request-csr-apache-2x-5269
