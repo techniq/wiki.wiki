@@ -76,3 +76,17 @@ Reference
 - https://gist.github.com/ericharth/8334664
 - http://info.ssl.com/article.aspx?id=12149
 - http://kb.kerio.com/product/kerio-connect/server-configuration/ssl-certificates/adding-trusted-root-certificates-to-the-server-1605.html
+
+
+## Obtaining a certificate
+- Generate CSR
+  - `openssl req -nodes -newkey rsa:2048 -keyout www_example_com.key -out www_example_com.csr`
+- Upload CSR to Certificate Authority (CA).  Ex. GoDaddy
+- Go through verification process and download certificates as .zip
+- Extract and concatenate all of the .crt files in .zip from your CA into one file 
+  - `cat d008dc88914a2fb9.crt gd_bundle-g2-g1.crt > concat.crt`
+- Upload `www_example_com.key` and `concat.crt` to hosting via admin interface (ex. Google Cloud)
+
+- https://cloud.google.com/appengine/docs/using-custom-domains-and-ssl?hl=en#obtaining_a_certificate
+- https://devcenter.heroku.com/articles/ssl-endpoint#acquire-ssl-certificate
+- https://www.godaddy.com/help/generating-a-certificate-signing-request-csr-apache-2x-5269
