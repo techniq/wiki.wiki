@@ -69,3 +69,9 @@ or shorthand for top-level properties
 ## Send JSON in query string
 
     curl -g 'http://localhost:8080/api/v1/events?where={"distance_kilometers":{">=":7.9,"<":8.1}}'
+
+## Handle url data with spaces
+
+     curl -G -v "http://localhost:30001/data" --data-urlencode "msg=hello world"
+
+- http://unix.stackexchange.com/questions/86729/any-way-to-encode-the-url-in-curl-command
