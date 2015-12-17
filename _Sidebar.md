@@ -3,7 +3,7 @@
   - [[curl]]
   - [[docker]]
   - [[nmap]]
-  - [[OpenSSL]]
+  - [[SSL]]
   - [[Samba]]
 
 ## [[Linux]]
