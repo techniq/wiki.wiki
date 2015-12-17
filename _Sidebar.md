@@ -3,11 +3,13 @@
   - [[curl]]
   - [[docker]]
   - [[nmap]]
+  - [[sed]]
   - [[SSL]]
   - [[Samba]]
 
 ## Development
 - [[.NET]]
+  - [[OWIN]]
 - [[Databases]]
 - [[Javascript]]
   - [[Angular]]
