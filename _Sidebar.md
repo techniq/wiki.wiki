@@ -23,6 +23,7 @@
 - [[Javascript]]
   - [[ES6]]
   - [[Node.js]]
+  - [[Angular]]
 
 
 
