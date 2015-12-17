@@ -1,3 +1,8 @@
+## Test
+- https://www.ssllabs.com/
+- https://httpsecurityreport.com/
+- https://mozilla.github.io/server-side-tls/ssl-config-generator/
+
 ## Obtaining a certificate
 - Generate CSR
   - `openssl req -nodes -newkey rsa:2048 -keyout www_example_com.key -out www_example_com.csr`
