@@ -31,4 +31,8 @@
 - `dnu list`
 - `dnu restore`
 
-https://github.com/aspnet/Announcements/issues/4
+Reference
+- http://weblogs.asp.net/scottgu/introducing-asp-net-5
+- https://msdn.microsoft.com/en-us/magazine/dn879354.aspx
+- http://www.talkingdotnet.com/summary-what-changed-in-aspnet5/
+- https://github.com/aspnet/Announcements/issues/4
