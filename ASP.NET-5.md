@@ -1,0 +1,34 @@
+# ASP.NET 5
+- https://github.com/aspnet/home
+- https://www.asp.net/vnext
+- https://docs.asp.net/en/latest/getting-started/index.html
+
+## dnvm
+.NET Version Manager
+
+- Previously kvm
+- DNVM can be used to download versions of the .NET Execution Environment and manage which version you are using
+- `dnvm list`
+- `dnvm install ...`
+- `dnvm uninstall ...`
+- `dnvm upgrade`
+- `dnvm use ...`
+- `dnvm run ...`
+- `dnvm exec ...`
+
+## dnx 
+.NET Execution environment 
+- Previously kre
+- `dnx web`
+- `dnx ef`
+  - See `commands` under `project.json`
+
+## dnu
+.NET Development Utility
+- Previously kpm
+- `dnu build`
+- `dnu install <name>`
+- `dnu list`
+- `dnu restore`
+
+https://github.com/aspnet/Announcements/issues/4
