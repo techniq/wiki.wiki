@@ -9,5 +9,6 @@
 - `appcmd list vdir`
 - `appcmd set site WebSite1(1) -name:Master`
 - `appcmd delete site WebSite2`
-
+- `for /F %i in (‘appcmd list sites /text:NAME’) DO @appcmd delete site %i`
+  - Delete all sites
 https://gyorgybalassy.wordpress.com/2013/12/02/cleaning-up-iis-express-configuration/
