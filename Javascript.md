@@ -65,3 +65,9 @@ Returns
   - `"true"` => `true`
   - `"false"` => `false`
   - `undefined` => `undefined`
+
+## Convert object property/values to string
+```js
+var o = {a:1, b:2, c:3};
+Object.keys(o).map(key => `${key}=${o[key]}`).join('&') # 'a=1&b=2&c=3'
+```
