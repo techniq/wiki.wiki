@@ -57,6 +57,8 @@ ALTER TABLE `table_name` DROP INDEX `index_name`
 - https://dev.mysql.com/doc/refman/5.7/en/drop-index.html
 
 ### Full-text search index
+
+#### MySQL
 Add fulltext index
 ```sql
 ALTER TABLE `table_name` ADD FULLTEXT(`column_name`);
@@ -69,7 +71,7 @@ Drop fulltext index
 ALTER TABLE `table_name` DROP INDEX `column_name`;
 ```
 
-#### MySQL
+Search
 ```sql
 SELECT * FROM `table_name` WHERE MATCH(`column_name`) AGAINST ('some words');
 -- or
