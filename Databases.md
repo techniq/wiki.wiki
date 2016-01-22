@@ -51,6 +51,8 @@ SHOW INDEX FROM `table_name`;
 ### Remove index
 ```sql
 DROP INDEX `index_name` ON `table_name`
+-- or
+ALTER TABLE `table_name` DROP INDEX `index_name`
 ```
 - https://dev.mysql.com/doc/refman/5.7/en/drop-index.html
 
@@ -60,6 +62,25 @@ ALTER TABLE `table_name` ADD UNIQUE (`column_name`)
 -- or
 ALTER TABLE `table_name` ADD CONSTRAINT `constraint_name` UNIQUE (`column_name`)
 ```
+
+### Full-Text Search
+```sql
+ALTER TABLE `table_name` ADD FULLTEXT(`column_name`);
+-- or
+ALTER TABLE `table_name` ADD FULLTEXT(`column_name1`, `column_name2`);
+```
+
+#### MySQL
+```sql
+SELECT * FROM `table_name` WHERE MATCH(`column_name`) AGAINST ('some words');
+-- or
+SELECT * FROM `table_name` WHERE MATCH(`column_name1`, `column_name2`) AGAINST ('some words');
+```
+- https://blog.marceloaltmann.com/en-using-the-mysql-fulltext-index-search-pt-utilizando-mysql-fulltext/
+- http://dev.mysql.com/doc/refman/5.6/en/fulltext-search.html
+
+#### Postgres
+- http://rachbelaid.com/postgres-full-text-search-is-good-enough/
 
 ## Postgres
 - http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/
