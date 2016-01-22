@@ -56,18 +56,17 @@ ALTER TABLE `table_name` DROP INDEX `index_name`
 ```
 - https://dev.mysql.com/doc/refman/5.7/en/drop-index.html
 
-### Add unique constraint
-```sql
-ALTER TABLE `table_name` ADD UNIQUE (`column_name`)
--- or
-ALTER TABLE `table_name` ADD CONSTRAINT `constraint_name` UNIQUE (`column_name`)
-```
-
-### Full-Text Search
+### Full-text search index
+Add fulltext index
 ```sql
 ALTER TABLE `table_name` ADD FULLTEXT(`column_name`);
 -- or
 ALTER TABLE `table_name` ADD FULLTEXT(`column_name1`, `column_name2`);
+```
+
+Drop fulltext index
+```sql
+ALTER TABLE `table_name` DROP INDEX `column_name`;
 ```
 
 #### MySQL
@@ -81,6 +80,13 @@ SELECT * FROM `table_name` WHERE MATCH(`column_name1`, `column_name2`) AGAINST (
 
 #### Postgres
 - http://rachbelaid.com/postgres-full-text-search-is-good-enough/
+
+### Add unique constraint
+```sql
+ALTER TABLE `table_name` ADD UNIQUE (`column_name`)
+-- or
+ALTER TABLE `table_name` ADD CONSTRAINT `constraint_name` UNIQUE (`column_name`)
+```
 
 ## Postgres
 - http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/
