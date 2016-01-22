@@ -81,7 +81,22 @@ SELECT * FROM `table_name` WHERE MATCH(`column_name1`, `column_name2`) AGAINST (
 - http://dev.mysql.com/doc/refman/5.6/en/fulltext-search.html
 
 #### Postgres
+```sql
+CREATE INDEX <INDEX NAME> ON <TABLE NAME> USING gin(to_tsvector(<COLUMN NAME>));
+
+SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> @@ to_tsquery(<INPUT>);
+```
+
 - http://rachbelaid.com/postgres-full-text-search-is-good-enough/
+- https://blog.lateral.io/2015/05/full-text-search-in-milliseconds-with-postgresql/
+- http://shisaa.jp/postset/postgresql-full-text-search-part-1.html
+
+#### sqlite
+```sql
+CREATE VIRTUAL TABLE <TABLE> USING fts3(<COLUMN NAME> TEXT);
+
+SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> MATCH <INPUT>;
+```
 
 ### Add unique constraint
 ```sql
