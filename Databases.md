@@ -13,30 +13,30 @@ Select vertical     |                  | `select * from table_name\G`
 
 ### Adding/removing defaults on a column
 ```sql
-ALTER TABLE `table_name` ALTER COLUMN `column_name` {SET DEFAULT literal | DROP DEFAULT}
+ALTER TABLE "table_name" ALTER COLUMN "column_name" {SET DEFAULT literal | DROP DEFAULT}
 ```
 
 ### Renaming a column, changing it's data type and optionally changing the column order:
 ```sql
-ALTER TABLE `table_name` CHANGE [COLUMN] `column_name` `new_column_name` column_definition
+ALTER TABLE "table_name" CHANGE [COLUMN] "column_name" "new_column_name" column_definition
 [FIRST|AFTER column_name]
 ```
 
 ### Changing a column's data type and optionally changing the column order:
 ```sql
-ALTER TABLE `table_name` MODIFY [COLUMN] `column_name` column_definition [FIRST | AFTER column_name]
+ALTER TABLE "table_name" MODIFY [COLUMN] "column_name" column_definition [FIRST | AFTER column_name]
 ```
 
 ### Change a column to not allow null
 ```sql
-ALTER TABLE `table_name` MODIFY [COLUMN] `column_name` column_definition NOT NULL;
+ALTER TABLE "table_name" MODIFY [COLUMN] "column_name" column_definition NOT NULL;
 ```
 
 ### Create an index
 ```sql
-CREATE INDEX `index_name` ON `my_table` (`column_name`); # Requires an index name
+CREATE INDEX "index_name" ON "my_table" ("column_name"); # Requires an index name
 -- or
-ALTER TABLE `my_table` ADD INDEX (`column_name`);        # Index name optional, placed before (`my_column`)
+ALTER TABLE "my_table" ADD INDEX ("column_name");        # Index name optional, placed before ("my_column")
 ```
 - http://www.postgresql.org/docs/current/interactive/sql-createindex.html
 - http://dev.mysql.com/doc/refman/5.5/en/create-index.html
@@ -45,15 +45,15 @@ ALTER TABLE `my_table` ADD INDEX (`column_name`);        # Index name optional, 
 
 ### Show indexes
 ```sql
-SHOW INDEX FROM `table_name`;
+SHOW INDEX FROM "table_name";
 ```
 - https://dev.mysql.com/doc/refman/5.7/en/show-index.html
 
 ### Remove index
 ```sql
-DROP INDEX `index_name` ON `table_name`
+DROP INDEX "index_name" ON "table_name"
 -- or
-ALTER TABLE `table_name` DROP INDEX `index_name`
+ALTER TABLE "table_name" DROP INDEX "index_name"
 ```
 - https://dev.mysql.com/doc/refman/5.7/en/drop-index.html
 
@@ -62,21 +62,23 @@ ALTER TABLE `table_name` DROP INDEX `index_name`
 #### MySQL
 Add fulltext index
 ```sql
-ALTER TABLE `table_name` ADD FULLTEXT(`column_name`);
+ALTER TABLE "table_name" ADD FULLTEXT("column_name");
 -- or
-ALTER TABLE `table_name` ADD FULLTEXT(`column_name1`, `column_name2`);
+CREATE FULLTEXT INDEX "index_name" ON "table_name";
+-- or
+ALTER TABLE "table_name" ADD FULLTEXT("column_name1", "column_name2");
 ```
 
 Drop fulltext index
 ```sql
-ALTER TABLE `table_name` DROP INDEX `column_name`;
+ALTER TABLE "table_name" DROP INDEX "column_name";
 ```
 
 Search
 ```sql
-SELECT * FROM `table_name` WHERE MATCH(`column_name`) AGAINST ('some words');
+SELECT * FROM "table_name" WHERE MATCH("column_name") AGAINST ('some words');
 -- or
-SELECT * FROM `table_name` WHERE MATCH(`column_name1`, `column_name2`) AGAINST ('some words');
+SELECT * FROM "table_name" WHERE MATCH("column_name1", "column_name2") AGAINST ('some words');
 ```
 - https://blog.marceloaltmann.com/en-using-the-mysql-fulltext-index-search-pt-utilizando-mysql-fulltext/
 - http://dev.mysql.com/doc/refman/5.6/en/fulltext-search.html
@@ -101,9 +103,9 @@ SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> MATCH <INPUT>;
 
 ### Add unique constraint
 ```sql
-ALTER TABLE `table_name` ADD UNIQUE (`column_name`)
+ALTER TABLE "table_name" ADD UNIQUE ("column_name")
 -- or
-ALTER TABLE `table_name` ADD CONSTRAINT `constraint_name` UNIQUE (`column_name`)
+ALTER TABLE "table_name" ADD CONSTRAINT "constraint_name" UNIQUE ("column_name")
 ```
 
 ## Postgres
@@ -129,7 +131,7 @@ Grant permissions to users
 ```sql
 GRANT permission ON database.table TO 'user'@'localhost';
 ```
-Permissions: `CREATE`, `DELETE`, `DROP`, `EXECUTE`, `GRANT OPTION`, `INSERT`, `SELECT`, `SHOW DATABASES`, `UPDATE`
+Permissions: "CREATE", "DELETE", "DROP", "EXECUTE", "GRANT OPTION", "INSERT", "SELECT", "SHOW DATABASES", "UPDATE"
 
 http://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
 
@@ -187,9 +189,9 @@ kill <process_id>
 ```
 timeouts - http://dba.stackexchange.com/questions/1558/how-long-is-too-long-for-mysql-connections-to-sleep
 
-### Show `create table` for existing table
+### Show "create table" for existing table
 ```sql
-SHOW CREATE TABLE `table_name`
+SHOW CREATE TABLE "table_name"
 ```
 
 ### Reference
