@@ -12,9 +12,22 @@ Describe table      | `\dt table_name` | `describe table_name`
 Select vertical     |                  | `select * from table_name\G`
 
 ### Create view
+MySQL, Postgres, Oracle
 ```sql
 CREATE OR REPLACE VIEW "view_name" AS <select_statement>
 ```
+Sql Server
+```sql
+IF OBJECT_ID('dbo.view_name', 'V') IS NOT NULL
+    DROP VIEW dbo.view_name
+GO
+
+CREATE VIEW dbo.view_name AS <select_statement>
+```
+
+- http://dev.mysql.com/doc/refman/5.7/en/create-view.html
+- https://msdn.microsoft.com/en-us/library/ms187956.aspx
+- http://stackoverflow.com/questions/18534919/how-to-make-create-or-replace-view-work-in-sql-server
 
 ### Adding/removing defaults on a column
 ```sql
