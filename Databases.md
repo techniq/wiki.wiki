@@ -11,6 +11,11 @@ List tables         | `\dt`            | `show tables;`
 Describe table      | `\dt table_name` | `describe table_name`
 Select vertical     |                  | `select * from table_name\G`
 
+### Create view
+```sql
+CREATE OR REPLACE VIEW "view_name" AS <select_statement>
+```
+
 ### Adding/removing defaults on a column
 ```sql
 ALTER TABLE "table_name" ALTER COLUMN "column_name" {SET DEFAULT literal | DROP DEFAULT}
