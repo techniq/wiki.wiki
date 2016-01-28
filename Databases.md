@@ -8,9 +8,11 @@ CLI                 | `psql -U <username> -p <password> -d <dbname>` | `mysql -u
 List databases      | `\l`             | `show databases;`
 Connect to database | `\c DBNAME`      | `use DBNAME`
 List tables         | `\dt`            | `show tables;`
-Describe table      | `\dt table_name` | `describe table_name`
-Select vertical     |                  | `select * from table_name\G`
+List views          | `\dv`            | `show tables;`
+Describe table      | `\d table_name`  | `describe table_name`
+Select vertical     | `\x auto           | `select * from table_name\G`
 
+- http://stackoverflow.com/questions/9604723/alternate-output-format-for-psql
 ### Create view
 MySQL, Postgres, Oracle
 ```sql
