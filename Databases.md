@@ -10,7 +10,7 @@ Connect to database | `\c DBNAME`      | `use DBNAME`
 List tables         | `\dt`            | `show tables;`
 List views          | `\dv`            | `show tables;`
 Describe table      | `\d table_name`  | `describe table_name`
-Select vertical     | `\x auto           | `select * from table_name\G`
+Select vertical     | `\x auto`        | `select * from table_name\G`
 
 - http://stackoverflow.com/questions/9604723/alternate-output-format-for-psql
 ### Create view
