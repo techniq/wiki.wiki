@@ -1,7 +1,7 @@
-### Possibly Unhandled Rejection NodeJS Promise Hook
+### Possible Unhandled Rejection NodeJS Promise Hook
 ```js
 process.on('unhandledRejection', function(reason, p){
-    console.log("Possibly Unhandled Rejection at: Promise ", p, " reason: ", reason);
+    console.log("Possible Unhandled Rejection at: Promise ", p, " reason: ", reason);
     // application specific logging here
 });
 ```
