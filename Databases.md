@@ -90,7 +90,9 @@ ALTER TABLE "table_name" ADD FULLTEXT("column_name1", "column_name2");
 
 Drop fulltext index
 ```sql
-ALTER TABLE "table_name" DROP INDEX "column_name";
+DROP INDEX "index_name" ON "table_name"
+-- or
+ALTER TABLE "table_name" DROP INDEX "index_name";
 ```
 
 Search
@@ -118,6 +120,17 @@ SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> @@ to_tsquery(<INPUT>);
 CREATE VIRTUAL TABLE <TABLE> USING fts3(<COLUMN NAME> TEXT);
 
 SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> MATCH <INPUT>;
+```
+
+### Add foreign key constraint
+```sql
+ALTER TABLE "table_name" ADD FOREIGN KEY ("column_name") REFERENCES other)table("column_name")
+```
+- https://dev.mysql.com/doc/refman/5.6/en/create-table-foreign-keys.html
+
+### Drop foreign key constraint
+```sql
+ALTER TABLE "table_name" DROP FOREIGN KEY "constraint_name"
 ```
 
 ### Add unique constraint
