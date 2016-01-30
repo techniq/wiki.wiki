@@ -163,7 +163,7 @@ Grant permissions to users
 ```sql
 GRANT permission ON database.table TO 'user'@'localhost';
 ```
-`permission`: `create`, `insert`, `select`, `update`, `delete`, `drop`, `execute`, `grant option`, `show databases`
+*permission*: `create`, `insert`, `select`, `update`, `delete`, `drop`, `execute`, `grant option`, `show databases`
 
 http://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
 
