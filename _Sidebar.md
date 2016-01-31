@@ -1,12 +1,3 @@
-## Command Line
-  - [[bash]]
-  - [[curl]]
-  - [[docker]]
-  - [[nmap]]
-  - [[sed]]
-  - [[SSL]]
-  - [[Samba]]
-
 ## Development
 - [[.NET]]
   - [[ASP.NET 5]]
@@ -18,15 +9,23 @@
   - [[ES6]]
   - [[Node.js]]
 
-## [[Linux]]
+## Command Line
+  - [[bash]]
+  - [[curl]]
+  - [[docker]]
+  - [[nmap]]
+  - [[sed]]
+  - [[SSL]]
+  - [[Samba]]
+
+## Operating Systems
+- [[Linux]]
   - [net-tools vs iproute2](net-tools-vs-iproute2)
   - [Machine Info](Linux---Machine-Information)
   - [systemd / journald](systemd)
-
-## [[Mac]]
-## [[Windows]]
-
-## [[Android]]
+- [[Mac]]
+- [[Windows]]
+- [[Android]]
 
 ## Misc
 - [Backup / Disk Cloning](Backup---Disk-Cloning)
