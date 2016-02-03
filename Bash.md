@@ -58,14 +58,15 @@ while true; do ping -t1 -c1 8.8.8.8 || say Internet is down; sleep 1; done
 ```
 
 ### Pass output of command to another as argument
-using backtick (`)
-
+- using backtick (`)
+```
     somecommand `anothercommand`
-
-or using $()
-
+```
+- using $()
+```
     somecommand $(anothercommand)
-
-or using xargs
-
-    anothercommand | xargs somecommand 
+```
+- using xargs
+```
+    anothercommand | xargs somecommand
+```
