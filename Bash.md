@@ -1,3 +1,5 @@
+[Bash Handbook](https://github.com/denysdovhan/bash-handbook)
+
 ## Strip extension ([source](http://stackoverflow.com/questions/7119223/file-name-without-extension-in-bash-for-loop))
 *Example*: `foo.png => foo`
 ```
