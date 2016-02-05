@@ -17,6 +17,7 @@
   - [[bash]]
   - [[curl]]
   - [[docker]]
+  - [[find & grep]]
   - [[git]]
   - [[nmap]]
   - [[sed]]
