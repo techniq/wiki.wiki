@@ -6,6 +6,7 @@
 - [[Databases]]
 - [[Javascript]]
   - [[Angular]]
+  - [[DOM|JavaScript DOM]]
   - [[ES6]]
   - [[Node.js]]
 
