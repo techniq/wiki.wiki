@@ -1,1 +1,1 @@
-Random developer notes
+Random developer notes.  See Sidebar
