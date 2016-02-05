@@ -5,6 +5,7 @@
                     | Postgres         | MySQL
 ------------------- | ---------------- | -----------------
 CLI                 | `psql -U <username> -p <password> -d <dbname>` | `mysql -u <username> -p <password> <dbname>`
+CLI backup          | `pg_dump`        | `mysqldump`
 List databases      | `\l`             | `show databases;`
 Connect to database | `\c DBNAME`      | `use DBNAME`
 List tables         | `\dt`            | `show tables;`
