@@ -50,3 +50,7 @@ getElementsWithStyle('box-shadow');
 - [How (not) to trigger a layout in WebKit](http://gent.ilcore.com/2011/03/how-not-to-trigger-layout-in-webkit.html)
 - [Prevent Layout Thrashing](http://wilsonpage.co.uk/preventing-layout-thrashing/)
   - [fastdom](https://github.com/wilsonpage/fastdom)
+- [Rendering Performance](https://developers.google.com/web/fundamentals/performance/rendering/)
+- [High Performance Animations](http://www.html5rocks.com/en/tutorials/speed/high-performance-animations/)
+- [Runtime performance checklist](http://calendar.perfplanet.com/2013/the-runtime-performance-checklist/)
+- [FLIP your animations](https://aerotwist.com/blog/flip-your-animations/)
