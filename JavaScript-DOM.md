@@ -44,3 +44,9 @@ function getElementsWithStyle(styleName) {
 getElementsWithStyle('border.*radius');
 getElementsWithStyle('box-shadow');
 ```
+
+## Performance
+- [CSS Triggers](http://csstriggers.com/)
+- [How (not) to trigger a layout in WebKit](http://gent.ilcore.com/2011/03/how-not-to-trigger-layout-in-webkit.html)
+- [Prevent Layout Thrashing](http://wilsonpage.co.uk/preventing-layout-thrashing/)
+  - [fastdom](https://github.com/wilsonpage/fastdom)
