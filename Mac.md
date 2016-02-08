@@ -43,3 +43,8 @@ killall -KILL SystemUIServer
 ```
 
 - http://www.mitchchn.me/2014/os-x-terminal/
+
+## Create `.img` from `.dmg` image
+```
+hdiutil convert disk.dmg -format RdWr -o disk.img
+```
