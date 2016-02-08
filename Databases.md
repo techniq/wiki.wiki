@@ -257,3 +257,11 @@ SELECT z.zip,
   LIMIT 15
 ```
 http://www.plumislandmedia.net/mysql/haversine-mysql-nearest-loc/
+
+## Oracle
+### Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) (32-bit needed for PL/SQL Developer)
+- Set the following [environment variables](http://tatshuya.blogspot.com/2010/05/using-plsql-developer-with-oracle.html):
+  - `ORACLE_HOME`=`c:\instantclient_12_1`
+  - `TNS_ADMIN`=`c:\instantclient_12_1`
+  - `NLS_LANG`=`AMERICAN_AMERICA.TH8TISASCII`
+  - `PATH` = `;c:\instantclient_12_1` (append)
