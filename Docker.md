@@ -39,6 +39,24 @@ docker-clean() { docker-rm-all; docker-rm-untagged-images; }
 db() { docker build -t="$1" .; }
 ```
 
+### Change port mapping of an existing container
+stop running container
+```
+docker stop test01
+```
+
+commit the container
+```
+docker commit test01 test02
+```
+
+re-run from the commited image
+```
+docker run -p 8080:8080 -td test02
+```
+Where the first 8080 is the local port and the second 8080 is the container port.
+
+- [Reference](http://stackoverflow.com/questions/19335444/how-to-assign-a-port-mapping-to-an-existing-docker-container)
 ---
 
 ## boot2docker / docker-machine
