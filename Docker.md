@@ -57,6 +57,7 @@ docker run -p 8080:8080 -td test02
 Where the first 8080 is the local port and the second 8080 is the container port.
 
 - [Reference](http://stackoverflow.com/questions/19335444/how-to-assign-a-port-mapping-to-an-existing-docker-container)
+
 ---
 
 ## boot2docker / docker-machine
