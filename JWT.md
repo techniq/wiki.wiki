@@ -1,0 +1,19 @@
+## Quick decode payload of token
+```js
+var token = 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3NhbXBsZXMuYXV0aDAuY29tLyIsInN1YiI6ImZhY2Vib29rfDEwMTU0Mjg3MDI3NTEwMzAyIiwiYXVkIjoiQlVJSlNXOXg2MHNJSEJ3OEtkOUVtQ2JqOGVESUZ4REMiLCJleHAiOjE0MTIyMzQ3MzAsImlhdCI6MTQxMjE5ODczMH0.7M5sAV50fF1-_h9qVbdSgqAnXVF7mz3I6RjS6JiH0H8';
+var payload = JSON.parse(atob(token.split('.')[1]))
+```
+-  [Base64 polyfill](https://github.com/davidchambers/Base64.js) (IE<10) for `window.atob` and `window.btoa`
+- For a better implementation, use [auth0/jwt-decode](https://github.com/auth0/jwt-decode)
+
+## Helpful site
+http://jwt.io/
+
+## Libraries
+- [auth0/jwt-decode](https://github.com/auth0/jwt-decode)
+- [koajs/jwt](https://github.com/koajs/jwt)
+- [jwt-dotnet/jwt](https://github.com/jwt-dotnet/jwt)
+- [michaelnoonan/Auth0-Owin-JwtBearerAuthentication](https://github.com/michaelnoonan/Auth0-Owin-JwtBearerAuthentication)
+- [auth0/angular-jwt](https://github.com/auth0/angular-jwt)
+- [pose/webcrypto-jwt](https://github.com/pose/webcrypto-jwt)
+  - Verify/sign using W3C Web Cryptography (`window.crypto.subtle`)
