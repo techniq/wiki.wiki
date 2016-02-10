@@ -18,3 +18,4 @@ http://jwt.io/
 - [pose/webcrypto-jwt](https://github.com/pose/webcrypto-jwt)
   - Verify/sign using W3C Web Cryptography (`window.crypto.subtle`)
   - http://caniuse.com/#feat=cryptography
+  - [Netflix/NfWebCrypto](https://github.com/Netflix/NfWebCrypto)
