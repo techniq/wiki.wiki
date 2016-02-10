@@ -11,6 +11,7 @@ Connect to database | `\c DBNAME`      | `use DBNAME`
 List tables         | `\dt`            | `show tables;`
 List views          | `\dv`            | `show tables;`
 Describe table      | `\d table_name`  | `describe table_name`
+List users          | `\du`            | `select user from mysql.user`;
 Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/alternate-output-format-for-psql)]| `select * from table_name\G`
 
 ### Create view
@@ -142,11 +143,87 @@ ALTER TABLE "table_name" ADD CONSTRAINT "constraint_name" UNIQUE ("column_name")
 ```
 
 ## Postgres
+### Timezone
+Show timezone for connection
+```sql
+show timezone;
+```
+
+Change timezone for connection
+```sql
+set timezone='America/New_York';
+```
+Now, if you run a command such as `select now();`, the time will be in Eastern time.
+- https://github.com/jbranchaud/til/blob/master/postgres/configure-the-timezone.md
+
+### Dates
+String as date
+```sql
+select '2015-03-30'::date
+```
+
+Day of week as name (ex. Sunday)
+```sql
+select to_char(now(), 'Day');
+```
+also 'Month'
+
+As number (ex. 0-6, Sun-Sat)
+```sql
+select date_part('dow', now());
+```
+- https://github.com/jbranchaud/til/blob/master/postgres/day-of-week-by-name-for-a-date.md
+- https://github.com/jbranchaud/til/blob/master/postgres/day-of-week-for-a-date.md
+- http://www.postgresql.org/docs/current/static/functions-datetime.html
+- http://www.postgresql.org/docs/current/static/functions-formatting.html
+
+Intervals of time by week (ex. 14 days)
+```sql
+select '2 weeks'::interval;
+```
+ex. 49 days
+```sql
+select make_interval(0,0,7,0,0,0,0);
+```
+- https://github.com/jbranchaud/til/blob/master/postgres/intervals-of-time-by-week.md
+
+### UUID
+Generate UUID
+```sql
+create extension "uuid-ossp";
+select uuid_generate_v4();
+```
+- http://www.postgresql.org/docs/9.4/static/uuid-ossp.html
+- https://github.com/jbranchaud/til/blob/master/postgres/generate-a-uuid.md
+
+### Limit execution time of statements
+```sql
+set statement_timeout = '1s';
+```
+Default time is 0 (see `show statement_timeout;`) which is no limit
+- https://github.com/jbranchaud/til/blob/master/postgres/limit-execution-time-of-statements.md
+
+### Database size
+Size of database
+```sql
+select pg_database_size('db_name'); 
+```
+Size of table
+```sql
+select pg_relation_size('table_name');
+```
+
+Wrap either with `pg_size_pretty(...)` to pretty print the sizes (kB, MB, GB, etc)
+- http://www.postgresql.org/docs/current/static/functions-admin.html
+- https://github.com/jbranchaud/til/blob/master/postgres/pretty-print-data-sizes.md
+
+### Reference
 - http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/
 - https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546
 - http://www.petefreitag.com/cheatsheets/postgresql/
 - http://qosys.info/662/postgresql-cheat-sheet
 - [Postgres SQL Injection Cheat Sheet](http://pentestmonkey.net/cheat-sheet/sql-injection/postgres-sql-injection-cheat-sheet)
+- https://github.com/jbranchaud/til#postgresql
 
 ## MySQL
 
@@ -210,7 +287,6 @@ Set global time zone (requires SUPER privilege)
 ```sql
 SET GLOBAL time_zone = '+00:00';
 ```
-
 - https://dev.mysql.com/doc/refman/5.6/en/time-zone-support.html
 - https://dev.mysql.com/doc/refman/5.6/en/server-options.html#option_mysqld_default-time-zone
 - http://stackoverflow.com/questions/930900/how-to-set-time-zone-of-mysql
