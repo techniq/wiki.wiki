@@ -8,6 +8,7 @@
   - [[Angular]]
   - [[DOM|JavaScript DOM]]
   - [[ES6]]
+  - [[JWT]]
   - [[Node.js]]
 - Reference
   - [Browser Support](https://docs.google.com/spreadsheets/d/12LveM95oJRwJE2qSVBEzy-8XEucFZGZt6JUqEioq50c/edit#gid=1)
