@@ -11,11 +11,11 @@ http://jwt.io/
 
 ## Libraries
 - [auth0/jwt-decode](https://github.com/auth0/jwt-decode)
+- [pose/webcrypto-jwt](https://github.com/pose/webcrypto-jwt)
+  - Decodes, verifies, and signs using W3C Web Cryptography (`window.crypto.subtle`)
+  - http://caniuse.com/#feat=cryptography
+  - `window.crypto` polyfill - [Netflix/NfWebCrypto](https://github.com/Netflix/NfWebCrypto)
 - [koajs/jwt](https://github.com/koajs/jwt)
 - [jwt-dotnet/jwt](https://github.com/jwt-dotnet/jwt)
 - [michaelnoonan/Auth0-Owin-JwtBearerAuthentication](https://github.com/michaelnoonan/Auth0-Owin-JwtBearerAuthentication)
 - [auth0/angular-jwt](https://github.com/auth0/angular-jwt)
-- [pose/webcrypto-jwt](https://github.com/pose/webcrypto-jwt)
-  - Verify/sign using W3C Web Cryptography (`window.crypto.subtle`)
-  - http://caniuse.com/#feat=cryptography
-  - `window.crypto` polyfill - [Netflix/NfWebCrypto](https://github.com/Netflix/NfWebCrypto)
