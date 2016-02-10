@@ -37,6 +37,11 @@ To find timezone
 ----------------
     tzselect
 
+Interactive prompt on Ubuntu and Debian
+---------------------------------------
+
+    dpkg-reconfigure tzdata
+
 Magic SysRq commands
 ====================
 Reboot machine if not responsive 
