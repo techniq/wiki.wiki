@@ -28,5 +28,6 @@ http://jwt.io/
 - [michaelnoonan/Auth0-Owin-JwtBearerAuthentication](https://github.com/michaelnoonan/Auth0-Owin-JwtBearerAuthentication)
 - [auth0/angular-jwt](https://github.com/auth0/angular-jwt)
 
+## Reference
 - [Understanding JWT](https://developer.atlassian.com/static/connect/docs/latest/concepts/understanding-jwt.html)
 - [Where to Store Your JWTs - Cookies vs HTML5 Web Storage](https://stormpath.com/blog/where-to-store-your-jwts-cookies-vs-html5-web-storage/)
