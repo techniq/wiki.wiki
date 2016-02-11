@@ -7,11 +7,11 @@ var payload = JSON.parse(atob(token.split('.')[1]))
 - For a better implementation, use [auth0/jwt-decode](https://github.com/auth0/jwt-decode)
 
 ```
-curl -i -X POST -d username=test -d password=test 'http://localhost:8080/auth/login'
+curl -i -X POST -d username=test -d password=test "http://localhost:8080/auth/login"
 ```
 
 ```
-curl -i -X POST -H "Authorization: bearer JWT_TOKEN"
+curl -i -X POST -H "Authorization: bearer JWT_TOKEN" "http://localhost:8080/api/v1/restricted"
 ```
 
 ## Helpful site
