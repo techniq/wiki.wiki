@@ -3,6 +3,20 @@
 JSON.parse(document.body.innerText)
 ```
 
+## Convert NodesList to Array
+`document.querySelectorAll()` returns an instance of NodeList, which do not include methods from Array like `forEach`, `map`, and `filter`.  You can convert a NodeList to an array using one of the following:
+
+```js
+var divs = document.querySelectorAll('div');
+
+var nodeArray = Array.prototype.slice.call(divs);
+var nodeArray = [].slice.call(divs);
+var nodeArray = Array.from(divs); // Modern browsers
+```
+- https://davidwalsh.name/nodelist-array
+
+The [DOM standard](https://dom.spec.whatwg.org/) has added `.query` and `.queryAll` which returns an instead of the new `Elements` class which extends Array.  Until browser support is added, [barberboy/dom-elements](https://github.com/barberboy/dom-elements) polyfill can be used.
+
 ## Find all elements with a specific style attribute
 ```js
 // Array.from polyfill
