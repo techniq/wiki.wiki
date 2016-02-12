@@ -265,6 +265,7 @@ select uuid_generate_v4();
 - https://github.com/jbranchaud/til/blob/master/postgres/generate-a-uuid.md
 
 ### JSON
+- [Reference](http://www.postgresql.org/docs/9.5/static/datatype-json.html)
 - [Unleash the Power of Storing JSON in Postgres](http://blog.codeship.com/unleash-the-power-of-storing-json-in-postgres/)
 - [What can you do with PostgreSQL and JSON](http://clarkdave.net/2013/06/what-can-you-do-with-postgresql-and-json/)
 - [Is PostgreSQL Your Next JSON Database?](https://www.compose.io/articles/is-postgresql-your-next-json-database/)
