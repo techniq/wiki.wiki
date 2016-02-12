@@ -1,3 +1,4 @@
+## Table of Contents
 - [Quick command reference](#quick-command-reference)
 - [Helpful links](#helpful-links)
 - [Create view](#create-view)
