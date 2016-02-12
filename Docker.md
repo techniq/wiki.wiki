@@ -39,6 +39,8 @@ docker-clean() { docker-rm-all; docker-rm-untagged-images; }
 db() { docker build -t="$1" .; }
 ```
 
+- http://layer0.authentise.com/docker-4-useful-tips-you-may-not-know-about.html
+
 ### Change port mapping of an existing container
 stop running container
 ```
