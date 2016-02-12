@@ -8,7 +8,7 @@
   - [Adding/removing defaults](#addingremoving-defaults-on-a-column)
   - [Change to not allow null](#change-a-column-to-not-allow-null)
 - Indexes
-  - [Create])(#create-an-index)
+  - [Create](#create-an-index)
   - [Show](#show-indexes)
   - [Remove](#remove-index)
   - [Full-text search index](#full-text-search-index)
@@ -263,6 +263,9 @@ select uuid_generate_v4();
 ```
 - http://www.postgresql.org/docs/9.4/static/uuid-ossp.html
 - https://github.com/jbranchaud/til/blob/master/postgres/generate-a-uuid.md
+
+### JSON
+- [Unleash the Power of Storing JSON in Postgres](http://blog.codeship.com/unleash-the-power-of-storing-json-in-postgres/)
 
 ### Limit execution time of statements
 ```sql
