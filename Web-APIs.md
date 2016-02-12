@@ -1,7 +1,8 @@
-## Parse JSON body (without [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?utm_source=chrome-ntp-icon) extension)
+## Parse JSON body
 ```js
 JSON.parse(document.body.innerText)
 ```
+- [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?utm_source=chrome-ntp-icon) Chrome extension
 
 
 ## Async
