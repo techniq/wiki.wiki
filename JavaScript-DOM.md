@@ -85,9 +85,6 @@ getElementsWithStyle('box-shadow');
 - [Runtime performance checklist](http://calendar.perfplanet.com/2013/the-runtime-performance-checklist/)
 - [FLIP your animations](https://aerotwist.com/blog/flip-your-animations/)
 
-## Other
-- https://davidwalsh.name/essential-javascript-functions
-
 ## Reference
 - http://caniuse.com/
 - [Browser support](https://docs.google.com/spreadsheets/d/12LveM95oJRwJE2qSVBEzy-8XEucFZGZt6JUqEioq50c/edit#gid=1)
@@ -98,3 +95,6 @@ Blogs
 - https://jakearchibald.com/
 - https://davidwalsh.name/
 - https://aerotwist.com/
+
+Other
+- https://davidwalsh.name/essential-javascript-functions
