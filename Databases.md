@@ -266,6 +266,7 @@ select uuid_generate_v4();
 
 ### JSON
 - [Unleash the Power of Storing JSON in Postgres](http://blog.codeship.com/unleash-the-power-of-storing-json-in-postgres/)
+- [What can you do with PostgreSQL and JSON](http://clarkdave.net/2013/06/what-can-you-do-with-postgresql-and-json/)
 
 ### Limit execution time of statements
 ```sql
