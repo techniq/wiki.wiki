@@ -17,22 +17,6 @@ var nodeArray = Array.from(divs); // Modern browsers
 
 The [DOM standard](https://dom.spec.whatwg.org/) has added `.query` and `.queryAll` which returns an instead of the new `Elements` class which extends Array.  Until browser support is added, [barberboy/dom-elements](https://github.com/barberboy/dom-elements) polyfill can be used.
 
-## Async
-### Promises
-- http://www.html5rocks.com/en/tutorials/es6/promises/
-- https://davidwalsh.name/promises
-
-### async / await
-- https://jakearchibald.com/2014/es7-async-functions/
-
-## Fetch
-- https://developers.google.com/web/updates/2015/03/introduction-to-fetch?hl=en
-- https://jakearchibald.com/2015/thats-so-fetch/
-- https://davidwalsh.name/fetch
-- [polyfill](https://github.com/github/fetch)
-- [Browser support](http://caniuse.com/#feat=fetch)
-
-
 ## Find all elements with a specific style attribute
 ```js
 // Array.from polyfill
@@ -91,10 +75,3 @@ getElementsWithStyle('box-shadow');
 - [The all-in-one almost-alphabetical guide to detecting everything](http://diveintohtml5.info/everything.html)
 http://diveintohtml5.info/index.html
 
-Blogs
-- https://jakearchibald.com/
-- https://davidwalsh.name/
-- https://aerotwist.com/
-
-Other
-- https://davidwalsh.name/essential-javascript-functions
