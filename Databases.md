@@ -1,5 +1,42 @@
-## Helpful links
-- [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
+- [Quick command reference](#quick-command-reference)
+- [Helpful links](#helpful-links)
+- [Create view](#create-view)
+- Columns
+  - [Renaming a column](#renaming-a-column-changing-its-data-type-and-optionally-changing-the-column-order)
+  - [Change data type](#changing-a-columns-data-type-and-optionally-changing-the-column-order)
+  - [Adding/removing defaults](#addingremoving-defaults-on-a-column)
+  - [Change to not allow null](#change-a-column-to-not-allow-null)
+- Indexes
+  - [Create])(#create-an-index)
+  - [Show](#show-indexes)
+  - [Remove](#remove-index)
+  - [Full-text search index](#full-text-search-index)
+    - [MySQL](#mysql)
+    - [Postgres](#postgres)
+    - [sqlite](#sqlite)
+- Constraints
+  - [Add foreign key constraint](#add-foreign-key-constraint)
+  - [Drop foreign key constraint](#drop-foreign-key-constraint)
+  - [Add unique constraint](#add-unique-constraint)
+- [Postgres](#postgres-1)
+  - [Timezone](#timezone)
+  - [Dates](#dates)
+  - [UUID](#uuid)
+  - [Limit execution time of statements](#limit-execution-time-of-statements)
+  - [Database size](#database-size)
+  - [Reference](#reference)
+- [MySQL](#mysql-1)
+  - [Create user](#create-user)
+  - [Drop all data](#drop-all-data)
+  - [Export database](#export-database)
+  - [Export all databases](#export-all-databases)
+  - [Import database](#import-database)
+  - [Import one database from all export](#import-one-database-from-all-export)
+  - [Timezone](#timezone-1)
+  - [Processes](#processes)
+  - [Show "create table" for existing table](#show-create-table-for-existing-table)
+  - [Reference](#reference-1)
+- [Oracle](#oracle)
 
 ## Quick command reference
                     | Postgres         | MySQL
@@ -13,6 +50,9 @@ List views          | `\dv`            | `show tables;`
 Describe table      | `\d table_name`  | `describe table_name`
 List users          | `\du`            | `select user from mysql.user`;
 Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/alternate-output-format-for-psql)]| `select * from table_name\G`
+
+## Helpful links
+- [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
 
 ### Create view
 MySQL, Postgres, Oracle
@@ -141,6 +181,33 @@ ALTER TABLE "table_name" ADD UNIQUE ("column_name")
 -- or
 ALTER TABLE "table_name" ADD CONSTRAINT "constraint_name" UNIQUE ("column_name")
 ```
+
+### Fast nearest-location finder
+```sql
+SELECT z.zip,
+        z.primary_city,
+        z.latitude, z.longitude,
+        p.distance_unit
+                 * DEGREES(ACOS(COS(RADIANS(p.latpoint))
+                 * COS(RADIANS(z.latitude))
+                 * COS(RADIANS(p.longpoint) - RADIANS(z.longitude))
+                 + SIN(RADIANS(p.latpoint))
+                 * SIN(RADIANS(z.latitude)))) AS distance_in_km
+  FROM zip AS z
+  JOIN (   /* these are the query parameters */
+        SELECT  42.81  AS latpoint,  -70.81 AS longpoint,
+                50.0 AS radius,      111.045 AS distance_unit
+    ) AS p ON 1=1
+  WHERE z.latitude
+     BETWEEN p.latpoint  - (p.radius / p.distance_unit)
+         AND p.latpoint  + (p.radius / p.distance_unit)
+    AND z.longitude
+     BETWEEN p.longpoint - (p.radius / (p.distance_unit * COS(RADIANS(p.latpoint))))
+         AND p.longpoint + (p.radius / (p.distance_unit * COS(RADIANS(p.latpoint))))
+  ORDER BY distance_in_km
+  LIMIT 15
+```
+- http://www.plumislandmedia.net/mysql/haversine-mysql-nearest-loc/
 
 ## Postgres
 ### Timezone
@@ -306,33 +373,6 @@ SHOW CREATE TABLE "table_name"
 ### Reference
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
-
-### Fast nearest-location finder (MySQL, PostgreSQL, SQL Server)
-```sql
-SELECT z.zip,
-        z.primary_city,
-        z.latitude, z.longitude,
-        p.distance_unit
-                 * DEGREES(ACOS(COS(RADIANS(p.latpoint))
-                 * COS(RADIANS(z.latitude))
-                 * COS(RADIANS(p.longpoint) - RADIANS(z.longitude))
-                 + SIN(RADIANS(p.latpoint))
-                 * SIN(RADIANS(z.latitude)))) AS distance_in_km
-  FROM zip AS z
-  JOIN (   /* these are the query parameters */
-        SELECT  42.81  AS latpoint,  -70.81 AS longpoint,
-                50.0 AS radius,      111.045 AS distance_unit
-    ) AS p ON 1=1
-  WHERE z.latitude
-     BETWEEN p.latpoint  - (p.radius / p.distance_unit)
-         AND p.latpoint  + (p.radius / p.distance_unit)
-    AND z.longitude
-     BETWEEN p.longpoint - (p.radius / (p.distance_unit * COS(RADIANS(p.latpoint))))
-         AND p.longpoint + (p.radius / (p.distance_unit * COS(RADIANS(p.latpoint))))
-  ORDER BY distance_in_km
-  LIMIT 15
-```
-http://www.plumislandmedia.net/mysql/haversine-mysql-nearest-loc/
 
 ## Oracle
 ### Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) (32-bit needed for PL/SQL Developer)
