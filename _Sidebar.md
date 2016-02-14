@@ -20,6 +20,7 @@
   - [[bash]]
   - [[curl]]
   - [[docker]]
+    - [[Windows|docker-windows]]
   - [[find & grep]]
   - [[git]]
   - [[nmap]]
