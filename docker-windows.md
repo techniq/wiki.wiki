@@ -4,7 +4,10 @@
 - `packer build --only=virtualbox-iso windows_2016_docker.json`
 - `vagrant box add windows_2016_docker windows_2016_docker_vmware.box`
 - `vagrant up`
-- See: https://github.com/StefanScherer/docker-windows-box
+- Reference
+  - https://github.com/joefitzgerald/packer-windows
+  - https://github.com/StefanScherer/packer-windows
+  - https://github.com/StefanScherer/docker-windows-box
 
 ## Setup SQL Server Express
 - `git clone https://github.com/brogersyh/Dockerfiles-for-windows`
