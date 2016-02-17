@@ -31,6 +31,9 @@ right: 0;
 - http://stackoverflow.com/questions/2005954/center-a-positionfixed-element
 - http://codepen.io/shshaw/full/gEiDt
 
+## Box Sizing
+- https://css-tricks.com/box-sizing/
+
 ## Flexbox
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
 
