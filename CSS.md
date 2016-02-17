@@ -28,7 +28,8 @@ margin: 5% auto; // Will not center vertically and won't work in IE6/7.
 left: 0;
 right: 0;
 ```
-http://stackoverflow.com/questions/2005954/center-a-positionfixed-element
+- http://stackoverflow.com/questions/2005954/center-a-positionfixed-element
+- http://codepen.io/shshaw/full/gEiDt
 
 ## Flexbox
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
