@@ -59,6 +59,9 @@ getElementsWithStyle('border.*radius');
 getElementsWithStyle('box-shadow');
 ```
 
+## Web Components
+- https://github.com/mateusortiz/webcomponents-the-right-way
+
 ## Performance
 - [CSS Triggers](http://csstriggers.com/)
 - [How (not) to trigger a layout in WebKit](http://gent.ilcore.com/2011/03/how-not-to-trigger-layout-in-webkit.html)
