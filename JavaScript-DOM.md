@@ -73,10 +73,12 @@ el.onclick = function(e) {
 
 ### Listening to events
 ```js
+el.onclick = someFunc;
+// or
 if (el.addEventListener) {
-  el.addEventListener('click', modifyText, false); 
+  el.addEventListener('click', someFunc, false); 
 } else if (el.attachEvent)  {
-  el.attachEvent('onclick', modifyText);
+  el.attachEvent('onclick', someFunc);
 }
 ```
 - https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
