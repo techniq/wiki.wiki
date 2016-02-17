@@ -36,6 +36,7 @@ right: 0;
 
 ## Flexbox
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
+- [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/)
 
 ## Resources
 - [Device metrics](https://design.google.com/devices/)
