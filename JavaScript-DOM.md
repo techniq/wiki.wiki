@@ -70,6 +70,8 @@ getElementsWithStyle('box-shadow');
 - [FLIP your animations](https://aerotwist.com/blog/flip-your-animations/)
 
 ## Reference
+- [You might not need jQuery](http://youmightnotneedjquery.com/)
+- [Some jQuery Functions And Their JavaScript Equivalents](http://callmenick.com/post/jquery-functions-javascript-equivalents)
 - http://caniuse.com/
 - [Browser support](https://docs.google.com/spreadsheets/d/12LveM95oJRwJE2qSVBEzy-8XEucFZGZt6JUqEioq50c/edit#gid=1)
 - [Polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills)
