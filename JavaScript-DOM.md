@@ -59,6 +59,16 @@ getElementsWithStyle('border.*radius');
 getElementsWithStyle('box-shadow');
 ```
 
+## Prevent event default
+Older versions of IE (<=8) do not set `e` on event handlers (must use global `event` object) or provide a `.preventDefault()` function.
+```js
+element.onclick = function(e) {
+  event.preventDefault ? event.preventDefault() : event.returnValue = false;
+  ...
+}
+```
+- http://stackoverflow.com/questions/1000597/event-preventdefault-function-not-working-in-ie
+
 ## Web Components
 - https://github.com/mateusortiz/webcomponents-the-right-way
 
