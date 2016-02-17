@@ -33,3 +33,6 @@ right: 0;
 
 ## Flexbox
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
+
+## Resources
+- [Device metrics](https://design.google.com/devices/)
