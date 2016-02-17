@@ -29,6 +29,7 @@ JSON.parse(document.body.innerText)
 - http://caniuse.com/
 - [Browser support](https://docs.google.com/spreadsheets/d/12LveM95oJRwJE2qSVBEzy-8XEucFZGZt6JUqEioq50c/edit#gid=1)
 - https://developer.mozilla.org/en-US/docs/Web/API
+- [Internet Explorer Windows Compatibility](https://en.wikipedia.org/wiki/Internet_Explorer_versions#Windows)
 
 Blogs
 - https://jakearchibald.com/
