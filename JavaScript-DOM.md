@@ -68,6 +68,7 @@ getElementsWithStyle('box-shadow');
 - [High Performance Animations](http://www.html5rocks.com/en/tutorials/speed/high-performance-animations/)
 - [Runtime performance checklist](http://calendar.perfplanet.com/2013/the-runtime-performance-checklist/)
 - [FLIP your animations](https://aerotwist.com/blog/flip-your-animations/)
+- http://www.perf-tooling.today/
 
 ## Reference
 - [You might not need jQuery](http://youmightnotneedjquery.com/)
