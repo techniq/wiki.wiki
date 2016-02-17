@@ -39,3 +39,4 @@ right: 0;
 
 ## Resources
 - [Device metrics](https://design.google.com/devices/)
+- [Specificity calculator](http://specificity.keegan.st/)
