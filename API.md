@@ -1,1 +1,3 @@
-http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
+- [Best Practices for Designing a Pragmatic RESTful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
+- [JSON API](http://jsonapi.org/)
+- [GraphQL](http://graphql.org/)
