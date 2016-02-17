@@ -72,6 +72,7 @@ getElementsWithStyle('box-shadow');
 ## Reference
 - http://caniuse.com/
 - [Browser support](https://docs.google.com/spreadsheets/d/12LveM95oJRwJE2qSVBEzy-8XEucFZGZt6JUqEioq50c/edit#gid=1)
+- [Polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills)
 - [The all-in-one almost-alphabetical guide to detecting everything](http://diveintohtml5.info/everything.html)
-http://diveintohtml5.info/index.html
+- http://diveintohtml5.info/index.html
 
