@@ -8,7 +8,7 @@
 - [[Javascript]]
   - [[Angular]]
   - [[DOM|JavaScript DOM]]
-  - [[ES6]]
+  - [[Ecmascript]]
   - [[JWT]]
   - [[Node.js]]
   - [[Web APIs]]
