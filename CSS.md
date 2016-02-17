@@ -37,8 +37,10 @@ right: 0;
 ## Flexbox
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
 - [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/)
+- [A complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 ## Resources
 - [Device metrics](https://design.google.com/devices/)
 - [Specificity calculator](http://specificity.keegan.st/)
 - [Learn CSS Layout](http://learnlayout.com/)
+- [Don't overthink grids](https://css-tricks.com/dont-overthink-it-grids/)
