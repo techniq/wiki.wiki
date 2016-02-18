@@ -20,26 +20,3 @@ var original = new SomeClass(/*...*/);
 var clone = Object.assign(Object.create(original), original);
 ```
 - http://codepen.io/techniq/pen/qdZeZm
-
-## Iterate DOM prototype chain
-```js
-var elementName = 'div'; // 'a', 'p', etc
-var namespace = 'html' // or 'svg';
-
-var element = document.createElementNS(namespace.value, elementName.value);
-var proto = Object.getPrototypeOf(element);
-var prototypeProperties = [];
-do {
-  prototypeProperties.push({
-    name: proto.constructor.name,
-    properties: Object.getOwnPropertyNames(proto)
-  });
-}
-while (proto = Object.getPrototypeOf(proto));
-
-for (var prototypeProperty of prototypeProperties) {
-  console.log(prototypeProperty.name);
-  prototypeProperty.properties.forEach(propertyName => console.log('  - ' + propertyName));
-}
-```
-- http://codepen.io/techniq/pen/zGBNOy
