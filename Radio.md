@@ -9,7 +9,8 @@
 - http://www.rampmeupscotty.com/blog/2015/12/08/hello-world-on-433mhz/
 - https://github.com/n8henrie/rf_pi
 - https://github.com/pimatic/RFControl
-- - https://github.com/ksahnine/docker-rpi/tree/master/rpi-mqtt-rf433
+- https://github.com/ksahnine/docker-rpi/tree/master/rpi-mqtt-rf433
+- https://manual.pilight.org/en/electronics-wiring
 
 ### Node libraries
 - https://github.com/eroak/rpi-433
