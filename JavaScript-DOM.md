@@ -17,6 +17,29 @@ var nodeArray = Array.from(divs); // Modern browsers
 
 The [DOM standard](https://dom.spec.whatwg.org/) has added `.query` and `.queryAll` which returns an instead of the new `Elements` class which extends Array.  Until browser support is added, [barberboy/dom-elements](https://github.com/barberboy/dom-elements) polyfill can be used.
 
+## Iterate DOM prototype chain
+```js
+var elementName = 'div'; // 'a', 'p', etc
+var namespace = 'html' // or 'svg';
+
+var element = document.createElementNS(namespace.value, elementName.value);
+var proto = Object.getPrototypeOf(element);
+var prototypeProperties = [];
+do {
+  prototypeProperties.push({
+    name: proto.constructor.name,
+    properties: Object.getOwnPropertyNames(proto)
+  });
+}
+while (proto = Object.getPrototypeOf(proto));
+
+for (var prototypeProperty of prototypeProperties) {
+  console.log(prototypeProperty.name);
+  prototypeProperty.properties.forEach(propertyName => console.log('  - ' + propertyName));
+}
+```
+- http://codepen.io/techniq/pen/zGBNOy
+
 ## Find all elements with a specific style attribute
 ```js
 // Array.from polyfill
