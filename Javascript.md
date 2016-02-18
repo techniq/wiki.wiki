@@ -31,3 +31,6 @@ Object.keys(o).map(key => `${key}=${o[key]}`).join('&') # 'a=1&b=2&c=3'
 ## jQuery
 - [You might not need jQuery](http://youmightnotneedjquery.com/)
 - [You don't need jQuery](http://blog.garstasio.com/you-dont-need-jquery/)
+
+## Easing functions
+- http://codepen.io/techniq/pen/ZGBNqB
