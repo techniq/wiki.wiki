@@ -34,6 +34,14 @@ Center horizontally only (IE8+)
   right: 0;
 }
 ```
+
+```css
+.fixed-center-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+```
 - http://stackoverflow.com/questions/2005954/center-a-positionfixed-element
 - http://codepen.io/shshaw/full/gEiDt
 
