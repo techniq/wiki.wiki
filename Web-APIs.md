@@ -128,6 +128,9 @@ scrollToSelector('section.about');
 - https://elements.polymer-project.org/elements/platinum-bluetooth
 - https://blog.polymer-project.org/announcements/2015/09/10/discover-and-communicate-with-nearby-bluetooth-devices/
 
+## Current executing script
+`document.currentScript` or [polyfill](https://github.com/JamesMGreene/document.currentScript)
+
 ## Browser support
 - http://caniuse.com/
 - [Chrome Platform Status](https://www.chromestatus.com/features)
