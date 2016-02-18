@@ -20,6 +20,7 @@
 ## IoT
 - [Backup / Disk Cloning](Backup---Disk-Cloning)
 - [BeagleBone Black / Green](BeagleBone-(Black-%7C-Green))
+  - [[I2C|Beaglebone I2C]]
   - [[Serial|Beaglebone Serial]]
 - [[Docker|Docker-(ARM)]]
 - [[Linux USB Gadget API]]
