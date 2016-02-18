@@ -12,7 +12,8 @@
   - https://hub.docker.com/r/hypriot/rpi-node/
 - https://hub.docker.com/u/resin/
   - https://hub.docker.com/r/resin/raspberrypi2-node/
-- https://github.com/resin-io-projects/armv7hf-debian-qemu
+  - https://hub.docker.com/r/resin/armv7hf-debian-qemu/
+    - https://github.com/resin-io-projects/armv7hf-debian-qemu
 
 ## GPIO
 List all GPIO ports
