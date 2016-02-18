@@ -31,6 +31,113 @@ right: 0;
 - http://stackoverflow.com/questions/2005954/center-a-positionfixed-element
 - http://codepen.io/shshaw/full/gEiDt
 
+## Shapes
+```css
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #3498db;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background-color: #c0392b;
+}
+
+.triangle {
+  width: 0;
+  height: 0;
+  border-left:    50px solid transparent;
+  border-right:   50px solid transparent;
+  border-bottom: 100px solid #2ecc71;
+}
+
+.trapezoid {
+  width: 100px;
+  height: 0;
+  border-left:    50px solid transparent;
+  border-right:   50px solid transparent;
+  border-bottom: 100px solid #9b59b6;
+}
+
+/* 3 triangles rotated into position */
+.star {
+  position: relative;
+  width: 0px;
+  height: 0px;
+  border-left:  100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 70px solid #f1c40f;
+  transform: rotate(35deg);
+  
+  &:before {
+    content: '';
+    position: absolute;
+    display: block;
+    top: -45px;
+    left: -65px;
+    width: 0;
+    height: 0;
+    border-left:   30px solid transparent;
+    border-right:  30px solid transparent;
+    border-bottom: 80px solid #f1c40f;
+    transform: rotate(-35deg);
+  }
+  &:after {
+    content: '';
+    position: absolute;
+    display: block;
+    top: 3px;
+    left: -105px;
+    width: 0px;
+    height: 0px;
+    border-left:  100px solid transparent;
+    border-right: 100px solid transparent;
+    border-bottom: 70px solid #f1c40f;
+    transform: rotate(-70deg);
+  }
+}
+
+.pie {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border: 3px solid #e67e22;
+  border-radius: 50%;
+  overflow: hidden;
+  
+  &:before {
+    content: '';
+    position: absolute;
+    display: block;
+    width: 50px;
+    height: 50px;
+    background-color: #e67e22;
+    z-index: -1;
+  }
+}
+
+figure {
+  display: inline-block;
+  line-height: 100px;
+  text-align: center;
+}
+```
+
+```html
+<div class="container">
+  <figure class="circle">Circle</figure>
+  <figure class="square">Square</figure>
+  <figure class="triangle">Triangle</figure>
+  <figure class="trapezoid">Trapezoid </figure>
+  <figure class="pie">pie</figure>
+  <figure class="star">Star</figure>
+</div>
+```
+- http://codepen.io/techniq/pen/fFisl
+
 ## Box Sizing
 - https://css-tricks.com/box-sizing/
 
