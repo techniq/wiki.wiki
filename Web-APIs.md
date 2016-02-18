@@ -4,7 +4,6 @@ JSON.parse(document.body.innerText)
 ```
 - [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?utm_source=chrome-ntp-icon) Chrome extension
 
-
 ## Async
 ### Promises
 - http://www.html5rocks.com/en/tutorials/es6/promises/
@@ -19,6 +18,110 @@ JSON.parse(document.body.innerText)
 - https://davidwalsh.name/fetch
 - [polyfill](https://github.com/github/fetch)
 - [Browser support](http://caniuse.com/#feat=fetch)
+
+## window.requestAnimationFrame polyfill
+```js
+// requestAnimationFrame polyfill
+// http://paulirish.com/2011/requestanimationframe-for-smart-animating/
+// http://my.opera.com/emoller/blog/2011/12/20/requestanimationframe-for-smart-er-animating
+(function() {
+    var lastTime = 0;
+    var vendors = ['ms', 'moz', 'webkit', 'o'];
+    for(var x = 0; x < vendors.length && !window.requestAnimationFrame; ++x) {
+        window.requestAnimationFrame = window[vendors[x]+'RequestAnimationFrame'];
+        window.cancelAnimationFrame =  window[vendors[x]+'CancelAnimationFrame'] || window[vendors[x]+'CancelRequestAnimationFrame'];
+    }
+
+    if (!window.requestAnimationFrame)
+        window.requestAnimationFrame = function(callback, element) {
+            var currentTime = Date.now() - window.performance.timing.navigationStart;
+            var timeToCall = Math.max(0, 16 - (currentTime - lastTime));
+            var id = window.setTimeout(function() { callback(currentTime + timeToCall); }, timeToCall);
+            lastTime = currentTime + timeToCall;
+            return id;
+        };
+
+    if (!window.cancelAnimationFrame)
+        window.cancelAnimationFrame = function(id) {
+            clearTimeout(id);
+        };
+}());
+```
+
+## Smooth scroll
+```js
+function easeIn(t, pow) {
+  return Math.pow(t, pow);
+}
+function easeOut(t, pow) {
+  return 1 - easeIn(1-t, pow);
+}
+
+function easeInOut(t, pow) {
+  if (t < 0.5) {
+    return easeIn(t * 2, pow) / 2;
+  } else {
+    return 1 - easeIn((1-t) * 2, pow) / 2;
+  }
+}
+
+function scrollTo(to, duration, callback) {
+    // Firefox and IE use `document.documentElement.scrollTop` (documentElement == <html>)
+    // while Chrome still uses `document.body.scrollTop`
+    function move(amount) {
+        document.documentElement.scrollTop = amount; // Firefox/IE
+        document.body.scrollTop = amount;            // Chrome
+    }
+
+    var initialValue = document.documentElement.scrollTop || document.body.scrollTop;;
+    var change = to - initialValue;
+
+    var initialTime = window.performance.now ? window.performance.now() : Date.now() - window.performance.timing.navigationStart;
+    duration = duration || 500;
+
+    var values = [];
+    var animateScroll = function(currentTime) {
+      var elapsedTime = currentTime - initialTime;
+      if (elapsedTime > duration) {
+          elapsedTime = duration;
+      }
+
+      var value = initialValue + (change * easeInOut(elapsedTime/duration, 2));
+      values.push({elapsedTime: elapsedTime, value: Math.round(value)});
+      move(Math.round(value));
+
+      if ((currentTime - initialTime) < duration) {
+          // Queue another animation frame
+          requestAnimationFrame(animateScroll);
+      } else {
+          // Animation complete
+          if (callback && typeof(callback) === 'function') {
+            // console.table(values);
+            callback();
+        }
+      }
+    };
+    animateScroll(initialTime);
+}
+
+function scrollToSelector(selector) {
+    return function() {
+        var content = document.querySelector(selector);
+        var contentTop = content.getBoundingClientRect().top;
+
+        // Delay for menu to close, then scroll
+        setTimeout(function() {
+            // IE9 doesn't appear to support `window.scrollY`, but does support `window.pageYOffset`
+            var scrollAmount = contentTop + window.pageYOffset - headerHeight;
+            var startTime = new Date();
+            scrollTo(scrollAmount, 500);
+        }, 400);
+    };
+}
+
+scrollToSelector('#foo');
+scrollToSelector('section.about');
+```
 
 ## Bluetooth
 - https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web
