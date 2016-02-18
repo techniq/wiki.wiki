@@ -8,6 +8,7 @@
 - https://github.com/mhdawson/PI433WirelessRecvManager
 - http://www.rampmeupscotty.com/blog/2015/12/08/hello-world-on-433mhz/
 - https://github.com/n8henrie/rf_pi
+- https://github.com/pimatic/RFControl
 
 ### Node libraries
 - https://github.com/marvinroger/node-rcswitch
