@@ -20,6 +20,7 @@
 ## IoT
 - [Backup / Disk Cloning](Backup---Disk-Cloning)
 - [BeagleBone Black / Green](BeagleBone-(Black-%7C-Green))
+  - [[Device Tree Overlay|Beaglebone Device Tree Overlay]]
   - [[GPIO|Beaglebone GPIO]]
   - [[I2C|Beaglebone I2C]]
   - [[LEDs|Beaglebone LEDs]]
