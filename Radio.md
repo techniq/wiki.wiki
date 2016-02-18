@@ -11,6 +11,7 @@
 - https://github.com/pimatic/RFControl
 - https://github.com/ksahnine/docker-rpi/tree/master/rpi-mqtt-rf433
 - https://manual.pilight.org/en/electronics-wiring
+- https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=82906
 
 ### Node libraries
 - https://github.com/eroak/rpi-433
