@@ -13,3 +13,10 @@ Using Array destructuring
 let [foo] = ['one item array'];
 // foo === 'one item array'
 ```
+
+## ES6 shallow copy/clone
+```js
+var original = new SomeClass(/*...*/);
+var clone = Object.assign(Object.create(original), original);
+```
+- http://codepen.io/techniq/pen/qdZeZm
