@@ -12,9 +12,9 @@
 - - https://github.com/ksahnine/docker-rpi/tree/master/rpi-mqtt-rf433
 
 ### Node libraries
+- https://github.com/eroak/rpi-433
 - https://github.com/marvinroger/node-rcswitch
 - https://github.com/n8henrie/node-rcswitch-gpiomem
-- https://github.com/eroak/rpi-433
 - https://github.com/tjanson/PiSwitch
 - https://github.com/roccomuso/iot-433mhz
 - https://github.com/pimatic/pimatic-homeduino
