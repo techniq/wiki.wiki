@@ -40,6 +40,7 @@ right: 0;
 - [A complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 ## Resources
+- [Browser style defaults](http://codepen.io/techniq/pen/aOJMZy)
 - [Device metrics](https://design.google.com/devices/)
 - [Specificity calculator](http://specificity.keegan.st/)
 - [Learn CSS Layout](http://learnlayout.com/)
