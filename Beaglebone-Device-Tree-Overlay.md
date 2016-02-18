@@ -1,5 +1,4 @@
-## Device tree overlay
-### Install device tree overlays
+## Install device tree overlays
 - Debian no longer includes the overlays by default under `/lib/firmware`.  To install:
   - `apt-get install -y git`
   - `git clone https://github.com/beagleboard/bb.org-overlays` 
@@ -7,7 +6,7 @@
   - `./dtc-overlay.sh`
   - `./install.sh`
 
-### Append variables to `/root/.profile` to easy referencing
+## Append variables to `/root/.profile` to easy referencing
 ```
 export SLOTS=/sys/devices/bone_capemgr.9/slots
 export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
@@ -15,7 +14,7 @@ export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
 
 `sudo su -` to switch to root user and load `/root/.profile`
 
-### Information
+## Information
 Compiled device tree overlays `*.dtbo` files reside under `/lib/firmware`
 
 **List current capes/slots**
@@ -45,19 +44,19 @@ pin 140 (44e10a30) 00000028 pinctrl-single
 pin 141 (44e10a34) 00000020 pinctrl-single 
 ```
 
-### Export / install cape/slot
+## Export / install cape/slot
 `echo BB-UART1 > $SLOTS`
 
-### Unexport / uninstall cape/slot
+## Unexport / uninstall cape/slot
 `echo -6 > $SLOTS`
 
-### Pin modes (pinmux)
+## Pin modes (pinmux)
 | Bit       | 5      | 4         | 3             | 2 1 0
 | --------- | ------ | --------- |-------------- | --------
 | Set (1)   | Input  | Pull Up   | Pull Enabled	 | Mode 0-7
 | Clear (0) | Output | Pull Down | Pull disabled | 
 
-### Enable overlay on startup
+## Enable overlay on startup
 - `mkdir /mnt/boot`
 - `mount /dev/mmcblk0p1 /mnt/boot`
 - `vi /mnt/boot/uEnv.txt`
@@ -67,7 +66,7 @@ pin 141 (44e10a34) 00000020 pinctrl-single
   - (OLD?) `capemgr.disable_partno=BB-BONELT-HDMI,BB-BONELT-HDMIN,BB-BONE-EMMC-2G`
   - (OLD?) It is currently [not possible](http://elinux.org/Beagleboard:BeagleBoneBlack_Debian#Loading_custom_capes) to add custom capes/overlays at startup using `capemgr.enable_partno=...`.  Instead you must add `CAPE=BB-SPI1-01` to `/etc/default/capemgr`
 
-### Upgrade device tree compiler with symbol (-@ flag) support
+## Upgrade device tree compiler with symbol (-@ flag) support
 
 Some distros (ArchLinux, at least the `dtc-overlay` package) already have this patch applied
 ```
