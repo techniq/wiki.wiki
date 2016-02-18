@@ -4,7 +4,6 @@
 - [Let's get physical with Docker on the Raspberry Pi](http://blog.hypriot.com/post/lets-get-physical/)
 - https://github.com/hypriot/rpi-node
 - https://github.com/twissmueller/docker-pi
-- https://github.com/ksahnine/docker-rpi/tree/master/rpi-mqtt-rf433
 - http://vielmetti.typepad.com/vacuum/2015/05/running-node-red-on-a-raspberry-pi-with-docker-and-hypriot.html
 
 List all GPIO ports
