@@ -84,31 +84,6 @@ function getElementsWithStyle(styleName) {
     return results;
   }, {});
 }
-
-function getElementsWithStyle(styleName) {
-  return Array.from(document.styleSheets).reduce(function(results, styleSheet) { 
-    if (styleSheet.rules) {
-      var rules = Array.from(styleSheet.rules); 
-
-      rules.forEach(function(rule) {
-        if (rule.type === CSSRule.STYLE_RULE) {
-          var styleDeclarations = Array.from(rule.style);
-
-          styleDeclarations.forEach(function(styleDeclaration) {
-            if (new RegExp(styleName).test(styleDeclaration)) {
-              if (!(rule.selectorText in results)) {
-                // Only add rule once for each selector for (ex. border-.*-radius => border-top-left-radius, border-top-right-radius, etc) 
-                results[rule.selectorText] = Array.from(document.querySelectorAll(rule.selectorText))
-              }
-            }
-          });
-        }
-      })
-    }
-
-    return results;
-  }, {});
-}
 ```
 ```js
 getRuleSelectorsWithStyle('border.*radius');
