@@ -111,6 +111,8 @@ See also:
 
 ### Volumes
 - http://stackoverflow.com/questions/18496940/how-to-deal-with-persistent-storage-e-g-databases-in-docker/
+- https://medium.com/@ramangupta/why-docker-data-containers-are-good-589b3c6c749e#.dpo1ohh4g
+- http://crosbymichael.com/advanced-docker-volumes.html
 
 ### Change `docker0` interface IP
 - Edit `/etc/default/docker` and change `DOCKER_OPTS=` to include `--bip=10.1.1.1/24` (or any other subnet)
