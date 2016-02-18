@@ -130,6 +130,7 @@ scrollToSelector('section.about');
 
 ## Current executing script
 `document.currentScript` or [polyfill](https://github.com/JamesMGreene/document.currentScript)
+- See also: https://gist.github.com/cphoover/6228063
 
 ## Browser support
 - http://caniuse.com/
