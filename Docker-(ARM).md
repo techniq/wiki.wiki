@@ -2,7 +2,9 @@
 - [Docker for Your Pocket - Streamlined](http://www.rampmeupscotty.com/blog/2015/12/05/docker-for-your-pocket-streamlined/)
 - [Building ARM containers on any x86 machine, even DockerHub](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/)
 - [Let's get physical with Docker on the Raspberry Pi](http://blog.hypriot.com/post/lets-get-physical/)
+- https://github.com/hypriot/rpi-node
 - https://github.com/twissmueller/docker-pi
+- https://github.com/ksahnine/docker-rpi/tree/master/rpi-mqtt-rf433
 - http://vielmetti.typepad.com/vacuum/2015/05/running-node-red-on-a-raspberry-pi-with-docker-and-hypriot.html
 
 List all GPIO ports
