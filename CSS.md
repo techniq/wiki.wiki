@@ -35,6 +35,7 @@ Center horizontally only (IE8+)
 }
 ```
 
+Center horizontally and vertically using Flexbox container (IE10+ (with prefixes))
 ```css
 .fixed-center-container {
   display: flex;
