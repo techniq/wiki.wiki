@@ -3,6 +3,9 @@
 - [Building ARM containers on any x86 machine, even DockerHub](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/)
 - [Let's get physical with Docker on the Raspberry Pi](http://blog.hypriot.com/post/lets-get-physical/)
 - https://github.com/twissmueller/docker-pi
+- http://vielmetti.typepad.com/vacuum/2015/05/running-node-red-on-a-raspberry-pi-with-docker-and-hypriot.html
+
+List all GPIO ports
 ```
 docker run --rm --cap-add SYS_RAWIO --device /dev/mem hypriot/rpi-gpio readall
 ```
