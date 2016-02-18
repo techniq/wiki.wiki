@@ -1,3 +1,23 @@
 ## Docker
 - [Building ARM containers on any x86 machine, even DockerHub](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/)
 - [Let's get physical with Docker on the Raspberry Pi](http://blog.hypriot.com/post/lets-get-physical/)
+
+```
+docker run --rm --cap-add SYS_RAWIO --device /dev/mem hypriot/rpi-gpio readall
+```
+
+Set mode to output
+```
+docker run --rm --cap-add SYS_RAWIO --device /dev/mem hypriot/rpi-gpio mode 0 out
+```
+
+Turn LED on/off
+```
+docker run --rm --cap-add SYS_RAWIO --device /dev/mem hypriot/rpi-gpio write 0 on
+docker run --rm --cap-add SYS_RAWIO --device /dev/mem hypriot/rpi-gpio write 0 off
+```
+
+Read button state
+```
+docker run --rm --cap-add SYS_RAWIO --device /dev/mem hypriot/rpi-gpio read 1
+```
