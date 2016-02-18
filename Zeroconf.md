@@ -30,3 +30,13 @@ Browse ssh services
 - http://ozancaglayan.com/2013/11/14/ubuntu-13-10-for-beaglebone-black-setting-up-zeroconf-part-ii/
 - https://help.ubuntu.com/community/HowToZeroconf
 - https://wiki.ubuntu.com/ZeroConfNetworking
+
+Node libraries
+- https://github.com/watson/bonjour
+- https://github.com/watson/bonjour-browser
+- https://github.com/watson/airplay-server
+- https://github.com/watson/ipp-printer
+- https://github.com/watson/mdns-txt
+- https://github.com/mafintosh/multicast-dns
+- https://github.com/mafintosh/chromecasts
+- https://github.com/mafintosh/dns-discovery
