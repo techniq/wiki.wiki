@@ -7,5 +7,14 @@
 - https://github.com/mhdawson/PI433WirelessTXManager
 - https://github.com/mhdawson/PI433WirelessRecvManager
 
+### Node libraries
+- https://github.com/marvinroger/node-rcswitch
+- https://github.com/n8henrie/node-rcswitch-gpiomem
+- https://github.com/eroak/rpi-433
+- https://github.com/tjanson/PiSwitch
+- https://github.com/roccomuso/iot-433mhz
+- https://github.com/pimatic/pimatic-homeduino
+- https://github.com/pimatic/rfcontroljs
+
 ## FM radio
 http://kmkeen.com/rtl-demod-guide/
