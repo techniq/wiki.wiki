@@ -111,6 +111,9 @@ function getElementsWithStyle(styleName) {
 }
 ```
 ```js
+getRuleSelectorsWithStyle('border.*radius');
+getRuleSelectorsWithStyle('box-shadow');
+
 getElementsWithStyle('border.*radius');
 getElementsWithStyle('box-shadow');
 ```
