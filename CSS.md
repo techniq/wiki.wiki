@@ -38,6 +38,8 @@ right: 0;
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
 - [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/)
 - [A complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [Flexbox Dice](https://davidwalsh.name/flexbox-dice)
+  - http://codepen.io/techniq/pen/doOeBz
 
 ## Resources
 - [Browser style defaults](http://codepen.io/techniq/pen/aOJMZy)
