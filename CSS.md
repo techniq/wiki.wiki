@@ -1,32 +1,38 @@
 ## Center a fixed position element
 Center horizontally and vertically
 ```css
-position: fixed;
-width: 500px;
-height: 200px;
-top: 50%;
-left: 50%;
-margin-top: -100px; // Negative half of height.
-margin-left: -250px; // Negative half of width.
+.fixed-center {
+  position: fixed;
+  width: 500px;
+  height: 200px;
+  top: 50%;
+  left: 50%;
+  margin-top: -100px; // Negative half of height.
+  margin-left: -250px; // Negative half of width.
+}
 ```
 
 Center horizontally and vertically (IE9+)
 ```css
-position: fixed;
-width: 500px;
-height: 200px;
-top: calc(50% - 100px);
-left: calc(50% - 250px);
+.fixed-center {
+  position: fixed;
+  width: 500px;
+  height: 200px;
+  top: calc(50% - 100px);
+  left: calc(50% - 250px);
+}
 ```
 
 Center horizontally only (IE8+)
 ```css
-position: fixed;
-width: 500px;
-height: 200px;
-margin: 5% auto; // Will not center vertically and won't work in IE6/7.
-left: 0;
-right: 0;
+.fixed-horizontally {
+  position: fixed;
+  width: 500px;
+  height: 200px;
+  margin: 5% auto; // Will not center vertically and won't work in IE6/7.
+  left: 0;
+  right: 0;
+}
 ```
 - http://stackoverflow.com/questions/2005954/center-a-positionfixed-element
 - http://codepen.io/shshaw/full/gEiDt
