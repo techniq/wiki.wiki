@@ -26,9 +26,9 @@ JSON.parse(document.body.innerText)
 - https://blog.polymer-project.org/announcements/2015/09/10/discover-and-communicate-with-nearby-bluetooth-devices/
 
 ## Browser support
+- http://caniuse.com/
 - [Chrome Platform Status](https://www.chromestatus.com/features)
 - [IE Platform Status](https://dev.windows.com/en-us/microsoft-edge/platform/status/)
-- http://caniuse.com/
 - [Browser support](https://docs.google.com/spreadsheets/d/12LveM95oJRwJE2qSVBEzy-8XEucFZGZt6JUqEioq50c/edit#gid=1)
 - [Internet Explorer Windows Compatibility](https://en.wikipedia.org/wiki/Internet_Explorer_versions#Windows)
 
