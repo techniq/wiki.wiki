@@ -50,10 +50,43 @@ if (!Array.from) {
     };
 }
 
-var styleSheets = Array.from(document.styleSheets);
+function getRuleSelectorsWithStyle(styleName) {
+  return Array.from(document.styleSheets).reduce(function(results, styleSheet) { 
+    if (styleSheet.rules) {
+      var rules = Array.from(styleSheet.rules); 
+
+      rules.forEach(function(rule) {
+        if (rule.type === CSSRule.STYLE_RULE) {
+          var styleDeclarations = Array.from(rule.style);
+
+          styleDeclarations.forEach(function(styleDeclaration) {
+            if (new RegExp(styleName).test(styleDeclaration)) {
+              if (!(rule.selectorText in results)) {
+                // Only add rule once for each selector for (ex. border-.*-radius => border-top-left-radius, border-top-right-radius, etc) 
+                results.push(rule.selectorText);
+              }
+            }
+          });
+        }
+      })
+    }
+
+    return results;
+  }, []);
+}
 
 function getElementsWithStyle(styleName) {
-  return styleSheets.reduce(function(results, styleSheet) { 
+  return getRuleSelectorsWithStyle(styleName).reduce(function(results, ruleSelector) {
+    var elements = Array.from(document.querySelectorAll(ruleSelector));
+    if (elements.length) {
+      results[ruleSelector] = elements;
+    }
+    return results;
+  }, {});
+}
+
+function getElementsWithStyle(styleName) {
+  return Array.from(document.styleSheets).reduce(function(results, styleSheet) { 
     if (styleSheet.rules) {
       var rules = Array.from(styleSheet.rules); 
 
