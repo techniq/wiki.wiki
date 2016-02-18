@@ -37,8 +37,6 @@ do {
 }
 while (proto = Object.getPrototypeOf(proto));
 
-console.log(prototypeProperties);
-
 for (var prototypeProperty of prototypeProperties) {
   console.log(prototypeProperty.name);
   prototypeProperty.properties.forEach(propertyName => console.log('  - ' + propertyName));
