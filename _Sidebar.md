@@ -28,7 +28,7 @@
 - [[Linux USB Gadget API]]
 - [[Radio]]
 - [[Raspberry PI]]
-
+- [[Zeroconf]]
 
 ## Command Line
   - [[bash]]
