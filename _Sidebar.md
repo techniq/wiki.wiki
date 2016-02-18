@@ -20,6 +20,7 @@
 ## IoT
 - [Backup / Disk Cloning](Backup---Disk-Cloning)
 - [BeagleBone Black / Green](BeagleBone-(Black-%7C-Green))
+  - [[GPIO|Beaglebone GPIO]]
   - [[I2C|Beaglebone I2C]]
   - [[LEDs|Beaglebone LEDs]]
   - [[Serial|Beaglebone Serial]]
