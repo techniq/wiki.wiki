@@ -54,6 +54,7 @@ Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/
 
 ## Helpful links
 - [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
+- http://sqlfiddle.com/
 
 ### Create view
 MySQL, Postgres, Oracle
