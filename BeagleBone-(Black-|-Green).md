@@ -1,9 +1,23 @@
-### Export variables for slots / pins
-Add the following to `~/.profile`
-- `export SLOTS=/sys/devices/platform/bone_capemgr/slots`
-- `export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins`
+## Setup Device Tree Overlay
+- Debian no longer includes the overlays by default under `/lib/firmware`.  To install:
+  - `apt-get install -y git`
+  - `git clone https://github.com/beagleboard/bb.org-overlays` 
+  - `cd bb.org-overlays/`
+  - `./dtc-overlay.sh`
+  - `./install.sh`
+- Expose `/dev/ttyO1` on startup by loading `BB-UART1` device tree overlay on startup
+  - `vi /boot/uEnv.txt`
+  - `cape_enable=bone_capemgr.enable_partno=BB-UART1`
+- Export variables for slots / pins in `~/.profile` to easy referencing:
 
-### User LEDs
+  ```
+  export SLOTS=/sys/devices/platform/bone_capemgr/slots
+  export PINS=/sys/kernel/debug/pinctrl/44e10800.pinmux/pins
+  ```
+- https://github.com/beagleboard/bb.org-overlays
+- https://eewiki.net/display/linuxonarm/BeagleBone+Black#BeagleBoneBlack-capemgr:v4.1.x+
+
+## User LEDs
 - `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0`
 - `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr1`
 - `/sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr2`
@@ -13,14 +27,13 @@ Add the following to `~/.profile`
 echo 1 > /sys/devices/ocp.3/gpio-leds.8/leds/beaglebone:green:usr0/brightness
 ``` 
 
-#### Turn off onboard flashing LEDs
+## Turn off onboard flashing LEDs
 ```
 for x in {0,1,2,3}; do echo 0 > /sys/class/leds/beaglebone\:green\:usr$x/brightness; done
 ```
+- http://beaglebone.cameon.net/home/using-the-user-leds
 
-http://beaglebone.cameon.net/home/using-the-user-leds
-
-### Resize partition to expand 2GB image to full SD card size
+## Resize partition to expand 2GB image to full SD card size
   - Run `/opt/scripts/tools/grow_partition.sh` or
   - Manually repartition and resize filesystem
     - By default, most disk images are made to fit on the internal 2GB eMMC (pre-revision C, which bumped to 4GB).  To resize the partition and filesystem to the full size of the card (ex. 8GB card), follow these [instructions](http://www.armhf.com/expanding-linux-partitions-part-2-of-2/) [[2](http://blogspot.tenettech.com/?p=2932)] [[3](http://dotnetdavid.wordpress.com/2013/09/28/beaglebone-black-get-more-space-from-your-sd-card/)]
@@ -45,7 +58,7 @@ http://beaglebone.cameon.net/home/using-the-user-leds
 
 ***
 
-### Manually partition SD card (partition, format, and extract separate boot and root images)
+## Manually partition SD card (partition, format, and extract separate boot and root images)
 
   - Partition SD card with boot and root partitions
     ```
