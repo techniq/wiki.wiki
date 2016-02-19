@@ -3,6 +3,10 @@
 - [You might not need lodash/underscore](https://www.reindex.io/blog/you-might-not-need-underscore/)
 - https://github.com/cht8687/You-Dont-Need-Lodash-Underscore
 
+## ES6 / ES2015
+- [Learn ES2015](http://babeljs.io/docs/learn-es2015/) / [Features](https://github.com/lukehoban/es6features)
+- [Compatibility table](http://kangax.github.io/compat-table/es6/)
+
 ## Convert object to query string
 ```js
 var o = {a:1, b:2, c:3};
@@ -59,10 +63,6 @@ Returns
 
 ## Easing functions
 - http://codepen.io/techniq/pen/ZGBNqB
-
-## ES6 / ES2015
-- [Learn ES2015](http://babeljs.io/docs/learn-es2015/) / [Features](https://github.com/lukehoban/es6features)
-- [Compatibility table](http://kangax.github.io/compat-table/es6/)
 
 ### First or undefined
 ```js
