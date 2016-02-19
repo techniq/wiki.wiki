@@ -5,7 +5,7 @@
   - [[OWIN]]
 - [[CSS]]
 - [[Databases]]
-- [[Javascript]]
+- Javascript
   - [[Angular]]
   - [[DOM|JavaScript DOM]]
   - [[Ecmascript]]
