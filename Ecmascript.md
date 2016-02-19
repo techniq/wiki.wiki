@@ -6,7 +6,7 @@
 ## Convert object to string
 ```js
 var o = {a:1, b:2, c:3};
-var s = Object.keys(o).map(key => `${key}=${o[key]}`).join('&') # 'a=1&b=2&c=3'
+var s = Object.keys(o).map(key => `${key}=${o[key]}`).join('&') // 'a=1&b=2&c=3'
 ```
 
 ## Convert string to object
