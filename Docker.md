@@ -62,6 +62,9 @@ Where the first 8080 is the local port and the second 8080 is the container port
 
 ## docker-machine / boot2docker / VirtualBox
 
+### [dinghy](https://github.com/codekitchen/dinghy)
+OSX-only wrapper around docker-machine that provides faster volume sharing, filesystem events (live reload), and built-in DNS and HTTP proxy.
+
 ### Enable insecure local repository
 - `docker-machine ssh`
 - open `/var/lib/boot2docker/profile`, append ` --insecure-registry docker.local.sbcs.com:5000`` to EXTRA_ARGS
