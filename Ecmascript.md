@@ -15,8 +15,8 @@ var s = 'a=1&b=2&c=3';
 var o = s.split('&').reduce((results, i) => {
   var parts = i.split('=');
   results[parts[0]] = parts[1];
-  return results },
-{});
+  return results
+}, {});
 ```
 
 ## Get query string parameter
