@@ -24,17 +24,12 @@ alias docker-get-image="docker inspect --format '{{ .Image }}'"
 
 ### Remove all exited docker containers
 ```
-docker ps -aqf status=exited | xargs docker rm
+alias docker-rm-exited="docker ps -aqf status=exited | xargs docker rm"
 ```
 
 ### Remove all untagged docker images
 ```
-docker rmi `docker images | awk '{if ($2 == "<none>") print $3}' | xargs`
-```
-
-### Clean up all docker containers and untagged images
-```
-docker-clean() { docker-rm-all; docker-rm-untagged-images; }
+alias docker-rmi-untagged="docker rmi $(docker images -f "dangling=true" -q | xargs)"
 ```
 
 ### Shorthand for docker build
