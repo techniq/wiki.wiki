@@ -26,13 +26,13 @@ Returns
   - `"false"` => `false`
   - `undefined` => `undefined`
 
-## Convert object property/values to query string
+## Convert object property/values to string
 ```js
 var o = {a:1, b:2, c:3};
 var s = Object.keys(o).map(key => `${key}=${o[key]}`).join('&') # 'a=1&b=2&c=3'
 ```
 
-## Convert query string to object
+## Convert string to object
 ```js
 var s = 'a=1&b=2&c=3';
 var o = s.split('&').reduce((results, i) => {
@@ -55,10 +55,6 @@ function getParameterByName(name, url) {
 }
 ```
 - http://stackoverflow.com/questions/901115/how-can-i-get-query-string-values-in-javascript
-
-## jQuery
-- [You might not need jQuery](http://youmightnotneedjquery.com/)
-- [You don't need jQuery](http://blog.garstasio.com/you-dont-need-jquery/)
 
 ## Easing functions
 - http://codepen.io/techniq/pen/ZGBNqB
