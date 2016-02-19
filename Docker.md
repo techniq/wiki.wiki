@@ -60,7 +60,7 @@ Where the first 8080 is the local port and the second 8080 is the container port
 
 ---
 
-## boot2docker / docker-machine
+## docker-machine / boot2docker / VirtualBox
 
 ### Enable insecure local repository
 - `docker-machine ssh`
@@ -100,9 +100,11 @@ VBoxManage sharedfolder remove himg-ncs --name ncs_home
 ```
 
 ### Run ARM images
-Run `docker run --rm --privileged vicamo/binfmt-qemu:latest` to enable qemu binfmt support.
+- Run `docker run --rm --privileged vicamo/binfmt-qemu:latest` to enable qemu binfmt support for VM 
+- or [setup containers](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/) to cross-compile themselves
 
 See also:
+- [[Docker (ARM)]]
 - http://neophob.com/2014/10/run-arm-binaries-in-your-docker-container-using-boot2docker/
 - https://hub.docker.com/r/mazzolino/qemu-arm-static/
 - https://github.com/arm-dockerfiles/boot2docker-arm
