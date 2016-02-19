@@ -62,8 +62,11 @@ Where the first 8080 is the local port and the second 8080 is the container port
 
 ## docker-machine / boot2docker / VirtualBox
 
-### [dinghy](https://github.com/codekitchen/dinghy)
-OSX-only wrapper around docker-machine that provides faster volume sharing, filesystem events (live reload), and built-in DNS and HTTP proxy.
+### Development environment
+- [dinghy](https://github.com/codekitchen/dinghy) - OSX-only wrapper around docker-machine that provides faster volume sharing (using NFS), filesystem events (for live reload), and built-in DNS and HTTP proxy.
+- [docker-machine-nfs](https://github.com/adlogix/docker-machine-nfs) - Activates NFS for an existing boot2docker box created through Docker Machine
+- [docker-osx-dev](https://github.com/brikis98/docker-osx-dev) - Uses rsync to share files (faster than vboxsf and NFS)
+- [Other alternatives](https://github.com/brikis98/docker-osx-dev#alternatives)
 
 ### Enable insecure local repository
 - `docker-machine ssh`
