@@ -25,13 +25,17 @@ Returns
 ## Convert object property/values to query string
 ```js
 var o = {a:1, b:2, c:3};
-Object.keys(o).map(key => `${key}=${o[key]}`).join('&') # 'a=1&b=2&c=3'
+var s = Object.keys(o).map(key => `${key}=${o[key]}`).join('&') # 'a=1&b=2&c=3'
 ```
 
 ## Convert query string to object
 ```js
-var s = a=1&b=2&c=3
-
+var s = 'a=1&b=2&c=3';
+var o = s.split('&').reduce((results, i) => {
+  var parts = i.split('=');
+  results[parts[0]] = parts[1];
+  return results },
+{});
 ```
 
 ## Get query string parameter
