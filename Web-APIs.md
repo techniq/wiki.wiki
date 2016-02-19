@@ -49,6 +49,7 @@ JSON.parse(document.body.innerText)
 ```
 
 ## Smooth scroll
+Some easing methods to make the transition non-linear
 ```js
 function easeIn(t, pow) {
   return Math.pow(t, pow);
@@ -64,7 +65,10 @@ function easeInOut(t, pow) {
     return 1 - easeIn((1-t) * 2, pow) / 2;
   }
 }
+```
 
+Scroll `to` a specific offset over the requested `duration`
+```js
 function scrollTo(to, duration, callback) {
     // Firefox and IE use `document.documentElement.scrollTop` (documentElement == <html>)
     // while Chrome still uses `document.body.scrollTop`
@@ -103,24 +107,23 @@ function scrollTo(to, duration, callback) {
     };
     animateScroll(initialTime);
 }
+```
 
-function scrollToSelector(selector) {
+Scroll to a element
+```js
+function scrollToSelector(element) {
     return function() {
-        var content = document.querySelector(selector);
-        var contentTop = content.getBoundingClientRect().top;
+        var elementTop = element.getBoundingClientRect().top;
 
-        // Delay for menu to close, then scroll
-        setTimeout(function() {
-            // IE9 doesn't appear to support `window.scrollY`, but does support `window.pageYOffset`
-            var scrollAmount = contentTop + window.pageYOffset - headerHeight;
-            var startTime = new Date();
-            scrollTo(scrollAmount, 500);
-        }, 400);
+        // IE9 doesn't appear to support `window.scrollY`, but does support `window.pageYOffset`
+        var scrollAmount = elementTop + window.pageYOffset;
+        var startTime = new Date();
+        scrollTo(scrollAmount, 500);
     };
 }
 
-scrollToSelector('#foo');
-scrollToSelector('section.about');
+scrollToSelector(document.querySelector('#foo'));
+scrollToSelector(document.querySelector('section.about'));
 ```
 
 ## Bluetooth
