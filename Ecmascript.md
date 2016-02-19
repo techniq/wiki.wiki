@@ -3,13 +3,13 @@
 - [You might not need lodash/underscore](https://www.reindex.io/blog/you-might-not-need-underscore/)
 - https://github.com/cht8687/You-Dont-Need-Lodash-Underscore
 
-## Convert object to string
+## Convert object to query string
 ```js
 var o = {a:1, b:2, c:3};
 var s = Object.keys(o).map(key => `${key}=${o[key]}`).join('&') // 'a=1&b=2&c=3'
 ```
 
-## Convert string to object
+## Convert query string to object
 ```js
 var s = 'a=1&b=2&c=3';
 var o = s.split('&').reduce((results, i) => {
