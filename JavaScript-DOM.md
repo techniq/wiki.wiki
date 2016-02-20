@@ -3,6 +3,11 @@
 JSON.parse(document.body.innerText)
 ```
 
+## Indent/pretty print JSON
+```js
+JSON.stringify(someObj, null, 2)
+```
+
 ## Convert NodesList to Array
 `document.querySelectorAll()` returns an instance of NodeList, which do not include methods from Array like `forEach`, `map`, and `filter`.  You can convert a NodeList to an array using one of the following:
 
