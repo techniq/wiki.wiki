@@ -1,1 +1,28 @@
+## Pinouts
 - [Interactive pinouts](http://pinout.xyz/)
+
+## Onboard LEDs
+- `/sys/class/leds/led0` - yellow, indicated `mmc0` activity by default
+- `/sys/class/leds/led1` - red, indicates power and is on by default
+
+## Change LED mode
+```
+echo MODE > /sys/class/leds/led#/trigger
+```
+- Set `led#` to either `led0` or `led1`
+- Set `MODE` to one of the following (see: `cat /sys/class/leds/led#/trigger`):
+  - `mmc0` - flash with SD card activity
+  - `timer`
+  - `oneshot`
+  - `heartbeat` - flash at a set interval
+  - `backlight`
+  - `gpio` - allow turning on/off using `echo 1 > /sys/class/leds/led#/brightness`
+  - `cpu0` - `cpu3`
+  - `default-on`
+  - `input`
+  - `rfkill0`
+
+- http://raspberrypi.stackexchange.com/questions/697/how-do-i-control-the-system-leds-using-my-software
+- http://www.raspberrypi.org/forums/viewtopic.php?f=28&t=99445
+- https://gist.github.com/taktran/1b691c08216dd30b70bf
+- [rpi-leds](https://github.com/taktran/rpi-leds) - node module to control leds
