@@ -64,7 +64,7 @@ Returns
 ## Easing functions
 - http://codepen.io/techniq/pen/ZGBNqB
 
-### First or undefined
+## First or undefined
 ```js
 var array = ['one item array'];
 var foo = array && array[0];
@@ -75,9 +75,17 @@ let [foo] = ['one item array'];
 // foo === 'one item array'
 ```
 
-### Shallow copy/clone
+## Shallow copy/clone
 ```js
 var original = new SomeClass(/*...*/);
 var clone = Object.assign(Object.create(original), original);
 ```
 - http://codepen.io/techniq/pen/qdZeZm
+
+## Color
+Random
+```js
+'#'+Math.floor(Math.random()*16777215).toString(16);
+```
+- [Please.js](http://www.checkman.io/please/)
+- [COLOURlovers](http://www.colourlovers.com/palettes)
