@@ -89,3 +89,4 @@ Random
 ```
 - [Please.js](http://www.checkman.io/please/)
 - [COLOURlovers](http://www.colourlovers.com/palettes)
+- http://mediatemple.net/blog/tips/building-concentric-circles-with-nice-color-palettes-for-fun-and-science/
