@@ -162,6 +162,7 @@ figure {
 - [A complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 - [Flexbox Dice](https://davidwalsh.name/flexbox-dice)
   - http://codepen.io/techniq/pen/doOeBz
+- [What the FlexBox?!](http://flexbox.io/#/) - 20 video tutorials
 
 ## Resources
 - [Browser style defaults](http://codepen.io/techniq/pen/aOJMZy)
