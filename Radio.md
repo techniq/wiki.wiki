@@ -24,3 +24,7 @@
 
 ## FM radio
 - http://kmkeen.com/rtl-demod-guide/
+
+## Antenna
+- https://www.easycalculation.com/physics/electromagnetism/antenna-wavelength.php
+- http://ham.stackexchange.com/questions/283/calculating-antenna-length-on-the-fcc-exam-vs-in-reality/292#292?newreg=a43e88950f4d4de69acf07a28c505420
