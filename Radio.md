@@ -14,6 +14,7 @@
 - https://manual.pilight.org/en/electronics-wiring
 - https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=82906
 - http://www.wes.id.au/2013/07/decoding-and-sending-433mhz-rf-codes-with-arduino-and-rc-switch/
+- http://forum.hobbycomponents.com/viewtopic.php?f=39&t=1324
 
 ### Node libraries
 - https://github.com/eroak/rpi-433
