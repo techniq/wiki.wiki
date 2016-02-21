@@ -13,6 +13,7 @@
 - https://github.com/ksahnine/docker-rpi/tree/master/rpi-mqtt-rf433
 - https://manual.pilight.org/en/electronics-wiring
 - https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=82906
+- http://www.wes.id.au/2013/07/decoding-and-sending-433mhz-rf-codes-with-arduino-and-rc-switch/
 
 ### Node libraries
 - https://github.com/eroak/rpi-433
