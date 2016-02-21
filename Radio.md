@@ -15,6 +15,7 @@
 - https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=82906
 - http://www.wes.id.au/2013/07/decoding-and-sending-433mhz-rf-codes-with-arduino-and-rc-switch/
 - http://forum.hobbycomponents.com/viewtopic.php?f=39&t=1324
+- http://n8henrie.com/2014/09/macbook-pro-sound-card-audacity-oscilloscope/
 
 ### Node libraries
 - https://github.com/eroak/rpi-433
