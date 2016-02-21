@@ -1,4 +1,5 @@
 ## 433MHz Remote Controlled Outlets
+- http://n8henrie.com/2015/12/rf_pi-control-rf-outlets-from-your-raspberry-pi-without-sudo-or-root/
 - http://www.msilverman.me/2014/01/interfacing-with-remote-controlled-outlets/
 - https://timleland.com/wireless-power-outlets/
 - http://shop.ninjablocks.com/blogs/how-to/7506204-adding-433-to-your-raspberry-pi
