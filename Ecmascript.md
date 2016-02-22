@@ -37,6 +37,12 @@ function getParameterByName(name, url) {
 ```
 - http://stackoverflow.com/questions/901115/how-can-i-get-query-string-values-in-javascript
 
+
+## Get current user unescaped and copy to copy buffer (Chrome)
+```js
+copy(unescape(window.location.href))
+```
+
 ## Convert JSON boolean strings ("true"/"false") to boolean values
 
 ### Convert `undefined` to `false`
