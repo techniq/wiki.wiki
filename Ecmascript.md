@@ -81,6 +81,20 @@ let [foo] = ['one item array'];
 // foo === 'one item array'
 ```
 
+## Group by
+```js
+function groupBy(arr, propName) {
+  return arr.reduce((results, i) => {
+    if (i[propName] in results) {
+      results[i[propName]].push(i);
+    } else {
+      results[i[propName]] = [i];
+    }
+    return results;
+  }, {});
+}
+```
+
 ## Shallow copy/clone
 ```js
 var original = new SomeClass(/*...*/);
