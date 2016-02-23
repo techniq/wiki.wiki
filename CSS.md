@@ -153,6 +153,23 @@ figure {
 ```
 - http://codepen.io/techniq/pen/fFisl
 
+## Comma-Separated Lists
+Make list items look like a real, comma-separated list:
+```css
+ul > li:not(:last-child)::after {
+  content: ",";
+}
+```
+- https://github.com/AllThingsSmitty/css-protips#comma-separated-lists
+
+## Use Attribute Selectors with Empty Links
+Display links when the <a> element has no text value but the href attribute has a link:
+```css
+a[href^="http"]:empty::before {
+  content: attr(href);
+}
+```
+
 ## Box Sizing
 - https://css-tricks.com/box-sizing/
 
@@ -170,3 +187,5 @@ figure {
 - [Specificity calculator](http://specificity.keegan.st/)
 - [Learn CSS Layout](http://learnlayout.com/)
 - [Don't overthink grids](https://css-tricks.com/dont-overthink-it-grids/)
+- https://github.com/AllThingsSmitty/css-protips
+- http://alistapart.com/article/axiomatic-css-and-lobotomized-owls
