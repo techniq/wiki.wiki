@@ -109,6 +109,8 @@ if (removeIndex > -1) {
   let objectRemoved = arr.splice(removeIndex, 1);
 }
 ```
+- http://stackoverflow.com/a/26327271/191902
+
 ## Color
 Random
 ```js
