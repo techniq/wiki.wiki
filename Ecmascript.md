@@ -102,6 +102,13 @@ var clone = Object.assign(Object.create(original), original);
 ```
 - http://codepen.io/techniq/pen/qdZeZm
 
+## Remove object from array based on property value
+```js
+var removeIndex = arr.map(i => i.someProp).indexOf(valueOfPropToRemove);
+if (removeIndex > -1) {
+  let objectRemoved = arr.splice(removeIndex, 1);
+}
+```
 ## Color
 Random
 ```js
