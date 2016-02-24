@@ -23,11 +23,6 @@ Unix:
 Windows: 
     
     curl -X POST -H "Content-Type: application/json" -d "{\"foo\": \"bar\"}" localhost/api/foo
-
-
-## Pass Windows credentials as part of request
-    
-    curl --ntlm -u : example.com
     
 ## Syntax highlight JSON using [jq](http://stedolan.github.io/jq/)
 
@@ -62,10 +57,6 @@ or shorthand for top-level properties
 
     curl -s http://www.whatsmyip.org/http-compression-test/ -w '%{size_download}' -o /dev/null
 
-## Authorization with JSON Web Token (JWT)
-
-    curl localhost -H 'Authorization: Bearer <JWT>'
-
 ## Send JSON in query string
 
     curl -g 'http://localhost:8080/api/v1/events?where={"distance_kilometers":{">=":7.9,"<":8.1}}'
@@ -75,3 +66,16 @@ or shorthand for top-level properties
      curl -G -v "http://localhost:30001/data" --data-urlencode "msg=hello world"
 
 - http://unix.stackexchange.com/questions/86729/any-way-to-encode-the-url-in-curl-command
+
+# Authentication / Authorization
+
+## JSON Web Token (JWT)
+
+    curl localhost -H 'Authorization: Bearer <JWT>'
+
+## Pass Windows credentials as part of request
+    
+    curl --ntlm -u : example.com
+
+## Common Access Card (CAC)
+- https://github.com/540co/homebrew-caccurl
