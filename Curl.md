@@ -23,17 +23,32 @@ Unix:
 Windows: 
     
     curl -X POST -H "Content-Type: application/json" -d "{\"foo\": \"bar\"}" localhost/api/foo
-    
-## Syntax highlight JSON using [jq](http://stedolan.github.io/jq/)
+
+## Return response size
+
+    curl -s http://www.whatsmyip.org/http-compression-test/ -w '%{size_download}' -o /dev/null
+
+## Send JSON in query string
+
+    curl -g 'http://localhost:8080/api/v1/events?where={"distance_kilometers":{">=":7.9,"<":8.1}}'
+
+## Handle url data with spaces
+
+     curl -G -v "http://localhost:30001/data" --data-urlencode "msg=hello world"
+
+- http://unix.stackexchange.com/questions/86729/any-way-to-encode-the-url-in-curl-command
+
+# Body parsing with [jq](http://stedolan.github.io/jq/)
+## Syntax highlight JSON
 
     curl -s localhost/api/foo | jq .
     
-## Count number of returned objects using [jq](http://stedolan.github.io/jq/)
+## Count number of returned objects
 
     curl -s localhost/api/foo | jq length
     curl -s localhost/api/foo | jq '.[] | length'
     
-## Return partial JSON properties using [jq](http://stedolan.github.io/jq/)
+## Return partial JSON properties
 
     curl -s localhost/api/foo | jq '.[] | { name: .author.name }'
 
@@ -52,20 +67,6 @@ or shorthand for top-level properties
 ## List Keys
     
     curl -s localhost/api/foo | jq '.[0] | keys'
-
-## Return response size
-
-    curl -s http://www.whatsmyip.org/http-compression-test/ -w '%{size_download}' -o /dev/null
-
-## Send JSON in query string
-
-    curl -g 'http://localhost:8080/api/v1/events?where={"distance_kilometers":{">=":7.9,"<":8.1}}'
-
-## Handle url data with spaces
-
-     curl -G -v "http://localhost:30001/data" --data-urlencode "msg=hello world"
-
-- http://unix.stackexchange.com/questions/86729/any-way-to-encode-the-url-in-curl-command
 
 # Authentication / Authorization
 
