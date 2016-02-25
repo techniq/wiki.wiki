@@ -7,6 +7,7 @@
 - [Learn ES2015](http://babeljs.io/docs/learn-es2015/) / [Features](https://github.com/lukehoban/es6features)
 - [Compatibility table](http://kangax.github.io/compat-table/es6/)
 - [The cost of transpiling es2015 in 2016](https://github.com/samccone/The-cost-of-transpiling-es2015-in-2016)
+- [Performance of ES6 features relative to the ES5 baseline operations per second.](https://kpdecker.github.io/six-speed/)
 - https://ponyfoo.com/articles/all-aboard-the-es6-javascript-train
 
 ## Convert object to query string
