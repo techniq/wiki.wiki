@@ -96,3 +96,8 @@ Reference
 - `openssl req -new -key server-key.pem -subj "/CN=localhost" -out server.csr`
 
 - `openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt`
+
+## Setup your own certificate authority
+- http://www.area536.com/projects/be-your-own-certificate-authority-with-openssl/
+- http://www.davidpashley.com/articles/becoming-a-x-509-certificate-authority/
+- http://stackoverflow.com/questions/11996229/whats-wrong-with-being-your-own-certificate-authority-and-self-signing-for-your
