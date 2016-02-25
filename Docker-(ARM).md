@@ -1,11 +1,19 @@
 # Docker
 
 - [Docker for Your Pocket - Streamlined](http://www.rampmeupscotty.com/blog/2015/12/05/docker-for-your-pocket-streamlined/)
-- [Building ARM containers on any x86 machine, even DockerHub](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/)
 - [Let's get physical with Docker on the Raspberry Pi](http://blog.hypriot.com/post/lets-get-physical/)
 - https://github.com/hypriot/rpi-node
 - https://github.com/twissmueller/docker-pi
 - http://vielmetti.typepad.com/vacuum/2015/05/running-node-red-on-a-raspberry-pi-with-docker-and-hypriot.html
+
+### Run ARM images on X86 VMs
+- Run `docker run --rm --privileged vicamo/binfmt-qemu:latest` to enable qemu binfmt support for VM 
+- or [setup containers](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/) to cross-compile themselves
+
+See also:
+- http://neophob.com/2014/10/run-arm-binaries-in-your-docker-container-using-boot2docker/
+- https://hub.docker.com/r/mazzolino/qemu-arm-static/
+- https://github.com/arm-dockerfiles/boot2docker-arm
 
 ## Images
 - https://hub.docker.com/u/hypriot/
