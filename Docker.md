@@ -59,6 +59,21 @@ Where the first 8080 is the local port and the second 8080 is the container port
 
 - [Reference](http://stackoverflow.com/questions/19335444/how-to-assign-a-port-mapping-to-an-existing-docker-container)
 
+### Transfer a Docker image to another machine without using a registry
+
+```sh
+docker save <image> | bzip2 | \
+     ssh user@host 'bunzip2 | docker load'
+```
+
+It's also a good idea to put pv in the middle of the pipe to see how the transfer is going:
+
+```sh
+docker save <image> | bzip2 | pv | \
+     ssh user@host 'bunzip2 | docker load'
+```
+- http://stackoverflow.com/questions/23935141/how-to-copy-docker-images-from-one-host-to-another-without-via-repository
+
 ---
 
 ## docker-machine / boot2docker / VirtualBox
