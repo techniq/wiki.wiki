@@ -106,16 +106,6 @@ remove share
 VBoxManage sharedfolder remove himg-ncs --name ncs_home
 ```
 
-### Run ARM images
-- Run `docker run --rm --privileged vicamo/binfmt-qemu:latest` to enable qemu binfmt support for VM 
-- or [setup containers](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/) to cross-compile themselves
-
-See also:
-- [[Docker (ARM)]]
-- http://neophob.com/2014/10/run-arm-binaries-in-your-docker-container-using-boot2docker/
-- https://hub.docker.com/r/mazzolino/qemu-arm-static/
-- https://github.com/arm-dockerfiles/boot2docker-arm
-
 ### Volumes
 - http://stackoverflow.com/questions/18496940/how-to-deal-with-persistent-storage-e-g-databases-in-docker/
 - https://medium.com/@ramangupta/why-docker-data-containers-are-good-589b3c6c749e#.dpo1ohh4g
@@ -134,3 +124,6 @@ See also:
 - http://sexysexypenguins.com/2014/05/07/changing-the-ip-range-for-docker0/
 - https://support.zenoss.com/hc/en-us/articles/203582809-How-to-Change-the-Default-Docker-Subnet
 - https://docs.docker.com/articles/networking/#docker0
+
+## See also
+- [[Docker (ARM)|Docker-(ARM)]]
