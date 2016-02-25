@@ -10,7 +10,7 @@
   - [[JWT]]
   - [[Node.js]]
   - [[Web APIs]]
-- [[Web]]
+- Web
   - [[CSS]]
   - Libraries
     - [[Angular]]
