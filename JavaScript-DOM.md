@@ -135,6 +135,9 @@ if (el.addEventListener) {
 - [Runtime performance checklist](http://calendar.perfplanet.com/2013/the-runtime-performance-checklist/)
 - [FLIP your animations](https://aerotwist.com/blog/flip-your-animations/)
 - http://www.perf-tooling.today/
+- Tools
+  - https://github.com/GoogleChrome/big-rig
+  - https://github.com/macbre/phantomas
 
 ## Reference
 - [You might not need jQuery](http://youmightnotneedjquery.com/)
