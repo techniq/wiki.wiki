@@ -383,6 +383,9 @@ SHOW CREATE TABLE "table_name"
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 
 ## Oracle
+## List all grants for a user
+- http://stackoverflow.com/questions/1298473/how-can-i-list-all-grants-a-user-received
+
 ### Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) (32-bit needed for PL/SQL Developer)
 - Set the following [environment variables](http://tatshuya.blogspot.com/2010/05/using-plsql-developer-with-oracle.html):
   - `ORACLE_HOME`=`c:\instantclient_12_1`
