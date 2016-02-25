@@ -1,0 +1,3 @@
+- [Element Catalog](https://elements.polymer-project.org/)
+- [Polymer Starter Kit](https://developers.google.com/web/tools/polymer-starter-kit/?hl=en)
+- [Polymer Iconset Generator](https://poly-icon.appspot.com/)
