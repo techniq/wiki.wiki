@@ -1,4 +1,16 @@
 ## NPM
+### Check for outdated dependencies
+```
+npm outdated
+```
+
+### Update outdated dependences / package.json
+```
+npm install -g npm-check-updates
+ncu -u
+```
+- https://github.com/tjunnone/npm-check-updates
+
 ### Update all globally installed packages
 ```
 npm outdated -g | grep -v '^Package' | awk '{print $1}' | xargs npm update -g $1
