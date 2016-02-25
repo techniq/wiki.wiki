@@ -1,7 +1,7 @@
 ## NPM
 ### Update all globally installed packages
 ```
-npm outdated -g | grep -v '^Package' | awk '{print $1}' | xargs npm update $1
+npm outdated -g | grep -v '^Package' | awk '{print $1}' | xargs npm update -g $1
 ```
 
 ## Possible Unhandled Rejection NodeJS Promise Hook
