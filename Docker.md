@@ -73,6 +73,7 @@ docker save <image> | bzip2 | pv | \
      ssh user@host 'bunzip2 | docker load'
 ```
 - http://stackoverflow.com/questions/23935141/how-to-copy-docker-images-from-one-host-to-another-without-via-repository
+- https://blog.giantswarm.io/moving-docker-container-images-around/
 
 ---
 
