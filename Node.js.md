@@ -1,4 +1,10 @@
-### Possible Unhandled Rejection NodeJS Promise Hook
+## NPM
+### Update all globally installed packages
+```
+npm outdated -g | grep -v '^Package' | awk '{print $1}' | xargs npm update $1
+```
+
+## Possible Unhandled Rejection NodeJS Promise Hook
 ```js
 process.on('unhandledRejection', function(reason, p){
     console.log("Possible Unhandled Rejection at: Promise ", p, " reason: ", reason);
@@ -7,7 +13,7 @@ process.on('unhandledRejection', function(reason, p){
 ```
 - https://gist.github.com/benjamingr/0237932cee84712951a2
 
-### Streams
+## Streams
 
 Reference:
 - https://github.com/substack/stream-handbook
