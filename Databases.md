@@ -148,6 +148,9 @@ SELECT * FROM "table_name" WHERE MATCH("column_name1", "column_name2") AGAINST (
 - https://blog.marceloaltmann.com/en-using-the-mysql-fulltext-index-search-pt-utilizando-mysql-fulltext/
 - http://dev.mysql.com/doc/refman/5.6/en/fulltext-search.html
 
+Tuning
+- http://dev.mysql.com/doc/refman/5.7/en/fulltext-fine-tuning.html
+
 #### Postgres
 ```sql
 CREATE INDEX <INDEX NAME> ON <TABLE NAME> USING gin(to_tsvector(<COLUMN NAME>));
