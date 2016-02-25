@@ -6,7 +6,7 @@
 - https://github.com/twissmueller/docker-pi
 - http://vielmetti.typepad.com/vacuum/2015/05/running-node-red-on-a-raspberry-pi-with-docker-and-hypriot.html
 
-### Run ARM images on X86 VMs
+### Run ARM images on X86 machines
 - Run `docker run --rm --privileged vicamo/binfmt-qemu:latest` to enable qemu binfmt support for VM 
 - or [setup containers](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/) to cross-compile themselves
 
