@@ -19,6 +19,10 @@ JSON.parse(document.body.innerText)
 - [polyfill](https://github.com/github/fetch)
 - [Browser support](http://caniuse.com/#feat=fetch)
 
+## URLSearchParams
+- [Easy URL manipulation with URLSearchParams](https://developers.google.com/web/updates/2016/01/urlsearchparams)
+- [Polyfill](https://github.com/WebReflection/url-search-params)
+
 ## window.requestAnimationFrame polyfill
 ```js
 // requestAnimationFrame polyfill
