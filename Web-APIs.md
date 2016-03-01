@@ -81,7 +81,7 @@ function scrollTo(to, duration, callback) {
         document.body.scrollTop = amount;            // Chrome
     }
 
-    var initialValue = document.documentElement.scrollTop || document.body.scrollTop;;
+    var initialValue = document.documentElement.scrollTop || document.body.scrollTop;
     var change = to - initialValue;
 
     var initialTime = window.performance.now ? window.performance.now() : Date.now() - window.performance.timing.navigationStart;
