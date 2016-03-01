@@ -87,7 +87,6 @@ function scrollTo(to, duration, callback) {
     var initialTime = window.performance.now ? window.performance.now() : Date.now() - window.performance.timing.navigationStart;
     duration = duration || 500;
 
-    var values = [];
     var animateScroll = function(currentTime) {
       var elapsedTime = currentTime - initialTime;
       if (elapsedTime > duration) {
@@ -95,7 +94,6 @@ function scrollTo(to, duration, callback) {
       }
 
       var value = initialValue + (change * easeInOut(elapsedTime/duration, 2));
-      values.push({elapsedTime: elapsedTime, value: Math.round(value)});
       move(Math.round(value));
 
       if ((currentTime - initialTime) < duration) {
@@ -104,7 +102,6 @@ function scrollTo(to, duration, callback) {
       } else {
           // Animation complete
           if (callback && typeof(callback) === 'function') {
-            // console.table(values);
             callback();
         }
       }
