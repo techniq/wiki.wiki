@@ -71,7 +71,7 @@ MySQL
 SELECT User,Host FROM mysql.user;
 ```
 
-#### Grant permissions to users
+#### Grant permissions to a user
 MySQL
 ```sql
 GRANT permission ON database.table TO 'user'@'localhost';
