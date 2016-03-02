@@ -305,24 +305,6 @@ Wrap either with `pg_size_pretty(...)` to pretty print the sizes (kB, MB, GB, et
 
 ## MySQL
 
-### Create user
-```sql
-CREATE USER 'user123'@'localhost' IDENTIFIED BY 'password123';
-```
-
-List all users
-```sql
-SELECT User,Host FROM mysql.user;
-```
-
-Grant permissions to users
-```sql
-GRANT permission ON database.table TO 'user'@'localhost';
-```
-*permission*: `all`, `create`, `insert`, `select`, `update`, `delete`, `drop`, `execute`, `grant option`, `show databases`
-
-http://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
-
 ### Drop all data
 ```sql
 DELETE FROM mytest.instance;
@@ -386,8 +368,6 @@ SHOW CREATE TABLE "table_name"
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 
 ## Oracle
-## List all grants for a user
-- http://stackoverflow.com/questions/1298473/how-can-i-list-all-grants-a-user-received
 
 ### Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) (32-bit needed for PL/SQL Developer)
 - Set the following [environment variables](http://tatshuya.blogspot.com/2010/05/using-plsql-developer-with-oracle.html):
@@ -395,3 +375,39 @@ SHOW CREATE TABLE "table_name"
   - `TNS_ADMIN`=`c:\instantclient_12_1`
   - `NLS_LANG`=`AMERICAN_AMERICA.TH8TISASCII`
   - `PATH` = `;c:\instantclient_12_1` (append)
+
+## Permissions
+
+### Create user
+MySQL
+```sql
+CREATE USER 'user123'@'localhost' IDENTIFIED BY 'password123';
+```
+
+MySQL
+List all users
+```sql
+SELECT User,Host FROM mysql.user;
+```
+
+MySQL
+Grant permissions to users
+```sql
+GRANT permission ON database.table TO 'user'@'localhost';
+```
+*permission*: `all`, `create`, `insert`, `select`, `update`, `delete`, `drop`, `execute`, `grant option`, `show databases`
+
+http://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
+
+## List all grants for a user
+Postgres
+```sql
+select * from pg_roles;
+```
+or use `\du` within `psql`
+- http://www.postgresql.org/docs/8.1/static/user-manag.html
+- https://www.digitalocean.com/community/tutorials/how-to-use-roles-and-manage-grant-permissions-in-postgresql-on-a-vps--2
+- http://www.postgresql.org/docs/current/static/functions-info.html#FUNCTIONS-INFO-ACCESS-TABLE
+
+Oracle
+- http://stackoverflow.com/questions/1298473/how-can-i-list-all-grants-a-user-received
