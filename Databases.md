@@ -88,10 +88,17 @@ select * from pg_roles;
 or use `\du` within `psql`
 - http://www.postgresql.org/docs/8.1/static/user-manag.html
 - https://www.digitalocean.com/community/tutorials/how-to-use-roles-and-manage-grant-permissions-in-postgresql-on-a-vps--2
-- http://www.postgresql.org/docs/current/static/functions-info.html#FUNCTIONS-INFO-ACCESS-TABLE
 
 Oracle
 - http://stackoverflow.com/questions/1298473/how-can-i-list-all-grants-a-user-received
+
+#### Check privilege for a user
+Postgres
+```sql
+SELECT has_table_privilege('table_name', 'select'); /* current user */
+SELECT has_table_privilege('user_name', 'table_name', 'select');
+```
+- http://www.postgresql.org/docs/current/static/functions-info.html#FUNCTIONS-INFO-ACCESS-TABLE
 
 ### Create view
 MySQL, Postgres, Oracle
