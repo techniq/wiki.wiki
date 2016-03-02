@@ -1,6 +1,7 @@
 ## Table of Contents
 - [Quick command reference](#quick-command-reference)
 - [Helpful links](#helpful-links)
+- [Permissions](#permissions)
 - [Create view](#create-view)
 - Columns
   - [Renaming a column](#renaming-a-column-changing-its-data-type-and-optionally-changing-the-column-order)
@@ -55,6 +56,42 @@ Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/
 ## Helpful links
 - [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
 - http://sqlfiddle.com/
+
+### Permissions
+
+#### Create user
+MySQL
+```sql
+CREATE USER 'user123'@'localhost' IDENTIFIED BY 'password123';
+```
+
+#### List all users
+MySQL
+```sql
+SELECT User,Host FROM mysql.user;
+```
+
+#### Grant permissions to users
+MySQL
+```sql
+GRANT permission ON database.table TO 'user'@'localhost';
+```
+*permission*: `all`, `create`, `insert`, `select`, `update`, `delete`, `drop`, `execute`, `grant option`, `show databases`
+
+http://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
+
+#### List all grants for a user
+Postgres
+```sql
+select * from pg_roles;
+```
+or use `\du` within `psql`
+- http://www.postgresql.org/docs/8.1/static/user-manag.html
+- https://www.digitalocean.com/community/tutorials/how-to-use-roles-and-manage-grant-permissions-in-postgresql-on-a-vps--2
+- http://www.postgresql.org/docs/current/static/functions-info.html#FUNCTIONS-INFO-ACCESS-TABLE
+
+Oracle
+- http://stackoverflow.com/questions/1298473/how-can-i-list-all-grants-a-user-received
 
 ### Create view
 MySQL, Postgres, Oracle
@@ -375,39 +412,3 @@ SHOW CREATE TABLE "table_name"
   - `TNS_ADMIN`=`c:\instantclient_12_1`
   - `NLS_LANG`=`AMERICAN_AMERICA.TH8TISASCII`
   - `PATH` = `;c:\instantclient_12_1` (append)
-
-## Permissions
-
-### Create user
-MySQL
-```sql
-CREATE USER 'user123'@'localhost' IDENTIFIED BY 'password123';
-```
-
-MySQL
-List all users
-```sql
-SELECT User,Host FROM mysql.user;
-```
-
-MySQL
-Grant permissions to users
-```sql
-GRANT permission ON database.table TO 'user'@'localhost';
-```
-*permission*: `all`, `create`, `insert`, `select`, `update`, `delete`, `drop`, `execute`, `grant option`, `show databases`
-
-http://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
-
-## List all grants for a user
-Postgres
-```sql
-select * from pg_roles;
-```
-or use `\du` within `psql`
-- http://www.postgresql.org/docs/8.1/static/user-manag.html
-- https://www.digitalocean.com/community/tutorials/how-to-use-roles-and-manage-grant-permissions-in-postgresql-on-a-vps--2
-- http://www.postgresql.org/docs/current/static/functions-info.html#FUNCTIONS-INFO-ACCESS-TABLE
-
-Oracle
-- http://stackoverflow.com/questions/1298473/how-can-i-list-all-grants-a-user-received
