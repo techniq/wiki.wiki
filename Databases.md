@@ -62,14 +62,23 @@ Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/
 #### Create user
 MySQL
 ```sql
-CREATE USER 'user123'@'localhost' IDENTIFIED BY 'password123';
+CREATE USER 'user_name' IDENTIFIED BY 'password123';
+```
+Postgres
+```sql
+CREATE USER 'user_name' WITH PASSWORD 'password123';
 ```
 
 #### List all users
 MySQL
 ```sql
-SELECT User,Host FROM mysql.user;
+SELECT user,host FROM mysql.user;
 ```
+Postgres
+```sql
+SELECT usename FROM pg_user;
+```
+or use `\du` within `psql`
 
 #### Grant permissions to a user
 MySQL
