@@ -80,7 +80,7 @@ GRANT permission ON database.table TO 'user'@'localhost';
 
 http://www.liquidweb.com/kb/grant-permissions-to-a-mysql-user-on-linux-via-command-line/
 
-#### Revoke permissions to a user
+#### Revoke permissions from a user
 ```sql
 REVOKE permission ON database.table FROM user_name;
 ```
