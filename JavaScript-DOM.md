@@ -2,6 +2,10 @@
 ```js
 JSON.parse(document.body.innerText)
 ```
+or replace the body with a formatted version
+```js
+document.body.innerHTML = "<pre>" + JSON.stringify(JSON.parse(document.body.innerText), null, 2) + "</pre>"
+```
 
 ## Indent/pretty print JSON
 ```js
@@ -147,4 +151,3 @@ if (el.addEventListener) {
 - [Polyfills](https://github.com/Modernizr/Modernizr/wiki/HTML5-Cross-Browser-Polyfills)
 - [The all-in-one almost-alphabetical guide to detecting everything](http://diveintohtml5.info/everything.html)
 - http://diveintohtml5.info/index.html
-
