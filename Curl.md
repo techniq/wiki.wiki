@@ -62,7 +62,7 @@ or shorthand for top-level properties
 
 ## Only return object meeting criteria
 
-   curl -s localhost/api/foo | jq 'select(.arrayProperty | length > 0)'
+    curl -s localhost/api/foo | jq 'select(.arrayProperty | length > 0)'
 
 ## List Keys
     
