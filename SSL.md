@@ -101,3 +101,7 @@ Reference
 - http://www.area536.com/projects/be-your-own-certificate-authority-with-openssl/
 - http://www.davidpashley.com/articles/becoming-a-x-509-certificate-authority/
 - http://stackoverflow.com/questions/11996229/whats-wrong-with-being-your-own-certificate-authority-and-self-signing-for-your
+
+
+## Reference
+- http://stackoverflow.com/questions/6157550/what-is-the-difference-between-a-pkcs12-keystore-and-a-pkcs11-keystore
