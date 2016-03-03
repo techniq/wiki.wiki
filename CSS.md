@@ -170,6 +170,21 @@ a[href^="http"]:empty::before {
 }
 ```
 
+## Change case of content
+```css
+.uppercase {
+  text-transform: uppercase;
+}
+
+.lowercase {
+  text-transform: lowercase;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+```
+
 ## Box Sizing
 - https://css-tricks.com/box-sizing/
 
