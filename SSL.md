@@ -105,3 +105,4 @@ Reference
 
 ## Reference
 - http://stackoverflow.com/questions/6157550/what-is-the-difference-between-a-pkcs12-keystore-and-a-pkcs11-keystore
+- https://en.wikipedia.org/wiki/PKCS
