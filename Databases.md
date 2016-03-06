@@ -126,6 +126,17 @@ SELECT has_table_privilege('user_name', 'table_name', 'select');
 ```
 - http://www.postgresql.org/docs/current/static/functions-info.html#FUNCTIONS-INFO-ACCESS-TABLE
 
+### Create table
+```sql
+CREATE TABLE table_name
+(
+  column_name1 data_type(size),
+  column_name2 data_type(size),
+  column_name3 data_type(size),
+  ...
+);
+```
+
 ### Create view
 MySQL, Postgres, Oracle
 ```sql
@@ -220,6 +231,18 @@ SELECT * FROM "table_name" WHERE MATCH("column_name1", "column_name2") AGAINST (
 
 Tuning
 - http://dev.mysql.com/doc/refman/5.7/en/fulltext-fine-tuning.html
+
+### Insert rows
+```sql
+INSERT INTO <TABLE_NAME> ( column1, column2, ...) VALUES (value1, value2, ...)
+```
+
+### Update rows
+```sql
+UPDATE <TABLE_NAME> SET column1=value, column2=value WHERE id = 1234
+```
+
+
 
 #### Postgres
 ```sql
