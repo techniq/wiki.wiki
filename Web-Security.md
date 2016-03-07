@@ -5,3 +5,6 @@
 
 ## Web Crypto
 - [Securing TodoMVC Using the Web Cryptography API](https://www.youtube.com/watch?v=kqwaZ-LzDag)
+
+## Videos
+- [Crypto 101](https://www.youtube.com/watch?v=3rmCGsCYJF8&index=95&list=LL8LsnaSFWksRxzKE_BhIxrw)
