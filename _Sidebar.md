@@ -16,6 +16,7 @@
     - [[Angular]]
     - [[Polymer]]
   - [[Security|Web Security]]
+  - [[SVG]]
 - Reference
   - [Programming Languages](https://docs.google.com/spreadsheets/d/170jNcYxD-zSSAp68BZnD9pzOg9Tp2eK45CNiwN90_58/edit#gid=0)
 
@@ -29,6 +30,7 @@
   - [[SD Card|Beaglebone SD Card]]
   - [[Serial|Beaglebone Serial]]
 - [[Docker|Docker-(ARM)]]
+- [[Electronics]]
 - [[Linux USB Gadget API]]
 - [[Logic Level Shifting]]
 - [[Radio]]
