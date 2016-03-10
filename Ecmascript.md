@@ -127,6 +127,7 @@ or
 Object.keys(obj).forEach((key,index) => ...)
 ```
 - http://stackoverflow.com/questions/8312459/iterate-through-object-properties
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in
 
 ## Color
 Random
