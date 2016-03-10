@@ -114,6 +114,20 @@ if (removeIndex > -1) {
 ```
 - http://stackoverflow.com/a/26327271/191902
 
+## Get object properties
+```js
+for (var property in object) {
+  if (object.hasOwnProperty(property)) {
+    ...
+  }
+}
+```
+or
+```js
+Object.keys(obj).forEach((key,index) => ...)
+```
+- http://stackoverflow.com/questions/8312459/iterate-through-object-properties
+
 ## Color
 Random
 ```js
