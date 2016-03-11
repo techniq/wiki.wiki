@@ -129,6 +129,15 @@ Object.keys(obj).forEach((key,index) => ...)
 - http://stackoverflow.com/questions/8312459/iterate-through-object-properties
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in
 
+## Convert string to number
+```js
+Number(x);
+parseInt(x, 10);
+parseFloat(x);
++x;
+```
+- http://stackoverflow.com/questions/12862624/whats-the-fastest-way-to-convert-string-to-number-in-javascript
+
 ## Color
 Random
 ```js
