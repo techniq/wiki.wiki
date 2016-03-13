@@ -84,6 +84,17 @@ let [foo] = ['one item array'];
 // foo === 'one item array'
 ```
 
+## Destructuring
+Array
+```js
+let [first_name, last_name] = 'Sean Lynch'
+```
+Object
+```js
+var {one, two} = {one: 1, two: 2}
+```
+
+
 ## Group by
 ```js
 function groupBy(arr, propName) {
