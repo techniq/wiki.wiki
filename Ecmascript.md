@@ -87,7 +87,7 @@ let [foo] = ['one item array'];
 ## Destructuring
 Array
 ```js
-let [first_name, last_name] = 'Sean Lynch'
+let [first_name, last_name] = 'Sean Lynch'.split(' ')
 ```
 Object
 ```js
