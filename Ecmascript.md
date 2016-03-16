@@ -153,6 +153,7 @@ parseFloat(x);
 - https://github.com/wycats/javascript-decorators
 - https://github.com/jayphelps/core-decorators.js
 - http://raganwald.com/2015/06/26/decorators-in-es7.html
+- https://phabricator.babeljs.io/T2645
 
 ## Color
 Random
