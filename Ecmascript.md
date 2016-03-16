@@ -149,6 +149,10 @@ parseFloat(x);
 ```
 - http://stackoverflow.com/questions/12862624/whats-the-fastest-way-to-convert-string-to-number-in-javascript
 
+## Decorators
+- https://github.com/wycats/javascript-decorators
+- https://github.com/jayphelps/core-decorators.js
+
 ## Color
 Random
 ```js
