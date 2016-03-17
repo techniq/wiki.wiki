@@ -196,6 +196,10 @@ a[href^="http"]:empty::before {
   - http://codepen.io/techniq/pen/doOeBz
 - [What the FlexBox?!](http://flexbox.io/#/) - 20 video tutorials
 
+## Spinners
+- http://tobiasahlin.com/spinkit/
+- http://codepen.io/collection/HtAne/
+
 ## Resources
 - [Browser style defaults](http://codepen.io/techniq/pen/aOJMZy)
 - [Device metrics](https://design.google.com/devices/)
