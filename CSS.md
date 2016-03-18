@@ -215,6 +215,14 @@ a[href^="http"]:empty::before {
 - http://tobiasahlin.com/spinkit/
 - http://codepen.io/collection/HtAne/
 
+## Design ideas
+- http://tympanus.net/Development/CreativeButtons/
+- http://tympanus.net/Development/IconHoverEffects/
+
+## Bootstrap
+- http://getbootstrap.com/
+- http://fezvrasta.github.io/bootstrap-material-design/bootstrap-elements.html
+
 ## Resources
 - [Browser style defaults](http://codepen.io/techniq/pen/aOJMZy)
 - [Device metrics](https://design.google.com/devices/)
@@ -223,3 +231,6 @@ a[href^="http"]:empty::before {
 - [Don't overthink grids](https://css-tricks.com/dont-overthink-it-grids/)
 - https://github.com/AllThingsSmitty/css-protips
 - http://alistapart.com/article/axiomatic-css-and-lobotomized-owls
+- http://desandro.github.io/3dtransforms/docs/introduction.html
+- https://fortawesome.github.io/Font-Awesome/icons/
+- https://www.google.com/design/spec/style/color.html
