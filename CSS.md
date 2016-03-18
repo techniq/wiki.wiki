@@ -1,3 +1,28 @@
+## Box Sizing
+```css
+*, *:before, *:after {
+  box-sizing: border-box;
+}
+```
+or
+```css
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+```
+- https://css-tricks.com/box-sizing/
+
+## Flexbox
+- https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
+- [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/)
+- [A complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [Flexbox Dice](https://davidwalsh.name/flexbox-dice)
+  - http://codepen.io/techniq/pen/doOeBz
+- [What the FlexBox?!](http://flexbox.io/#/) - 20 video tutorials
+
 ## Center a fixed position element
 Center horizontally and vertically
 ```css
@@ -184,17 +209,6 @@ a[href^="http"]:empty::before {
   text-transform: capitalize;
 }
 ```
-
-## Box Sizing
-- https://css-tricks.com/box-sizing/
-
-## Flexbox
-- https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
-- [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/)
-- [A complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-- [Flexbox Dice](https://davidwalsh.name/flexbox-dice)
-  - http://codepen.io/techniq/pen/doOeBz
-- [What the FlexBox?!](http://flexbox.io/#/) - 20 video tutorials
 
 ## Spinners
 - http://tobiasahlin.com/spinkit/
