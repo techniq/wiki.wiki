@@ -12,6 +12,7 @@
   - [[Web APIs]]
 - Web
   - [[CSS]]
+  - [[HTTP]]
   - Libraries
     - [[Angular]]
     - [[Polymer]]
