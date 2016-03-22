@@ -46,6 +46,7 @@
   - [[find & grep]]
   - [[git]]
   - [[nmap]]
+  - [[rsync]]
   - [[sed]]
   - [[SSL]]
   - [[Samba]]
