@@ -30,3 +30,4 @@ echo MODE > /sys/class/leds/led#/trigger
 ## Serial / UART
 - `/dev/ttyAMA0`
 - Remove `console=ttyAMA0,115200 kgdboc=ttyAMA0,115200` from `/boot/cmdline.txt`
+- http://elinux.org/RPi_Serial_Connection
