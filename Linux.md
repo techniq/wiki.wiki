@@ -80,19 +80,6 @@ Find and remove all symlinks in directory (not including subdirectories)
 might be worth running without exec to see what will be removed
 
     find . -maxdepth 1 -type l 
- 
-
-Rsync
-=====
-    rsync -avzn user@server:remoteDirectory localDirectory
-
-example: `rsync -avzn foo@bar:~/directory .`
-
-- a:
-- v:
-- z:
-- n: dry run
-
 
 Grep/Awk Process Id
 ===================
