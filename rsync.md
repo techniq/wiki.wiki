@@ -9,5 +9,5 @@ example: `rsync -avzn foo@bar:~/directory .`
 - `a`: archive
 - `v`: verbose
 - `z`: compress
-- `--exclude .git`: exlude directory
+- `--exclude .git`: exclude directory
 - `n`: dry run
