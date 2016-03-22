@@ -26,3 +26,7 @@ echo MODE > /sys/class/leds/led#/trigger
 - http://www.raspberrypi.org/forums/viewtopic.php?f=28&t=99445
 - https://gist.github.com/taktran/1b691c08216dd30b70bf
 - [rpi-leds](https://github.com/taktran/rpi-leds) - node module to control leds
+
+## Serial / UART
+- `/dev/ttyAMA0`
+- Remove `console=ttyAMA0,115200 kgdboc=ttyAMA0,115200` from `/boot/cmdline.txt`
