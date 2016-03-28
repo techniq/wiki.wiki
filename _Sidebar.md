@@ -18,6 +18,7 @@
     - [[Polymer]]
   - [[Security|Web Security]]
   - [[SVG]]
+  - [[Web Components]]
 - Reference
   - [Programming Languages](https://docs.google.com/spreadsheets/d/170jNcYxD-zSSAp68BZnD9pzOg9Tp2eK45CNiwN90_58/edit#gid=0)
 
