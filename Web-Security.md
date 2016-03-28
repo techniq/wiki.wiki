@@ -8,3 +8,6 @@
 
 ## Videos
 - [Crypto 101](https://www.youtube.com/watch?v=3rmCGsCYJF8&index=95&list=LL8LsnaSFWksRxzKE_BhIxrw)
+- [Public key cryptography - Diffie-Hellman Key Exchange](https://www.youtube.com/watch?v=YEBfamv-_do&index=20&list=WL)
+- [Public Key Cryptography: RSA Encryption Algorithm](https://www.youtube.com/watch?v=wXB-V_Keiu8&index=21&list=WL)
+- [The Enigma Machine (how it worked & why it was cracked)](https://www.youtube.com/watch?v=2cqbeSVhLBM&index=22&list=WL)
