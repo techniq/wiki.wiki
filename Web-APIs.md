@@ -127,6 +127,85 @@ scrollToSelector(document.querySelector('#foo'));
 scrollToSelector(document.querySelector('section.about'));
 ```
 
+## Base64 image data
+Convert `<img>` to base64 url
+```js
+/**
+ * Convert an image to a base64 url
+ * @param  {String}   url
+ * @param  {String}   [outputFormat=image/png]
+ */
+function convertImageToBase64(img, outputFormat) {
+  var originalWidth = img.style.width;
+  var originalHeight = img.style.height;
+  
+  img.style.width = "auto";
+  img.style.height = "auto";
+  img.crossOrigin = "Anonymous";
+  
+  var canvas = document.createElement("canvas");
+  canvas.width = img.width;
+  canvas.height = img.height;
+
+  var ctx = canvas.getContext("2d");
+  ctx.drawImage(img, 0, 0);
+
+  img.style.width = originalWidth;
+  img.style.height = originalHeight;
+  
+  // Get the data-URL formatted image
+  // Firefox supports PNG and JPEG. You could check img.src to
+  // guess the original format, but be aware the using "image/jpg"
+  // will re-encode the image.
+  var dataUrl = canvas.toDataURL(outputFormat);
+
+  //return dataURL.replace(/^data:image\/(png|jpg);base64,/, "");
+  return dataUrl;
+}
+```
+
+Example usage
+```html
+<img src="http://i.imgur.com/qIuEEhU.jpg" id="sample">
+<pre id="fromImg">
+  [fromImg]
+</pre>
+```
+```js
+window.addEventListener('load', function() {
+  try {
+    var url = convertImageToBase64(document.querySelector('#sample'));
+    document.querySelector('#fromImg').innerHTML = url;
+  } catch(e) {
+    document.querySelector('#fromImg').innerHTML = e;
+  }
+});
+```
+
+Convert image url to base64 url
+```js
+/**
+ * Convert an image to a base64 url
+ * @param  {String}   url         
+ * @param  {Function} callback    
+ * @param  {String}   [outputFormat=image/png]           
+ */
+function convertImageUrlToBase64(url, callback, outputFormat){
+  var img = new Image();
+  img.crossOrigin = 'anonymous';
+  img.onload = function(){
+    callback(convertImageToBase64(this, outputFormat));
+  };
+  img.src = url;
+}
+```
+Example usage
+```js
+convertImageUrlToBase64('http://i.imgur.com/qIuEEhU.jpg', function(url) {
+  document.querySelector('#fromUrl').innerHTML = url;
+});
+```
+
 ## Bluetooth
 - https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web
 - https://elements.polymer-project.org/elements/platinum-bluetooth
