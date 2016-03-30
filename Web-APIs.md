@@ -206,6 +206,14 @@ convertImageUrlToBase64('http://i.imgur.com/qIuEEhU.jpg', function(url) {
 });
 ```
 
+## Screenshot DOM
+using [html2canvas])https://github.com/niklasvh/html2canvas)
+```js
+html2canvas(document.body).then(function(canvas) {
+    document.body.appendChild(canvas);
+});
+```
+
 ## Bluetooth
 - https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web
 - https://elements.polymer-project.org/elements/platinum-bluetooth
