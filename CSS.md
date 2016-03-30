@@ -23,6 +23,7 @@ html {
 - [Flexbox Dice](https://davidwalsh.name/flexbox-dice)
   - http://codepen.io/techniq/pen/doOeBz
 - [What the FlexBox?!](http://flexbox.io/#/) - 20 video tutorials
+- https://github.com/philipwalton/flexbugs/blob/master/README.md
 
 ## Center a fixed position element
 Center horizontally and vertically
