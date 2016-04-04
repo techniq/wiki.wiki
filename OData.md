@@ -4,7 +4,7 @@
 - [Data Points - A New Option for Creating OData: Web API](https://msdn.microsoft.com/en-us/magazine/dn201742.aspx)
 - [OData v4 Web API](http://odata.github.io/WebApi/)
 - [ODataLib](http://odata.github.io/odata.net/)
-
+- [Breeze and OData case sensitive](https://ict.ken.be/breeze-and-odata-case-sensitive)
 
 - `Microsoft.AspNet.Odata`
 
