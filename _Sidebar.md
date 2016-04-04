@@ -4,6 +4,7 @@
   - [[IIS Express]]
   - [[OWIN]]
   - [[OData]]
+  - [[Entity Framework]]
 - [[Databases]]
 - Javascript
   - [[DOM|JavaScript DOM]]
