@@ -22,6 +22,15 @@ public class MyContext : DbContext
 - http://stackoverflow.com/questions/9562883/can-i-change-the-default-schema-name-in-entity-framework-4-3-code-first
 - http://www.entityframeworktutorial.net/code-first/configure-entity-mappings-using-fluent-api.aspx
 
+## Log generated SQL
+```cs
+public MyContext()
+{
+  Database.Log = s => Debug.WriteLine(s);
+}
+```
+- http://stackoverflow.com/questions/16880687/how-can-i-log-the-generated-sql-from-dbcontext-savechanges-in-my-program
+
 ## Errors
 - `The model backing the <Database> context has changed since the database was created.`
   - http://stackoverflow.com/questions/3600175/the-model-backing-the-database-context-has-changed-since-the-database-was-crea
