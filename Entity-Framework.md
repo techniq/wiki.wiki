@@ -29,7 +29,22 @@ public MyContext()
   Database.Log = s => Debug.WriteLine(s);
 }
 ```
+or
+```cs
+IQueryable query = from x in appEntities
+             where x.id = 32
+             select x;
+
+var sql = ((System.Data.Objects.ObjectQuery)query).ToTraceString();
+```
+or in EF6
+```cs
+var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
+            .ToTraceString();
+```
+- http://stackoverflow.com/questions/1412863/how-do-i-view-the-sql-generated-by-the-entity-framework
 - http://stackoverflow.com/questions/16880687/how-can-i-log-the-generated-sql-from-dbcontext-savechanges-in-my-program
+
 
 ## Errors
 - `The model backing the <Database> context has changed since the database was created.`
