@@ -50,3 +50,6 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 - `The model backing the <Database> context has changed since the database was created.`
   - http://stackoverflow.com/questions/3600175/the-model-backing-the-database-context-has-changed-since-the-database-was-crea
  - http://stackoverflow.com/questions/21852121/the-model-backing-the-context-context-has-changed-since-the-database-was-cre
+
+## Research items
+- http://www.adaptivelinq.com/
