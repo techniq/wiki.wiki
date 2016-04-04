@@ -7,3 +7,5 @@ First, .
   - `Microsoft.AspNet.WebApi.Owin`
   - `Microsoft.Owin.Host.SystemWeb`
   - `Microsoft.Owin.Diagnostics`
+  - `Microsoft.Owin.FileSystems`
+  - `Microsoft.Owin.Cors`
