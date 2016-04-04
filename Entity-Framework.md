@@ -1,6 +1,26 @@
 
 ## Specify schema for table
+```cs
+[Table("TableName", "MySchema")]
+public class Entity
+{
+}
+```
+or
+```cs
+public class MyContext : DbContext
+{
+    public DbSet<Entity> Entities { get; set; }
+
+    protected override void OnModelCreating(DbModelBuilder modelBuilder)
+    {
+        modelBuilder.HasDefaultSchema("MySchema");
+    }
+}
+```
 - http://stackoverflow.com/questions/29129476/entity-framework-6-code-first-table-schema-from-classes-namespace
+- http://stackoverflow.com/questions/9562883/can-i-change-the-default-schema-name-in-entity-framework-4-3-code-first
+- http://www.entityframeworktutorial.net/code-first/configure-entity-mappings-using-fluent-api.aspx
 
 ## Errors
 - `The model backing the <Database> context has changed since the database was created.`
