@@ -4,3 +4,7 @@
 - [Data Points - A New Option for Creating OData: Web API](https://msdn.microsoft.com/en-us/magazine/dn201742.aspx)
 - [OData v4 Web API](http://odata.github.io/WebApi/)
 - [ODataLib](http://odata.github.io/odata.net/)
+
+
+## Reference
+- [OData Extension for Data Aggregation Version 4.0](http://docs.oasis-open.org/odata/odata-data-aggregation-ext/v4.0/csprd02/odata-data-aggregation-ext-v4.0-csprd02.html)
