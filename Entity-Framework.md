@@ -21,6 +21,7 @@ public class MyContext : DbContext
 - http://stackoverflow.com/questions/29129476/entity-framework-6-code-first-table-schema-from-classes-namespace
 - http://stackoverflow.com/questions/9562883/can-i-change-the-default-schema-name-in-entity-framework-4-3-code-first
 - http://www.entityframeworktutorial.net/code-first/configure-entity-mappings-using-fluent-api.aspx
+- https://msdn.microsoft.com/en-us/data/jj819164.aspx?f=255&MSPPError=-2147217396
 
 ## Log generated SQL
 ```cs
