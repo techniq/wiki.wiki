@@ -10,3 +10,4 @@
 
 ## Reference
 - [OData Extension for Data Aggregation Version 4.0](http://docs.oasis-open.org/odata/odata-data-aggregation-ext/v4.0/csprd02/odata-data-aggregation-ext-v4.0-csprd02.html)
+- [Supporting OData Query Options in ASP.NET Web API 2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options)
