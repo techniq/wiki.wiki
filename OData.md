@@ -13,5 +13,10 @@
 - [Supporting OData Query Options in ASP.NET Web API 2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options)
 - [Using $select, $expand, and $value in ASP.NET Web API 2 OData](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/using-select-expand-and-value)
 
+Using Excel
+- [Microsoft Power Query for Excel](https://www.microsoft.com/en-us/download/details.aspx?id=39379)
+- http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
+- [Use an OData Feed to Pull Data into Excel using Power Query and Power Pivot](https://www.youtube.com/watch?v=SAuUUSTrvZg)
+
 ## Reference
 - [OData Extension for Data Aggregation Version 4.0](http://docs.oasis-open.org/odata/odata-data-aggregation-ext/v4.0/csprd02/odata-data-aggregation-ext-v4.0-csprd02.html)
