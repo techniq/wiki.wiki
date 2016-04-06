@@ -5,6 +5,7 @@
 - [OData v4 Web API](http://odata.github.io/WebApi/)
 - [ODataLib](http://odata.github.io/odata.net/)
 - [Breeze and OData case sensitive](https://ict.ken.be/breeze-and-odata-case-sensitive)
+- https://github.com/OData/ODataSamples/tree/master/WebApi/v4/DynamicEdmModelCreation
 
 - `Microsoft.AspNet.Odata`
 
