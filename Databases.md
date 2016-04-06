@@ -468,3 +468,8 @@ SHOW CREATE TABLE "table_name"
   - `TNS_ADMIN`=`c:\instantclient_12_1`
   - `NLS_LANG`=`AMERICAN_AMERICA.TH8TISASCII`
   - `PATH` = `;c:\instantclient_12_1` (append)
+
+### Extract month/day/year from date
+```sql
+select extract(year from some_column) from some_table
+```
