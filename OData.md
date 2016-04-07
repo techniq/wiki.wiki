@@ -7,6 +7,7 @@
 - [Breeze and OData case sensitive](https://ict.ken.be/breeze-and-odata-case-sensitive)
 - https://github.com/OData/ODataSamples/tree/master/WebApi/v4/DynamicEdmModelCreation
 - https://blogs.msdn.microsoft.com/odatateam/2015/01/11/how-to-consume-sql-spatial-data-with-web-api-v2-2-for-odata-v4/
+- [Calling an OData Service From a .NET Client](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v3/calling-an-odata-service-from-a-net-client)
 
 - `Microsoft.AspNet.Odata`
 
