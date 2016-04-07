@@ -18,5 +18,8 @@ Using Excel
 - http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
 - [Use an OData Feed to Pull Data into Excel using Power Query and Power Pivot](https://www.youtube.com/watch?v=SAuUUSTrvZg)
 
+## Libraries
+- https://github.com/janhommes/o.js
+
 ## Reference
 - [OData Extension for Data Aggregation Version 4.0](http://docs.oasis-open.org/odata/odata-data-aggregation-ext/v4.0/csprd02/odata-data-aggregation-ext-v4.0-csprd02.html)
