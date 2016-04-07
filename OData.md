@@ -20,6 +20,7 @@ Using Excel
 
 ## Libraries
 - https://github.com/janhommes/o.js
+- http://www.odata.org/libraries/
 
 ## Reference
 - [OData Extension for Data Aggregation Version 4.0](http://docs.oasis-open.org/odata/odata-data-aggregation-ext/v4.0/csprd02/odata-data-aggregation-ext-v4.0-csprd02.html)
