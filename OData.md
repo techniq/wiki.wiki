@@ -14,6 +14,7 @@
 - [Supporting OData Query Options in ASP.NET Web API 2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options)
 - [Using $select, $expand, and $value in ASP.NET Web API 2 OData](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/using-select-expand-and-value)
 - [Using Filter Expressions in OData URIs](https://msdn.microsoft.com/en-us/library/hh169248%28v=nav.90%29.aspx?f=255&MSPPError=-2147217396)
+- [Open Data Protocol by Example](https://msdn.microsoft.com/en-us/library/ff478141.aspx)
 
 Using Excel
 - [Microsoft Power Query for Excel](https://www.microsoft.com/en-us/download/details.aspx?id=39379)
