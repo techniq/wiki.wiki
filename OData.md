@@ -24,6 +24,7 @@ Using Excel
 
 ## Libraries
 - https://github.com/janhommes/o.js
+- https://github.com/object/Simple.OData.Client
 - http://www.odata.org/libraries/
 
 ## Reference
