@@ -6,6 +6,7 @@
 - [ODataLib](http://odata.github.io/odata.net/)
 - [Breeze and OData case sensitive](https://ict.ken.be/breeze-and-odata-case-sensitive)
 - https://github.com/OData/ODataSamples/tree/master/WebApi/v4/DynamicEdmModelCreation
+- https://blogs.msdn.microsoft.com/odatateam/2015/01/11/how-to-consume-sql-spatial-data-with-web-api-v2-2-for-odata-v4/
 
 - `Microsoft.AspNet.Odata`
 
