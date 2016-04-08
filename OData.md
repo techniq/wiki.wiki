@@ -39,8 +39,14 @@ Using Excel
 - [Use an OData Feed to Pull Data into Excel using Power Query and Power Pivot](https://www.youtube.com/watch?v=SAuUUSTrvZg)
 
 ## Libraries
-- https://github.com/janhommes/o.js
+C#
 - https://github.com/object/Simple.OData.Client
+
+Javascript
+- https://github.com/janhommes/o.js
+- https://github.com/devnixs/ODataAngularResources
+
+More
 - http://www.odata.org/libraries/
 
 ## Reference
