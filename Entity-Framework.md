@@ -55,3 +55,6 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 ## Research items
 - http://www.adaptivelinq.com/
 - [Unique Constraint (i.e. Candidate Key) Support](https://data.uservoice.com/forums/72025-entity-framework-feature-suggestions/suggestions/1050579-unique-constraint-i-e-candidate-key-support)
+
+## Reference
+- http://www.entityframeworktutorial.net/
