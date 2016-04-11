@@ -8,6 +8,7 @@ First, .
   - `Microsoft.Owin.Host.SystemWeb`
   - `Microsoft.Owin.Diagnostics`
   - `Microsoft.Owin.FileSystems`
+  - `Microsoft.Owin.StaticFiles`
   - `Microsoft.Owin.Cors`
 
 - Create `Startup.cs` at the root of your project
@@ -42,7 +43,6 @@ namespace Dashboard
             //app.Use<NoCacheMiddleware>(new Regex("api/v1", RegexOptions.IgnoreCase));
             app.UseWebApi(config);
             
-            /*
             app.UseFileServer(new FileServerOptions
             {
                 RequestPath = PathString.Empty,
@@ -53,7 +53,6 @@ namespace Dashboard
                 RequestPath = new PathString("/public"),
                 FileSystem = new PhysicalFileSystem("public")
             });
-            */
 
             // Ensure the above occur before map handler to prevent native static content handler
             app.UseStageMarker(PipelineStage.MapHandler);
