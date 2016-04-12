@@ -63,6 +63,7 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 ## Research items
 - http://www.adaptivelinq.com/
 - [Unique Constraint (i.e. Candidate Key) Support](https://data.uservoice.com/forums/72025-entity-framework-feature-suggestions/suggestions/1050579-unique-constraint-i-e-candidate-key-support)
+- [Digging in to Multi-Tenant Migrations with EF6 Alpha](http://thedatafarm.com/data-access/digging-in-to-multi-tenant-migrations-with-ef6-alpha/)
 
 ## Reference
 - http://www.entityframeworktutorial.net/
