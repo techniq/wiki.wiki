@@ -52,6 +52,9 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 ## Code-Based Configuration (EF6 onwards)
 - https://msdn.microsoft.com/en-us/data/jj680699
 
+## Code First Migrations in Team Environments
+- https://msdn.microsoft.com/en-us/data/dn481501
+
 ## Errors
 - `The model backing the <Database> context has changed since the database was created.`
   - http://stackoverflow.com/questions/3600175/the-model-backing-the-database-context-has-changed-since-the-database-was-crea
