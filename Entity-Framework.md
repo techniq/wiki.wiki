@@ -1,7 +1,7 @@
 
 ## Specify schema for table
 ```cs
-[Table("TableName", "MySchema")]
+[Table("TableName", Schema = "MySchema")]
 public class Entity
 {
 }
