@@ -47,6 +47,7 @@ C#
 Javascript
 - https://github.com/janhommes/o.js
 - https://github.com/devnixs/ODataAngularResources
+- http://olingo.apache.org/doc/javascript/
 - https://github.com/TossShinHwa/node-odata
 
 More
