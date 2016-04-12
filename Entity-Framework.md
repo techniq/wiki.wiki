@@ -46,6 +46,11 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 - http://stackoverflow.com/questions/1412863/how-do-i-view-the-sql-generated-by-the-entity-framework
 - http://stackoverflow.com/questions/16880687/how-can-i-log-the-generated-sql-from-dbcontext-savechanges-in-my-program
 
+## Customizing the Migrations History Table (EF6 onwards)
+- https://msdn.microsoft.com/en-us/data/dn456841.aspx
+
+## Code-Based Configuration (EF6 onwards)
+- https://msdn.microsoft.com/en-us/data/jj680699
 
 ## Errors
 - `The model backing the <Database> context has changed since the database was created.`
