@@ -47,6 +47,7 @@ C#
 Javascript
 - https://github.com/janhommes/o.js
 - https://github.com/devnixs/ODataAngularResources
+- https://github.com/TossShinHwa/node-odata
 
 More
 - http://www.odata.org/libraries/
