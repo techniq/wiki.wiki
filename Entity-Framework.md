@@ -61,6 +61,9 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
   - http://stackoverflow.com/questions/3600175/the-model-backing-the-database-context-has-changed-since-the-database-was-crea
  - http://stackoverflow.com/questions/21852121/the-model-backing-the-context-context-has-changed-since-the-database-was-cre
 
+## Best Practices
+- http://stackoverflow.com/questions/19311491/how-entity-framework-works-for-large-number-of-records
+
 ## Autofac
 - [Autofac ASP.NET Web API 2.2 Integration](http://www.nuget.org/packages/Autofac.WebApi2/)
 - [Generic Repository, Entity Framework, Unit Testing, Autofac and ASP.NET MVC](https://code.msdn.microsoft.com/Generic-Repository-Entity-b6b980f0/sourcecode?fileId=124052&pathId=528816812)
