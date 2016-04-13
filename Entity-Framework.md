@@ -61,6 +61,13 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
   - http://stackoverflow.com/questions/3600175/the-model-backing-the-database-context-has-changed-since-the-database-was-crea
  - http://stackoverflow.com/questions/21852121/the-model-backing-the-context-context-has-changed-since-the-database-was-cre
 
+## Autofac
+- [Autofac ASP.NET Web API 2.2 Integration](http://www.nuget.org/packages/Autofac.WebApi2/)
+- [Generic Repository, Entity Framework, Unit Testing, Autofac and ASP.NET MVC](https://code.msdn.microsoft.com/Generic-Repository-Entity-b6b980f0/sourcecode?fileId=124052&pathId=528816812)
+- [Dependency Injection for EF with Autofac on Web API](http://stackoverflow.com/questions/25018977/dependency-injection-for-ef-with-autofac-on-web-api)
+- [Generic Repository and Unit of Work Pattern, Entity Framework, Unit Testing, Autofac IoC Container and ASP.NET MVC [Part 1]](http://techbrij.com/generic-repository-unit-of-work-entity-framework-unit-testing-asp-net-mvc)
+- [N-Layered App with Entity Framework, Autofac, ASP.NET MVC and Unit Testing](http://techbrij.com/service-layer-entity-framework-asp-net-mvc-unit-testing)
+
 ## Research items
 - http://www.adaptivelinq.com/
 - [Unique Constraint (i.e. Candidate Key) Support](https://data.uservoice.com/forums/72025-entity-framework-feature-suggestions/suggestions/1050579-unique-constraint-i-e-candidate-key-support)
