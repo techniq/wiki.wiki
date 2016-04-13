@@ -18,6 +18,7 @@
   - Libraries
     - [[Angular]]
     - [[Polymer]]
+    - [[React]]
   - [[Security|Web Security]]
   - [[SVG]]
   - [[Web Components]]
