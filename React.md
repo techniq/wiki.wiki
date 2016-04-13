@@ -1,0 +1,25 @@
+## Tutorials
+- [Getting Started](https://facebook.github.io/react/docs/getting-started.html)
+- [I Learned How to be Productive in React in a Week and You Can, Too](https://css-tricks.com/productive-in-react/)
+- [Leveling Up with React: React Router](https://css-tricks.com/learning-react-router/)
+- [Leveling Up with React: Container Components](https://css-tricks.com/learning-react-router/)
+- [Leveling Up with React: Redux](https://css-tricks.com/learning-react-redux/)
+- [Coming to React from Angular](http://www.stridenyc.com/blog/coming-to-react-from-angular/)
+- [Pros and Cons of using immutability with React.js](http://reactkungfu.com/2015/08/pros-and-cons-of-using-immutability-with-react-js/)
+- [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
+
+## Videos
+Immutable.js
+- [Immutable JavaScript: You can't change this](https://www.youtube.com/watch?v=wA98Coal4jk)
+
+Redux
+- [Redux: Simplifying Application State in JavaScript](https://www.youtube.com/watch?v=okdC5gcD-dM)
+- [Dan Abramov - Live React: Hot Reloading with Time Travel at react-europe 2015](https://www.youtube.com/watch?v=xsSnOQynTHs)
+- [React Ep. 36: Redux Overview](https://www.youtube.com/watch?v=uLobCRtJb0c)
+
+## Animation
+- https://facebook.github.io/react/docs/animation.html
+
+## Tools
+- [React Storyboard](https://github.com/kadirahq/react-storybook)
+- [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
