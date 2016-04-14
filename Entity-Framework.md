@@ -63,6 +63,7 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 
 ## Best Practices
 - http://stackoverflow.com/questions/19311491/how-entity-framework-works-for-large-number-of-records
+- http://stackoverflow.com/questions/5940225/fastest-way-of-inserting-in-entity-framework
 
 ## Autofac
 - [Autofac ASP.NET Web API 2.2 Integration](http://www.nuget.org/packages/Autofac.WebApi2/)
