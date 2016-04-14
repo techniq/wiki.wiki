@@ -25,6 +25,10 @@ Redux
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
+- https://github.com/chenglou/react-motion
+  - https://egghead.io/playlists/react-react-animation-using-react-motion
+  - https://medium.com/@nashvail/a-gentle-introduction-to-react-motion-dc50dd9f2459#.q85g2xq7e
+
 
 ## Style
 - https://github.com/js-next/react-style
