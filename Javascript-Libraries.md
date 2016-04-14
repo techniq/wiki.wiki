@@ -1,0 +1,5 @@
+- [gridster.js](http://gridster.net/)
+- [angular-gridster](https://github.com/ManifestWebDesign/angular-gridster)
+- [GridList](https://github.com/hootsuite/grid)
+- [dragula](http://bevacqua.github.io/dragula/)
+- [interact.js](http://interactjs.io/)
