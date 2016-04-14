@@ -388,6 +388,24 @@ Wrap either with `pg_size_pretty(...)` to pretty print the sizes (kB, MB, GB, et
 - http://www.postgresql.org/docs/current/static/functions-admin.html
 - https://github.com/jbranchaud/til/blob/master/postgres/pretty-print-data-sizes.md
 
+Size for each database
+```sql
+SELECT
+    pg_database.datname,
+    pg_size_pretty(pg_database_size(pg_database.datname)) AS size
+    FROM pg_database;
+```
+
+Size for each table
+```sql
+SELECT
+   relname as "Table",
+   pg_size_pretty(pg_total_relation_size(relid)) As "Size",
+   pg_size_pretty(pg_total_relation_size(relid) - pg_relation_size(relid)) as "External Size"
+   FROM pg_catalog.pg_statio_user_tables ORDER BY pg_total_relation_size(relid) DESC;
+```
+- https://wiki-bsse.ethz.ch/display/ITDOC/Check+size+of+tables+and+objects+in+PostgreSQL+database
+
 ### Reference
 - http://blog.jasonmeridth.com/posts/postgresql-command-line-cheat-sheet/
 - https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546
