@@ -61,6 +61,9 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
   - http://stackoverflow.com/questions/3600175/the-model-backing-the-database-context-has-changed-since-the-database-was-crea
  - http://stackoverflow.com/questions/21852121/the-model-backing-the-context-context-has-changed-since-the-database-was-cre
 
+## Batch insert / update
+- https://github.com/MikaelEliasson/EntityFramework.Utilities
+
 ## Best Practices
 - http://stackoverflow.com/questions/19311491/how-entity-framework-works-for-large-number-of-records
 - http://stackoverflow.com/questions/5940225/fastest-way-of-inserting-in-entity-framework
