@@ -23,13 +23,12 @@ Options
 - `$count`
 - ...
 
-
+- [Open Data Protocol by Example](https://msdn.microsoft.com/en-us/library/ff478141.aspx)
 - [OData system query options using the OData endpoint](https://msdn.microsoft.com/en-us/library/gg309461(v=crm.7).aspx)
 - [Basic Tutorial](http://www.odata.org/getting-started/basic-tutorial/)
 - [Supporting OData Query Options in ASP.NET Web API 2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options)
 - [Using $select, $expand, and $value in ASP.NET Web API 2 OData](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/using-select-expand-and-value)
 - [Using Filter Expressions in OData URIs](https://msdn.microsoft.com/en-us/library/hh169248%28v=nav.90%29.aspx?f=255&MSPPError=-2147217396)
-- [Open Data Protocol by Example](https://msdn.microsoft.com/en-us/library/ff478141.aspx)
 - [Routing Conventions in ASP.NET Web API 2 Odata](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-routing-conventions)
 - http://www.odata.org/documentation/odata-version-2-0/uri-conventions/#FilterSystemQueryOption
 
