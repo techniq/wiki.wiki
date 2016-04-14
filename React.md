@@ -20,6 +20,9 @@ Redux
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
 
+## Components
+- https://github.com/react-bootstrap/react-bootstrap
+
 ## Tools
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
