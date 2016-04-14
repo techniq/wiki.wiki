@@ -26,5 +26,12 @@ Redux
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
 
+## Style
+- https://github.com/js-next/react-style
+- https://facebook.github.io/react/tips/inline-styles.html
+- https://github.com/Wildhoney/ReactShadow
+- https://github.com/FormidableLabs/radium
+- https://speakerdeck.com/vjeux/react-css-in-js
+
 ## Components
 - https://github.com/react-bootstrap/react-bootstrap
