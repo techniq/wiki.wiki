@@ -17,12 +17,13 @@ Redux
 - [Dan Abramov - Live React: Hot Reloading with Time Travel at react-europe 2015](https://www.youtube.com/watch?v=xsSnOQynTHs)
 - [React Ep. 36: Redux Overview](https://www.youtube.com/watch?v=uLobCRtJb0c)
 
+## Tools
+- [React Storyboard](https://github.com/kadirahq/react-storybook)
+- [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
+- https://github.com/facebook/react/wiki/Complementary-Tools
+
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
 
 ## Components
 - https://github.com/react-bootstrap/react-bootstrap
-
-## Tools
-- [React Storyboard](https://github.com/kadirahq/react-storybook)
-- [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
