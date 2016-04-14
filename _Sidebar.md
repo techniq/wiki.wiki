@@ -17,6 +17,7 @@
   - [[HTTP]]
   - Libraries
     - [[Angular]]
+    - [[d3]]
     - [[Polymer]]
     - [[React]]
   - [[Security|Web Security]]
