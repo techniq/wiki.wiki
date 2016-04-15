@@ -37,6 +37,10 @@ Redux
 - https://github.com/FormidableLabs/radium
 - https://speakerdeck.com/vjeux/react-css-in-js
 
-## Components
+## UI Components
 - https://github.com/react-bootstrap/react-bootstrap
 - http://www.material-ui.com/#/
+
+## Testing
+- https://github.com/airbnb/enzyme
+
