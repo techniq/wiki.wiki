@@ -43,6 +43,13 @@ Redux
 User interface
 - https://github.com/react-bootstrap/react-bootstrap
 - http://www.material-ui.com/#/
+- https://github.com/christianalfoni/formsy-react
+  - https://github.com/mbrookes/formsy-material-ui
+  - https://github.com/twisty/formsy-react-components
+- https://github.com/FormidableLabs/spectacle
+  - https://github.com/thejameskyle/spectacle-code-slide
+- https://github.com/prometheusresearch/react-forms
+- https://github.com/gaearon/react-dnd
 
 Other
 - https://gaearon.github.io/react-dnd/
