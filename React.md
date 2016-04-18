@@ -34,11 +34,24 @@ Redux
 - https://facebook.github.io/react/tips/inline-styles.html
 - https://speakerdeck.com/vjeux/react-css-in-js
 
-Libraries
+### Libraries
 - [Radium](https://github.com/FormidableLabs/radium)
 - https://github.com/js-next/react-style
 - https://github.com/Wildhoney/ReactShadow
 - [color](https://github.com/Qix-/color) - https://github.com/Qix-/color
+
+### pseudo-class cheatsheet (extract from this [video](https://www.youtube.com/watch?v=ERB1TJBn32c&feature=youtu.be&t=17m49s))
+
+selector                | equivalent
+----------------------- | ----------
+`:first-child`          | `i === 0`
+`:last-child`           | `i === arr.length - 1`
+`:only-child`           | `i === arr.length`
+`:nth-child(even)`      | `i % 2`
+`:nth-child(odd)`       | `!(i % 2)`
+`:nth-child(n)`         | `i === n - 1`
+`:nth-last-child(n)`    | `i === arr.length - n`
+`:nth-last-child(-n+3)` | `i < 3`
 
 Video
 - [Michael Chan - Inline Styles: themes, media queries, contexts, & when it's best to use CSS](https://www.youtube.com/watch?v=ERB1TJBn32c)
