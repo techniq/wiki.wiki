@@ -31,11 +31,16 @@ Redux
   - https://medium.com/@nashvail/a-gentle-introduction-to-react-motion-dc50dd9f2459#.q85g2xq7e
 
 ## Style
-- https://github.com/js-next/react-style
 - https://facebook.github.io/react/tips/inline-styles.html
-- https://github.com/Wildhoney/ReactShadow
-- https://github.com/FormidableLabs/radium
 - https://speakerdeck.com/vjeux/react-css-in-js
+
+Libraries
+- https://github.com/FormidableLabs/radium
+- https://github.com/js-next/react-style
+- https://github.com/Wildhoney/ReactShadow
+
+Video
+- [Michael Chan - Inline Styles: themes, media queries, contexts, & when it's best to use CSS](https://www.youtube.com/watch?v=ERB1TJBn32c)
 
 ## Components
 User interface
