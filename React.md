@@ -51,7 +51,6 @@ User interface
 
 Other
 - https://gaearon.github.io/react-dnd/
-- https://github.com/enaqx/awesome-react
 
 ## Testing
 - https://github.com/airbnb/enzyme
@@ -60,3 +59,4 @@ Other
 ## See also
 - [[React Native]]
 - [[Redux]]
+- https://github.com/enaqx/awesome-react
