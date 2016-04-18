@@ -17,10 +17,7 @@ Immutable.js
 - [Immutable JavaScript: You can't change this](https://www.youtube.com/watch?v=wA98Coal4jk)
 
 Redux
-- [Getting Started with Redux](https://egghead.io/series/getting-started-with-redux)
-- [Redux: Simplifying Application State in JavaScript](https://www.youtube.com/watch?v=okdC5gcD-dM)
-- [Dan Abramov - Live React: Hot Reloading with Time Travel at react-europe 2015](https://www.youtube.com/watch?v=xsSnOQynTHs)
-- [React Ep. 36: Redux Overview](https://www.youtube.com/watch?v=uLobCRtJb0c)
+
 
 ## Tools
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
@@ -54,9 +51,12 @@ User interface
 
 Other
 - https://gaearon.github.io/react-dnd/
-
-
+- https://github.com/enaqx/awesome-react
 
 ## Testing
 - https://github.com/airbnb/enzyme
 - http://facebook.github.io/jest/
+
+## See also
+- [[React Native]]
+- [[Redux]]
