@@ -51,6 +51,8 @@ User interface
 
 Other
 - https://gaearon.github.io/react-dnd/
+- https://github.com/reactjs/react-router
+- https://github.com/reactjs/react-router-redux
 
 ## Testing
 - https://github.com/airbnb/enzyme
