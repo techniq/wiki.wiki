@@ -20,6 +20,7 @@
     - [[d3]]
     - [[Polymer]]
     - [[React]]
+    - [[Rxjs]]
     - [[Other|Javascript Libraries]]
   - [[Security|Web Security]]
   - [[SVG]]
