@@ -35,9 +35,10 @@ Redux
 - https://speakerdeck.com/vjeux/react-css-in-js
 
 Libraries
-- https://github.com/FormidableLabs/radium
+- [Radium](https://github.com/FormidableLabs/radium)
 - https://github.com/js-next/react-style
 - https://github.com/Wildhoney/ReactShadow
+- [color](https://github.com/Qix-/color) - https://github.com/Qix-/color
 
 Video
 - [Michael Chan - Inline Styles: themes, media queries, contexts, & when it's best to use CSS](https://www.youtube.com/watch?v=ERB1TJBn32c)
