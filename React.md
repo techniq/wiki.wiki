@@ -4,6 +4,7 @@
 - [Leveling Up with React: React Router](https://css-tricks.com/learning-react-router/)
 - [Leveling Up with React: Container Components](https://css-tricks.com/learning-react-router/)
 - [Leveling Up with React: Redux](https://css-tricks.com/learning-react-redux/)
+- [React for Angular Developers](http://www.sitepoint.com/react-for-angular-developers/)
 - [Coming to React from Angular](http://www.stridenyc.com/blog/coming-to-react-from-angular/)
 - [Pros and Cons of using immutability with React.js](http://reactkungfu.com/2015/08/pros-and-cons-of-using-immutability-with-react-js/)
 - [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
