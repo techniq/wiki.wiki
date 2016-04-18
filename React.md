@@ -16,9 +16,6 @@
 Immutable.js
 - [Immutable JavaScript: You can't change this](https://www.youtube.com/watch?v=wA98Coal4jk)
 
-Redux
-
-
 ## Tools
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
@@ -35,6 +32,7 @@ Redux
 - https://speakerdeck.com/vjeux/react-css-in-js
 
 ### Libraries
+- [Comparison of CSS in JS Libraries for React](https://github.com/FormidableLabs/radium/blob/master/docs/comparison/README.md)
 - [Radium](https://github.com/FormidableLabs/radium)
 - https://github.com/js-next/react-style
 - https://github.com/Wildhoney/ReactShadow
