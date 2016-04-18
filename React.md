@@ -10,6 +10,7 @@
 - [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
 - [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
 - http://buildwithreact.com/
+- [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
 
 ## Videos
 Immutable.js
@@ -31,7 +32,6 @@ Redux
 - https://github.com/chenglou/react-motion
   - https://egghead.io/playlists/react-react-animation-using-react-motion
   - https://medium.com/@nashvail/a-gentle-introduction-to-react-motion-dc50dd9f2459#.q85g2xq7e
-
 
 ## Style
 - https://github.com/js-next/react-style
