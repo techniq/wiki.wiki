@@ -58,3 +58,4 @@ Other
 
 ## Testing
 - https://github.com/airbnb/enzyme
+- http://facebook.github.io/jest/
