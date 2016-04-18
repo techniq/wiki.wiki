@@ -1,0 +1,12 @@
+## Videos
+- [Getting Started with Redux](https://egghead.io/series/getting-started-with-redux)
+- [Redux: Simplifying Application State in JavaScript](https://www.youtube.com/watch?v=okdC5gcD-dM)
+- [Dan Abramov - Live React: Hot Reloading with Time Travel at react-europe 2015](https://www.youtube.com/watch?v=xsSnOQynTHs)
+- [React Ep. 36: Redux Overview](https://www.youtube.com/watch?v=uLobCRtJb0c)
+
+## Libraries
+- [redux-actions](https://github.com/acdlite/redux-actions)
+- [redux-modifiers](https://github.com/calvinfroedge/redux-modifiers) - A collection of generic functions for writing redux reducers to operate on various data structures
+
+## Reference
+- https://github.com/xgrommx/awesome-redux
