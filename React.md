@@ -11,6 +11,7 @@
 - [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
 - http://buildwithreact.com/
 - [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
+- https://github.com/petehunt/react-howto
 
 ## Getting started
 - https://github.com/gaearon/react-hot-loader
