@@ -15,6 +15,7 @@
 ## Getting started
 - https://github.com/gaearon/react-hot-loader
 - https://github.com/gaearon/react-hot-boilerplate
+- https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
 - https://github.com/erikras/react-redux-universal-hot-example
 
 ## Videos
