@@ -7,6 +7,7 @@
 ## Libraries
 - [redux-actions](https://github.com/acdlite/redux-actions)
 - [redux-modifiers](https://github.com/calvinfroedge/redux-modifiers) - A collection of generic functions for writing redux reducers to operate on various data structures
+- [Selector library for Redux](https://github.com/reactjs/reselect)
 
 ## Reference
 - https://github.com/xgrommx/awesome-redux
