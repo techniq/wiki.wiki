@@ -84,4 +84,5 @@ Other
 ## See also
 - [[React Native]]
 - [[Redux]]
+- https://github.com/mobxjs/mobx
 - https://github.com/enaqx/awesome-react
