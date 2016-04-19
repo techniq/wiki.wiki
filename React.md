@@ -12,6 +12,11 @@
 - http://buildwithreact.com/
 - [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
 
+## Getting started
+- https://github.com/gaearon/react-hot-loader
+- https://github.com/gaearon/react-hot-boilerplate
+- https://github.com/erikras/react-redux-universal-hot-example
+
 ## Videos
 Immutable.js
 - [Immutable JavaScript: You can't change this](https://www.youtube.com/watch?v=wA98Coal4jk)
