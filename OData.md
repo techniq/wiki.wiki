@@ -6,6 +6,7 @@
 ## Tutorials
 - [OData in Web API](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api)
   - [Create an OData v4 Endpoint Using ASP.NET Web API 2.2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/create-an-odata-v4-endpoint)
+  - [Actions and Functions in OData v4 Using ASP.NET Web API 2.2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/odata-actions-and-functions)
 - [Building OData Service using ASP.Net Web API Tutorial – Part 1](http://bitoftech.net/2014/04/14/building-odata-service-using-asp-net-web-api-tutorial)
   - https://github.com/tjoudeh/eLearning.WebAPI
 - [Getting started with Web API and OData v4](https://damienbod.com/2014/06/10/getting-started-with-web-api-and-odata-v4/)
