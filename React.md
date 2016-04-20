@@ -87,4 +87,4 @@ Other
 - [[Redux]]
 - https://github.com/mobxjs/mobx
 - https://github.com/enaqx/awesome-react
-- https://react.rocks/
+- https://react.rocks
