@@ -38,6 +38,22 @@ Using Excel
 - http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
 - [Use an OData Feed to Pull Data into Excel using Power Query and Power Pivot](https://www.youtube.com/watch?v=SAuUUSTrvZg)
 
+## WebAPI
+```c#
+using System.Web.Http;
+using System.Web.Http.OData.Query;
+
+// Some stuff left out
+
+[Queryable]
+public IQueryable<Item> Get(ODataQueryOptions<Item> query)
+{        
+    var items = query.ApplyTo(from item in context.Items select item);
+    return (IQueryable<Item>) items;
+}
+```
+- http://stackoverflow.com/questions/15154469/is-there-a-odata-query-to-linq-where-expression-odata-to-linq
+
 ## Libraries
 C#
 - `Microsoft.AspNet.Odata`
