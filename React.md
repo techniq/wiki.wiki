@@ -89,3 +89,4 @@ Other
 - https://github.com/mobxjs/mobx
 - https://github.com/enaqx/awesome-react
 - https://react.rocks
+- [Style guide](https://github.com/airbnb/javascript/tree/master/react)
