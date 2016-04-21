@@ -83,3 +83,4 @@ More
 
 ## Reference
 - [OData Extension for Data Aggregation Version 4.0](http://docs.oasis-open.org/odata/odata-data-aggregation-ext/v4.0/csprd02/odata-data-aggregation-ext-v4.0-csprd02.html)
+- [Why not OData](https://github.com/ServiceStack/ServiceStack/wiki/Why-not-OData)
