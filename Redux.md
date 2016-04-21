@@ -13,6 +13,7 @@
 - [Selector library for Redux](https://github.com/reactjs/reselect)
 - [normalizr](https://github.com/gaearon/normalizr) - Normalizes nested JSON according to a schema
 - [redux-form](https://github.com/erikras/redux-form) - works with React Redux to enable an html form in React to use Redux to store all of its state.
+- https://github.com/erikras/lru-memoize
 
 ## Reference
 - https://github.com/xgrommx/awesome-redux
