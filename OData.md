@@ -3,15 +3,6 @@
 - https://blogs.msdn.microsoft.com/odatateam/2015/01/11/how-to-consume-sql-spatial-data-with-web-api-v2-2-for-odata-v4/
 - [Calling an OData Service From a .NET Client](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v3/calling-an-odata-service-from-a-net-client)
 
-## Tutorials
-- [OData in Web API](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api)
-  - [Create an OData v4 Endpoint Using ASP.NET Web API 2.2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/create-an-odata-v4-endpoint)
-  - [Actions and Functions in OData v4 Using ASP.NET Web API 2.2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/odata-actions-and-functions)
-- [Building OData Service using ASP.Net Web API Tutorial – Part 1](http://bitoftech.net/2014/04/14/building-odata-service-using-asp-net-web-api-tutorial)
-  - https://github.com/tjoudeh/eLearning.WebAPI
-- [Getting started with Web API and OData v4](https://damienbod.com/2014/06/10/getting-started-with-web-api-and-odata-v4/)
-- [How to Use Web API OData to Build an OData V4 Service without Entity Framework](http://www.odata.org/blog/how-to-use-web-api-odata-to-build-an-odata-v4-service-without-entity-framework/)
-
 ## Querying
 Options
 - `$expand`
@@ -42,11 +33,16 @@ Using Excel
 - [Use an OData Feed to Pull Data into Excel using Power Query and Power Pivot](https://www.youtube.com/watch?v=SAuUUSTrvZg)
 
 ## WebAPI
+- [OData in Web API](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api)
+  - [Create an OData v4 Endpoint Using ASP.NET Web API 2.2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/create-an-odata-v4-endpoint)
+- [Building OData Service using ASP.Net Web API Tutorial – Part 1](http://bitoftech.net/2014/04/14/building-odata-service-using-asp-net-web-api-tutorial)
+  - https://github.com/tjoudeh/eLearning.WebAPI
+- [Getting started with Web API and OData v4](https://damienbod.com/2014/06/10/getting-started-with-web-api-and-odata-v4/)
+- [How to Use Web API OData to Build an OData V4 Service without Entity Framework](http://www.odata.org/blog/how-to-use-web-api-odata-to-build-an-odata-v4-service-without-entity-framework/)
+
 ```c#
 using System.Web.Http;
 using System.Web.Http.OData.Query;
-
-// Some stuff left out
 
 [Queryable]
 public IQueryable<Item> Get(ODataQueryOptions<Item> query)
@@ -56,6 +52,10 @@ public IQueryable<Item> Get(ODataQueryOptions<Item> query)
 }
 ```
 - http://stackoverflow.com/questions/15154469/is-there-a-odata-query-to-linq-where-expression-odata-to-linq
+
+### Actions and Functions
+- [Actions and Functions in OData v4 Using ASP.NET Web API 2.2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/odata-actions-and-functions)
+- http://stackoverflow.com/questions/34455425/odata-filter-on-array-element/34599317#34599317
 
 ## Libraries
 C#
