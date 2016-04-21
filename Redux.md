@@ -15,6 +15,10 @@
 - [redux-form](https://github.com/erikras/redux-form) - works with React Redux to enable an html form in React to use Redux to store all of its state.
 - https://github.com/erikras/lru-memoize
 
+## Tools
+- https://github.com/zalmoxisus/redux-devtools-extension
+- https://github.com/skellock/reactotron
+
 ## Reference
 - https://github.com/xgrommx/awesome-redux
 - [Examples](https://github.com/reactjs/redux/tree/master/examples)
