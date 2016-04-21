@@ -12,6 +12,7 @@
 - [redux-promise](https://github.com/acdlite/redux-promise) - FSA-compliant promise middleware for Redux
 - [Selector library for Redux](https://github.com/reactjs/reselect)
 - [normalizr](https://github.com/gaearon/normalizr) - Normalizes nested JSON according to a schema
+- [redux-form](https://github.com/erikras/redux-form) - works with React Redux to enable an html form in React to use Redux to store all of its state.
 
 ## Reference
 - https://github.com/xgrommx/awesome-redux
