@@ -83,5 +83,9 @@ More
 - https://github.com/OData/ODataSamples/tree/master/WebApi/v4/DynamicEdmModelCreation
 
 ## Reference
+- Official docs
+  - [2.0](http://www.odata.org/documentation/odata-version-2-0/)
+  - [3.0](http://www.odata.org/documentation/odata-version-3-0/)
+  - [4.0](http://www.odata.org/documentation/odata-version-4-0/)
 - [OData Extension for Data Aggregation Version 4.0](http://docs.oasis-open.org/odata/odata-data-aggregation-ext/v4.0/csprd02/odata-data-aggregation-ext-v4.0-csprd02.html)
 - [Why not OData](https://github.com/ServiceStack/ServiceStack/wiki/Why-not-OData)
