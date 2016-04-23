@@ -20,7 +20,8 @@
 - https://github.com/erikras/react-redux-universal-hot-example
 
 ## Videos
-Immutable.js
+Immutable Data
+- [React.js Conf 2015 - Immutable Data and React](https://www.youtube.com/watch?v=I7IdS-PbEgI)
 - [Immutable JavaScript: You can't change this](https://www.youtube.com/watch?v=wA98Coal4jk)
 
 ## Tools
