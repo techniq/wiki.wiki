@@ -14,10 +14,12 @@
 - [Selector library for Redux](https://github.com/reactjs/reselect)
 - [normalizr](https://github.com/gaearon/normalizr) - Normalizes nested JSON according to a schema
 - [redux-form](https://github.com/erikras/redux-form) - works with React Redux to enable an html form in React to use Redux to store all of its state.
+  - [redux-form-schema](https://github.com/Lighthouse-io/redux-form-schema)
 - https://github.com/erikras/lru-memoize
 
 Consuming APIs
 - [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
+- [react-refetch](https://github.com/heroku/react-refetch)
 - [Connecting Redux to your API](https://blog.boldlisting.com/connecting-redux-to-your-api-eac51ad9ff89#.cxr78i9sr)
 - [Consuming APIs with Redux, the Shasta way](http://geowarin.github.io/redux-data-with-shasta.html)
 
