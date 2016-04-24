@@ -82,6 +82,10 @@ Other
 - https://github.com/reactjs/react-router-redux
 - https://github.com/nfl/react-helmet
 
+## Building
+- Babel
+  - https://github.com/loganfsmyth/babel-plugin-transform-decorators-legacy
+
 ## Testing
 - https://github.com/airbnb/enzyme
 - http://facebook.github.io/jest/
