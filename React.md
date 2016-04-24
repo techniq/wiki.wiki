@@ -12,6 +12,7 @@
 - http://buildwithreact.com/
 - [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
 - https://github.com/petehunt/react-howto
+- [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
 
 ## Getting started
 - https://github.com/gaearon/react-hot-loader
