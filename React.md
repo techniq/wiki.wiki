@@ -15,13 +15,13 @@
 - [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
 
 ## Getting started
-- https://github.com/gaearon/react-hot-loader
 - https://github.com/gaearon/react-hot-boilerplate
 - https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
 - https://github.com/erikras/react-redux-universal-hot-example
-- http://geowarin.github.io/redux-data-with-shasta.html
+- [http://geowarin.github.io/redux-data-with-shasta.html](Consuming APIs with Redux, the Shasta way)
 
 ## Tools
+- https://github.com/gaearon/react-hot-loader
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
 - https://github.com/facebook/react/wiki/Complementary-Tools
