@@ -73,6 +73,7 @@ User interface
   - https://github.com/thejameskyle/spectacle-code-slide
 - https://github.com/prometheusresearch/react-forms
 - https://github.com/gaearon/react-dnd
+- https://github.com/JedWatson/react-select
 - https://github.com/Flipboard/react-canvas
 
 Other
