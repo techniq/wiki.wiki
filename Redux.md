@@ -15,6 +15,7 @@
 - [normalizr](https://github.com/gaearon/normalizr) - Normalizes nested JSON according to a schema
 - [redux-form](https://github.com/erikras/redux-form) - works with React Redux to enable an html form in React to use Redux to store all of its state.
   - [redux-form-schema](https://github.com/Lighthouse-io/redux-form-schema)
+  - [validator.js](https://github.com/chriso/validator.js)
 - https://github.com/erikras/lru-memoize
 
 Consuming APIs
