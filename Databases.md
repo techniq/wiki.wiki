@@ -478,6 +478,9 @@ SHOW CREATE TABLE "table_name"
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 
+## SQL Server
+- http://www.c-sharpcorner.com/article/50-important-queries-in-sql-server/
+
 ## Oracle
 
 ### Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) (32-bit needed for PL/SQL Developer)
