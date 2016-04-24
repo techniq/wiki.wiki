@@ -19,11 +19,6 @@
 - https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
 - https://github.com/erikras/react-redux-universal-hot-example
 
-## Videos
-Immutable Data
-- [React.js Conf 2015 - Immutable Data and React](https://www.youtube.com/watch?v=I7IdS-PbEgI)
-- [Immutable JavaScript: You can't change this](https://www.youtube.com/watch?v=wA98Coal4jk)
-
 ## Tools
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
@@ -93,6 +88,7 @@ Other
 ## See also
 - [[React Native]]
 - [[Redux]]
+- [[Immutable.js]]
 - https://github.com/mobxjs/mobx
 - https://github.com/enaqx/awesome-react
 - https://react.rocks
