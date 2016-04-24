@@ -19,6 +19,7 @@
 - https://github.com/gaearon/react-hot-boilerplate
 - https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
 - https://github.com/erikras/react-redux-universal-hot-example
+- http://geowarin.github.io/redux-data-with-shasta.html
 
 ## Tools
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
