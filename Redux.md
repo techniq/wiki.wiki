@@ -10,12 +10,16 @@
 - [redux-thunk](https://github.com/gaearon/redux-thunk) - Thunk middleware for Redux
   - http://stackoverflow.com/questions/35411423/how-to-dispatch-a-redux-action-with-a-timeout/35415559#35415559
 - [redux-promise](https://github.com/acdlite/redux-promise) - FSA-compliant promise middleware for Redux
-- [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
 - [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
 - [Selector library for Redux](https://github.com/reactjs/reselect)
 - [normalizr](https://github.com/gaearon/normalizr) - Normalizes nested JSON according to a schema
 - [redux-form](https://github.com/erikras/redux-form) - works with React Redux to enable an html form in React to use Redux to store all of its state.
 - https://github.com/erikras/lru-memoize
+
+Consuming APIs
+- [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
+- [Connecting Redux to your API](https://blog.boldlisting.com/connecting-redux-to-your-api-eac51ad9ff89#.cxr78i9sr)
+- [Consuming APIs with Redux, the Shasta way](http://geowarin.github.io/redux-data-with-shasta.html)
 
 ## Tools
 - https://github.com/zalmoxisus/redux-devtools-extension
