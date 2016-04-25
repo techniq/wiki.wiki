@@ -75,6 +75,7 @@ User interface
 - https://github.com/gaearon/react-dnd
 - https://github.com/JedWatson/react-select
 - https://github.com/Flipboard/react-canvas
+- https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
 
 Other
 - https://gaearon.github.io/react-dnd/
