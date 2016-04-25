@@ -10,9 +10,13 @@
 - [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
 - [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
 - http://buildwithreact.com/
-- [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
 - https://github.com/petehunt/react-howto
 - [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
+
+Auth
+- https://loginflow.mxstbr.com/
+- [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
+
 
 ## Getting started
 - https://github.com/gaearon/react-hot-boilerplate
