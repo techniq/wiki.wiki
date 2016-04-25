@@ -25,6 +25,7 @@
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
 - https://github.com/facebook/react/wiki/Complementary-Tools
+- [chrome-react-perf](https://github.com/crysislinux/chrome-react-perf)
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
