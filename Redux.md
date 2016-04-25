@@ -5,6 +5,7 @@
 - [React Ep. 36: Redux Overview](https://www.youtube.com/watch?v=uLobCRtJb0c)
 
 ## Libraries
+- [redux-bootstrap](https://github.com/remojansen/redux-bootstrap) - Bootstrapping function for Redux applications
 - [redux-actions](https://github.com/acdlite/redux-actions)
 - [redux-modifiers](https://github.com/calvinfroedge/redux-modifiers) - A collection of generic functions for writing redux reducers to operate on various data structures
 - [redux-thunk](https://github.com/gaearon/redux-thunk) - Thunk middleware for Redux
