@@ -77,6 +77,7 @@ User interface
 - https://github.com/JedWatson/react-select
 - https://github.com/Flipboard/react-canvas
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
+- https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
 
 Other
 - https://gaearon.github.io/react-dnd/
