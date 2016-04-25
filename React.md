@@ -33,6 +33,7 @@
   - https://egghead.io/playlists/react-react-animation-using-react-motion
   - https://medium.com/@nashvail/a-gentle-introduction-to-react-motion-dc50dd9f2459#.q85g2xq7e
   - [SVG Toggler](http://codepen.io/monteirocode/pen/XdBrgW)
+- https://github.com/joshwcomeau/react-flip-move
 
 ## Style
 - https://facebook.github.io/react/tips/inline-styles.html
