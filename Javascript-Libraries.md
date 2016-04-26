@@ -9,4 +9,5 @@
 - https://github.com/ebdrup/json-schema-benchmark
 - https://github.com/epoberezkin/ajv
 - https://github.com/tdegrunt/jsonschema
+- https://github.com/hapijs/joi
 - https://github.com/RocksonZeta/koa-validate
