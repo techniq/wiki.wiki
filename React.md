@@ -105,6 +105,7 @@ Other
 - [[React Native]]
 - [[Redux]]
 - [[Immutable.js]]
+- [[React-vs-Angular]]
 - https://github.com/mobxjs/mobx
 - https://github.com/enaqx/awesome-react
 - https://react.rocks
