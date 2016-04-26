@@ -94,6 +94,8 @@ Other
 ## Building
 - Babel
   - https://github.com/loganfsmyth/babel-plugin-transform-decorators-legacy
+- Webpack
+  - https://medium.com/@rajaraodv/webpack-the-confusing-parts-58712f8fcad9#.m83puqt92
 
 ## Testing
 - https://github.com/airbnb/enzyme
