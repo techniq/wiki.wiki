@@ -24,6 +24,11 @@ Auth
 - https://github.com/erikras/react-redux-universal-hot-example
 - [http://geowarin.github.io/redux-data-with-shasta.html](Consuming APIs with Redux, the Shasta way)
 
+## Component lifecycle
+- https://facebook.github.io/react/docs/component-specs.html
+- http://busypeoples.github.io/post/react-component-lifecycle/
+- http://javascript.tutorialhorizon.com/2014/09/13/execution-sequence-of-a-react-components-lifecycle-methods/
+
 ## Tools
 - https://github.com/gaearon/react-hot-loader
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
