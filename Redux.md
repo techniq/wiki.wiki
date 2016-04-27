@@ -24,6 +24,7 @@ Consuming APIs
 - [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
 - [redux-saga](https://github.com/yelouafi/redux-saga)
 - [react-refetch](https://github.com/heroku/react-refetch)
+- [react-transmit](https://github.com/RickWong/react-transmit)
 - [Connecting Redux to your API](https://blog.boldlisting.com/connecting-redux-to-your-api-eac51ad9ff89#.cxr78i9sr)
 - [Consuming APIs with Redux, the Shasta way](http://geowarin.github.io/redux-data-with-shasta.html)
 
