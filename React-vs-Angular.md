@@ -6,7 +6,7 @@
 </ul>
 ```
 
-```js
+```jsx
 <ul>
   { words.map((word)=> <li>{ word }</li> )}
 </ul>
@@ -19,7 +19,7 @@
 ```
 
 https://github.com/JedWatson/classnames
-```js
+```jsx
 <form className={ classNames({active: active, error: error}) }>
 </form>
 ```
@@ -35,14 +35,14 @@ The way to think about these attributes in JSX is as if you’re setting propert
 `if-else` statements don’t work inside JSX because JSX is just syntactic sugar for function calls and object construction. It’s typical to use ternary operators for this or to move conditional logic to the top of the render method, outside of the JSX.
 
 ternary operator
-```js
+```jsx
 <div>
   { enabled ? <p>Enabled</p> : null }
 </div>
 ```
 
 or if/else outside of JSX
-```js
+```jsx
 let node = null;
 if (enabled) {
   node = <p>Enabled</p>;
@@ -57,10 +57,11 @@ if (enabled) {
 ```
 
 In React you can set style properties directly or add a utility class such as .hidden { display: none } to your CSS for the purpose of hiding your elements (which is how Angular handles it).
-```js
+```jsx
 <p style={ display: alive ? 'block' : 'none' }>Living</p>
 <p style={ display: alive ? 'none' : 'block' }>Ghost</p>
-
+```
+```jsx
 <p className={ classNames({ hidden: !alive }) }>Living</p>
 <p className={ classNames({ hidden: alive }) }>Ghost</p>
 ```
@@ -81,7 +82,7 @@ app.controller("TwoWayController", function($scope) {
 ```
 
 
-```js
+```jsx
 class OneWayComponent extends React.Component {
   constructor() {
     super()
