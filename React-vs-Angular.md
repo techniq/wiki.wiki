@@ -102,5 +102,6 @@ class OneWayComponent extends React.Component {
 }
 ```
 
-
+## Reference
 - http://www.sitepoint.com/react-for-angular-developers/
+- http://blog.stridenyc.com/blog/coming-to-react-from-angular/
