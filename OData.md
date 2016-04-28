@@ -25,7 +25,7 @@ Options
 - [Using Filter Expressions in OData URIs](https://msdn.microsoft.com/en-us/library/hh169248%28v=nav.90%29.aspx?f=255&MSPPError=-2147217396)
 - [Routing Conventions in ASP.NET Web API 2 Odata](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-routing-conventions)
 - http://www.odata.org/documentation/odata-version-2-0/uri-conventions/#FilterSystemQueryOption
-
+- http://wiki.sensenet.com/OData_REST_API
 Aggregation
 - http://scn.sap.com/people/ralf.handl/blog/2013/08/28/odata-extension-for-data-aggregation-version-40
 
