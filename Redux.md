@@ -1,3 +1,6 @@
+## Tutorials
+- http://www.jchapron.com/2015/08/14/getting-started-with-redux/
+
 ## Videos
 - [Getting Started with Redux](https://egghead.io/series/getting-started-with-redux)
 - [Redux: Simplifying Application State in JavaScript](https://www.youtube.com/watch?v=okdC5gcD-dM)
@@ -13,7 +16,8 @@
 - [redux-promise](https://github.com/acdlite/redux-promise) - FSA-compliant promise middleware for Redux
 - [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
 - [redux-storage](https://github.com/michaelcontento/redux-storage) - Persistence layer for redux with flexible backends
-- [Selector library for Redux](https://github.com/reactjs/reselect)
+- [reselect](https://github.com/reactjs/reselect) - Selector library for Redux
+- [redux-search](https://github.com/treasure-data/redux-search)
 - [normalizr](https://github.com/gaearon/normalizr) - Normalizes nested JSON according to a schema
 - [redux-form](https://github.com/erikras/redux-form) - works with React Redux to enable an html form in React to use Redux to store all of its state.
   - [redux-form-schema](https://github.com/Lighthouse-io/redux-form-schema)
