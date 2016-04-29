@@ -1,17 +1,8 @@
 ## Tutorials
-- [Getting Started](https://facebook.github.io/react/docs/getting-started.html)
-- [I Learned How to be Productive in React in a Week and You Can, Too](https://css-tricks.com/productive-in-react/)
-- [Leveling Up with React: React Router](https://css-tricks.com/learning-react-router/)
-- [Leveling Up with React: Container Components](https://css-tricks.com/learning-react-router/)
-- [Leveling Up with React: Redux](https://css-tricks.com/learning-react-redux/)
-- [React for Angular Developers](http://www.sitepoint.com/react-for-angular-developers/)
-- [Coming to React from Angular](http://www.stridenyc.com/blog/coming-to-react-from-angular/)
 - [Pros and Cons of using immutability with React.js](http://reactkungfu.com/2015/08/pros-and-cons-of-using-immutability-with-react-js/)
 - [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
 - [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
 - http://buildwithreact.com/
-- https://github.com/petehunt/react-howto
-- [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
 
 Auth
 - https://loginflow.mxstbr.com/
@@ -19,6 +10,19 @@ Auth
 
 
 ## Getting started
+Tutorials
+- [Getting Started](https://facebook.github.io/react/docs/getting-started.html)
+- [I Learned How to be Productive in React in a Week and You Can, Too](https://css-tricks.com/productive-in-react/)
+- Leveling Up with React
+  - [React Router](https://css-tricks.com/learning-react-router/)
+  - [Container Components](https://css-tricks.com/learning-react-container-components/)
+  - [Redux](https://css-tricks.com/learning-react-redux/)
+- [React for Angular Developers](http://www.sitepoint.com/react-for-angular-developers/)
+- [Coming to React from Angular](http://www.stridenyc.com/blog/coming-to-react-from-angular/)
+- https://github.com/petehunt/react-howto
+- [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
+
+Starter projects
 - https://github.com/gaearon/react-hot-boilerplate
 - https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
 - https://github.com/erikras/react-redux-universal-hot-example
