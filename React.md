@@ -25,6 +25,10 @@ Auth
 - https://github.com/este/este
 - [http://geowarin.github.io/redux-data-with-shasta.html](Consuming APIs with Redux, the Shasta way)
 
+Videos
+- [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
+  - https://github.com/bradwestfall/react-presentation
+
 ## Component lifecycle
 - https://facebook.github.io/react/docs/component-specs.html
 - http://busypeoples.github.io/post/react-component-lifecycle/
