@@ -1,14 +1,3 @@
-## Tutorials
-- [Pros and Cons of using immutability with React.js](http://reactkungfu.com/2015/08/pros-and-cons-of-using-immutability-with-react-js/)
-- [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
-- [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
-- http://buildwithreact.com/
-
-Auth
-- https://loginflow.mxstbr.com/
-- [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
-
-
 ## Getting started
 Tutorials
 - [Getting Started](https://facebook.github.io/react/docs/getting-started.html)
@@ -21,6 +10,8 @@ Tutorials
 - [Coming to React from Angular](http://www.stridenyc.com/blog/coming-to-react-from-angular/)
 - https://github.com/petehunt/react-howto
 - [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
+- [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
+- http://buildwithreact.com/
 
 Starter projects
 - https://github.com/gaearon/react-hot-boilerplate
@@ -37,6 +28,10 @@ Videos
 - https://facebook.github.io/react/docs/component-specs.html
 - http://busypeoples.github.io/post/react-component-lifecycle/
 - http://javascript.tutorialhorizon.com/2014/09/13/execution-sequence-of-a-react-components-lifecycle-methods/
+
+## Auth
+- https://loginflow.mxstbr.com/
+- [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
 
 ## Tools
 - https://github.com/gaearon/react-hot-loader
@@ -120,6 +115,7 @@ Other
 - [[Redux]]
 - [[Immutable.js]]
 - [[React-vs-Angular]]
+- [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
 - https://github.com/mobxjs/mobx
 - https://github.com/enaqx/awesome-react
 - https://react.rocks
