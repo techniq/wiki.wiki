@@ -73,6 +73,7 @@ Javascript
 - http://olingo.apache.org/doc/javascript/
 - https://github.com/TossShinHwa/node-odata
 - https://github.com/Azure/azure-odata-sql-js
+- https://github.com/auth0/node-odata-parser
 
 More
 - http://www.odata.org/libraries/
