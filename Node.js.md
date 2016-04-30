@@ -16,6 +16,13 @@ ncu -u
 npm outdated -g | grep -v '^Package' | awk '{print $1}' | xargs npm update -g $1
 ```
 
+### Visualize dependencies
+- http://exploringdata.github.io/vis/npm-packages-dependencies/
+- http://npm.anvaka.com/#/view/2d/requests
+
+### Size of NPM
+- http://www.modulecounts.com/
+
 ## Possible Unhandled Rejection NodeJS Promise Hook
 ```js
 process.on('unhandledRejection', function(reason, p){
