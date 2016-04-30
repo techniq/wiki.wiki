@@ -72,6 +72,7 @@ Javascript
 - https://github.com/devnixs/ODataAngularResources
 - http://olingo.apache.org/doc/javascript/
 - https://github.com/TossShinHwa/node-odata
+- https://github.com/Azure/azure-odata-sql-js
 
 More
 - http://www.odata.org/libraries/
