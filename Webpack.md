@@ -6,4 +6,5 @@
 - [Webpack Bundle Size Analyzer](https://github.com/robertknight/webpack-bundle-size-analyzer) - A tool for finding out what contributes to the size of Webpack bundles
 
 ## Development
-https://webpack.github.io/docs/webpack-dev-server.html
+- https://webpack.github.io/docs/webpack-dev-server.html
+- https://github.com/webpack/webpack-dev-middleware
