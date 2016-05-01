@@ -93,6 +93,9 @@ User interface
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
 - https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
 
+d3
+- https://github.com/bgrsquared/d3-react-squared
+
 Other
 - https://gaearon.github.io/react-dnd/
 - [react-router](https://github.com/reactjs/react-router)
