@@ -51,6 +51,8 @@ Videos
 
 ## Style
 - https://facebook.github.io/react/tips/inline-styles.html
+- [Modular CSS with React](https://medium.com/@pioul/modular-css-with-react-61638ae9ea3e#.cgj8lrm60)
+- http://glenmaddern.com/articles/css-modules
 - https://speakerdeck.com/vjeux/react-css-in-js
 
 ### Libraries
