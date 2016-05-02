@@ -110,6 +110,7 @@ Other
   - [use-named-routed](https://github.com/taion/use-named-routes)
   - [react-router-relative-links](https://github.com/ryanflorence/react-router-relative-links)
   - [async-props](https://github.com/ryanflorence/async-props)
+  - [react-router-transition](https://github.com/maisano/react-router-transition)
 
 ## D3
 - https://github.com/bgrsquared/d3-react-squared
