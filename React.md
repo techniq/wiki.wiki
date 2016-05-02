@@ -50,6 +50,9 @@ Videos
   - https://github.com/nashvail/ReactPathMenu
 - https://github.com/joshwcomeau/react-flip-move
 
+Related
+- https://css-tricks.com/comparison-animation-technologies/
+
 ## Style
 - https://facebook.github.io/react/tips/inline-styles.html
 - [Modular CSS with React](https://medium.com/@pioul/modular-css-with-react-61638ae9ea3e#.cgj8lrm60)
