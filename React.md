@@ -60,6 +60,7 @@ Videos
 - [Comparison of CSS in JS Libraries for React](https://github.com/FormidableLabs/radium/blob/master/docs/comparison/README.md)
 - [Radium](https://github.com/FormidableLabs/radium)
 - https://github.com/js-next/react-style
+- https://github.com/petehunt/jsxstyle
 - https://github.com/Wildhoney/ReactShadow
 - [color](https://github.com/Qix-/color) - https://github.com/Qix-/color
 
