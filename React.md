@@ -19,6 +19,7 @@ Starter projects
 - https://github.com/erikras/react-redux-universal-hot-example
 - https://github.com/este/este
 - [http://geowarin.github.io/redux-data-with-shasta.html](Consuming APIs with Redux, the Shasta way)
+- https://github.com/ryanflorence/react-project
 
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
