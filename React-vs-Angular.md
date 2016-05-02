@@ -66,7 +66,8 @@ In React you can set style properties directly or add a utility class such as .h
 <p className={ classNames({ hidden: alive }) }>Ghost</p>
 ```
 
-### Two-way binding
+### `ng-model`
+Angular (two-way binding)
 ```js
 app.controller("TwoWayController", function($scope) {
   $scope.person = {
@@ -81,20 +82,18 @@ app.controller("TwoWayController", function($scope) {
 </div>
 ```
 
-
+React (one-way binding) - [reference]9https://facebook.github.io/react/docs/forms.html#controlled-components)
 ```jsx
 class OneWayComponent extends React.Component {
   constructor() {
     super()
     this.state = { name: 'Bruce' }
   }
-  change(event) {
-    this.setState({ name: event.target.value });
-  }
+
   render() {
     return (
       <div>
-        <input value={ this.state.name } onChange={ (event)=> this.change(event) } />
+        <input value={ this.state.name } onChange={ e => this.setState({ name: event.target.value }) } />
         <p>Hello { this.state.name }!</p>
       </div>
     );
