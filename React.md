@@ -109,6 +109,7 @@ Other
   - [react-router-apply-middleware](https://github.com/ryanflorence/react-router-apply-middleware)
   - [use-named-routed](https://github.com/taion/use-named-routes)
   - [react-router-relative-links](https://github.com/ryanflorence/react-router-relative-links)
+  - [async-props](https://github.com/ryanflorence/async-props)
 
 ## D3
 - https://github.com/bgrsquared/d3-react-squared
