@@ -93,7 +93,8 @@ class OneWayComponent extends React.Component {
   render() {
     return (
       <div>
-        <input value={ this.state.name } onChange={ e => this.setState({ name: event.target.value }) } />
+        <input value={ this.state.name }
+               onChange={ e => this.setState({ name: event.target.value }) } />
         <p>Hello { this.state.name }!</p>
       </div>
     );
