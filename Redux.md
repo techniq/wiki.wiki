@@ -37,6 +37,7 @@ Consuming APIs
 
 ## Tools
 - https://github.com/zalmoxisus/redux-devtools-extension
+  - https://github.com/zalmoxisus/remote-redux-devtools
 - https://github.com/skellock/reactotron
 - https://github.com/theaqua/redux-logger
 
