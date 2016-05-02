@@ -106,7 +106,8 @@ Other
 - [react-router](https://github.com/reactjs/react-router)
   - [react-router-redux](https://github.com/reactjs/react-router-redux)
   - [react-router-transition](https://github.com/maisano/react-router-transition)
-
+  - [react-router-apply-middleware](https://github.com/ryanflorence/react-router-apply-middleware)
+  - [use-named-routed](https://github.com/taion/use-named-routes)
 
 ## D3
 d3
