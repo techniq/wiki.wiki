@@ -116,6 +116,8 @@ Other
 - http://oli.me.uk/2015/09/09/d3-within-react-the-right-way/
 - http://blog.krawaller.se/posts/using-d3-js-with-animations-in-react/
 - http://swizec.com/blog/using-d3js-transitions-in-react/swizec/6797
+- http://swizec.com/blog/how-to-make-a-piechart-using-react-and-d3/will/6785
+- http://swizec.com/blog/animating-with-react-redux-and-d3/swizec/6775
 - https://github.com/bgrsquared/d3-react-squared
 - https://react.rocks/tag/D3
 
