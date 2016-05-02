@@ -33,6 +33,7 @@ Consuming APIs
 - [Connecting Redux to your API](https://blog.boldlisting.com/connecting-redux-to-your-api-eac51ad9ff89#.cxr78i9sr)
 - [Consuming APIs with Redux, the Shasta way](http://geowarin.github.io/redux-data-with-shasta.html)
 - https://github.com/ryanflorence/async-props
+- https://github.com/mgcrea/redux-rest-resource
 
 ## Tools
 - https://github.com/zalmoxisus/redux-devtools-extension
