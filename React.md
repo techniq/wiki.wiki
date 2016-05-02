@@ -85,6 +85,7 @@ User interface
 - https://github.com/react-bootstrap/react-bootstrap
   - https://github.com/react-bootstrap/react-router-bootstrap
 - http://www.material-ui.com/#/
+- https://github.com/react-toolbox/react-toolbox
 - https://github.com/christianalfoni/formsy-react
   - https://github.com/mbrookes/formsy-material-ui
   - https://github.com/twisty/formsy-react-components
