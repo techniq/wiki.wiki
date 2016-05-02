@@ -1,3 +1,6 @@
+## Tutorials
+- https://github.com/petehunt/webpack-howto
+
 ## Optimization
 - http://webpack.github.io/docs/optimization.html
 - [Optimizing React + ES6 + Webpack Production Build](http://moduscreate.com/optimizing-react-es6-webpack-production-build/)
