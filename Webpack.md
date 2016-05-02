@@ -1,6 +1,19 @@
 ## Tutorials
 - https://github.com/petehunt/webpack-howto
 
+## Loaders
+- http://webpack.github.io/docs/using-loaders.html
+- https://github.com/webpack/style-loader
+- https://github.com/webpack/css-loader
+- https://github.com/jtangelder/sass-loader
+- https://github.com/shakacode/sass-resources-loader
+- https://github.com/webpack/json-loader
+- https://github.com/webpack/html-loader
+- https://github.com/webpack/source-map-loader
+- https://github.com/webpack/file-loader
+- https://github.com/gowravshekar/font-awesome-webpack
+- https://github.com/shakacode/bootstrap-loader
+
 ## Optimization
 - http://webpack.github.io/docs/optimization.html
 - [Optimizing React + ES6 + Webpack Production Build](http://moduscreate.com/optimizing-react-es6-webpack-production-build/)
