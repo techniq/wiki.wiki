@@ -113,6 +113,8 @@ Other
   - [react-router-transition](https://github.com/maisano/react-router-transition)
 
 ## D3
+- http://oli.me.uk/2015/09/09/d3-within-react-the-right-way/
+- http://blog.krawaller.se/posts/using-d3-js-with-animations-in-react/
 - https://github.com/bgrsquared/d3-react-squared
 - https://react.rocks/tag/D3
 
