@@ -95,7 +95,7 @@ User interface
 - https://github.com/FormidableLabs/spectacle
   - https://github.com/thejameskyle/spectacle-code-slide
 - https://github.com/prometheusresearch/react-forms
-- https://github.com/gaearon/react-dnd
+- https://github.com/gorangajic/react-icons
 - https://github.com/JedWatson/react-select
 - https://github.com/Flipboard/react-canvas
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
@@ -103,7 +103,7 @@ User interface
 - http://orbjs.net/ - pivot table
 
 Other
-- https://gaearon.github.io/react-dnd/
+- https://github.com/gaearon/react-dnd
 - https://github.com/nfl/react-helmet
 
 ## React Router
