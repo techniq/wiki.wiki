@@ -123,6 +123,7 @@ Other
 - http://swizec.com/blog/using-d3js-transitions-in-react/swizec/6797
 - http://swizec.com/blog/how-to-make-a-piechart-using-react-and-d3/will/6785
 - http://swizec.com/blog/animating-with-react-redux-and-d3/swizec/6775
+- https://gist.github.com/chroth7/a56fafed1efc43737d11
 - https://github.com/bgrsquared/d3-react-squared
 - http://slides.com/shirleywu/deck#/
 - https://react.rocks/tag/D3
