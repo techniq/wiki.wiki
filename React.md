@@ -96,6 +96,7 @@ User interface
   - https://github.com/thejameskyle/spectacle-code-slide
 - https://github.com/prometheusresearch/react-forms
 - https://github.com/gorangajic/react-icons
+- https://github.com/mathieudutour/react-progress-button
 - https://github.com/JedWatson/react-select
 - https://github.com/Flipboard/react-canvas
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
