@@ -12,6 +12,7 @@ Other
 
 ## Tools
 - https://github.com/skellock/reactotron
+- https://rnplay.org/
 
 ## Reference
 - https://github.com/jondot/awesome-react-native
