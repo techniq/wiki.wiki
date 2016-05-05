@@ -2,6 +2,9 @@
 - [Building the F8 2016 App](http://makeitopen.com/)
 - [Code Sharing Between React Native and React Web Apps](https://medium.com/the-many/code-sharing-between-react-native-and-react-web-apps-b1e1de22fc53#.up2rp8jje)
 
+Videos
+- [From React web to native mobile: mapping out the unknown unknowns](https://www.youtube.com/watch?v=-XxSCi8TKuk)
+
 ## Components
 UI
 - https://github.com/react-native-material-design/react-native-material-design
