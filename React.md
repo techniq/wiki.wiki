@@ -86,11 +86,14 @@ Video
 - [Michael Chan - Inline Styles: themes, media queries, contexts, & when it's best to use CSS](https://www.youtube.com/watch?v=ERB1TJBn32c)
 
 ## Components
-User interface
+Collection
 - https://github.com/react-bootstrap/react-bootstrap
   - https://github.com/react-bootstrap/react-router-bootstrap
 - http://www.material-ui.com/#/
 - https://github.com/react-toolbox/react-toolbox
+- https://www.muicss.com/docs/v1/react/introduction
+
+User interface
 - https://github.com/FormidableLabs/spectacle
   - https://github.com/thejameskyle/spectacle-code-slide
 - https://github.com/gorangajic/react-icons
