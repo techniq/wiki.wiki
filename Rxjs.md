@@ -1,1 +1,0 @@
-- [RxMarbles](http://rxmarbles.com/)
