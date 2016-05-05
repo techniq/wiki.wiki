@@ -11,6 +11,7 @@
   - [[Ecmascript]]
   - [[JWT]]
   - [[Node.js]]
+  - [[Observables]]
   - [[Web APIs]]
 - Web
   - [[CSS]]
@@ -23,7 +24,6 @@
     - [[React]]
       - [[React Native]]
     - [[Redux]]
-    - [[Rxjs]]
     - [[Webpack]]
     - [[Other|Javascript Libraries]]
   - [[Security|Web Security]]
