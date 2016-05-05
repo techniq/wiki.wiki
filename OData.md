@@ -31,6 +31,7 @@ Aggregation
 - http://scn.sap.com/people/ralf.handl/blog/2013/08/28/odata-extension-for-data-aggregation-version-40
 
 Using Excel
+- http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
 - [Microsoft Power Query for Excel](https://www.microsoft.com/en-us/download/details.aspx?id=39379)
 - http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
 - [Use an OData Feed to Pull Data into Excel using Power Query and Power Pivot](https://www.youtube.com/watch?v=SAuUUSTrvZg)
