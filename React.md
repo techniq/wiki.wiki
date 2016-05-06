@@ -87,6 +87,7 @@ Video
 
 ## Components
 Collection
+- https://js.coach/react (old: https://react.parts)
 - https://github.com/react-bootstrap/react-bootstrap
   - https://github.com/react-bootstrap/react-router-bootstrap
 - http://www.material-ui.com/#/
