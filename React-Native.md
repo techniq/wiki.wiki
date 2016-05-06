@@ -9,7 +9,7 @@ Videos
 
 ## Components
 - https://js.coach/react-native/
-- https://react.parts/native
+- https://react.parts/native (old)
 
 UI
 - https://github.com/react-native-material-design/react-native-material-design
