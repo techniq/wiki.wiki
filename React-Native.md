@@ -33,10 +33,14 @@ Android
 - https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager
 - http://gradle.org/docs/2.4/userguide/gradle_daemon.html
   - `touch ~/.gradle/gradle.properties && echo "org.gradle.daemon=true" >> ~/.gradle/gradle.properties`
-- `android avd` - create emulator
-- `emulator -avd react-native` - run emulator
-- Error starting:
-  - https://code.google.com/p/android/issues/detail?id=197915
+- Emulator
+  - `android avd` - create emulator
+  - `emulator -avd react-native` - run emulator
+  - Error starting:
+    - https://code.google.com/p/android/issues/detail?id=197915
+- Physical device
+  - `adb devices`
+  - `adb reverse tcp:8081 tcp:8081`
 
 ## Reference
 - https://github.com/jondot/awesome-react-native
