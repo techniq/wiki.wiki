@@ -1,6 +1,7 @@
 ## Tutorials
 - [Building the F8 2016 App](http://makeitopen.com/)
 - [Code Sharing Between React Native and React Web Apps](https://medium.com/the-many/code-sharing-between-react-native-and-react-web-apps-b1e1de22fc53#.up2rp8jje)
+- http://www.reactnativeexpress.com/
 
 Videos
 - [From React web to native mobile: mapping out the unknown unknowns](https://www.youtube.com/watch?v=-XxSCi8TKuk)
@@ -18,6 +19,10 @@ Other
 - https://github.com/skellock/reactotron
 - https://rnplay.org/
 - https://appetize.io/
+- https://exponentjs.com/
+- http://microsoft.github.io/code-push/
+- https://apphub.io/
+- https://github.com/rnpm/rnpm
 
 ## Reference
 - https://github.com/jondot/awesome-react-native
