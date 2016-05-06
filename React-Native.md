@@ -31,6 +31,7 @@ Other
 Android
 - https://facebook.github.io/react-native/docs/android-setup.html
 - https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager
+- http://gradle.org/docs/2.4/userguide/gradle_daemon.html
 - `android avd` - create emulator
 - `emulator -avd react-native` - run emulator
 - Error starting:
