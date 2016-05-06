@@ -8,6 +8,9 @@ Videos
 - [From React web to native mobile: mapping out the unknown unknowns](https://www.youtube.com/watch?v=-XxSCi8TKuk)
 
 ## Components
+- https://js.coach/react-native/
+- https://react.parts/native
+
 UI
 - https://github.com/react-native-material-design/react-native-material-design
 - https://github.com/xinthink/react-native-material-kit
