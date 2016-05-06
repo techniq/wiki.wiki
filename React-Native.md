@@ -28,5 +28,10 @@ Other
 - https://apphub.io/
 - https://github.com/rnpm/rnpm
 
+Android
+- https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager
+- `emulator -avd react-native`
+- Error starting:
+  - https://code.google.com/p/android/issues/detail?id=197915
 ## Reference
 - https://github.com/jondot/awesome-react-native
