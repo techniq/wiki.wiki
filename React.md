@@ -10,6 +10,7 @@ Tutorials
 - [Coming to React from Angular](http://www.stridenyc.com/blog/coming-to-react-from-angular/)
 - https://github.com/petehunt/react-howto
 - [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
+- [React on ES6+](https://babeljs.io/blog/2015/06/07/react-on-es6-plus)
 - [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
 - http://buildwithreact.com/
 
