@@ -34,6 +34,7 @@ Consuming APIs
 - [Consuming APIs with Redux, the Shasta way](http://geowarin.github.io/redux-data-with-shasta.html)
 - https://github.com/ryanflorence/async-props
 - https://github.com/mgcrea/redux-rest-resource
+- https://github.com/raisemarketplace/ground-control
 
 ## Tools
 - https://github.com/zalmoxisus/redux-devtools-extension
