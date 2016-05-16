@@ -2,13 +2,13 @@
 ###`ng-repeat`
 ```js
 <ul>
-  <li ng-repeat="word in words">{ word }</li>
+  <li ng-repeat="word in words">{{ word }}</li>
 </ul>
 ```
 
 ```jsx
 <ul>
-  { words.map((word)=> <li>{ word }</li> )}
+  { words.map(word => <li>{ word }</li> )}
 </ul>
 ```
 
