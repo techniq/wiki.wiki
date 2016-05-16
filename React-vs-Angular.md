@@ -41,6 +41,13 @@ ternary operator
 </div>
 ```
 
+or using a [logical operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators)
+```jsx
+<div>
+  { enabled && <p>Enabled</p> }
+</div>
+```
+
 or if/else outside of JSX
 ```jsx
 let node = null;
