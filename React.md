@@ -26,6 +26,7 @@ Starter projects
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
   - https://github.com/bradwestfall/react-presentation
+- https://reactforbeginners.com/
 
 ## Component lifecycle
 - https://facebook.github.io/react/docs/component-specs.html
