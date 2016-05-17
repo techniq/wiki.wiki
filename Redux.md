@@ -26,6 +26,7 @@
   - [validator.js](https://github.com/chriso/validator.js)
 - https://github.com/erikras/lru-memoize
 - [redux-rx](https://github.com/acdlite/redux-rx) - RxJS utilities for Redux
+- https://github.com/redux-observable/redux-observable
 
 Consuming APIs
 - [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
