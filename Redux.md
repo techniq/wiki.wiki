@@ -3,6 +3,8 @@
 
 ## Videos
 - [Getting Started with Redux](https://egghead.io/series/getting-started-with-redux)
+- https://learnredux.com/
+  - https://github.com/wesbos/Learn-Redux-Starter-Files
 - [Redux: Simplifying Application State in JavaScript](https://www.youtube.com/watch?v=okdC5gcD-dM)
 - [Dan Abramov - Live React: Hot Reloading with Time Travel at react-europe 2015](https://www.youtube.com/watch?v=xsSnOQynTHs)
 - [React Ep. 36: Redux Overview](https://www.youtube.com/watch?v=uLobCRtJb0c)
