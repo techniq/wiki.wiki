@@ -23,6 +23,9 @@ npm outdated -g | grep -v '^Package' | awk '{print $1}' | xargs npm update -g $1
 ### Size of NPM
 - http://www.modulecounts.com/
 
+### How to use NPM as a build tool
+- http://blog.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/
+
 ## Possible Unhandled Rejection NodeJS Promise Hook
 ```js
 process.on('unhandledRejection', function(reason, p){
