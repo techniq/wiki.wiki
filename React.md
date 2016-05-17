@@ -41,7 +41,10 @@ Videos
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
 - https://github.com/facebook/react/wiki/Complementary-Tools
+
+## Performance
 - [chrome-react-perf](https://github.com/crysislinux/chrome-react-perf)
+- https://github.com/RamonGebben/react-perf-tool
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
