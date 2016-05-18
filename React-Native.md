@@ -16,6 +16,7 @@ UI
 - https://github.com/xinthink/react-native-material-kit
 - https://github.com/wix/react-native-controllers
 - https://github.com/halilb/react-native-photo-browser
+- https://github.com/oblador/react-native-progress
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
