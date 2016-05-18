@@ -139,6 +139,7 @@ if (el.addEventListener) {
 - [High Performance Animations](http://www.html5rocks.com/en/tutorials/speed/high-performance-animations/)
 - [Runtime performance checklist](http://calendar.perfplanet.com/2013/the-runtime-performance-checklist/)
 - [FLIP your animations](https://aerotwist.com/blog/flip-your-animations/)
+  - https://github.com/googlechrome/flipjs
 - http://www.perf-tooling.today/
 - Tools
   - https://github.com/GoogleChrome/big-rig
