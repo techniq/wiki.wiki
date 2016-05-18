@@ -113,6 +113,7 @@ User interface
 - https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
 - http://orbjs.net/ - pivot table
 - https://github.com/chenglou/react-treeview
+- https://github.com/oliviertassinari/react-swipeable-views
 
 Input
 - https://github.com/prometheusresearch/react-forms
