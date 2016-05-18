@@ -57,6 +57,8 @@ Videos
   - https://github.com/souporserious/react-motion-ui-pack
   - https://github.com/stoeffel/react-motion-drawer
 - https://github.com/joshwcomeau/react-flip-move
+  - https://medium.com/developers-writing/animating-the-unanimatable-1346a5aab3cd#.ywxep169k
+  - https://aerotwist.com/blog/flip-your-animations/
 
 Related
 - https://css-tricks.com/comparison-animation-technologies/
