@@ -40,6 +40,7 @@ Consuming APIs
 - https://github.com/mgcrea/redux-rest-resource
 - https://github.com/raisemarketplace/ground-control
 - https://github.com/markerikson/react-redux-links/blob/master/redux-side-effects.md
+- https://github.com/markdalgleish/redial
 
 ## Tools
 - https://github.com/zalmoxisus/redux-devtools-extension
