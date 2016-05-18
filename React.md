@@ -22,6 +22,7 @@ Starter projects
 - [http://geowarin.github.io/redux-data-with-shasta.html](Consuming APIs with Redux, the Shasta way)
 - https://github.com/ryanflorence/react-project
 - https://github.com/coryhouse/react-slingshot
+- https://github.com/codefoundries/UniversalRelayBoilerplate
 
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
