@@ -41,6 +41,7 @@ Videos
 - [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
 
 ## Universal / server-side rendering
+- https://github.com/dimaip/server-side-rendering
 
 ## Tools
 - https://github.com/gaearon/react-hot-loader
