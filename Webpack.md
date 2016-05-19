@@ -27,3 +27,4 @@
 ## Development
 - https://webpack.github.io/docs/webpack-dev-server.html
 - https://github.com/webpack/webpack-dev-middleware
+- https://github.com/glenjamin/webpack-hot-middleware
