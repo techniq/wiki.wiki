@@ -14,6 +14,9 @@
 - https://github.com/gowravshekar/font-awesome-webpack
 - https://github.com/shakacode/bootstrap-loader
 
+## Plugins
+- https://github.com/NekR/offline-plugin - Offline plugin (ServiceWorker, AppCache) for webpack
+
 ## Optimization
 - http://webpack.github.io/docs/optimization.html
 - [Optimizing React + ES6 + Webpack Production Build](http://moduscreate.com/optimizing-react-es6-webpack-production-build/)
