@@ -78,6 +78,7 @@ Javascript
 - https://github.com/jaystack/odata-v4-parser
 - https://github.com/jaystack/odata-v4-metadata
 - https://github.com/bodia-uz/odata-filter-builder
+- https://github.com/gallayl/angular2-odata
 
 More
 - http://www.odata.org/libraries/
