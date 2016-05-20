@@ -18,6 +18,7 @@ Videos
 - https://github.com/shakacode/bootstrap-loader
 
 ## Plugins
+- https://webpack.github.io/docs/list-of-plugins.html
 - https://github.com/NekR/offline-plugin - Offline plugin (ServiceWorker, AppCache) for webpack
 
 ## Optimization
@@ -31,3 +32,24 @@ Videos
 - https://webpack.github.io/docs/webpack-dev-server.html
 - https://github.com/webpack/webpack-dev-middleware
 - https://github.com/glenjamin/webpack-hot-middleware
+
+## Sample config
+```js
+var debug = process.env.NODE_ENV !== "production";
+var webpack = require('webpack');
+
+module.exports = {
+  context: __dirname,
+  devtool: debug ? "inline-sourcemap" : null,
+  entry: "./js/scripts.js",
+  output: {
+    path: __dirname + "/js",
+    filename: "scripts.min.js"
+  },
+  plugins: debug ? [] : [
+    new webpack.optimize.DedupePlugin(),
+    new webpack.optimize.OccurenceOrderPlugin(),
+    new webpack.optimize.UglifyJsPlugin({ mangle: false, sourcemap: false }),
+  ],
+};
+```
