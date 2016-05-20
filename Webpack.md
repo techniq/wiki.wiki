@@ -1,6 +1,9 @@
 ## Tutorials
 - https://github.com/petehunt/webpack-howto
 
+Videos
+- [Webpack Tutorial - Replace Gulp/Grunt plugins with a single tool](https://www.youtube.com/watch?v=9kJVYpOqcVU&index=13&list=WL)
+
 ## Loaders
 - http://webpack.github.io/docs/using-loaders.html
 - https://github.com/webpack/style-loader
