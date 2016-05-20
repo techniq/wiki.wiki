@@ -9,6 +9,7 @@
 ### Run ARM images on X86 machines
 - Run `docker run --rm --privileged vicamo/binfmt-qemu:latest` to enable qemu binfmt support for VM 
 - or [setup containers](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/) to cross-compile themselves
+- see also: https://github.com/justincormack/cross-docker
 
 See also:
 - http://neophob.com/2014/10/run-arm-binaries-in-your-docker-container-using-boot2docker/
