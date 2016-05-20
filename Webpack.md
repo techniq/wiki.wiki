@@ -54,3 +54,6 @@ module.exports = {
   ],
 };
 ```
+
+## Webpack 2
+- [Webpack 2 Tree Shaking Configuration](https://medium.com/modus-create-front-end-development/webpack-2-tree-shaking-configuration-9f1de90f3233#.eg8imhvep)
