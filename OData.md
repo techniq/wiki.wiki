@@ -75,6 +75,9 @@ Javascript
 - https://github.com/TossShinHwa/node-odata
 - https://github.com/Azure/azure-odata-sql-js
 - https://github.com/auth0/node-odata-parser
+- https://github.com/jaystack/odata-v4-parser
+- https://github.com/jaystack/odata-v4-metadata
+- https://github.com/bodia-uz/odata-filter-builder
 
 More
 - http://www.odata.org/libraries/
