@@ -6,6 +6,7 @@ Videos
 
 ## Loaders
 - http://webpack.github.io/docs/using-loaders.html
+- https://webpack.github.io/docs/list-of-loaders.html
 - https://github.com/webpack/style-loader
 - https://github.com/webpack/css-loader
 - https://github.com/jtangelder/sass-loader
