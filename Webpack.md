@@ -56,4 +56,5 @@ module.exports = {
 ```
 
 ## Webpack 2
+- [What's new in webpack 2](https://gist.github.com/sokra/27b24881210b56bbaff7)
 - [Webpack 2 Tree Shaking Configuration](https://medium.com/modus-create-front-end-development/webpack-2-tree-shaking-configuration-9f1de90f3233#.eg8imhvep)
