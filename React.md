@@ -42,6 +42,7 @@ Videos
 
 ## Universal / server-side rendering
 - https://github.com/dimaip/server-side-rendering
+- https://github.com/redfin/react-server
 
 ## Tools
 - https://github.com/gaearon/react-hot-loader
