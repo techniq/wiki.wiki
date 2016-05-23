@@ -6,4 +6,5 @@
 - *coming soon*
 
 Videos
--  [RxJS - map vs flatMap](https://egghead.io/lessons/rxjs-rxjs-map-vs-flatmap)
+- [RxJS Observables vs Promises](https://egghead.io/lessons/rxjs-rxjs-observables-vs-promises)
+- [RxJS - map vs flatMap](https://egghead.io/lessons/rxjs-rxjs-map-vs-flatmap)
