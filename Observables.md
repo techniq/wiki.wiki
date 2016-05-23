@@ -1,6 +1,3 @@
-- https://github.com/sindresorhus/awesome-observables
-- [RxMarbles](http://rxmarbles.com/)
-
 ## Rxjs
 ### Tutorials
 - http://reactivex.io/rxjs/
@@ -32,3 +29,4 @@ Videos
 
 ## Reference
 - https://github.com/sindresorhus/awesome-observables
+- [RxMarbles](http://rxmarbles.com/)
