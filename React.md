@@ -156,6 +156,7 @@ Other
 - https://github.com/bgrsquared/d3-react-squared
 - http://slides.com/shirleywu/deck#/
 - https://react.rocks/tag/D3
+- https://github.com/sghall/react-d3-transitions
 
 ## Building
 - Babel
