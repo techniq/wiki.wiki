@@ -13,3 +13,7 @@ Videos
 
 ## Other observable implementations
 - https://github.com/cujojs/most
+- http://highlandjs.org/
+
+## Reference
+- https://github.com/sindresorhus/awesome-observables
