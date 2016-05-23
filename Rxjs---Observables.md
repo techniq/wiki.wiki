@@ -3,7 +3,7 @@
 
 ## Rxjs
 ### Tutorials
-- *coming soon*
+- http://reactivex.io/rxjs/
 
 Videos
 - [Creating An Observable with RxJS](https://egghead.io/lessons/rxjs-creating-an-observable)
