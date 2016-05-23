@@ -9,3 +9,4 @@ Videos
 - [Creating An Observable with RxJS](https://egghead.io/lessons/rxjs-creating-an-observable)
 - [RxJS Observables vs Promises](https://egghead.io/lessons/rxjs-rxjs-observables-vs-promises)
 - [RxJS - map vs flatMap](https://egghead.io/lessons/rxjs-rxjs-map-vs-flatmap)
+- [Browse the RxJS Beyond the Basics: Operators in Depth ](https://egghead.io/series/rxjs-beyond-the-basics-operators-in-depth?utm_content=bufferf8b12&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
