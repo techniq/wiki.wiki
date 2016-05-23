@@ -13,17 +13,17 @@ Videos
 
 ### Operators
 - Filtering
-  - filter, take, first, skip, takeLast, last
-  - throttle, throttleTime, distinct, distinctUntilChanged
+  - `filter`, `take(n)`, `first()`, `skip(n)`, `takeLast(n)`, `last()`
+  - `throttle`, `throttleTime`, `distinct`, `distinctUntilChanged`
 - Combination
-  - concat, startWith, merge, combineLatest, withLatestFrom, zip
+  - `concat`, `startWith`, `merge`, `combineLatest`, `withLatestFrom`, `zip`
 - Transformation
-  - map, mapTo
-  - scan, buffer, delay, delayWhen, debounce, debounceTime, repeat
+  - `map`, `mapTo`
+  - `scan`, `buffer`, `delay`, `delayWhen`, `debounce`, `debounceTime`, `repeat`
 - Error handling
-  - catch, retry, retryWhen
+  - `catch`, `retry`, `retryWhen`
 - Utility
-  - do
+  - `do`
 
 ## Other observable implementations
 - https://github.com/zenparsing/zen-observable
