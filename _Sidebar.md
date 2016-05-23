@@ -11,7 +11,7 @@
   - [[Ecmascript]]
   - [[JWT]]
   - [[Node.js]]
-  - [[Rxjs / Observables]]
+  - [[Observables]]
   - [[Web APIs]]
 - Web
   - [[CSS]]
