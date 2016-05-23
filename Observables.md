@@ -22,7 +22,8 @@ Videos
   - `take(n)`, `first()`
   - `skip(n)`
   - `takeLast(n)`, `last()`
-  - `throttle`, `throttleTime`, `distinct`, `distinctUntilChanged`
+  - `throttle`, `throttleTime`
+  - `distinct`, `distinctUntilChanged`
 - Combination
   - `concat`, `startWith`, `merge`, `combineLatest`, `withLatestFrom`, `zip`
 - Error handling
