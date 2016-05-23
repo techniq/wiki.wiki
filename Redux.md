@@ -33,6 +33,7 @@ Consuming APIs
 - [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
 - [redux-saga](https://github.com/yelouafi/redux-saga)
   - [Using redux-saga To Simplify Your Growing React Native Codebase](https://shift.infinite.red/using-redux-saga-to-simplify-your-growing-react-native-codebase-2b8036f650de#.vif7zjfkf)
+  - [Build an Image Gallery Using React, Redux and redux-saga](http://joelhooks.com/blog/2016/03/20/build-an-image-gallery-using-redux-saga)
 - [react-refetch](https://github.com/heroku/react-refetch)
 - [react-transmit](https://github.com/RickWong/react-transmit)
 - [Connecting Redux to your API](https://blog.boldlisting.com/connecting-redux-to-your-api-eac51ad9ff89#.cxr78i9sr)
