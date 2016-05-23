@@ -12,6 +12,7 @@ Videos
 - [Browse the RxJS Beyond the Basics: Operators in Depth ](https://egghead.io/series/rxjs-beyond-the-basics-operators-in-depth?utm_content=bufferf8b12&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
 ## Other observable implementations
+- https://github.com/zenparsing/zen-observable
 - https://github.com/cujojs/most
 - http://highlandjs.org/
 
