@@ -12,14 +12,14 @@ Videos
 - [Browse the RxJS Beyond the Basics: Operators in Depth ](https://egghead.io/series/rxjs-beyond-the-basics-operators-in-depth?utm_content=bufferf8b12&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
 ### Operators
+- Transformation
+  - `map`, `mapTo`
+  - `scan`, `buffer`, `delay`, `delayWhen`, `debounce`, `debounceTime`, `repeat`
 - Filtering
   - `filter`, `take(n)`, `first()`, `skip(n)`, `takeLast(n)`, `last()`
   - `throttle`, `throttleTime`, `distinct`, `distinctUntilChanged`
 - Combination
   - `concat`, `startWith`, `merge`, `combineLatest`, `withLatestFrom`, `zip`
-- Transformation
-  - `map`, `mapTo`
-  - `scan`, `buffer`, `delay`, `delayWhen`, `debounce`, `debounceTime`, `repeat`
 - Error handling
   - `catch`, `retry`, `retryWhen`
 - Utility
