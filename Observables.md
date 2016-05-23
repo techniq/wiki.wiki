@@ -13,9 +13,15 @@ Videos
   - `ajax`, `bindCallback`, `from`, `fromEvent`, `interval`, `of`, `range`, ...
 - Transformation
   - `map`, `mapTo`
-  - `scan`, `buffer`, `delay`, `delayWhen`, `debounce`, `debounceTime`, `repeat`
+  - `scan`, `buffer`,
+  - `delay`, `delayWhen`
+  - `debounce`, `debounceTime`
+  - `repeat`
 - Filtering
-  - `filter`, `take(n)`, `first()`, `skip(n)`, `takeLast(n)`, `last()`
+  - `filter`
+  - `take(n)`, `first()`
+  - `skip(n)`
+  - `takeLast(n)`, `last()`
   - `throttle`, `throttleTime`, `distinct`, `distinctUntilChanged`
 - Combination
   - `concat`, `startWith`, `merge`, `combineLatest`, `withLatestFrom`, `zip`
