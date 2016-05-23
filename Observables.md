@@ -9,6 +9,8 @@ Videos
 - [Browse the RxJS Beyond the Basics: Operators in Depth ](https://egghead.io/series/rxjs-beyond-the-basics-operators-in-depth?utm_content=bufferf8b12&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
 ### Operators
+- [Creation](http://reactivex.io/rxjs/manual/overview.html#creation-operators)
+  - `ajax`, `bindCallback`, `from`, `fromEvent`, `interval`, `of`, `range`, ...
 - Transformation
   - `map`, `mapTo`
   - `scan`, `buffer`, `delay`, `delayWhen`, `debounce`, `debounceTime`, `repeat`
