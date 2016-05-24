@@ -235,9 +235,9 @@ ALTER TABLE "table_name" DROP INDEX "index_name";
 
 Search
 ```sql
-SELECT * FROM "table_name" WHERE MATCH("column_name") AGAINST ('some words');
+... WHERE MATCH("column_name") AGAINST ('some words');
 -- or
-SELECT * FROM "table_name" WHERE MATCH("column_name1", "column_name2") AGAINST ('some words');
+... WHERE MATCH("column_name1", "column_name2") AGAINST ('some words');
 ```
 - https://blog.marceloaltmann.com/en-using-the-mysql-fulltext-index-search-pt-utilizando-mysql-fulltext/
 - http://dev.mysql.com/doc/refman/5.6/en/fulltext-search.html
@@ -249,7 +249,7 @@ Tuning
 ```sql
 CREATE INDEX <INDEX NAME> ON <TABLE NAME> USING gin(to_tsvector(<COLUMN NAME>));
 
-SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> @@ to_tsquery(<INPUT>);
+... WHERE <COLUMN NAME> @@ to_tsquery(<INPUT>);
 ```
 
 - http://rachbelaid.com/postgres-full-text-search-is-good-enough/
@@ -258,16 +258,18 @@ SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> @@ to_tsquery(<INPUT>);
 
 #### SQL Server
 ```sql
-SELECT ProductName FROM Products WHERE CONTAINS(ProductName, '"laugh*" NEAR lager')
+... WHERE CONTAINS (Product.ProductName, '4S OR Iphone')
+... WHERE CONTAINS (Product.ProductName, '"4S" NEAR "Iphone"')
+... WHERE CONTAINS (Product.ProductName, '"4S" ~ "Iphone"')
 ```
-
+- http://blog.sqlauthority.com/2008/09/05/sql-server-creating-full-text-catalog-and-index/
 - http://www.developer.com/db/article.php/3446891
 
 #### sqlite
 ```sql
 CREATE VIRTUAL TABLE <TABLE> USING fts3(<COLUMN NAME> TEXT);
 
-SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> MATCH <INPUT>;
+... WHERE <COLUMN NAME> MATCH <INPUT>;
 ```
 
 ### Add foreign key constraint
