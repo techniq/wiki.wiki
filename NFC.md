@@ -1,0 +1,2 @@
+- https://github.com/don/ndef-js
+- https://github.com/GoogleChrome/chrome-nfc
