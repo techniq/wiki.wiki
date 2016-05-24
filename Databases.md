@@ -39,6 +39,7 @@
   - [Processes](#processes)
   - [Show "create table" for existing table](#show-create-table-for-existing-table)
   - [Reference](#reference-1)
+- [SQL Server](#sql-server-1)
 - [Oracle](#oracle)
 
 ## Quick command reference
