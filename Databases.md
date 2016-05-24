@@ -15,6 +15,7 @@
   - [Full-text search index](#full-text-search-index)
     - [MySQL](#mysql)
     - [Postgres](#postgres)
+    - [SQL Server](#sql-server)
     - [sqlite](#sqlite)
 - Constraints
   - [Add foreign key constraint](#add-foreign-key-constraint)
