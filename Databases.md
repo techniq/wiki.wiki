@@ -57,6 +57,17 @@ Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/
 - [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
 - http://sqlfiddle.com/
 
+## Insert rows
+```sql
+INSERT INTO <TABLE_NAME> ( column1, column2, ...) VALUES (value1, value2, ...)
+```
+
+## Update rows
+```sql
+UPDATE <TABLE_NAME> SET column1=value, column2=value WHERE id = 1234
+```
+
+
 ### Permissions
 
 #### Create user
@@ -232,18 +243,6 @@ SELECT * FROM "table_name" WHERE MATCH("column_name1", "column_name2") AGAINST (
 Tuning
 - http://dev.mysql.com/doc/refman/5.7/en/fulltext-fine-tuning.html
 
-### Insert rows
-```sql
-INSERT INTO <TABLE_NAME> ( column1, column2, ...) VALUES (value1, value2, ...)
-```
-
-### Update rows
-```sql
-UPDATE <TABLE_NAME> SET column1=value, column2=value WHERE id = 1234
-```
-
-
-
 #### Postgres
 ```sql
 CREATE INDEX <INDEX NAME> ON <TABLE NAME> USING gin(to_tsvector(<COLUMN NAME>));
@@ -254,6 +253,13 @@ SELECT * FROM <TABLE NAME> WHERE <COLUMN NAME> @@ to_tsquery(<INPUT>);
 - http://rachbelaid.com/postgres-full-text-search-is-good-enough/
 - https://blog.lateral.io/2015/05/full-text-search-in-milliseconds-with-postgresql/
 - http://shisaa.jp/postset/postgresql-full-text-search-part-1.html
+
+#### SQL Server
+```sql
+SELECT ProductName FROM Products WHERE CONTAINS(ProductName, '"laugh*" NEAR lager')
+```
+
+- http://www.developer.com/db/article.php/3446891
 
 #### sqlite
 ```sql
@@ -480,6 +486,9 @@ SHOW CREATE TABLE "table_name"
 
 ## SQL Server
 - http://www.c-sharpcorner.com/article/50-important-queries-in-sql-server/
+
+### Pivot table
+- https://www.youtube.com/watch?v=h3BtudZehuo
 
 ## Oracle
 
