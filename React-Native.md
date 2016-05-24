@@ -17,6 +17,7 @@ UI
 - https://github.com/wix/react-native-controllers
 - https://github.com/halilb/react-native-photo-browser
 - https://github.com/oblador/react-native-progress
+- https://github.com/lwansbrough/react-native-camera
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
