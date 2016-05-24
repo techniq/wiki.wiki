@@ -45,6 +45,7 @@
 - [[Electronics]]
 - [[Linux USB Gadget API]]
 - [[Logic Level Shifting]]
+- [[NFC]]
 - [[Radio]]
 - [[Raspberry PI]]
 - [[Zeroconf]]
