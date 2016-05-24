@@ -11,24 +11,24 @@ Videos
 ### Operators
 - [Creation](http://reactivex.io/rxjs/manual/overview.html#creation-operators)
   - `ajax`, `bindCallback`, `from`, `fromEvent`, `interval`, `of`, `range`, ...
-- Transformation
+- [Transformation](http://reactivex.io/rxjs/manual/overview.html#transformation-operators)
   - `map`, `mapTo`
   - `scan`, `buffer`,
   - `delay`, `delayWhen`
   - `debounce`, `debounceTime`
   - `repeat`
-- Filtering
+- [Filtering](http://reactivex.io/rxjs/manual/overview.html#filtering-operators)
   - `filter`
   - `take(n)`, `first()`
   - `skip(n)`
   - `takeLast(n)`, `last()`
   - `throttle`, `throttleTime`
   - `distinct`, `distinctUntilChanged`
-- Combination
+- [Combination](http://reactivex.io/rxjs/manual/overview.html#combination-operators)
   - `concat`, `startWith`, `merge`, `combineLatest`, `withLatestFrom`, `zip`
-- Error handling
+- [Error handling](http://reactivex.io/rxjs/manual/overview.html#error-handling-operators)
   - `catch`, `retry`, `retryWhen`
-- Utility
+- [Utility](http://reactivex.io/rxjs/manual/overview.html#utility-operators)
   - `do`
 
 ## Other observable implementations
