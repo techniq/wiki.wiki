@@ -257,11 +257,13 @@ CREATE INDEX <INDEX NAME> ON <TABLE NAME> USING gin(to_tsvector(<COLUMN NAME>));
 - http://shisaa.jp/postset/postgresql-full-text-search-part-1.html
 
 #### SQL Server
+
 ```sql
 ... WHERE CONTAINS (Product.ProductName, '4S OR Iphone')
 ... WHERE CONTAINS (Product.ProductName, '"4S" NEAR "Iphone"')
 ... WHERE CONTAINS (Product.ProductName, '"4S" ~ "Iphone"')
 ```
+- https://msdn.microsoft.com/en-us/library/ms187317.aspx?f=255&MSPPError=-2147217396
 - http://blog.sqlauthority.com/2008/09/05/sql-server-creating-full-text-catalog-and-index/
 - http://www.developer.com/db/article.php/3446891
 
