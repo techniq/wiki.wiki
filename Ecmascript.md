@@ -14,6 +14,7 @@
 - [Essential ES6 / ES2015 JavaScript](https://www.youtube.com/watch?v=CozSF5abcTA)
 - https://github.com/DrkSephy/es6-cheatsheet
 - https://github.com/declandewet/common-tags
+- [Six nifty ES6 tricks](http://www.2ality.com/2016/05/six-nifty-es6-tricks.html)
 
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
