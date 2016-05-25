@@ -13,6 +13,7 @@ Tutorials
 - [React on ES6+](https://babeljs.io/blog/2015/06/07/react-on-es6-plus)
 - [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
 - http://buildwithreact.com/
+- http://developer.telerik.com/featured/taming-react-setup/
 
 Starter projects
 - https://github.com/mxstbr/react-boilerplate
