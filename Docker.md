@@ -5,6 +5,7 @@
   - [docker run](https://docs.docker.com/engine/reference/run/)
   - [docker-compose.yml](https://docs.docker.com/compose/compose-file/)
 - `^P`, `^Q` - detach from process.  [ref](http://stackoverflow.com/questions/19688314/how-do-you-attach-and-detach-from-dockers-process)
+- [Docker Version Manager](https://github.com/getcarina/dvm)
 
 ## Shell helpers
 
