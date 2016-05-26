@@ -11,6 +11,10 @@ Videos
   - Style
     - https://github.com/webpack/style-loader 
     - https://github.com/webpack/css-loader
+      - CSS Modules
+        - https://github.com/webpack/css-loader#css-modules
+        - https://github.com/css-modules/css-modules
+        - https://github.com/css-modules/webpack-demo
     - https://github.com/jtangelder/sass-loader
     - https://github.com/postcss/postcss-loader
   - https://github.com/webpack/json-loader
