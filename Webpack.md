@@ -5,22 +5,23 @@ Videos
 - [Webpack Tutorial - Replace Gulp/Grunt plugins with a single tool](https://www.youtube.com/watch?v=9kJVYpOqcVU&index=13&list=WL)
 
 ## Loaders
-- http://webpack.github.io/docs/using-loaders.html
-- https://webpack.github.io/docs/list-of-loaders.html
-- https://github.com/webpack/style-loader
-- https://github.com/webpack/css-loader
-- https://github.com/jtangelder/sass-loader
-- https://github.com/shakacode/sass-resources-loader
-- https://github.com/webpack/json-loader
-- https://github.com/webpack/html-loader
-- https://github.com/webpack/source-map-loader
-- https://github.com/webpack/file-loader
-- https://github.com/gowravshekar/font-awesome-webpack
-- https://github.com/shakacode/bootstrap-loader
+- [Using Loaders](http://webpack.github.io/docs/using-loaders.html)
+- [List of Loaders](https://webpack.github.io/docs/list-of-loaders.html)
+  - https://github.com/webpack/style-loader 
+  - https://github.com/webpack/css-loader
+  - https://github.com/jtangelder/sass-loader
+  - https://github.com/shakacode/sass-resources-loader
+  - https://github.com/webpack/json-loader
+  - https://github.com/webpack/html-loader
+  - https://github.com/webpack/source-map-loader
+  - https://github.com/webpack/file-loader
+  - https://github.com/gowravshekar/font-awesome-webpack
+  - https://github.com/shakacode/bootstrap-loader
 
 ## Plugins
-- https://webpack.github.io/docs/list-of-plugins.html
-- https://github.com/NekR/offline-plugin - Offline plugin (ServiceWorker, AppCache) for webpack
+- [Using Plugins](http://webpack.github.io/docs/using-plugins.html)
+- [List of Plugins](https://webpack.github.io/docs/list-of-plugins.html)
+  - https://github.com/NekR/offline-plugin - Offline plugin (ServiceWorker, AppCache) for webpack
 
 ## Optimization
 - http://webpack.github.io/docs/optimization.html
