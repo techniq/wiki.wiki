@@ -27,6 +27,7 @@
     - [[Webpack]]
     - [[Other|Javascript Libraries]]
   - [[Security|Web Security]]
+  - [[ServiceWorker]]
   - [[SVG]]
   - [[Web Components]]
 - Reference
