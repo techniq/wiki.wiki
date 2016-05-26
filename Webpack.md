@@ -57,7 +57,8 @@ module.exports = {
 ```
 
 ## Setup Bootstrap and Font Awesome
-- `npm install --save-dev style-loader css-loader sass-loader node-sass resolve-url-loader url-loader file-loader`
+- Initial loaders
+  - `npm install --save-dev style-loader css-loader sass-loader node-sass resolve-url-loader url-loader file-loader`
 - Bootstrap
   - `npm install --save-dev bootstrap-loader`
   - `npm install --save bootstrap-sass`
