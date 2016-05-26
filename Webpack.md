@@ -8,10 +8,11 @@ Videos
 ## Loaders
 - [Using Loaders](http://webpack.github.io/docs/using-loaders.html)
 - [List of Loaders](https://webpack.github.io/docs/list-of-loaders.html)
-  - https://github.com/webpack/style-loader 
-  - https://github.com/webpack/css-loader
-  - https://github.com/jtangelder/sass-loader
-  - https://github.com/postcss/postcss-loader
+  - Style
+    - https://github.com/webpack/style-loader 
+    - https://github.com/webpack/css-loader
+    - https://github.com/jtangelder/sass-loader
+    - https://github.com/postcss/postcss-loader
   - https://github.com/webpack/json-loader
   - https://github.com/webpack/html-loader
   - https://github.com/webpack/source-map-loader
@@ -59,13 +60,15 @@ module.exports = {
 
 ## Setup Bootstrap and Font Awesome
 - Initial loaders
-  - `npm install --save-dev style-loader css-loader sass-loader node-sass resolve-url-loader url-loader file-loader`
+  - `npm install --save-dev style-loader css-loader postcss-loader sass-loader node-sass resolve-url-loader url-loader file-loader`
 - Bootstrap
   - `npm install --save-dev bootstrap-loader`
   - `npm install --save bootstrap-sass`
+  - add `bootstrap-loader` to `entry` section of `webpack.config.js` (before app)
 - Font Awesome
   - `npm install --save-dev font-awesome-loader`
   - `npm install --save font-awesome'
+  - add `font-awesome-loader` to `entry` section of `webpack.config.js` (before app)
 
 ## Webpack 2
 - [What's new in webpack 2](https://gist.github.com/sokra/27b24881210b56bbaff7)
