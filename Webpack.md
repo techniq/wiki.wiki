@@ -56,6 +56,15 @@ module.exports = {
 };
 ```
 
+## Setup Bootstrap and Font Awesome
+- `npm install --save-dev style-loader css-loader sass-loader node-sass resolve-url-loader url-loader file-loader`
+- Bootstrap
+  - `npm install --save-dev bootstrap-loader`
+  - `npm install --save bootstrap-sass`
+- Font Awesome
+  - `npm install --save-dev font-awesome-loader`
+  - `npm install --save ....'
+
 ## Webpack 2
 - [What's new in webpack 2](https://gist.github.com/sokra/27b24881210b56bbaff7)
 - [Webpack 2 Tree Shaking Configuration](https://medium.com/modus-create-front-end-development/webpack-2-tree-shaking-configuration-9f1de90f3233#.eg8imhvep)
