@@ -63,7 +63,7 @@ module.exports = {
   - `npm install --save bootstrap-sass`
 - Font Awesome
   - `npm install --save-dev font-awesome-loader`
-  - `npm install --save ....'
+  - `npm install --save font-awesome'
 
 ## Webpack 2
 - [What's new in webpack 2](https://gist.github.com/sokra/27b24881210b56bbaff7)
