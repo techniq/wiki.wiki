@@ -1,5 +1,6 @@
 ## Tutorials
 - https://github.com/petehunt/webpack-howto
+- http://andrejgajdos.com/setting-up-webpack-for-es6-react-sass-and-bootstrap/
 
 Videos
 - [Webpack Tutorial - Replace Gulp/Grunt plugins with a single tool](https://www.youtube.com/watch?v=9kJVYpOqcVU&index=13&list=WL)
