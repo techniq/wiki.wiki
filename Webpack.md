@@ -17,6 +17,8 @@ Videos
         - https://github.com/css-modules/webpack-demo
     - https://github.com/jtangelder/sass-loader
     - https://github.com/postcss/postcss-loader
+      - https://github.com/jonathantneal/precss
+      - https://github.com/postcss/autoprefixer
   - https://github.com/webpack/json-loader
   - https://github.com/webpack/html-loader
   - https://github.com/webpack/source-map-loader
