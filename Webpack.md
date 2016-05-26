@@ -10,13 +10,12 @@ Videos
   - https://github.com/webpack/style-loader 
   - https://github.com/webpack/css-loader
   - https://github.com/jtangelder/sass-loader
-  - https://github.com/shakacode/sass-resources-loader
   - https://github.com/webpack/json-loader
   - https://github.com/webpack/html-loader
   - https://github.com/webpack/source-map-loader
   - https://github.com/webpack/file-loader
-  - https://github.com/gowravshekar/font-awesome-webpack
   - https://github.com/shakacode/bootstrap-loader
+  - https://github.com/shakacode/font-awesome-loader
 
 ## Plugins
 - [Using Plugins](http://webpack.github.io/docs/using-plugins.html)
