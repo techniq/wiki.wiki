@@ -7,6 +7,11 @@
 - `^P`, `^Q` - detach from process.  [ref](http://stackoverflow.com/questions/19688314/how-do-you-attach-and-detach-from-dockers-process)
 - [Docker Version Manager](https://github.com/getcarina/dvm)
 
+## Run app with cwd and port mapping
+```
+docker run -it --rm -v `pwd`:/app -w /app -p 3000:3000 node:6.2.0 npm start
+```
+
 ## Shell helpers
 
 ### Get the last container ID
