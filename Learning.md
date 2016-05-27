@@ -11,5 +11,6 @@
   - autoprefixer
   - precss
 - RxJS / Observables
+- d3
 - Service Worker
 - JWT
