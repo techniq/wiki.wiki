@@ -1,6 +1,8 @@
 - ES6 / es2015
   - babel
 - React
+  - react-router
+  - Radium / CSS Modules
   - React Native
 - Webpack
 - Redux
