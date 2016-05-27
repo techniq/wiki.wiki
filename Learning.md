@@ -2,10 +2,11 @@
   - babel
 - React
   - react-router
+  - react-motion
   - Radium / CSS Modules
   - React Native
 - Webpack
-- Redux
+- Redux / MobX
 - Immutable.js
 - Flexbox
 - CSS Modules
