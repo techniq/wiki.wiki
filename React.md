@@ -160,6 +160,7 @@ Other
 - http://slides.com/shirleywu/deck#/
 - https://react.rocks/tag/D3
 - https://github.com/sghall/react-d3-transitions
+- http://formidable.com/blog/2015/05/21/react-d3-layouts/
 
 ## Building
 - Babel
