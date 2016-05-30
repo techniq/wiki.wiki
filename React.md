@@ -122,6 +122,7 @@ User interface
 - https://github.com/chenglou/react-treeview
 - https://github.com/oliviertassinari/react-swipeable-views
 - https://github.com/AdeleD/react-paginate
+- https://github.com/kimmobrunfeldt/react-progressbar.js
 
 Input
 - https://github.com/prometheusresearch/react-forms
