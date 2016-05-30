@@ -126,6 +126,7 @@ User interface
 Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
 - https://github.com/milworm/react-progress-2
+- https://github.com/vn38minhtran/react-progress-bar-plus
 
 Input
 - https://github.com/prometheusresearch/react-forms
