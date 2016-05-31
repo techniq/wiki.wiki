@@ -32,6 +32,10 @@ Videos
 - [Utility](http://reactivex.io/rxjs/manual/overview.html#utility-operators)
   - `do`
 
+### Libraries
+- https://github.com/trxcllnt/rxjs-easing
+- https://github.com/trxcllnt/rxjs-gestures
+
 ## Other observable implementations
 - https://github.com/zenparsing/zen-observable
 - https://github.com/cujojs/most
