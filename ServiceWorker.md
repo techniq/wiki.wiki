@@ -11,6 +11,6 @@ Lessons
 - [Offline Web Applications: Using IndexedDB & Service Worker](https://www.udacity.com/course/offline-web-applications--ud899)
 
 ## Libraries
-- https://developers.google.com/web/tools/service-worker-libraries/?hl=en
 - [sw-toolbox](https://github.com/GoogleChrome/sw-toolbox)
 - [sw-precache](https://github.com/GoogleChrome/sw-precache)
+- https://developers.google.com/web/tools/service-worker-libraries/?hl=en
