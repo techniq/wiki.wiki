@@ -44,6 +44,7 @@ Videos
 ## Universal / server-side rendering
 - https://github.com/dimaip/server-side-rendering
 - https://github.com/redfin/react-server
+- https://github.com/zen-js-code/react-universal-web-apps
 
 ## Tools
 - https://github.com/gaearon/react-hot-loader
