@@ -169,6 +169,9 @@ Other
 - https://github.com/sghall/react-d3-transitions
 - http://formidable.com/blog/2015/05/21/react-d3-layouts/
 
+## Tools
+- https://github.com/andreypopp/autobind-decorator
+
 ## Building
 - Babel
   - https://github.com/loganfsmyth/babel-plugin-transform-decorators-legacy
