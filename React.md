@@ -53,10 +53,11 @@ Videos
 - https://github.com/facebook/react/wiki/Complementary-Tools
 - https://github.com/andreypopp/autobind-decorator
 
-## Performance
+## Performance / Debugging
 - [chrome-react-perf](https://github.com/crysislinux/chrome-react-perf)
 - https://github.com/RamonGebben/react-perf-tool
 - http://benchling.engineering/performance-engineering-with-react/
+- https://github.com/garbles/why-did-you-update
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
@@ -125,6 +126,7 @@ User interface
 - https://github.com/chenglou/react-treeview
 - https://github.com/oliviertassinari/react-swipeable-views
 - https://github.com/AdeleD/react-paginate
+- https://github.com/reactjs/react-modal
 
 Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
