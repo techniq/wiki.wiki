@@ -4,6 +4,7 @@
 
 ## Videos
 - [Getting Started with Redux](https://egghead.io/series/getting-started-with-redux)
+- [Building React Applications with Idiomatic Redux](https://egghead.io/series/building-react-applications-with-idiomatic-redux)
 - https://learnredux.com/
   - https://github.com/wesbos/Learn-Redux-Starter-Files
 - [Redux: Simplifying Application State in JavaScript](https://www.youtube.com/watch?v=okdC5gcD-dM)
