@@ -29,6 +29,7 @@ Starter projects
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
   - https://github.com/bradwestfall/react-presentation
+- [React Fundamentals](https://egghead.io/series/react-fundamentals)
 - https://egghead.io/lessons/react-react-fundamentals-development-environment-setup
 - https://reactforbeginners.com/
 
