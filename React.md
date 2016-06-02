@@ -51,10 +51,12 @@ Videos
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
 - https://github.com/facebook/react/wiki/Complementary-Tools
+- https://github.com/andreypopp/autobind-decorator
 
 ## Performance
 - [chrome-react-perf](https://github.com/crysislinux/chrome-react-perf)
 - https://github.com/RamonGebben/react-perf-tool
+- http://benchling.engineering/performance-engineering-with-react/
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
@@ -168,9 +170,6 @@ Other
 - https://react.rocks/tag/D3
 - https://github.com/sghall/react-d3-transitions
 - http://formidable.com/blog/2015/05/21/react-d3-layouts/
-
-## Tools
-- https://github.com/andreypopp/autobind-decorator
 
 ## Building
 - Babel
