@@ -47,6 +47,11 @@ Videos
 - https://github.com/redfin/react-server
 - https://github.com/zen-js-code/react-universal-web-apps
 
+.NET
+- https://github.com/aspnet/JavaScriptServices
+- https://github.com/pauldotknopf/javascriptviewengine
+  - https://github.com/pauldotknopf/react-aspnet-boilerplate
+
 ## Tools
 - https://github.com/gaearon/react-hot-loader
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
