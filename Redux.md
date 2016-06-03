@@ -26,7 +26,7 @@
   - [validator.js](https://github.com/chriso/validator.js)
 - https://github.com/erikras/lru-memoize
 - [redux-rx](https://github.com/acdlite/redux-rx) - RxJS utilities for Redux
-- https://github.com/redux-observable/redux-observable
+- [redux-observable](https://github.com/redux-observable/redux-observable)
 
 Persist state
 - [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
