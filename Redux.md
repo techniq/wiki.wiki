@@ -18,8 +18,6 @@
 - [redux-thunk](https://github.com/gaearon/redux-thunk) - Thunk middleware for Redux
   - http://stackoverflow.com/questions/35411423/how-to-dispatch-a-redux-action-with-a-timeout/35415559#35415559
 - [redux-promise](https://github.com/acdlite/redux-promise) - FSA-compliant promise middleware for Redux
-- [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
-- [redux-storage](https://github.com/michaelcontento/redux-storage) - Persistence layer for redux with flexible backends
 - [reselect](https://github.com/reactjs/reselect) - Selector library for Redux
 - [redux-search](https://github.com/treasure-data/redux-search)
 - [normalizr](https://github.com/gaearon/normalizr) - Normalizes nested JSON according to a schema
@@ -29,6 +27,10 @@
 - https://github.com/erikras/lru-memoize
 - [redux-rx](https://github.com/acdlite/redux-rx) - RxJS utilities for Redux
 - https://github.com/redux-observable/redux-observable
+
+Persist state
+- [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
+- [redux-storage](https://github.com/michaelcontento/redux-storage) - Persistence layer for redux with flexible backends
 
 Consuming APIs
 - [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
