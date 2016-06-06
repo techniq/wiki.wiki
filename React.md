@@ -16,7 +16,14 @@ Tutorials
 - http://developer.telerik.com/featured/taming-react-setup/
 - [Egghead cheatsheet](https://egghead.io/react-redux-cheatsheets)
 
-Starter projects
+Videos
+- [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
+  - https://github.com/bradwestfall/react-presentation
+- [React Fundamentals](https://egghead.io/series/react-fundamentals)
+- https://egghead.io/lessons/react-react-fundamentals-development-environment-setup
+- https://reactforbeginners.com/
+
+## Starter projects
 - https://github.com/mxstbr/react-boilerplate
 - https://github.com/gaearon/react-hot-boilerplate
 - https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
@@ -26,13 +33,6 @@ Starter projects
 - https://github.com/ryanflorence/react-project
 - https://github.com/coryhouse/react-slingshot
 - https://github.com/codefoundries/UniversalRelayBoilerplate
-
-Videos
-- [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
-  - https://github.com/bradwestfall/react-presentation
-- [React Fundamentals](https://egghead.io/series/react-fundamentals)
-- https://egghead.io/lessons/react-react-fundamentals-development-environment-setup
-- https://reactforbeginners.com/
 
 ## Component lifecycle
 - https://facebook.github.io/react/docs/component-specs.html
