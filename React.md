@@ -55,6 +55,7 @@ Videos
 ## Tools
 - https://github.com/gaearon/react-hot-loader
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
+- [Carte Blanche](https://github.com/carteb/carte-blanche)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
 - https://github.com/facebook/react/wiki/Complementary-Tools
 - https://github.com/andreypopp/autobind-decorator
