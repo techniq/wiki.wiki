@@ -126,6 +126,7 @@ Collection
 - http://www.material-ui.com/#/
 - https://github.com/react-toolbox/react-toolbox
 - https://www.muicss.com/docs/v1/react/introduction
+- http://elemental-ui.com/
 
 User interface
 - https://github.com/FormidableLabs/spectacle
