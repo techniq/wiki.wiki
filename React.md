@@ -154,6 +154,8 @@ Input
   - https://github.com/twisty/formsy-react-components
 - https://github.com/mathieudutour/react-progress-button
 - https://github.com/JedWatson/react-select
+- https://github.com/HubSpot/react-select-plus/
+- https://github.com/furqanZafar/react-selectize
 - https://github.com/chenglou/react-radio-group
 
 Other
