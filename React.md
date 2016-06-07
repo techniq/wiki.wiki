@@ -54,6 +54,9 @@ Videos
 - https://github.com/pauldotknopf/javascriptviewengine
   - https://github.com/pauldotknopf/react-aspnet-boilerplate
 
+Videos
+- [Reactjs - Speed up Server Side Rendering - Sasha Aickin](https://www.youtube.com/watch?v=PnpfGy7q96U&index=21&list=WL)
+
 ## Tools
 - https://github.com/gaearon/react-hot-loader
 - [React Storyboard](https://github.com/kadirahq/react-storybook)
