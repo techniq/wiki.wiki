@@ -10,6 +10,7 @@
 - [Redux: Simplifying Application State in JavaScript](https://www.youtube.com/watch?v=okdC5gcD-dM)
 - [Dan Abramov - Live React: Hot Reloading with Time Travel at react-europe 2015](https://www.youtube.com/watch?v=xsSnOQynTHs)
 - [React Ep. 36: Redux Overview](https://www.youtube.com/watch?v=uLobCRtJb0c)
+- [Dan Abramov - The Redux Journey at react-europe 2016](https://www.youtube.com/watch?v=uvAXVMwHJXU&index=32&list=WL)
 
 ## Libraries
 - [redux-bootstrap](https://github.com/remojansen/redux-bootstrap) - Bootstrapping function for Redux applications
