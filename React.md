@@ -141,6 +141,7 @@ User interface
 - https://github.com/oliviertassinari/react-swipeable-views
 - https://github.com/AdeleD/react-paginate
 - https://github.com/reactjs/react-modal
+- https://github.com/brigade/react-waypoint
 
 Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
