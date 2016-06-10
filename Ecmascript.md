@@ -16,6 +16,7 @@
 - https://github.com/declandewet/common-tags
 - [Six nifty ES6 tricks](http://www.2ality.com/2016/05/six-nifty-es6-tricks.html)
 - [First steps with ECMAScript 6](http://exploringjs.com/es6/ch_first-steps.html)
+- https://www.sitepoint.com/lodash-features-replace-es6/
 
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
