@@ -2,6 +2,7 @@
 - http://www.jchapron.com/2015/08/14/getting-started-with-redux/
 - [Understanding React Redux connect()](https://gist.github.com/gaearon/1d19088790e70ac32ea636c025ba424e#file-connect-js)
 - [Managing your React state with Redux](https://onsen.io/blog/react-state-management-redux-store/)
+- [Explanation by Dan on Reddit](https://www.reddit.com/r/reactjs/comments/4npzq5/confused_redux_or_mobx/d46k2bl)
 
 ## Videos
 - [Getting Started with Redux](https://egghead.io/series/getting-started-with-redux)
