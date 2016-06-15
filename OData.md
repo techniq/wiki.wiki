@@ -62,6 +62,9 @@ public IQueryable<Item> Get(ODataQueryOptions<Item> query)
 - [Actions and Functions in OData v4 Using ASP.NET Web API 2.2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/odata-actions-and-functions)
 - http://stackoverflow.com/questions/34455425/odata-filter-on-array-element/34599317#34599317
 
+### Batching
+- https://damienbod.com/2014/08/14/web-api-odata-v4-batching-part-10/
+
 ## Libraries
 C#
 - `Microsoft.AspNet.Odata`
