@@ -43,6 +43,7 @@ Using Excel
   - https://github.com/tjoudeh/eLearning.WebAPI
 - [Getting started with Web API and OData v4](https://damienbod.com/2014/06/10/getting-started-with-web-api-and-odata-v4/)
 - [How to Use Web API OData to Build an OData V4 Service without Entity Framework](http://www.odata.org/blog/how-to-use-web-api-odata-to-build-an-odata-v4-service-without-entity-framework/)
+- [Web Api Samples](https://github.com/xuzhg/WebApiSample)
 
 ```c#
 using System.Web.Http;
