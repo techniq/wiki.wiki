@@ -64,6 +64,7 @@ public IQueryable<Item> Get(ODataQueryOptions<Item> query)
 
 ### Batching
 - https://damienbod.com/2014/08/14/web-api-odata-v4-batching-part-10/
+- http://stackoverflow.com/questions/23486789/post-ienumerable-1000s-of-records
 
 ## Libraries
 C#
