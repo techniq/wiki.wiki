@@ -1,3 +1,5 @@
+## Reference
+- [Loading Related Entities](https://msdn.microsoft.com/en-us/data/jj574232.aspx?f=255&MSPPError=-2147217396)
 
 ## Specify schema for table
 ```cs
