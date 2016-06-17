@@ -84,6 +84,10 @@ Videos
 - https://github.com/joshwcomeau/react-flip-move
   - https://medium.com/developers-writing/animating-the-unanimatable-1346a5aab3cd#.ywxep169k
   - https://aerotwist.com/blog/flip-your-animations/
+- https://github.com/twitter-fabric/velocity-react
+- https://github.com/souporserious/react-measure
+- https://github.com/nkbt/react-collapse
+- https://github.com/nkbt/react-height
 
 Related
 - https://css-tricks.com/comparison-animation-technologies/
