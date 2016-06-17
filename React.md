@@ -88,6 +88,8 @@ Videos
 - https://github.com/souporserious/react-measure
 - https://github.com/nkbt/react-collapse
 - https://github.com/nkbt/react-height
+- https://github.com/gilbox/react-imation
+- https://github.com/gilbox/react-track
 
 Related
 - https://css-tricks.com/comparison-animation-technologies/
@@ -146,6 +148,7 @@ User interface
 - https://github.com/AdeleD/react-paginate
 - https://github.com/reactjs/react-modal
 - https://github.com/brigade/react-waypoint
+- https://github.com/Izzimach/react-three
 
 Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
