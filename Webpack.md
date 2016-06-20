@@ -70,6 +70,10 @@ module.exports = {
 };
 ```
 
+## Config helpers
+- https://github.com/js-dxtools/webpack-validator
+- https://github.com/henrikjoreteg/hjs-webpack
+
 ## Setup Bootstrap and Font Awesome
 - Initial loaders
   - `npm install --save-dev style-loader css-loader postcss-loader sass-loader node-sass resolve-url-loader url-loader file-loader`
