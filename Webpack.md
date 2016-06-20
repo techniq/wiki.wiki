@@ -31,7 +31,9 @@ Videos
 ## Plugins
 - [Using Plugins](http://webpack.github.io/docs/using-plugins.html)
 - [List of Plugins](https://webpack.github.io/docs/list-of-plugins.html)
-  - https://github.com/NekR/offline-plugin - Offline plugin (ServiceWorker, AppCache) for webpack
+- https://github.com/NekR/offline-plugin - Offline plugin (ServiceWorker, AppCache) for webpack
+- https://github.com/ampedandwired/html-webpack-plugin
+- https://github.com/webpack/extract-text-webpack-plugin
 
 ## Development
 - https://webpack.github.io/docs/webpack-dev-server.html
