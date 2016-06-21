@@ -23,6 +23,7 @@ Videos
 - https://egghead.io/lessons/react-react-fundamentals-development-environment-setup
 - https://reactforbeginners.com/
 - [Andrew Clark - Recomposing your React application at react-europe 2016](https://www.youtube.com/watch?v=zD_judE-bXk) - Higher-Order Components
+- [Build Your First React.js App](https://egghead.io/courses/build-your-first-react-js-application?utm_content=bufferb4bda&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
 ## Starter projects
 - https://github.com/mxstbr/react-boilerplate
