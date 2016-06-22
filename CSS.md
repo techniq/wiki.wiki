@@ -231,6 +231,13 @@ a[href^="http"]:empty::before {
 - https://dev.opera.com/articles/understanding-the-css-transforms-matrix/
 - http://www.useragentman.com/matrix/#
 
+## Modules
+- Webpack
+  - https://github.com/webpack/css-loader
+- JSPM
+  - https://github.com/geelen/jspm-loader-css
+  - https://github.com/geelen/jspm-loader-css-modules
+
 ## Resources
 - [Browser style defaults](http://codepen.io/techniq/pen/aOJMZy)
 - [Device metrics](https://design.google.com/devices/)
