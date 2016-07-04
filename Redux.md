@@ -49,6 +49,10 @@ Consuming APIs
 - https://github.com/markerikson/react-redux-links/blob/master/redux-side-effects.md
 - https://github.com/markdalgleish/redial
 
+Other
+- https://github.com/philholden/redux-swarmlog - Sync Redux apps peer to peer over WebRTC via Swarmlog
+
+
 ## Tools
 - https://github.com/zalmoxisus/redux-devtools-extension
   - https://github.com/zalmoxisus/remote-redux-devtools
