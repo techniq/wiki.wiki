@@ -22,6 +22,12 @@
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
 
+## Promises
+- [HTML5 Rocks article](http://www.html5rocks.com/en/tutorials/es6/promises/)
+- [Promise-based functions should not throw exceptions](http://www.2ality.com/2016/03/promise-rejections-vs-exceptions.html)
+- [Tracking unhandled rejected Promises](http://www.2ality.com/2016/04/unhandled-rejections.html)
+- [MDN docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+
 ## Convert object to query string
 ```js
 var o = {a:1, b:2, c:3};
