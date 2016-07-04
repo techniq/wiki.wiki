@@ -167,6 +167,7 @@ Input
 - https://github.com/HubSpot/react-select-plus/
 - https://github.com/furqanZafar/react-selectize
 - https://github.com/chenglou/react-radio-group
+- https://github.com/alexkuz/react-input-enhancements
 
 Other
 - https://github.com/gaearon/react-dnd
