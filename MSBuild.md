@@ -1,2 +1,2 @@
 - [Access Git Information from MSBuild and Code](http://www.cazzulino.com/git-info-from-msbuild-and-code.html)
-  - [https://github.com/kzu/GitInfo]
+  - https://github.com/kzu/GitInfo
