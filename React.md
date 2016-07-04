@@ -169,6 +169,10 @@ Input
 - https://github.com/chenglou/react-radio-group
 - https://github.com/alexkuz/react-input-enhancements
 
+Images
+- https://github.com/jossmac/react-images
+- https://github.com/neptunian/react-photo-gallery
+
 Other
 - https://github.com/gaearon/react-dnd
 - https://github.com/clauderic/react-sortable-hoc
