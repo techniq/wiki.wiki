@@ -171,6 +171,7 @@ Input
 
 Other
 - https://github.com/gaearon/react-dnd
+- https://github.com/clauderic/react-sortable-hoc
 - https://github.com/nfl/react-helmet
 - https://github.com/jasonslyvia/react-lazyload
 
