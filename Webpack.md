@@ -50,6 +50,7 @@ Videos
 - [Webpack Bundle Size Analyzer](https://github.com/robertknight/webpack-bundle-size-analyzer) - A tool for finding out what contributes to the size of Webpack bundles
 - https://github.com/alexkuz/webpack-chart
 - https://github.com/FormidableLabs/inspectpack
+- [Webpack Optimize Example](https://github.com/FrendEr/webpack-optimize-example)
 
 ## Sample config
 ```js
