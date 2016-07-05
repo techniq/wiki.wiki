@@ -140,7 +140,6 @@ User interface
   - https://github.com/thejameskyle/spectacle-code-slide
 - https://github.com/gorangajic/react-icons
 - https://github.com/keyanzhang/react-atv-img
-- https://github.com/Flipboard/react-canvas
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
 - https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
 - http://orbjs.net/ - pivot table
@@ -149,7 +148,6 @@ User interface
 - https://github.com/AdeleD/react-paginate
 - https://github.com/reactjs/react-modal
 - https://github.com/brigade/react-waypoint
-- https://github.com/Izzimach/react-three
 - https://github.com/Hacker0x01/react-datepicker
 
 Progress bar
@@ -179,6 +177,12 @@ Other
 - https://github.com/clauderic/react-sortable-hoc
 - https://github.com/nfl/react-helmet
 - https://github.com/jasonslyvia/react-lazyload
+
+Non-DOM
+- https://facebook.github.io/react-native/
+- https://github.com/Izzimach/react-three
+- https://github.com/Flipboard/react-canvas
+- https://github.com/iamdustan/react-hardware
 
 ## React Router
 - https://github.com/reactjs/react-router-tutorial
