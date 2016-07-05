@@ -150,6 +150,7 @@ User interface
 - https://github.com/reactjs/react-modal
 - https://github.com/brigade/react-waypoint
 - https://github.com/Izzimach/react-three
+- https://github.com/Hacker0x01/react-datepicker
 
 Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
