@@ -196,6 +196,7 @@ Non-DOM
   - [react-router-transition](https://github.com/maisano/react-router-transition)
   - [react-router-scroll](https://github.com/taion/react-router-scroll)
     - [scroll-behavior](https://github.com/taion/scroll-behavior)
+  - [react-router-role-authorization](https://github.com/burczu/react-router-role-authorization)
 
 ## D3
 - http://formidable.com/open-source/victory/
