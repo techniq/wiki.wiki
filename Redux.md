@@ -14,6 +14,10 @@
 - [React Ep. 36: Redux Overview](https://www.youtube.com/watch?v=uLobCRtJb0c)
 - [Dan Abramov - The Redux Journey at react-europe 2016](https://www.youtube.com/watch?v=uvAXVMwHJXU&index=32&list=WL)
 
+[Rally Coding](https://www.youtube.com/channel/UCQCaS3atWyNHEy5PkDXdpNg)
+- [The Best Way to Store Data](https://www.youtube.com/watch?v=aJxcVidE0I0&index=9&list=WL)
+- [Logicless Components with Reselect](https://www.youtube.com/watch?v=XCQ0ZSr-a2o&index=10&list=WL]
+
 ## Libraries
 - [redux-bootstrap](https://github.com/remojansen/redux-bootstrap) - Bootstrapping function for Redux applications
 - [redux-actions](https://github.com/acdlite/redux-actions)
