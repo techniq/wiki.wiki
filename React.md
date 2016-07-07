@@ -147,7 +147,6 @@ User interface
 - https://github.com/oliviertassinari/react-swipeable-views
 - https://github.com/AdeleD/react-paginate
 - https://github.com/reactjs/react-modal
-- https://github.com/brigade/react-waypoint
 - https://github.com/Hacker0x01/react-datepicker
 
 Progress bar
@@ -155,6 +154,11 @@ Progress bar
 - https://github.com/milworm/react-progress-2
 - https://github.com/vn38minhtran/react-progress-bar-plus
 - https://github.com/react-component/progress
+
+React to scroll
+- https://github.com/brigade/react-waypoint
+- https://github.com/captivationsoftware/react-sticky
+- https://github.com/yahoo/react-stickynode
 
 Input
 - https://github.com/prometheusresearch/react-forms
