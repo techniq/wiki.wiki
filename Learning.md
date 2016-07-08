@@ -1,5 +1,7 @@
 - ES6 / es2015
   - babel
+  - node support (node.green)
+  - Features (arrow functions, class, template strings, destructing, rest/spread, ...)
 - React
   - react-router
   - react-motion
