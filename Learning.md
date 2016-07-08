@@ -48,6 +48,29 @@
   - JSX
     - JSX is compiled to Javascript (`React.createElement('tagName', props, children)`)
       - Not a string (and not HTML)
+      - Example
+
+```js
+// This is valid JSX:
+<div>
+  <span className='greeting'>
+    <strong>Hello</strong>
+    <strong>World</strong>
+  </span>
+</div>
+```
+
+```js
+// ...which compiles to this call:
+React.createElement('div', null,
+  React.createElement('span', {className: 'greeting'},
+      React.createElement('strong', null, 'Hello'),
+      React.createElement('strong', null, 'World')
+    ));
+Technically, these React.createElement calls don’t make real DOM nodes, they create virtual DOM nodes.
+```
+- https://daveceddia.com/to-react-from-angular/
+
       - Compare to Angular 1.x example
         - Angular 1.x - `<song-name song="ctrl.song"></song-name>`
           - `song-name` but named `songName`
