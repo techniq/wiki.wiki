@@ -32,6 +32,8 @@
       - Angular 1.x - 55k
     - Simple
       - "render" (ES6 class / function only)
+    - Hot reloading
+      - Separation of state
     - Universal / Server side rendering (sometimes called isomorphic)
     - Simplier than Angular 2.x (personal preference), concepts and syntax (mostly *just javascript)
     - Renders / other
@@ -106,6 +108,10 @@ Technically, these React.createElement calls don’t make real DOM nodes, they c
     - [View](https://facebook.github.io/react-native/docs/view.html)
     - Flexbox
     - APIs (geolocation, fetch, ...)
+  - Tools
+    - React hot loader
+    - React Storyboard
+    - Carte Blanche
   - Docs
     - https://facebook.github.io/react/docs/getting-started.html
     - https://github.com/techniq/wiki/wiki/React
