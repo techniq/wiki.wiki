@@ -6,11 +6,14 @@ Tutorials
   - [React Router](https://css-tricks.com/learning-react-router/)
   - [Container Components](https://css-tricks.com/learning-react-container-components/)
   - [Redux](https://css-tricks.com/learning-react-redux/)
-- [React for Angular Developers](http://www.sitepoint.com/react-for-angular-developers/)
-- [Coming to React from Angular](http://www.stridenyc.com/blog/coming-to-react-from-angular/)
-- https://github.com/petehunt/react-howto
-- [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
+- Coming from Angular
+  - [React for Angular Developers](http://www.sitepoint.com/react-for-angular-developers/)
+  - [Coming to React from Angular](http://www.stridenyc.com/blog/coming-to-react-from-angular/)
+  - [Getting to Grips with React (as an Angular developer)](https://daveceddia.com/to-react-from-angular/)
+- ES6
+  - [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
 - [React on ES6+](https://babeljs.io/blog/2015/06/07/react-on-es6-plus)
+- https://github.com/petehunt/react-howto
 - [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
 - http://buildwithreact.com/
 - http://developer.telerik.com/featured/taming-react-setup/
