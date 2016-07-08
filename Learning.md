@@ -69,6 +69,10 @@
     - react-*
     - Radium / CSS Modules
     - Victory
+  - React native
+    - [View](https://facebook.github.io/react-native/docs/view.html)
+    - Flexbox
+    - APIs (geolocation, fetch, ...)
   - https://github.com/techniq/wiki/wiki/React
 - Webpack
   - css-loader (CSS Modules)
