@@ -73,7 +73,10 @@
     - [View](https://facebook.github.io/react-native/docs/view.html)
     - Flexbox
     - APIs (geolocation, fetch, ...)
-  - https://github.com/techniq/wiki/wiki/React
+  - Docs
+    - https://facebook.github.io/react/docs/getting-started.html
+    - https://github.com/techniq/wiki/wiki/React
+    - https://github.com/techniq/wiki/wiki/React-Native
 - Webpack
   - css-loader (CSS Modules)
   - tree-shaking (v2)
