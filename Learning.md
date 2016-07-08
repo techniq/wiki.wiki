@@ -33,15 +33,25 @@
     - Simple
       - "render" (ES6 class / function only)
     - Universal / Server side rendering (sometimes called isomorphic)
+    - Simplier than Angular 2.x (personal preference), concepts and syntax (mostly *just javascript)
     - Renders / other
       - ReactDOM 
       - React Native
       - react-canvas (Flipboard)
       - react-three
       - react-hardware
+  - Comparison to Angular 1.x (and maybe 2)
+    - No `angular.module()`, ES6 imports
   - state / props (setState, lifecycle methods)
+    - PropTypes
   - VirtualDOM / diffing
   - JSX
+    - JSX is compiled to Javascript (`React.createElement('tagName', props, children)`)
+      - Not a string (and not HTML)
+      - Compare to Angular 1.x example
+        - Angular 1.x - `<song-name song="ctrl.song"></song-name>`
+          - `song-name` but named `songName`
+        - React - `<SongName song={theSong} />`
     - children (this.props.children)
     - objects as props
     - functions as props
