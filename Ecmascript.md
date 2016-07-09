@@ -18,6 +18,8 @@
 - [Six nifty ES6 tricks](http://www.2ality.com/2016/05/six-nifty-es6-tricks.html)
 - [First steps with ECMAScript 6](http://exploringjs.com/es6/ch_first-steps.html)
 - https://www.sitepoint.com/lodash-features-replace-es6/
+- [ES6 for humans](https://github.com/metagrover/ES6-for-humans)
+- [ES6 Overview in 350 Bullet Points](https://ponyfoo.com/articles/es6)
 
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
