@@ -134,6 +134,7 @@ Collection
 - https://github.com/react-bootstrap/react-bootstrap
   - https://github.com/react-bootstrap/react-router-bootstrap
 - http://www.material-ui.com/#/
+- https://github.com/tleunen/react-mdl
 - https://github.com/react-toolbox/react-toolbox
 - https://www.muicss.com/docs/v1/react/introduction
 - http://elemental-ui.com/
