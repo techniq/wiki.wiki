@@ -6,6 +6,7 @@
     - [Template literals / string](https://ponyfoo.com/articles/all-aboard-the-es6-javascript-train#template-literals)
       - Variables
       - Multiline
+      - [common-tags](https://github.com/declandewet/common-tags)
     - `let`/`const`
     - [Destructuring](https://ponyfoo.com/articles/es6-destructuring-in-depth)
       - Use Cases for Destructuring (parameters, React, import statement, etc)
