@@ -28,6 +28,9 @@
 - [Tracking unhandled rejected Promises](http://www.2ality.com/2016/04/unhandled-rejections.html)
 - [MDN docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 
+## Template Literals
+- https://github.com/declandewet/common-tags
+
 ## Convert object to query string
 ```js
 var o = {a:1, b:2, c:3};
