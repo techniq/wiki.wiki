@@ -18,6 +18,7 @@ Tutorials
 - http://buildwithreact.com/
 - http://developer.telerik.com/featured/taming-react-setup/
 - [Egghead cheatsheet](https://egghead.io/react-redux-cheatsheets)
+- [Build your first React Redux Application](http://codepen.io/allanpope/post/build-react-redux-component)
 
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
