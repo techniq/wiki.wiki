@@ -20,6 +20,7 @@ UI
 - https://github.com/oblador/react-native-progress
 - https://github.com/lwansbrough/react-native-camera
 - https://github.com/RepairShopr/react-native-signature-capture
+- https://github.com/halilb/react-native-textinput-effects
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
