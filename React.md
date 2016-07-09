@@ -184,6 +184,7 @@ Other
 - https://github.com/clauderic/react-sortable-hoc
 - https://github.com/nfl/react-helmet
 - https://github.com/jasonslyvia/react-lazyload
+- https://github.com/roylee0704/react-flexbox-grid
 
 Non-DOM
 - https://facebook.github.io/react-native/
