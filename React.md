@@ -71,10 +71,13 @@ Videos
 - https://github.com/andreypopp/autobind-decorator
 
 ## Performance / Debugging
+- https://facebook.github.io/react/docs/perf.html
 - [chrome-react-perf](https://github.com/crysislinux/chrome-react-perf)
+- https://github.com/garbles/why-did-you-update
+- https://github.com/sheepsteak/react-perf-component
 - https://github.com/RamonGebben/react-perf-tool
 - http://benchling.engineering/performance-engineering-with-react/
-- https://github.com/garbles/why-did-you-update
+- http://benchling.engineering/deep-dive-react-perf-debugging/
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
