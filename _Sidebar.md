@@ -20,7 +20,7 @@
   - Libraries
     - [[Angular]]
     - [[d3]]
-    - [[Immutable.js]]
+    - [[Immutable Javascript]]
     - [[Polymer]]
     - [[React]]
       - [[React Native]]
