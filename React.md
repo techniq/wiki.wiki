@@ -254,13 +254,17 @@ Non-DOM
 - https://github.com/airbnb/enzyme
 - http://facebook.github.io/jest/
 
+## Comparison with other frameworks
+- [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
+- [Angular 2 versus React: There Will Be Blood](https://medium.freecodecamp.com/angular-2-versus-react-there-will-be-blood-66595faafd51)
+
 ## See also
 - [[React Native]]
 - [[Redux]]
 - [[Webpack]]
-- [[Immutable.js]]
+- [[Immutable Javascript]]
 - [[React-vs-Angular]]
-- [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
+
 - https://github.com/mobxjs/mobx
 - https://github.com/enaqx/awesome-react
 - https://react.rocks
