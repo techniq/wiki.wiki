@@ -91,6 +91,10 @@ Libraries
   - [babel-plugin-transform-runtime](https://github.com/babel/babel/tree/master/packages/babel-plugin-transform-runtime)
   - [babel-react-optimize](https://github.com/thejameskyle/babel-react-optimize)
 
+Comparison
+- https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incremental-dom-vs-glimmer/
+t
+
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
 - https://github.com/chenglou/react-motion
