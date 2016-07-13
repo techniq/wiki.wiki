@@ -69,6 +69,7 @@ Videos
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
 - https://github.com/facebook/react/wiki/Complementary-Tools
 - https://github.com/andreypopp/autobind-decorator
+- https://github.com/yannickcr/eslint-plugin-react
 
 ## Performance / Debugging
 Articles
