@@ -92,8 +92,7 @@ Libraries
   - [babel-react-optimize](https://github.com/thejameskyle/babel-react-optimize)
 
 Comparison
-- https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incremental-dom-vs-glimmer/
-t
+- [React Virtual DOM vs Incremental DOM vs Ember’s Glimmer: Fight](https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incremental-dom-vs-glimmer/)
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
