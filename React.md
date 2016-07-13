@@ -71,14 +71,19 @@ Videos
 - https://github.com/andreypopp/autobind-decorator
 
 ## Performance / Debugging
+Articles
 - https://facebook.github.io/react/docs/perf.html
-- [chrome-react-perf](https://github.com/crysislinux/chrome-react-perf)
-- https://github.com/garbles/why-did-you-update
-- https://github.com/sheepsteak/react-perf-component
-- https://github.com/RamonGebben/react-perf-tool
 - http://benchling.engineering/performance-engineering-with-react/
 - http://benchling.engineering/deep-dive-react-perf-debugging/
 - [Improve React performance with Babel](https://medium.com/doctolib-engineering/improve-react-performance-with-babel-16f1becfaa25)
+
+Libraries
+- [react-addons-perf](https://facebook.github.io/react/docs/perf.html)
+- [chrome-react-perf](https://github.com/crysislinux/chrome-react-perf)
+- [why-did-you-update](https://github.com/garbles/why-did-you-update)
+- [react-perf-component](https://github.com/sheepsteak/react-perf-component)
+- [react-perf-tool](https://github.com/RamonGebben/react-perf-tool)
+- [babel-react-optimize](https://github.com/thejameskyle/babel-react-optimize)
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
