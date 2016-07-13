@@ -20,6 +20,8 @@
 - https://www.sitepoint.com/lodash-features-replace-es6/
 - [ES6 for humans](https://github.com/metagrover/ES6-for-humans)
 - [ES6 Overview in 350 Bullet Points](https://ponyfoo.com/articles/es6)
+- http://stack.formidable.com/es6-interactive-guide/#/
+- https://jsfeatures.in/ES6
 
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
