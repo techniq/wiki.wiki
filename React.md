@@ -83,7 +83,12 @@ Libraries
 - [why-did-you-update](https://github.com/garbles/why-did-you-update)
 - [react-perf-component](https://github.com/sheepsteak/react-perf-component)
 - [react-perf-tool](https://github.com/RamonGebben/react-perf-tool)
-- [babel-react-optimize](https://github.com/thejameskyle/babel-react-optimize)
+- babel plugins
+  - [babel-plugin-transform-react-constant-elements](https://github.com/babel/babel/tree/master/packages/babel-plugin-transform-react-constant-elements)
+  - [babel-plugin-transform-react-inline-elements](https://github.com/babel/babel/tree/master/packages/babel-plugin-transform-react-inline-elements)
+  - [babel-plugin-transform-react-remove-prop-types](https://github.com/oliviertassinari/babel-plugin-transform-react-remove-prop-types)
+  - [babel-plugin-transform-runtime](https://github.com/babel/babel/tree/master/packages/babel-plugin-transform-runtime)
+  - [babel-react-optimize](https://github.com/thejameskyle/babel-react-optimize)
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
