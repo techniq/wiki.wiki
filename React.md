@@ -208,6 +208,11 @@ Other
 - https://github.com/jasonslyvia/react-lazyload
 - https://github.com/roylee0704/react-flexbox-grid
 
+Developer
+- https://github.com/xyc/react-inspector
+- https://github.com/FormidableLabs/component-playground
+- https://github.com/joelburget/react-live-editor
+
 Non-DOM
 - https://facebook.github.io/react-native/
 - https://github.com/Izzimach/react-three
