@@ -72,13 +72,13 @@ Videos
 - https://github.com/yannickcr/eslint-plugin-react
 
 ## Performance / Debugging
-Articles
+### Articles
 - https://facebook.github.io/react/docs/perf.html
 - http://benchling.engineering/performance-engineering-with-react/
 - http://benchling.engineering/deep-dive-react-perf-debugging/
 - [Improve React performance with Babel](https://medium.com/doctolib-engineering/improve-react-performance-with-babel-16f1becfaa25)
 
-Libraries
+### Libraries
 - [react-addons-perf](https://facebook.github.io/react/docs/perf.html)
 - [chrome-react-perf](https://github.com/crysislinux/chrome-react-perf)
 - [why-did-you-update](https://github.com/garbles/why-did-you-update)
@@ -90,6 +90,38 @@ Libraries
   - [babel-plugin-transform-react-remove-prop-types](https://github.com/oliviertassinari/babel-plugin-transform-react-remove-prop-types)
   - [babel-plugin-transform-runtime](https://github.com/babel/babel/tree/master/packages/babel-plugin-transform-runtime)
   - [babel-react-optimize](https://github.com/thejameskyle/babel-react-optimize)
+
+
+### Snippets
+Setup `react-addons-perf` and `why-did-you-update`
+```js
+if (process.env.NODE_ENV !== 'production') {
+  System.import('react-addons-perf').then(Perf => {
+    window.ReactPerf = Perf;
+  })
+
+  // System.import('why-did-you-update').then(({whyDidYouUpdate}) => {
+  //   whyDidYouUpdate(React, { include: /^SomeComponent/ })
+  // });
+}
+```
+
+Using `react-addons-perf`
+```js
+ReactPerf.start()
+// Interact with page
+ReactPerf.stop()
+ReactPerf.printWasted()
+
+ReactPerf.getWasted().reduce((result, item) => result += item.inclusiveRenderDuration, 0)
+```
+
+Simple implementation of `shouldComponentUpdate` using [deep-strict-equals](https://github.com/sindresorhus/deep-strict-equal)
+```js
+shouldComponentUpdate(nextProps, nextState) {
+  return !deepStrictEqual(this.props, nextProps) || !deepStrictEqual(this.state, nextState);
+}
+```
 
 Comparison
 - [React Virtual DOM vs Incremental DOM vs Ember’s Glimmer: Fight](https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incremental-dom-vs-glimmer/)
