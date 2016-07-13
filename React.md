@@ -78,6 +78,7 @@ Videos
 - https://github.com/RamonGebben/react-perf-tool
 - http://benchling.engineering/performance-engineering-with-react/
 - http://benchling.engineering/deep-dive-react-perf-debugging/
+- [Improve React performance with Babel](https://medium.com/doctolib-engineering/improve-react-performance-with-babel-16f1becfaa25)
 
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
