@@ -123,6 +123,36 @@ shouldComponentUpdate(nextProps, nextState) {
 }
 ```
 
+Do not create new functions in `render`
+
+**Don't**
+```jsx
+class MyComponent extends Component {
+  render() {
+    return <button onClick={e => submit()}>Submit</button>
+  }
+}
+```
+
+**Do**
+```js
+class MyComponent extends Component {
+  constructor(props) {
+    super(props);
+    this.submit = this.submit.bind(this);
+  }
+
+  submit() {
+    // ...
+  }
+
+  render() {
+    return <button onClick={this.submit}>Submit</button>
+  }
+}
+```
+- See also: https://www.npmjs.com/package/autobind-decorator
+
 Comparison
 - [React Virtual DOM vs Incremental DOM vs Ember’s Glimmer: Fight](https://auth0.com/blog/2015/11/20/face-off-virtual-dom-vs-incremental-dom-vs-glimmer/)
 
