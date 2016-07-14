@@ -77,6 +77,7 @@ Videos
 - http://benchling.engineering/performance-engineering-with-react/
 - http://benchling.engineering/deep-dive-react-perf-debugging/
 - [Improve React performance with Babel](https://medium.com/doctolib-engineering/improve-react-performance-with-babel-16f1becfaa25)
+- [React.js pure render performance anti-pattern](https://medium.com/@esamatti/react-js-pure-render-performance-anti-pattern-fb88c101332f)
 
 ### Libraries
 - [react-addons-perf](https://facebook.github.io/react/docs/perf.html)
