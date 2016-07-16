@@ -281,6 +281,7 @@ Non-DOM
 - https://facebook.github.io/react-native/
 - https://github.com/Izzimach/react-three
 - https://github.com/Flipboard/react-canvas
+- https://github.com/lavrton/react-konva (canvas)
 - https://github.com/iamdustan/react-hardware
 
 ## React Router
