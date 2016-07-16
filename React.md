@@ -70,6 +70,7 @@ Videos
 - https://github.com/facebook/react/wiki/Complementary-Tools
 - https://github.com/andreypopp/autobind-decorator
 - https://github.com/yannickcr/eslint-plugin-react
+- [recompose](https://github.com/acdlite/recompose) - A React utility belt for function components and higher-order components
 
 ## Performance / Debugging
 ### Articles
