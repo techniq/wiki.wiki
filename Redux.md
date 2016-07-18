@@ -16,7 +16,7 @@
 
 [Rally Coding](https://www.youtube.com/channel/UCQCaS3atWyNHEy5PkDXdpNg)
 - [The Best Way to Store Data](https://www.youtube.com/watch?v=aJxcVidE0I0&index=9&list=WL)
-- [Logicless Components with Reselect](https://www.youtube.com/watch?v=XCQ0ZSr-a2o&index=10&list=WL]
+- [Logicless Components with Reselect](https://www.youtube.com/watch?v=XCQ0ZSr-a2o&index=10&list=WL)
 
 ## Libraries
 - [redux-bootstrap](https://github.com/remojansen/redux-bootstrap) - Bootstrapping function for Redux applications
