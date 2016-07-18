@@ -211,6 +211,7 @@ selector                | equivalent
 
 Video
 - [Michael Chan - Inline Styles: themes, media queries, contexts, & when it's best to use CSS](https://www.youtube.com/watch?v=ERB1TJBn32c)
+- [React Inline Styles and the Future of CSS](https://www.youtube.com/watch?v=k3OF4A30jSQ&list=WL&index=18)
 
 ## Components
 Collection
