@@ -302,6 +302,7 @@ Non-DOM
 
 ## D3
 - http://formidable.com/open-source/victory/
+- https://github.com/joelburget/d4
 - http://oli.me.uk/2015/09/09/d3-within-react-the-right-way/
 - http://blog.krawaller.se/posts/using-d3-js-with-animations-in-react/
 - http://swizec.com/blog/using-d3js-transitions-in-react/swizec/6797
