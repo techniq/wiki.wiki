@@ -19,6 +19,7 @@ Tutorials
 - http://developer.telerik.com/featured/taming-react-setup/
 - [Egghead cheatsheet](https://egghead.io/react-redux-cheatsheets)
 - [Build your first React Redux Application](http://codepen.io/allanpope/post/build-react-redux-component)
+- https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c
 
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
@@ -261,6 +262,7 @@ Input
 - https://github.com/furqanZafar/react-selectize
 - https://github.com/chenglou/react-radio-group
 - https://github.com/alexkuz/react-input-enhancements
+- https://github.com/airbnb/rheostat - A mobile, tablet, desktop, and accessible slider for the web.
 
 Images
 - https://github.com/jossmac/react-images
