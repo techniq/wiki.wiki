@@ -141,6 +141,7 @@ if (el.addEventListener) {
 - [FLIP your animations](https://aerotwist.com/blog/flip-your-animations/)
   - https://github.com/googlechrome/flipjs
 - http://www.perf-tooling.today/
+- https://github.com/bevacqua/perfschool
 - Tools
   - https://github.com/GoogleChrome/big-rig
   - https://github.com/macbre/phantomas
