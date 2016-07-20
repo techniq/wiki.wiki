@@ -65,7 +65,7 @@ Videos
 
 ## Tools
 - https://github.com/gaearon/react-hot-loader
-- [React Storyboard](https://github.com/kadirahq/react-storybook)
+- [React Storybook](https://github.com/kadirahq/react-storybook)
 - [Carte Blanche](https://github.com/carteb/carte-blanche)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
 - https://github.com/facebook/react/wiki/Complementary-Tools
@@ -171,7 +171,7 @@ Comparison
   - https://github.com/stoeffel/react-motion-drawer
 - https://github.com/bloodyowl/react-motion-flip
 - https://github.com/joshwcomeau/react-flip-move
-  - https://medium.com/developers-writing/animating-the-unanimatable-1346a5aab3cd#.ywxep169k
+  - https://medium.com/developers-writing/animating-the-unanimatable-1346a5aab3cd
   - https://aerotwist.com/blog/flip-your-animations/
 - https://github.com/twitter-fabric/velocity-react
 - https://github.com/souporserious/react-measure
@@ -228,8 +228,6 @@ Collection
 User interface
 - https://github.com/FormidableLabs/spectacle
   - https://github.com/thejameskyle/spectacle-code-slide
-- https://github.com/gorangajic/react-icons
-- https://github.com/friktor/react-material-icons
 - https://github.com/keyanzhang/react-atv-img
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
 - https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
@@ -238,7 +236,7 @@ User interface
 - https://github.com/oliviertassinari/react-swipeable-views
 - https://github.com/AdeleD/react-paginate
 - https://github.com/reactjs/react-modal
-- https://github.com/Hacker0x01/react-datepicker
+- https://github.com/tomkp/react-split-pane
 
 Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
@@ -263,11 +261,16 @@ Input
 - https://github.com/furqanZafar/react-selectize
 - https://github.com/chenglou/react-radio-group
 - https://github.com/alexkuz/react-input-enhancements
+- https://github.com/Hacker0x01/react-datepicker
 - https://github.com/airbnb/rheostat - A mobile, tablet, desktop, and accessible slider for the web.
 
 Images
 - https://github.com/jossmac/react-images
 - https://github.com/neptunian/react-photo-gallery
+
+Icons
+- https://github.com/gorangajic/react-icons
+- https://github.com/friktor/react-material-icons
 
 Other
 - https://github.com/gaearon/react-dnd
