@@ -37,6 +37,7 @@ Videos
 - https://github.com/webpack/extract-text-webpack-plugin
 - https://github.com/ampedandwired/html-webpack-plugin
 - https://github.com/NekR/offline-plugin - Offline plugin (ServiceWorker, AppCache) for webpack
+- https://github.com/diurnalist/chunk-manifest-webpack-plugin - Allows exporting a manifest that maps entry chunk names to their output files, instead of keeping the mapping inside the webpack bootstrap
 
 ## Development
 - https://webpack.github.io/docs/webpack-dev-server.html
