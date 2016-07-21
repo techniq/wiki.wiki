@@ -2,57 +2,59 @@
 ## Development packages (`npm install --save-dev $PKG`)
 ## Setup babel
 - Core
-  - `babel-core`
-  - `babel-polyfill`
+  - [x] `babel-core`
+  - [x] `babel-polyfill`
     - webpack entry
 - Plugins/transforms (React, ES2015+)
-  - `babel-preset-react`
-  - `babel-preset-es2015-native-modules`
-  - `babel-plugin-transform-object-rest-spread`
+  - [x] `babel-preset-react`
+  - [x] `babel-preset-es2015-native-modules`
+  - [x] `babel-plugin-transform-object-rest-spread`
 
 ### Webpack
-- `webpack` (^2.1.0-beta.13)
+- [x] `webpack` (^2.1.0-beta.20)
 - Loaders
-  - `file-loader`
-  - `url-loader`
-  - `babel-loader`
+  - [x] `file-loader`
+  - [x] `url-loader`
+  - [x] `babel-loader`
   - Styles
-    - `style-loader`
-    - `css-loader`
-    - `postcss-loader`
-      - `autoprefixer`
-    - `sass-loader`
-      - `node-sass` (require explicitly?)
-      - `resolve-url-loader` (no longer used? - https://github.com/bholloway/resolve-url-loader)
+    - [x] `style-loader`
+    - [x] `css-loader`
+    - [x] `postcss-loader`
+      - [x] `autoprefixer`
+    - [x] `sass-loader`
+      - [x] `node-sass`
+      - [ ] `resolve-url-loader` (no longer used? - https://github.com/bholloway/resolve-url-loader)
 - Plugins
-  - `extract-text-webpack-plugin`
-  - `html-webpack-plugin`
+  - [x] `extract-text-webpack-plugin`
+  - [x] `html-webpack-plugin`
  
 ### Server
-  - `express` (@4)
-  - `webpack-dev-middleware`
-  - `webpack-hot-middleware`
-  - `react-hot-loader` (^3.0.0-beta.1)
+  - [x] `express` (@4)
+  - [x] `webpack-dev-middleware`
+  - [x] `webpack-hot-middleware`
+  - [x] `react-hot-loader` (^3.0.0-beta.2)
 
 ### Polyfills
-- `whatwg-fetch`
+- [x] `whatwg-fetch`
 
 ### ESLint
 - Use airbnb's javascript rules
-  - `npm info eslint-config-airbnb peerDependencies | command sed 's/[\{\},]//g ; s/: /@/g' | xargs npm install --save-dev "$PKG"`
+  - [x] `npm info eslint-config-airbnb peerDependencies | command sed 's/[\{\},]//g ; s/: /@/g' | xargs npm install --save-dev eslint-config-airbnb`
   - Create `.eslintrc` and add `{ "extends": "airbnb" }`
-- `babel-eslint` (?)
+- [ ] `babel-eslint` (?)
 
 ### Performance
-- `react-addons-perf`
-- `what-did-you-update`
+- [x] `react-addons-perf`
+  - see `index.js`
+- [ ] `what-did-you-update`
+  - see `index.js`
 
 ### Redux
-- `remote-redux-devtools` (TODO: add snippet to enable)
-- `remotedev-server` (TODO: package.json scripts)
+- [ ] `remote-redux-devtools` (TODO: add snippet to enable)
+- [ ] `remotedev-server` (TODO: package.json scripts)
 
 ### Utilities
-- `rifraf`
+- [x] `rifraf`
   - Add `"clean-dist": "rimraf dist"` to `package.json` scripts
 
 ---
@@ -60,29 +62,29 @@
 ## Production packages (`npm install --save $PKG`)
 
 ### React
-- `react`
-- `react-dom`
-- `react-router` (3.0.0-alpha.2)
-- `react-router-scroll` (useful for scroll sync)
+- [x] `react`
+- [x] `react-dom`
+- [x] `react-router` (3.0.0-alpha.2)
+- [x] `react-router-scroll` (useful for scroll sync)
 
 ### Redux
-- `redux`
-- `react-redux`
-- `redux-thunk`
+- [x] `redux`
+- [x] `react-redux`
+- [x] `redux-thunk`
   - `redux-observable` instead?
-- `redux-logger` (move to development deps?)
-- `normalizr` (sometimes useful)
+- [x] `redux-logger` (move to development deps?)
+- [ ] `normalizr` (sometimes useful)
 
 ### Bootstrap
-- `bootstrap-sass`
-- `react-bootstrap`
-- `react-router-bootstrap` (helper for `<Link />`
+- [x] `bootstrap-sass`
+- [x] `react-bootstrap`
+- [x] `react-router-bootstrap` (helper for `<Link />`
 
 ### Font awesome
-- `font-awesome`
+- [x] `font-awesome`
 
 ### Utility
-- `classnames`
+- [x] `classnames`
 
 ### Extras
 - `react-flip-move`
