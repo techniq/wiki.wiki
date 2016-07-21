@@ -29,7 +29,7 @@
   - [x] `html-webpack-plugin`
  
 ### Server
-  - [x] `express` (@4)
+  - [x] `express`
   - [x] `webpack-dev-middleware`
   - [x] `webpack-hot-middleware`
   - [x] `react-hot-loader` (^3.0.0-beta.2)
@@ -87,7 +87,7 @@
 - [x] `classnames`
 
 ### Extras
-- `react-flip-move`
+- [ ] `react-flip-move`
 
 ## Files
 
@@ -106,28 +106,28 @@ const compiler = webpack(config);
 app.use(devMiddleware(compiler, {
   // publicPath: '/' + config.output.publicPath,
   historyApiFallback: true,
-  stats: { colors: true }
+  stats: { colors: true },
 }));
 
 app.use(hotMiddleware(compiler));
 
-app.use('*', function (req, res, next) {
+app.use('*', (req, res, next) => {
   const filename = path.join(compiler.outputPath, 'index.html');
-  compiler.outputFileSystem.readFile(filename, function(err, result){
+  compiler.outputFileSystem.readFile(filename, (err, result) => {
     if (err) {
       return next(err);
     }
-    res.set('content-type','text/html');
+    res.set('content-type', 'text/html');
     res.send(result);
     res.end();
   });
 });
 
-app.listen(3000, function(err) {
+app.listen(3000, (err) => {
   if (err) {
     console.log(err);
   }
-  
+
   console.log('Listening at http://localhost:3000/');
 });
 
@@ -149,7 +149,7 @@ app.listen(3000, function(err) {
 const path = require('path');
 const webpack = require('webpack');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
-const ExtractTextPlugin = require("extract-text-webpack-plugin");
+const ExtractTextPlugin = require('extract-text-webpack-plugin');
 const autoprefixer = require('autoprefixer');
 const dependencies = require('./package.json').dependencies;
 
@@ -159,12 +159,13 @@ module.exports = env => {
   const addIf = (cond, item) => cond ? item : undefined;
   const ifProd = item => addIf(isProd(), item);
   const ifDev = item => addIf(isDev(), item);
-  const removeEmpty = array => array.filter(i => !!i); 
+  const removeEmpty = array => array.filter(i => !!i);
   const getDependencies = () => Object.keys(dependencies).filter(d => {
-    // Ignore sass-only dependencies and react-bootstrap (for smaller overall builds as app only imports some of react-bootstrap)
-    return ['bootstrap-sass', 'font-awesome', 'react-bootstrap'].indexOf(d) === -1
+    // Ignore sass-only dependencies and react-bootstrap
+    // (for smaller overall builds as app only imports some of react-bootstrap)
+    return ['bootstrap-sass', 'font-awesome', 'material-colors', 'react-bootstrap'].indexOf(d) === -1
   });
-  
+
   return {
     devtool: isProd() ? 'source-map' : 'cheap-module-eval-source-map',
     entry: {
@@ -184,12 +185,12 @@ module.exports = env => {
     plugins: removeEmpty([
       new webpack.optimize.OccurrenceOrderPlugin(),
       new HtmlWebpackPlugin({
-        template: './src/index.html'
+        template: './src/index.html',
       }),
-      new ExtractTextPlugin('styles-[chunkhash].css', { disable: isDev() }),
+      new ExtractTextPlugin({ filename: 'styles-[chunkhash].css', disable: isDev() }),
       new webpack.optimize.CommonsChunkPlugin({
         name: 'vendor',
-        filename: isProd() ? '[name]-[chunkhash].js' : '[name].js'
+        filename: isProd() ? '[name]-[chunkhash].js' : '[name].js',
       }),
       ifDev(new webpack.HotModuleReplacementPlugin()),
       ifProd(new webpack.DefinePlugin({
@@ -204,65 +205,67 @@ module.exports = env => {
       })),
       ifProd(new webpack.optimize.UglifyJsPlugin({
         minimize: true,
-        sourceMap: true
+        sourceMap: true,
       })),
     ]),
     resolve: {
       modules: [
         path.resolve('./src'),
-        'node_modules' 
-      ]
+        'node_modules',
+      ],
     },
     module: {
       loaders: [
         {
           test: /\.js$/,
           include: path.resolve(__dirname, 'src'),
-          loaders: ['babel']
+          loaders: ['babel'],
         },
         {
           test: /\.css$/,
           include: /node_modules/,
-          loader: ExtractTextPlugin.extract('style', [
+          loader: ExtractTextPlugin.extract({ fallbackLoader: 'style', loader: [
             'css?modules&importLoaders=1&localIdentName=[path][name]__[local]___[hash:base64:5]',
-            'postcss'
-          ])
+            'postcss',
+          ] }),
         },
         {
           test: /\.css$/,
           exclude: /node_modules/,
-          loader: ExtractTextPlugin.extract('style', [
+          loader: ExtractTextPlugin.extract({ fallbackLoader: 'style', loader: [
             'css',
-            'postcss'
-          ])
+            'postcss',
+          ] }),
         },
         {
           test: /\.scss$/,
           include: path.resolve(__dirname, 'src', 'styles'),
-          loader: ExtractTextPlugin.extract('style', [
+          loader: ExtractTextPlugin.extract({ fallbackLoader: 'style', loader: [
             'css',
             'postcss',
-            'sass'
-          ])
+            'resolve-url',
+            'sass?sourceMap',
+          ] }),
         },
         {
           test: /\.scss$/,
           exclude: path.resolve(__dirname, 'src', 'styles'),
-          loader: ExtractTextPlugin.extract('style', [
+          loader: ExtractTextPlugin.extract({ fallbackLoader: 'style', loader: [
             'css?modules&importLoaders=1&localIdentName=[path][name]__[local]___[hash:base64:5]',
             'postcss',
-            'sass'
-          ])
+            'resolve-url',
+            'sass?sourceMap',
+          ] }),
         },
-        { test: /\.woff2?(\?v=[0-9]\.[0-9]\.[0-9])?$/, loader: "url?limit=10000" },
+        { test: /\.woff2?(\?v=[0-9]\.[0-9]\.[0-9])?$/, loader: 'url?limit=10000' },
         { test: /\.(ttf|eot|svg)(\?[\s\S]+)?$/, loader: 'file' },
-      ]
+      ],
     },
     postcss: [
-      autoprefixer({ browsers: ['ie >= 9', 'last 2 versions'] })
-    ]
+      autoprefixer({ browsers: ['ie >= 9', 'last 2 versions'] }),
+    ],
   }
-};
+}
 ```
 
 ### `src/index.js`
@@ -276,11 +279,11 @@ if (process.env.NODE_ENV !== 'production') {
   })
 
   // System.import('why-did-you-update').then(({whyDidYouUpdate}) => {
-  //   whyDidYouUpdate(React, { include: /^ProgressSteps/ })
+  //   whyDidYouUpdate(React, { include: /^SomeComponent/ })
   // });
 }
 
-import styles from './styles/main.scss';
+import './styles/main.scss';
 
 import configureStore from './configureStore';
 export const store = configureStore();
@@ -346,10 +349,17 @@ export default configureStore;
 
 ### `src/containers/App.js`
 ```js
-import React, { Component } from 'react';
+import React from 'react';
 import { AppContainer } from 'react-hot-loader';
 import { Provider } from 'react-redux';
-import { Router, Route, IndexRoute, applyRouterMiddleware, browserHistory, hashHistory } from 'react-router';
+import {
+  Router,
+  Route,
+  IndexRoute,
+  applyRouterMiddleware,
+  browserHistory,
+  hashHistory
+} from 'react-router';
 import useScroll from 'react-router-scroll';
 
 import Layout from './Layout';
@@ -358,22 +368,21 @@ import Index from './Index';
 const App = ({ store }) => (
   <AppContainer>
     <Provider store={store}>
-      <Router history={hashHistory} render={applyRouterMiddleware(useScroll())}>
+      <Router history={browserHistory} render={applyRouterMiddleware(useScroll())}>
         <Route component={Layout}>
-          <IndexRoute component={Index} />
+          <Route path="/" component={Index} />
         </Route>
       </Router>
     </Provider>
   </AppContainer>
 )
 
-export default App;
+export default App
 ```
 
 ### `src/containers/Layout.js`
 ```js
-import React, { Component } from 'react';
-import { connect } from 'react-redux';
+import React from 'react';
 import { Link } from 'react-router';
 import Navbar from 'react-bootstrap/lib/Navbar';
 import Nav from 'react-bootstrap/lib/Nav';
@@ -381,25 +390,18 @@ import NavItem from 'react-bootstrap/lib/NavItem';
 import Button from 'react-bootstrap/lib/Button';
 import { LinkContainer } from 'react-router-bootstrap';
 
-class Layout extends Component {
-  
-  render() {
-    const { survey, children } = this.props;
-        
-    return (
-      <div>
-        <Navbar staticTop={true}>
-          
-          <Navbar.Header>
-            <Navbar.Brand>React Starter Project</Navbar.Brand>
-          </Navbar.Header>
+const Layout = ({ children }) => {
+  return (
+    <div>
+      <Navbar staticTop={true}>
+        <Navbar.Header>
+          <Navbar.Brand>React Starter Project</Navbar.Brand>
+        </Navbar.Header>
+      </Navbar>
 
-        </Navbar>
-
-        {children}
-      </div>
-    )
-  }
+      {children}
+    </div>
+  )
 }
 
 export default Layout
