@@ -23,7 +23,7 @@
       - [x] `autoprefixer`
     - [x] `sass-loader`
       - [x] `node-sass`
-      - [ ] `resolve-url-loader` (no longer used? - https://github.com/bholloway/resolve-url-loader)
+    - [x] `resolve-url-loader`
 - Plugins
   - [x] `extract-text-webpack-plugin`
   - [x] `html-webpack-plugin`
