@@ -414,3 +414,4 @@ export default Layout
 - https://github.com/erikras/react-redux-universal-hot-example
 - https://github.com/gaearon/react-hot-boilerplate
 - https://github.com/insin/nwb
+- https://github.com/vesparny/react-kickstart
