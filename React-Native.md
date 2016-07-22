@@ -22,6 +22,7 @@ UI
 - https://github.com/RepairShopr/react-native-signature-capture
 - https://github.com/halilb/react-native-textinput-effects
 - https://github.com/oblador/react-native-vector-icons
+- https://github.com/paramaggarwal/rn-paper-interface
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
