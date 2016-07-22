@@ -415,3 +415,4 @@ export default Layout
 - https://github.com/gaearon/react-hot-boilerplate
 - https://github.com/insin/nwb
 - https://github.com/vesparny/react-kickstart
+  - Testing with Ava, Sinon, and react-addons-test-utils
