@@ -314,6 +314,7 @@ Icons
 Other
 - https://github.com/gaearon/react-dnd
 - https://github.com/nfl/react-helmet
+- https://github.com/nfl/react-metrics
 - https://github.com/jasonslyvia/react-lazyload
 - https://github.com/mzabriskie/react-draggable
 - https://github.com/clauderic/react-sortable-hoc
