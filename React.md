@@ -309,6 +309,7 @@ Images
 Icons
 - https://github.com/gorangajic/react-icons
 - https://github.com/friktor/react-material-icons
+- https://github.com/andreypopp/react-fa (Font Awesome)
 
 Other
 - https://github.com/gaearon/react-dnd
