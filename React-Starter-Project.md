@@ -1,5 +1,5 @@
 
-## Development packages (`npm install --save-dev $PKG`)
+# Development packages (`npm install --save-dev $PKG`)
 ## Setup babel
 - Core
   - [x] `babel-core`
@@ -59,7 +59,7 @@
 
 ---
 
-## Production packages (`npm install --save $PKG`)
+# Production packages (`npm install --save $PKG`)
 
 ### React
 - [x] `react`
@@ -406,3 +406,10 @@ const Layout = ({ children }) => {
 
 export default Layout
 ```
+
+# Ideas
+- https://github.com/davezuko/react-redux-starter-kit
+- https://github.com/wbkd/react-starterkit
+- https://github.com/rauschma/react-starter-project
+- https://github.com/erikras/react-redux-universal-hot-example
+- https://github.com/gaearon/react-hot-boilerplate
