@@ -23,6 +23,7 @@ UI
 - https://github.com/halilb/react-native-textinput-effects
 - https://github.com/oblador/react-native-vector-icons
 - https://github.com/paramaggarwal/rn-paper-interface
+- https://github.com/brentvatne/react-native-video
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
