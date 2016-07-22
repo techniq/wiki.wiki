@@ -98,13 +98,16 @@ Videos
 
 ## Tools
 - https://github.com/gaearon/react-hot-loader
-- [React Storybook](https://github.com/kadirahq/react-storybook)
-- [Carte Blanche](https://github.com/carteb/carte-blanche)
 - [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
 - https://github.com/facebook/react/wiki/Complementary-Tools
 - https://github.com/andreypopp/autobind-decorator
 - https://github.com/yannickcr/eslint-plugin-react
 - [recompose](https://github.com/acdlite/recompose) - A React utility belt for function components and higher-order components
+
+Component viewing
+- [React Storybook](https://github.com/kadirahq/react-storybook)
+- [Carte Blanche](https://github.com/carteb/carte-blanche)
+- [Cosmos](https://github.com/skidding/cosmos)
 
 ## Performance / Debugging
 ### Articles
