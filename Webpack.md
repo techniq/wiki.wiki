@@ -2,6 +2,7 @@
 - https://github.com/petehunt/webpack-howto
 - http://andrejgajdos.com/setting-up-webpack-for-es6-react-sass-and-bootstrap/
 - [Advanced Frontend Optimization (with Webpack)](http://sokra.github.io/slides/frontend-optimize)
+- https://github.com/abhijeetNmishra/webpack-step-by-step
 
 Videos
 - [Using Webpack for Production JavaScript Applications](https://egghead.io/courses/using-webpack-for-production-javascript-applications)
