@@ -416,3 +416,4 @@ export default Layout
 - https://github.com/insin/nwb
 - https://github.com/vesparny/react-kickstart
   - Testing with Ava, Sinon, and react-addons-test-utils
+- https://github.com/mjackson/web-starter
