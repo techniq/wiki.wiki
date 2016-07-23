@@ -3,6 +3,7 @@
 - [Understanding React Redux connect()](https://gist.github.com/gaearon/1d19088790e70ac32ea636c025ba424e#file-connect-js)
 - [Managing your React state with Redux](https://onsen.io/blog/react-state-management-redux-store/)
 - [Explanation by Dan on Reddit](https://www.reddit.com/r/reactjs/comments/4npzq5/confused_redux_or_mobx/d46k2bl)
+- [6 lessons learned from going to production with React-Redux](https://medium.com/@royisch/6-lessons-learned-from-going-to-production-with-react-redux-19257f6724f6#.arexef6fk)
 
 ## Videos
 - [Getting Started with Redux](https://egghead.io/series/getting-started-with-redux)
