@@ -82,5 +82,9 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 - [Unique Constraint (i.e. Candidate Key) Support](https://data.uservoice.com/forums/72025-entity-framework-feature-suggestions/suggestions/1050579-unique-constraint-i-e-candidate-key-support)
 - [Digging in to Multi-Tenant Migrations with EF6 Alpha](http://thedatafarm.com/data-access/digging-in-to-multi-tenant-migrations-with-ef6-alpha/)
 
+## StackOverflow questions
+- [What is the equivalent of “CASE WHEN THEN” (T-SQL) with Entity Framework?](http://stackoverflow.com/questions/20496919/what-is-the-equivalent-of-case-when-then-t-sql-with-entity-framework)
+- [Using editable pivot with Entity Framework](http://stackoverflow.com/questions/28541084/using-editable-pivot-with-entity-framework)
+
 ## Reference
 - http://www.entityframeworktutorial.net/
