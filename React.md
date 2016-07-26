@@ -359,20 +359,20 @@ Non-DOM
 - http://swizec.com/blog/animating-with-react-redux-and-d3/swizec/6775
 - https://gist.github.com/chroth7/a56fafed1efc43737d11
 - https://medium.com/@ilikepiecharts/playing-with-d3-version-4-react-react-motion-3d04c6eb21c9#.y6khfjam9
-- https://github.com/bgrsquared/d3-react-squared
 - http://slides.com/shirleywu/deck#/
 - https://react.rocks/tag/D3
-- https://github.com/sghall/react-d3-transitions
 - http://formidable.com/blog/2015/05/21/react-d3-layouts/
 
 #### Libraries
 - http://formidable.com/open-source/victory/
+- https://github.com/sghall/react-d3-transitions
 - https://github.com/codesuki/react-d3-components
 - https://github.com/uber/react-vis
 - https://github.com/recharts/recharts
 - https://github.com/yang-wei/rd3 (forked from https://github.com/esbullington/react-d3)
 - https://github.com/react-d3-library/react-d3-library
 - https://github.com/AnSavvides/d3act
+- https://github.com/bgrsquared/d3-react-squared
 
 ### Other
 - https://github.com/borisyankov/react-sparklines
