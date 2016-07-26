@@ -276,6 +276,7 @@ User interface
 - https://github.com/AdeleD/react-paginate
 - https://github.com/reactjs/react-modal
 - https://github.com/tomkp/react-split-pane
+- https://github.com/philholden/subdivide
 
 Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
