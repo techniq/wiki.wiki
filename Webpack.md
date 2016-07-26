@@ -4,6 +4,7 @@
 - [Advanced Frontend Optimization (with Webpack)](http://sokra.github.io/slides/frontend-optimize)
 - https://github.com/abhijeetNmishra/webpack-step-by-step
 - http://www.pro-react.com/materials/appendixA/
+- http://survivejs.com/webpack/
 
 Videos
 - [Using Webpack for Production JavaScript Applications](https://egghead.io/courses/using-webpack-for-production-javascript-applications)
