@@ -3,6 +3,8 @@
 - [Your first offline web app](https://developers.google.com/web/fundamentals/getting-started/your-first-offline-web-app/?hl=en)
 - [Introduction to Service Worker](http://www.html5rocks.com/en/tutorials/service-worker/introduction/)
 - [Is ServiceWorker Ready](https://jakearchibald.github.io/isserviceworkerready/index.html)
+- [ServiceWorker: A Basic Guide to BackgroundSync](https://ponyfoo.com/articles/backgroundsync)
+- [Separating Concerns through Service Worker Helpers](https://medium.com/ben-and-dion/separating-concerns-through-service-worker-helpers-393ee5d67355#.hesgp5d2i)
 
 Videos
 - [Instant Loading: Building offline-first Progressive Web Apps - Google I/O 2016](https://www.youtube.com/watch?v=cmGr0RszHc8)
