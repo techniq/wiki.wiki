@@ -108,6 +108,7 @@ Component viewing
 - [React Storybook](https://github.com/kadirahq/react-storybook)
 - [Carte Blanche](https://github.com/carteb/carte-blanche)
 - [Cosmos](https://github.com/skidding/cosmos)
+- [ui-harness](https://github.com/philcockfield/ui-harness)
 
 ## Performance / Debugging
 ### Articles
@@ -347,8 +348,9 @@ Non-DOM
     - [scroll-behavior](https://github.com/taion/scroll-behavior)
   - [react-router-role-authorization](https://github.com/burczu/react-router-role-authorization)
 
-## D3
-- http://formidable.com/open-source/victory/
+## Visualizations
+### d3
+#### Articles
 - https://github.com/joelburget/d4
 - http://oli.me.uk/2015/09/09/d3-within-react-the-right-way/
 - http://blog.krawaller.se/posts/using-d3-js-with-animations-in-react/
@@ -362,6 +364,18 @@ Non-DOM
 - https://react.rocks/tag/D3
 - https://github.com/sghall/react-d3-transitions
 - http://formidable.com/blog/2015/05/21/react-d3-layouts/
+
+#### Libraries
+- http://formidable.com/open-source/victory/
+- https://github.com/codesuki/react-d3-components
+- https://github.com/uber/react-vis
+- https://github.com/recharts/recharts
+- https://github.com/yang-wei/rd3 (forked from https://github.com/esbullington/react-d3)
+- https://github.com/react-d3-library/react-d3-library
+- https://github.com/AnSavvides/d3act
+
+### Other
+- https://github.com/borisyankov/react-sparklines
 
 ## Building
 - Babel
