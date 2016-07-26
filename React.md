@@ -307,6 +307,7 @@ Input
 Images
 - https://github.com/jossmac/react-images
 - https://github.com/neptunian/react-photo-gallery
+- https://github.com/xiaolin/react-image-gallery
 
 Icons
 - https://github.com/gorangajic/react-icons
@@ -322,11 +323,15 @@ Other
 - https://github.com/clauderic/react-sortable-hoc
 - https://github.com/dantrain/react-stonecutter
 - https://github.com/roylee0704/react-flexbox-grid
+- https://github.com/istarkov/google-map-react
+- https://github.com/ctrlplusb/react-sizeme
 
 Developer
 - https://github.com/xyc/react-inspector
 - https://github.com/FormidableLabs/component-playground
 - https://github.com/joelburget/react-live-editor
+- https://github.com/team-gryff/react-monocle
+- https://github.com/lahmatiy/component-inspector
 
 Non-DOM
 - https://facebook.github.io/react-native/
