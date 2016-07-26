@@ -20,6 +20,7 @@ Tutorials
 - [Egghead cheatsheet](https://egghead.io/react-redux-cheatsheets)
 - [Build your first React Redux Application](http://codepen.io/allanpope/post/build-react-redux-component)
 - https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c
+- https://www.ckl.io/blog/3-simple-steps-to-improve-react-redux-code/
 
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
