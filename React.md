@@ -376,6 +376,7 @@ Non-DOM
 
 ### Other
 - https://github.com/borisyankov/react-sparklines
+- https://github.com/patientslikeme/react-calendar-heatmap
 
 ## Building
 - Babel
