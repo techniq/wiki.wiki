@@ -1,3 +1,5 @@
+- https://github.com/ericelliott/essential-javascript-links
+
 ## ES5
 - [A re-introduction to JavaScript (JS tutorial)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
 - [You might not need underscore](https://www.reindex.io/blog/you-might-not-need-underscore/)
