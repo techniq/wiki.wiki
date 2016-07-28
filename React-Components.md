@@ -75,11 +75,11 @@
 - http://formidable.com/blog/2015/05/21/react-d3-layouts/
 
 #### Libraries
+- https://github.com/recharts/recharts
 - http://formidable.com/open-source/victory/
 - https://github.com/sghall/react-d3-transitions
 - https://github.com/codesuki/react-d3-components
 - https://github.com/uber/react-vis
-- https://github.com/recharts/recharts
 - https://github.com/yang-wei/rd3 (forked from https://github.com/esbullington/react-d3)
 - https://github.com/react-d3-library/react-d3-library
 - https://github.com/AnSavvides/d3act
