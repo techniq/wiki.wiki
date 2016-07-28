@@ -1,0 +1,130 @@
+## Collection
+- https://js.coach/react (old: https://react.parts)
+- https://github.com/react-bootstrap/react-bootstrap
+  - https://github.com/react-bootstrap/react-router-bootstrap
+- http://www.material-ui.com/#/
+- https://github.com/tleunen/react-mdl
+- https://github.com/react-toolbox/react-toolbox
+- https://www.muicss.com/docs/v1/react/introduction
+- http://elemental-ui.com/
+- http://www.grommet.io/docs/develop/
+
+## User interface
+- https://github.com/FormidableLabs/spectacle
+  - https://github.com/thejameskyle/spectacle-code-slide
+- https://github.com/keyanzhang/react-atv-img
+- https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
+- https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
+- http://orbjs.net/ - pivot table
+- https://github.com/chenglou/react-treeview
+- https://github.com/oliviertassinari/react-swipeable-views
+- https://github.com/AdeleD/react-paginate
+- https://github.com/reactjs/react-modal
+- https://github.com/tomkp/react-split-pane
+- https://github.com/philholden/subdivide
+
+## Progress bar
+- https://github.com/kimmobrunfeldt/react-progressbar.js
+- https://github.com/milworm/react-progress-2
+- https://github.com/vn38minhtran/react-progress-bar-plus
+- https://github.com/react-component/progress
+
+## React to scroll
+- https://github.com/brigade/react-waypoint
+- https://github.com/captivationsoftware/react-sticky
+- https://github.com/yahoo/react-stickynode
+
+## Input
+- https://github.com/prometheusresearch/react-forms
+- https://github.com/christianalfoni/formsy-react
+  - https://github.com/mbrookes/formsy-material-ui
+  - https://github.com/twisty/formsy-react-components
+- https://github.com/ffxsam/formous
+- https://github.com/mathieudutour/react-progress-button
+- https://github.com/JedWatson/react-select
+- https://github.com/HubSpot/react-select-plus/
+- https://github.com/furqanZafar/react-selectize
+- https://github.com/chenglou/react-radio-group
+- https://github.com/alexkuz/react-input-enhancements
+- https://github.com/Hacker0x01/react-datepicker
+- https://github.com/airbnb/rheostat - A mobile, tablet, desktop, and accessible slider for the web.
+
+## Images
+- https://github.com/jossmac/react-images
+- https://github.com/neptunian/react-photo-gallery
+- https://github.com/xiaolin/react-image-gallery
+
+## Icons
+- https://github.com/gorangajic/react-icons
+- https://github.com/friktor/react-material-icons
+- https://github.com/andreypopp/react-fa (Font Awesome)
+
+## Visualizations
+### d3
+#### Articles
+- https://github.com/joelburget/d4
+- http://oli.me.uk/2015/09/09/d3-within-react-the-right-way/
+- http://blog.krawaller.se/posts/using-d3-js-with-animations-in-react/
+- http://swizec.com/blog/using-d3js-transitions-in-react/swizec/6797
+- http://swizec.com/blog/how-to-make-a-piechart-using-react-and-d3/will/6785
+- http://swizec.com/blog/animating-with-react-redux-and-d3/swizec/6775
+- https://gist.github.com/chroth7/a56fafed1efc43737d11
+- https://medium.com/@ilikepiecharts/playing-with-d3-version-4-react-react-motion-3d04c6eb21c9#.y6khfjam9
+- http://slides.com/shirleywu/deck#/
+- https://react.rocks/tag/D3
+- http://formidable.com/blog/2015/05/21/react-d3-layouts/
+
+#### Libraries
+- http://formidable.com/open-source/victory/
+- https://github.com/sghall/react-d3-transitions
+- https://github.com/codesuki/react-d3-components
+- https://github.com/uber/react-vis
+- https://github.com/recharts/recharts
+- https://github.com/yang-wei/rd3 (forked from https://github.com/esbullington/react-d3)
+- https://github.com/react-d3-library/react-d3-library
+- https://github.com/AnSavvides/d3act
+- https://github.com/bgrsquared/d3-react-squared
+
+### Other
+- https://github.com/borisyankov/react-sparklines
+- https://github.com/patientslikeme/react-calendar-heatmap
+
+## Other
+- https://github.com/gaearon/react-dnd
+- https://github.com/nfl/react-helmet
+- https://github.com/nfl/react-metrics
+- https://github.com/jasonslyvia/react-lazyload
+- https://github.com/mzabriskie/react-draggable
+- https://github.com/clauderic/react-sortable-hoc
+- https://github.com/dantrain/react-stonecutter
+- https://github.com/roylee0704/react-flexbox-grid
+- https://github.com/istarkov/google-map-react
+- https://github.com/ctrlplusb/react-sizeme
+
+## Developer
+- https://github.com/xyc/react-inspector
+- https://github.com/FormidableLabs/component-playground
+- https://github.com/joelburget/react-live-editor
+- https://github.com/team-gryff/react-monocle
+- https://github.com/lahmatiy/component-inspector
+
+## Non-DOM
+- https://facebook.github.io/react-native/
+- https://github.com/Izzimach/react-three
+- https://github.com/Flipboard/react-canvas
+- https://github.com/lavrton/react-konva (canvas)
+- https://github.com/iamdustan/react-hardware
+
+## React Router
+- https://github.com/reactjs/react-router-tutorial
+- [react-router](https://github.com/reactjs/react-router)
+  - [react-router-redux](https://github.com/reactjs/react-router-redux)
+  - [react-router-transition](https://github.com/maisano/react-router-transition)
+  - [react-router-apply-middleware](https://github.com/ryanflorence/react-router-apply-middleware)
+  - [use-named-routed](https://github.com/taion/use-named-routes)
+  - [react-router-relative-links](https://github.com/ryanflorence/react-router-relative-links)
+  - [async-props](https://github.com/ryanflorence/async-props)
+  - [react-router-transition](https://github.com/maisano/react-router-transition)
+  - [react-router-scroll](https://github.com/taion/react-router-scroll)
+    - [scroll-behavior](https://github.com/taion/scroll-behavior)
+  - [react-router-role-authorization](https://github.com/burczu/react-router-role-authorization)
