@@ -28,6 +28,7 @@
 - https://github.com/milworm/react-progress-2
 - https://github.com/vn38minhtran/react-progress-bar-plus
 - https://github.com/react-component/progress
+- https://github.com/wangzuo/react-progress-label
 
 ## React to scroll
 - https://github.com/brigade/react-waypoint
