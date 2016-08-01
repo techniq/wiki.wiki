@@ -87,18 +87,6 @@ module.exports = {
 - https://github.com/js-dxtools/webpack-validator
 - https://github.com/henrikjoreteg/hjs-webpack
 
-## Setup Bootstrap and Font Awesome
-- Initial loaders
-  - `npm install --save-dev style-loader css-loader postcss-loader sass-loader node-sass resolve-url-loader url-loader file-loader`
-- Bootstrap
-  - `npm install --save-dev bootstrap-loader`
-  - `npm install --save bootstrap-sass`
-  - add `bootstrap-loader` to `entry` section of `webpack.config.js` (before app)
-- Font Awesome
-  - `npm install --save-dev font-awesome-loader`
-  - `npm install --save font-awesome'
-  - add `font-awesome-loader` to `entry` section of `webpack.config.js` (before app)
-
 ## Webpack 2
 - [What's new in webpack 2](https://gist.github.com/sokra/27b24881210b56bbaff7)
 - [Webpack 2 Tree Shaking Configuration](http://moduscreate.com/webpack-2-tree-shaking-configuration/)
