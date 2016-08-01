@@ -23,6 +23,7 @@
     - [[Immutable Javascript]]
     - [[Polymer]]
     - [[React]]
+      - [[React Components]]
       - [[React Native]]
     - [[Redux]]
     - [[Webpack]]
