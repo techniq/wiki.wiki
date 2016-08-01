@@ -27,6 +27,9 @@ html {
 - https://github.com/philipwalton/flexbugs
 - [Flexbox playground](http://codepen.io/enxaneta/full/adLPwv/)
 
+## Background properties
+- [The Background Properties](https://bitsofco.de/the-background-properties/?utm_source=codropscollective)
+
 ## Center a fixed position element
 Center horizontally and vertically
 ```css
