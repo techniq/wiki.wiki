@@ -24,6 +24,7 @@
 - [ES6 Overview in 350 Bullet Points](https://ponyfoo.com/articles/es6)
 - http://stack.formidable.com/es6-interactive-guide/#/
 - https://jsfeatures.in/ES6
+- http://es6-features.org
 
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
