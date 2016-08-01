@@ -90,6 +90,10 @@
 - https://github.com/borisyankov/react-sparklines
 - https://github.com/patientslikeme/react-calendar-heatmap
 
+## SVG
+- https://github.com/moarwick/react-mt-svg-lines
+- http://codepen.io/anthonydugois/full/mewdyZ
+
 ## Other
 - https://github.com/gaearon/react-dnd
 - https://github.com/nfl/react-helmet
