@@ -90,3 +90,6 @@ module.exports = {
 ## Webpack 2
 - [What's new in webpack 2](https://gist.github.com/sokra/27b24881210b56bbaff7)
 - [Webpack 2 Tree Shaking Configuration](http://moduscreate.com/webpack-2-tree-shaking-configuration/)
+
+## Reference
+- https://github.com/d3viant0ne/awesome-webpack
