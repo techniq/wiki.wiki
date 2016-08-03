@@ -137,6 +137,12 @@ function groupBy(arr, propName) {
 }
 ```
 
+## Sort array of objects by property
+```js
+arr.sort((a,b) => (a.prop > b.prop) ? 1 : (a.prop < b.prop ) ? -1 : 0); 
+```
+- http://stackoverflow.com/questions/1129216/sort-array-of-objects-by-string-property-value-in-javascript
+
 ## Shallow copy/clone
 ```js
 var original = new SomeClass(/*...*/);
