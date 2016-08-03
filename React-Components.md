@@ -135,3 +135,5 @@
   - Animation
     - [Example](https://github.com/reactjs/react-router/blob/master/examples/animations/app.js)
     - [react-router-transition](https://github.com/maisano/react-router-transition)
+    - [react-easy-transition](https://github.com/misterfresh/react-easy-transition)
+    - [Issue with examples](https://github.com/reactjs/react-router/issues/17)
