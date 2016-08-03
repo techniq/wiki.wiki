@@ -79,7 +79,17 @@ Center horizontally and vertically using Flexbox container (IE10+ with prefixes)
 - http://codepen.io/shshaw/full/gEiDt
 
 ## Full Width Containers in Limited Width Parents
-- https://css-tricks.com/full-width-containers-limited-width-parents/
+```css
+.full-width {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+```
+- More options: https://css-tricks.com/full-width-containers-limited-width-parents/
 
 ## Shapes
 ```css
