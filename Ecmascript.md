@@ -33,6 +33,7 @@
 - [HTML5 Rocks article](http://www.html5rocks.com/en/tutorials/es6/promises/)
 - [Promise-based functions should not throw exceptions](http://www.2ality.com/2016/03/promise-rejections-vs-exceptions.html)
 - [Tracking unhandled rejected Promises](http://www.2ality.com/2016/04/unhandled-rejections.html)
+- [We have a problem with promises](https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html)
 - [MDN docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 
 ## Template Literals
