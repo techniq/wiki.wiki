@@ -18,6 +18,7 @@ JSON.parse(document.body.innerText)
 - https://davidwalsh.name/fetch
 - [polyfill](https://github.com/github/fetch)
 - [Browser support](http://caniuse.com/#feat=fetch)
+- https://github.com/mjackson/http-client - Compose HTTP clients using JavaScript's fetch API
 
 ## URLSearchParams
 - [Easy URL manipulation with URLSearchParams](https://developers.google.com/web/updates/2016/01/urlsearchparams)
