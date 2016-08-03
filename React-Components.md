@@ -125,12 +125,13 @@
 - https://github.com/reactjs/react-router-tutorial
 - [react-router](https://github.com/reactjs/react-router)
   - [react-router-redux](https://github.com/reactjs/react-router-redux)
-  - [react-router-transition](https://github.com/maisano/react-router-transition)
   - [react-router-apply-middleware](https://github.com/ryanflorence/react-router-apply-middleware)
   - [use-named-routed](https://github.com/taion/use-named-routes)
   - [react-router-relative-links](https://github.com/ryanflorence/react-router-relative-links)
   - [async-props](https://github.com/ryanflorence/async-props)
-  - [react-router-transition](https://github.com/maisano/react-router-transition)
   - [react-router-scroll](https://github.com/taion/react-router-scroll)
     - [scroll-behavior](https://github.com/taion/scroll-behavior)
   - [react-router-role-authorization](https://github.com/burczu/react-router-role-authorization)
+  - Animation
+    - [Example](https://github.com/reactjs/react-router/blob/master/examples/animations/app.js)
+    - [react-router-transition](https://github.com/maisano/react-router-transition)
