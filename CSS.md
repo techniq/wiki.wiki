@@ -32,14 +32,14 @@ html {
 
 ## Center a fixed position element
 Center horizontally and vertically
-```css
+```scss
 .fixed-center {
   position: fixed;
   width: 500px;
   height: 200px;
   top: 50%;
   left: 50%;
-  margin-top: -100px; // Negative half of height.
+  margin-top: -100px;  // Negative half of height.
   margin-left: -250px; // Negative half of width.
 }
 ```
@@ -77,6 +77,9 @@ Center horizontally and vertically using Flexbox container (IE10+ with prefixes)
 ```
 - http://stackoverflow.com/questions/2005954/center-a-positionfixed-element
 - http://codepen.io/shshaw/full/gEiDt
+
+## Full Width Containers in Limited Width Parents
+- https://css-tricks.com/full-width-containers-limited-width-parents/
 
 ## Shapes
 ```css
