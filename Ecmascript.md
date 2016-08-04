@@ -26,6 +26,9 @@
 - https://jsfeatures.in/ES6
 - http://es6-features.org
 
+Videos
+- [ES2015 & Beyond with Jay Phelps at Modern Web UI](https://www.youtube.com/watch?v=6P7hwhvlwig&list=WL&index=5)
+
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
 
