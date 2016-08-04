@@ -15,6 +15,7 @@
   - [[Observables]]
   - [[Web APIs]]
 - Web
+  - [[Canvas]]
   - [[CSS]]
   - [[HTTP]]
   - Libraries
