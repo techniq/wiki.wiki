@@ -37,6 +37,7 @@
 - [redux-rx](https://github.com/acdlite/redux-rx) - RxJS utilities for Redux
 - [redux-observable](https://github.com/redux-observable/redux-observable)
 - https://github.com/fullstackreact/redux-modules
+- https://github.com/mjrussell/redux-auth-wrapper
 
 Persist state
 - [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
