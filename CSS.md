@@ -253,6 +253,9 @@ a[href^="http"]:empty::before {
 - JSPM
   - https://github.com/geelen/jspm-loader-css
   - https://github.com/geelen/jspm-loader-css-modules
+- Babel
+  - https://github.com/michalkvasnicak/babel-plugin-css-modules-transform
+    - https://github.com/css-modules/css-modules-require-hook
 - [react-pacomo](https://github.com/unicorn-standard/react-pacomo) - transform component `className` props without a build step
 
 ## Resources
