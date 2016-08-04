@@ -250,6 +250,7 @@ a[href^="http"]:empty::before {
 ## Modules
 - Webpack
   - https://github.com/webpack/css-loader
+    - https://github.com/gajus/react-css-modules
 - JSPM
   - https://github.com/geelen/jspm-loader-css
   - https://github.com/geelen/jspm-loader-css-modules
