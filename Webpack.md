@@ -45,6 +45,7 @@ Videos
 - `webpack.optimize.UglifyJsPlugin`
 - https://github.com/NekR/offline-plugin - Offline plugin (ServiceWorker, AppCache) for webpack
 - https://github.com/diurnalist/chunk-manifest-webpack-plugin - Allows exporting a manifest that maps entry chunk names to their output files, instead of keeping the mapping inside the webpack bootstrap
+- https://github.com/kossnocorp/assets-webpack-plugin
 
 ## Development
 - https://webpack.github.io/docs/webpack-dev-server.html
