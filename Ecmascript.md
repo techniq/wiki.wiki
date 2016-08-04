@@ -202,6 +202,11 @@ Random
 - [COLOURlovers](http://www.colourlovers.com/palettes)
 - http://mediatemple.net/blog/tips/building-concentric-circles-with-nice-color-palettes-for-fun-and-science/
 
+## Dates
+Libraries
+- http://momentjs.com/
+- https://github.com/taylorhakes/fecha
+
 ## Reference
 - https://github.com/hemanth/functional-programming-jargon
 - [AlgorithmVisualizer](http://jasonpark.me/AlgorithmVisualizer/)
