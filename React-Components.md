@@ -22,6 +22,7 @@
 - https://github.com/reactjs/react-modal
 - https://github.com/tomkp/react-split-pane
 - https://github.com/philholden/subdivide
+- https://facebook.github.io/fixed-data-table/
 
 ## Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
