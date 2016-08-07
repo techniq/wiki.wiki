@@ -62,6 +62,7 @@ Videos
 - https://github.com/FormidableLabs/inspectpack
 - [Webpack Optimize Example](https://github.com/FrendEr/webpack-optimize-example)
 - [A production-ready realtime SaaS with webpack](https://medium.com/@matt.krick/a-production-ready-realtime-saas-with-webpack-7b11ba2fa5b0#.ey3tlfhhb)
+- [Manually Tuning Webpack Builds](https://medium.com/@xjamundx/manually-tuning-webpack-builds-284923f47f44#.vpuymgnh8)
 
 ## Sample config
 ```js
