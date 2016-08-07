@@ -42,6 +42,7 @@
   - https://github.com/mbrookes/formsy-material-ui
   - https://github.com/twisty/formsy-react-components
 - https://github.com/ffxsam/formous
+- https://github.com/davezuko/react-reformed
 - https://github.com/mathieudutour/react-progress-button
 - https://github.com/JedWatson/react-select
 - https://github.com/HubSpot/react-select-plus/
