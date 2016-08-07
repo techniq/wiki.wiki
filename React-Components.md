@@ -56,6 +56,7 @@
 - https://github.com/jossmac/react-images
 - https://github.com/neptunian/react-photo-gallery
 - https://github.com/xiaolin/react-image-gallery
+- https://github.com/MattMcFarland/react-darkroom
 
 ## Icons
 - https://github.com/gorangajic/react-icons
