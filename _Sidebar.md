@@ -17,6 +17,7 @@
 - Web
   - [[Canvas]]
   - [[CSS]]
+  - [[Fonts|Web Fonts]]
   - [[HTTP]]
   - Libraries
     - [[Angular]]
