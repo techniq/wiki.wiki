@@ -238,6 +238,9 @@ a[href^="http"]:empty::before {
 - http://tympanus.net/Development/CreativeButtons/
 - http://tympanus.net/Development/IconHoverEffects/
 
+## Animations
+- https://github.com/sparkbox/bouncy-ball - Kind of like TodoMVC, but for web animation
+
 ## Bootstrap
 - http://getbootstrap.com/
 - http://fezvrasta.github.io/bootstrap-material-design/bootstrap-elements.html
