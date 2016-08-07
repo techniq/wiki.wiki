@@ -96,6 +96,11 @@
 - https://github.com/moarwick/react-mt-svg-lines
 - http://codepen.io/anthonydugois/full/mewdyZ
 
+## Layout
+- https://github.com/ReactTraining/react-media
+- https://github.com/dantrain/react-stonecutter
+- https://github.com/roylee0704/react-flexbox-grid
+
 ## Other
 - https://github.com/gaearon/react-dnd
 - https://github.com/nfl/react-helmet
@@ -103,8 +108,6 @@
 - https://github.com/jasonslyvia/react-lazyload
 - https://github.com/mzabriskie/react-draggable
 - https://github.com/clauderic/react-sortable-hoc
-- https://github.com/dantrain/react-stonecutter
-- https://github.com/roylee0704/react-flexbox-grid
 - https://github.com/istarkov/google-map-react
 - https://github.com/ctrlplusb/react-sizeme
 - https://github.com/smartprogress/react-relative-portal
