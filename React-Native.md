@@ -27,6 +27,7 @@ UI
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
+- https://github.com/ayoubdev/react-native-responsive
 
 ## Tools
 - https://github.com/skellock/reactotron
