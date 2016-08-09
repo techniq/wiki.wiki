@@ -234,6 +234,7 @@ Related
 - Comparison
   - https://github.com/MicheleBertoli/css-in-js
   - https://github.com/FormidableLabs/radium/blob/master/docs/comparison/README.md
+  - http://andrewhfarmer.com/how-to-style-react/
 - https://github.com/Khan/aphrodite
 - https://github.com/FormidableLabs/radium
 - https://github.com/js-next/react-style
