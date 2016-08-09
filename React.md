@@ -231,8 +231,11 @@ Related
 - https://speakerdeck.com/vjeux/react-css-in-js
 
 ### Libraries
-- [Comparison of CSS in JS Libraries for React](https://github.com/FormidableLabs/radium/blob/master/docs/comparison/README.md)
-- [Radium](https://github.com/FormidableLabs/radium)
+- Comparison
+  - https://github.com/MicheleBertoli/css-in-js
+  - https://github.com/FormidableLabs/radium/blob/master/docs/comparison/README.md
+- https://github.com/Khan/aphrodite
+- https://github.com/FormidableLabs/radium
 - https://github.com/js-next/react-style
 - https://github.com/petehunt/jsxstyle
 - https://github.com/Wildhoney/ReactShadow
