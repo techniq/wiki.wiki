@@ -241,6 +241,7 @@ Related
 - https://github.com/FormidableLabs/radium
 - https://github.com/js-next/react-style
 - https://github.com/petehunt/jsxstyle
+- https://github.com/cssinjs/jss
 - https://github.com/Wildhoney/ReactShadow
 - [color](https://github.com/Qix-/color) - https://github.com/Qix-/color
 
