@@ -235,6 +235,7 @@ Related
   - https://github.com/MicheleBertoli/css-in-js
   - https://github.com/FormidableLabs/radium/blob/master/docs/comparison/README.md
   - http://andrewhfarmer.com/how-to-style-react/
+  - [Q&A: Aphrodite vs. Radium](https://www.briefs.fm/3-minutes-with-kent/28)
 - https://github.com/Khan/aphrodite
 - https://github.com/FormidableLabs/radium
 - https://github.com/js-next/react-style
