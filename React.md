@@ -235,8 +235,10 @@ Related
   - https://github.com/MicheleBertoli/css-in-js
   - https://github.com/FormidableLabs/radium/blob/master/docs/comparison/README.md
   - http://andrewhfarmer.com/how-to-style-react/
-  - [Q&A: Aphrodite vs. Radium](https://www.briefs.fm/3-minutes-with-kent/28)
+  - [Aphrodite vs. Radium](https://www.briefs.fm/3-minutes-with-kent/28)
   - [Aphrodite vs. JSS](https://medium.com/@oleg008/aphrodite-vs-jss-a15761b91ee3#.eldmduqia)
+  - [Inline CSS at Khan Academy: Aphrodite](http://engineering.khanacademy.org/posts/aphrodite-inline-css.htm)
+  - [React Inline Styles are Fundamentally Flawed](https://byjoeybaker.com/react-inline-styles)
 - https://github.com/Khan/aphrodite
 - https://github.com/FormidableLabs/radium
 - https://github.com/js-next/react-style
