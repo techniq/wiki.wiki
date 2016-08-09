@@ -104,6 +104,7 @@
 
 ## Other
 - https://github.com/gaearon/react-dnd
+- https://github.com/okonet/react-dropzone
 - https://github.com/nfl/react-helmet
 - https://github.com/nfl/react-metrics
 - https://github.com/jasonslyvia/react-lazyload
