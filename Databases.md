@@ -4,6 +4,7 @@
 - [Permissions](#permissions)
 - [Create view](#create-view)
 - Columns
+  - [Add column](#add-column)
   - [Renaming a column](#renaming-a-column-changing-its-data-type-and-optionally-changing-the-column-order)
   - [Change data type](#changing-a-columns-data-type-and-optionally-changing-the-column-order)
   - [Adding/removing defaults](#addingremoving-defaults-on-a-column)
@@ -167,6 +168,11 @@ CREATE VIEW dbo.view_name AS <select_statement>
 - http://dev.mysql.com/doc/refman/5.7/en/create-view.html
 - https://msdn.microsoft.com/en-us/library/ms187956.aspx
 - http://stackoverflow.com/questions/18534919/how-to-make-create-or-replace-view-work-in-sql-server
+
+### Add column
+```sql
+ALTER TABLE "table_name" ADD [COLUMN] "column_name" column_definition NULL
+```
 
 ### Adding/removing defaults on a column
 ```sql
