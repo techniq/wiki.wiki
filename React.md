@@ -243,6 +243,7 @@ Related
 - https://github.com/cssinjs/jss
 - https://github.com/Khan/aphrodite
 - https://github.com/FormidableLabs/radium
+- https://github.com/krasimir/cssx
 - https://github.com/js-next/react-style
 - https://github.com/petehunt/jsxstyle
 - https://github.com/Wildhoney/ReactShadow
