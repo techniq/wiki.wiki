@@ -239,11 +239,12 @@ Related
   - [Aphrodite vs. JSS](https://medium.com/@oleg008/aphrodite-vs-jss-a15761b91ee3#.eldmduqia)
   - [Inline CSS at Khan Academy: Aphrodite](http://engineering.khanacademy.org/posts/aphrodite-inline-css.htm)
   - [React Inline Styles are Fundamentally Flawed](https://byjoeybaker.com/react-inline-styles)
+  - [JSS Benefits](https://github.com/cssinjs/jss/blob/master/docs/benefits.md)
+- https://github.com/cssinjs/jss
 - https://github.com/Khan/aphrodite
 - https://github.com/FormidableLabs/radium
 - https://github.com/js-next/react-style
 - https://github.com/petehunt/jsxstyle
-- https://github.com/cssinjs/jss
 - https://github.com/Wildhoney/ReactShadow
 - [color](https://github.com/Qix-/color) - https://github.com/Qix-/color
 
