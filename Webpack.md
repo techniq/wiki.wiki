@@ -94,3 +94,4 @@ module.exports = {
 
 ## Reference
 - https://github.com/d3viant0ne/awesome-webpack
+- [browserify for webpack users](https://gist.github.com/substack/68f8d502be42d5cd4942)
