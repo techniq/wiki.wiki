@@ -92,6 +92,9 @@ module.exports = {
 - [What's new in webpack 2](https://gist.github.com/sokra/27b24881210b56bbaff7)
 - [Webpack 2 Tree Shaking Configuration](http://moduscreate.com/webpack-2-tree-shaking-configuration/)
 
+## Comparison articles
+- [browserify for webpack users](https://gist.github.com/substack/68f8d502be42d5cd4942)
+- [The cost of small modules](https://nolanlawson.com/2016/08/15/the-cost-of-small-modules/)
+
 ## Reference
 - https://github.com/d3viant0ne/awesome-webpack
-- [browserify for webpack users](https://gist.github.com/substack/68f8d502be42d5cd4942)
