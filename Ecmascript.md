@@ -207,6 +207,9 @@ Libraries
 - http://momentjs.com/
 - https://github.com/taylorhakes/fecha
 
+## Data Structures
+- [Data Structures in JavaScript](http://blog.benoitvallon.com/category/data-structures-in-javascript/)
+
 ## Reference
 - https://github.com/hemanth/functional-programming-jargon
 - [AlgorithmVisualizer](http://jasonpark.me/AlgorithmVisualizer/)
