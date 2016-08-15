@@ -31,8 +31,7 @@ Videos
   - https://github.com/webpack/file-loader
   - https://github.com/webpack/extract-text-webpack-plugin
   - https://github.com/peerigon/extract-loader
-  - https://github.com/shakacode/bootstrap-loader
-  - https://github.com/shakacode/font-awesome-loader
+  - https://github.com/webpack/worker-loader
 
 ## Plugins
 - [Using Plugins](http://webpack.github.io/docs/using-plugins.html)
