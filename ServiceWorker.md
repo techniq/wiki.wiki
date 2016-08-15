@@ -17,4 +17,5 @@ Lessons
 ## Libraries
 - [sw-toolbox](https://github.com/GoogleChrome/sw-toolbox)
 - [sw-precache](https://github.com/GoogleChrome/sw-precache)
+- [sw-delta](https://github.com/gmetais/sw-delta)
 - https://developers.google.com/web/tools/service-worker-libraries/?hl=en
