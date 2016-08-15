@@ -419,3 +419,4 @@ export default Layout
 - https://github.com/mjackson/web-starter
 - https://github.com/kentcdodds/es6-todomvc/blob/ae037f0341286bc8dec43be029b46d450b00cb18/webpack.config.js
   - webpack-runtime chunk, OfflinePlugin, CompressionWebpackPlugin, ProgressPlugin, webpackValidator
+- https://github.com/mozilla/neo
