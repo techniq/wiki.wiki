@@ -1,3 +1,12 @@
+## Parts
+- [Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/products/2348?gclid=Cj0KEQjw88q9BRDB5qLcwLXr7_sBEiQAZsGja7tGhME5O6UWsvq0xgH9fu_P6XwkDCOSk8r9_-aCP5kaAnMb8P8HAQ) - $22.50
+- [Adafruit Motor/Stepper/Servo Shield for Arduino v2 Kit - v2.3](https://www.adafruit.com/products/1438?gclid=Cj0KEQjw88q9BRDB5qLcwLXr7_sBEiQAZsGja5TfupjZpqQ3O-G0QEcChA8c_h4l0XaP9bA_b6UATBkaAoET8P8HAQ) - $19.95
+- [Pololu DRV8835 Dual Motor Driver Kit for Raspberry Pi](https://www.pololu.com/product/2753) - $7.49
+
+## Articles
+- [Adafruit's Raspberry Pi Lesson 9. Controlling a DC Motor](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-9-controlling-a-dc-motor/overview)
+- [DC Motor Control with Raspberry Pi](http://circuitdigest.com/microcontroller-projects/controlling-dc-motor-using-raspberry-pi)
+
 ## Calculations
 - [Physics of the Flywheel Launcher](http://www.vexforum.com/index.php/14274-physics-of-the-flywheel-launcher/0)
 - [Speed versus RPM calculator](https://wahiduddin.net/calc/calc_speed_rpm.htm)
