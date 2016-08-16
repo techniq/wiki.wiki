@@ -4,6 +4,7 @@
 - [Pololu DRV8835 Dual Motor Driver Kit for Raspberry Pi](https://www.pololu.com/product/2753) - $7.49
 
 ## Articles
+- [Tennis Ball Machine (flickr album)](https://www.flickr.com/photos/76392020@N00/sets/72157594382860245/detail/)
 - [Adafruit's Raspberry Pi Lesson 9. Controlling a DC Motor](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-9-controlling-a-dc-motor/overview)
 - [DC Motor Control with Raspberry Pi](http://circuitdigest.com/microcontroller-projects/controlling-dc-motor-using-raspberry-pi)
 
