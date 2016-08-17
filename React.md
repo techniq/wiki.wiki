@@ -32,7 +32,11 @@ Videos
 - [Andrew Clark - Recomposing your React application at react-europe 2016](https://www.youtube.com/watch?v=zD_judE-bXk) - Higher-Order Components
 - [Build Your First React.js App](https://egghead.io/courses/build-your-first-react-js-application?utm_content=bufferb4bda&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
+## Reference
+- http://reactcheatsheet.com/
+
 ## Starter projects
+- https://github.com/facebookincubator/create-react-app
 - https://github.com/mxstbr/react-boilerplate
 - https://github.com/gaearon/react-hot-boilerplate
 - https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
