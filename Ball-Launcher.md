@@ -20,6 +20,7 @@ Motors
 - http://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/1-11-HP-12-VDC-2820-RPM-PM-MOTOR-10-2521.axd - $16.99
 - http://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/?page_no=1
 - https://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/1-7-HP-12-VDC-3785-RPM-PM-MOTOR-10-2520.axd
+- http://www.ebay.co.uk/itm/Igarashi-N3657-Motor-12V-DC-4150-RPM-High-Torque-DC-Motor-Long-Shaft-/271465786940 - $9.95
 
 More
 - http://www.ebay.com/bhp/dc-variable-speed-motor-controller
