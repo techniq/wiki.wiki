@@ -166,3 +166,7 @@ figure {
 </div>
 ```
 - http://codepen.io/techniq/pen/fFisl
+
+## Evenly distribute elements
+- https://css-tricks.com/equidistant-objects-with-css/
+- http://stackoverflow.com/questions/7245018/how-to-evenly-distribute-elements-in-a-div-next-to-each-other
