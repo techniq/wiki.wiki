@@ -1,4 +1,4 @@
-## Tutorials
+# Tutorials
 - [Styling SVG <use> Content with CSS](http://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/)
 - [SVG Basics—Creating Paths With Curve Commands](http://vanseodesign.com/web-design/svg-paths-curve-commands/)
 - [How to create a radial progress bar with SVG](http://bytes.babbel.com/en/articles/2015-03-19-radial-svg-progressbar.html)
@@ -6,3 +6,8 @@
 
 Videos
 - [Chris Coyier - The Wonderful World of SVG](https://www.youtube.com/watch?v=tsGa-gcckwY&index=104&list=LL8LsnaSFWksRxzKE_BhIxrw)
+
+# Examples
+## Multiline text
+- [Multiline SVG Text](https://www.safaribooksonline.com/library/view/svg-text-layout/9781491933817/ch04.html#callout_multiline_svg_text_CO1-7)
+- [Auto line-wrapping in SVG text](http://stackoverflow.com/questions/4991171/auto-line-wrapping-in-svg-text)
