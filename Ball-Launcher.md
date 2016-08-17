@@ -19,6 +19,7 @@ Motors
 - http://www.ebay.com/itm/DC-12V-7W-3000RPM-High-Torque-2-Wired-Electric-Motor-/231523269413 - $34.55
 - http://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/1-11-HP-12-VDC-2820-RPM-PM-MOTOR-10-2521.axd - $16.99
 - http://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/?page_no=1
+- https://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/1-7-HP-12-VDC-3785-RPM-PM-MOTOR-10-2520.axd
 
 More
 - http://www.ebay.com/bhp/dc-variable-speed-motor-controller
