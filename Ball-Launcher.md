@@ -17,6 +17,7 @@ Motors
 - http://www.ebay.com/itm/DC-12V-3000RPM-High-Torque-Wired-Permanent-Magnet-Motor/271892503104?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D20131003132420%26meid%3Db48f5dace74f40d3a9094d18b1a5c00b%26pid%3D100005%26rk%3D2%26rkt%3D6%26sd%3D231523269413 - $34.36
 - http://www.ebay.com/itm/DC-12V-5000-RPM-Speed-6mm-Dia-Shaft-Magnetic-Gearbox-Electric-Geared-Motor-/231287071002 - $19.07
 - http://www.ebay.com/itm/DC-12V-7W-3000RPM-High-Torque-2-Wired-Electric-Motor-/231523269413 - $34.55
+- http://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/1-11-HP-12-VDC-2820-RPM-PM-MOTOR-10-2521.axd - $16.99
 
 More
 - http://www.ebay.com/bhp/dc-variable-speed-motor-controller
