@@ -102,10 +102,11 @@
   - reselect
 - Immutable.js
 - Flexbox
-- CSS Modules
+- CSS Modules / aphrodite / jss / glamor / etc
 - postCSS
   - autoprefixer
   - precss
+- Flow / Typescript
 - RxJS / Observables
 - d3
 - Service Worker
