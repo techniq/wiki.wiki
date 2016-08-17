@@ -2,7 +2,8 @@
 - [Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/products/2348?gclid=Cj0KEQjw88q9BRDB5qLcwLXr7_sBEiQAZsGja7tGhME5O6UWsvq0xgH9fu_P6XwkDCOSk8r9_-aCP5kaAnMb8P8HAQ) - $22.50
 - [Pololu DRV8835 Dual Motor Driver Kit for Raspberry Pi](https://www.pololu.com/product/2753) - $7.49
 - [12V 24V Max 20A PWM DC Motor Stepless Variable Speed Control Controller Switch](http://www.ebay.com/itm/12V-24V-Max-20A-PWM-DC-Motor-Stepless-Variable-Speed-Control-Controller-Switch-/111936836128) - $4.99
-- [Unique Goods -PWM DC Motor Speed Controller Adjustable Variable Speed Regulator](http://www.ebay.com/itm/Unique-Goods-PWM-DC-Motor-Speed-Controller-Adjustable-Variable-Speed-Regulator-/121827197089)
+- [Unique Goods -PWM DC Motor Speed Controller Adjustable Variable Speed Regulator](http://www.ebay.com/itm/Unique-Goods-PWM-DC-Motor-Speed-Controller-Adjustable-Variable-Speed-Regulator-/121827197089) - $14.19
+- [6V-24V 10A DC Motor Speed Driver PWM Adjustable Variable Controller Regulator](http://www.ebay.com/itm/6V-24V-10A-DC-Motor-Speed-Driver-PWM-Adjustable-Variable-Controller-Regulator-/111946214887) - $5.60
 
 ## Articles
 - [Tennis Ball Machine (flickr album)](https://www.flickr.com/photos/76392020@N00/sets/72157594382860245/detail/)
