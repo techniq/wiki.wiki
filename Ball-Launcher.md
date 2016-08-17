@@ -1,9 +1,25 @@
 ## Parts
+Controllers
 - [Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/products/2348?gclid=Cj0KEQjw88q9BRDB5qLcwLXr7_sBEiQAZsGja7tGhME5O6UWsvq0xgH9fu_P6XwkDCOSk8r9_-aCP5kaAnMb8P8HAQ) - $22.50
 - [Pololu DRV8835 Dual Motor Driver Kit for Raspberry Pi](https://www.pololu.com/product/2753) - $7.49
 - [12V 24V Max 20A PWM DC Motor Stepless Variable Speed Control Controller Switch](http://www.ebay.com/itm/12V-24V-Max-20A-PWM-DC-Motor-Stepless-Variable-Speed-Control-Controller-Switch-/111936836128) - $4.99
 - [Unique Goods -PWM DC Motor Speed Controller Adjustable Variable Speed Regulator](http://www.ebay.com/itm/Unique-Goods-PWM-DC-Motor-Speed-Controller-Adjustable-Variable-Speed-Regulator-/121827197089) - $14.19
 - [6V-24V 10A DC Motor Speed Driver PWM Adjustable Variable Controller Regulator](http://www.ebay.com/itm/6V-24V-10A-DC-Motor-Speed-Driver-PWM-Adjustable-Variable-Controller-Regulator-/111946214887) - $5.60
+
+Motors
+- http://www.ebay.com/itm/1-hp-12-volt-electric-DC-motor-generator-2999-RPM-12mm-shaft-permanent-magnet-/301954434641 - $93.46
+- http://www.ebay.com/itm/NEW-12V-DC-Electric-Motor-0-65HP-at-3500RPM-CW-/361524972024 - $40.95
+- http://www.ebay.com/itm/LARGE-12-VDC-1-4-HP-12-VOLT-DC-MOTOR/142065537075?_trksid=p2047675.c100009.m1982&_trkparms=aid%3D888007%26algo%3DDISC.MBE%26ao%3D1%26asc%3D20131227121020%26meid%3Da25e3566947e456cbc7d152a173f81f0%26pid%3D100009%26rk%3D1%26rkt%3D1%26sd%3D361524972024 - $59.99
+- http://www.ebay.com/itm/Mabuchi-555-12V-DC-Motor-Printer-Portable-Drill-Robotics-Hobby-Motor-/281551583214 - $7.95
+- http://www.ebay.com/itm/12v-DC-motors-/172145763007 - $18.00
+- http://www.ebay.com/itm/NEW-12V-DC-Electric-Motor-0-118HP-at-2800RPM-CW-/281988995959 - $34.55
+- http://www.ebay.com/itm/DC-12V-3000-RPM-Speed-7W-5mm-Dia-Shaft-Wired-Connector-Metal-Electric-Motor/311070288733?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D20131003132420%26meid%3D4c874c800258485e95ae137a26d84a46%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D271892503104 - $29.87
+- http://www.ebay.com/itm/DC-12V-3000RPM-High-Torque-Wired-Permanent-Magnet-Motor/271892503104?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D20131003132420%26meid%3Db48f5dace74f40d3a9094d18b1a5c00b%26pid%3D100005%26rk%3D2%26rkt%3D6%26sd%3D231523269413 - $34.36
+- http://www.ebay.com/itm/DC-12V-5000-RPM-Speed-6mm-Dia-Shaft-Magnetic-Gearbox-Electric-Geared-Motor-/231287071002 - $19.07
+- http://www.ebay.com/itm/DC-12V-7W-3000RPM-High-Torque-2-Wired-Electric-Motor-/231523269413 - $34.55
+
+More
+- http://www.ebay.com/bhp/dc-variable-speed-motor-controller
 
 ## Articles
 - [Tennis Ball Machine (flickr album)](https://www.flickr.com/photos/76392020@N00/sets/72157594382860245/detail/)
