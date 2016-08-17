@@ -49,6 +49,7 @@ killall -KILL SystemUIServer
 hdiutil convert disk.dmg -format RdWr -o disk.img
 ```
 
-## Setup dnsmasq
+## Setup Dnsmasq
+- [Dnsmasq - network services for small networks](http://www.thekelleys.org.uk/dnsmasq/doc.html)
 - [Never touch your local /etc/hosts file in OS X again](https://gist.github.com/ogrrd/5831371)
 - [Using Dnsmasq for local development on OS X](https://passingcuriosity.com/2013/dnsmasq-dev-osx/)
