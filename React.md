@@ -38,7 +38,9 @@ Videos
 
 ## Starter projects
 - https://github.com/facebookincubator/create-react-app
+- https://github.com/insin/nwb
 - https://github.com/mxstbr/react-boilerplate
+- https://github.com/mozilla/neo
 - https://github.com/gaearon/react-hot-boilerplate
 - https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
 - https://github.com/erikras/react-redux-universal-hot-example
