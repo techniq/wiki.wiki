@@ -23,6 +23,7 @@ Tutorials
 - https://www.ckl.io/blog/3-simple-steps-to-improve-react-redux-code/
 - [React Workshop](https://github.com/jesstelford/react-workshop)
 - [React Binding Patterns: 5 Approaches for Handling `this`](https://medium.com/@housecor/react-binding-patterns-5-approaches-for-handling-this-92c651b5af56#.3wt2q99hl)
+- [Using create-react-app with React Router + Express.js](https://medium.com/@patriciolpezjuri/using-create-react-app-with-react-router-express-js-8fa658bf892d#.vduybyrwa)
 
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
