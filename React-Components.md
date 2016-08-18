@@ -51,6 +51,7 @@
 - https://github.com/alexkuz/react-input-enhancements
 - https://github.com/Hacker0x01/react-datepicker
 - https://github.com/airbnb/rheostat - A mobile, tablet, desktop, and accessible slider for the web.
+- https://github.com/msafi/text-mask
 
 ## Images
 - https://github.com/jossmac/react-images
