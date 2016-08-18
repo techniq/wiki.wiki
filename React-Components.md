@@ -114,6 +114,7 @@
 - https://github.com/ctrlplusb/react-sizeme
 - https://github.com/smartprogress/react-relative-portal
 - https://github.com/mehmetkose/react-websocket
+- https://github.com/bentatum/better-react-spinkit
 
 ## Developer
 - https://github.com/xyc/react-inspector
