@@ -1,5 +1,5 @@
 ## OData library
-- https://github.com/devnixs/ODataAngularResources
+- Make standalone version of this (or similar) - https://github.com/devnixs/ODataAngularResources
 
 ## react-flip-move
 - Update to support [Hero animations](https://github.com/joshwcomeau/react-flip-move/issues/69)
