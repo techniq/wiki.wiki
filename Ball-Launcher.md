@@ -30,6 +30,10 @@ More
 - [Adafruit's Raspberry Pi Lesson 9. Controlling a DC Motor](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-9-controlling-a-dc-motor/overview)
 - [DC Motor Control with Raspberry Pi](http://circuitdigest.com/microcontroller-projects/controlling-dc-motor-using-raspberry-pi)
 
+## Digital Potentiometer 
+- [Controlling the MCP4151 Digital Potentiometer with the Raspberry Pi](http://www.takaitra.com/posts/503)
+- [Controlling a 12v potentiometer with Arduino](http://electronics.stackexchange.com/questions/138980/controlling-a-12v-potentiometer-with-arduino)
+
 ## Calculations
 - [Physics of the Flywheel Launcher](http://www.vexforum.com/index.php/14274-physics-of-the-flywheel-launcher/0)
 - [Speed versus RPM calculator](https://wahiduddin.net/calc/calc_speed_rpm.htm)
