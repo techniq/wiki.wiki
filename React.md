@@ -22,6 +22,7 @@ Tutorials
 - https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c
 - https://www.ckl.io/blog/3-simple-steps-to-improve-react-redux-code/
 - [React Workshop](https://github.com/jesstelford/react-workshop)
+- [React Binding Patterns: 5 Approaches for Handling `this`](https://medium.com/@housecor/react-binding-patterns-5-approaches-for-handling-this-92c651b5af56#.3wt2q99hl)
 
 Videos
 - [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
