@@ -38,6 +38,7 @@ More
 ### Parts
 - [Digital Potentiometer - 10K](https://www.sparkfun.com/products/10613) - $1.50
 - [Digital Potentiometer ICs](http://www.mouser.com/Semiconductors/Digital-Potentiometer-ICs/_/N-4c498)
+- [DC 5V-12V Digital Potentiometer Volume Control Board Audio Encoder Switch Module](http://www.ebay.com/itm/like/172169819614?lpid=82&chn=ps&ul_noapp=true)
 
 ## Calculations
 - [Physics of the Flywheel Launcher](http://www.vexforum.com/index.php/14274-physics-of-the-flywheel-launcher/0)
