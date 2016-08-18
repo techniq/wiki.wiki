@@ -234,7 +234,10 @@ Comparison
 - https://github.com/js-next/react-style
 - https://github.com/petehunt/jsxstyle
 - https://github.com/Wildhoney/ReactShadow
-- [color](https://github.com/Qix-/color) - https://github.com/Qix-/color
+
+Color
+- https://github.com/Qix-/color
+- https://github.com/gka/chroma.js
 
 ### pseudo-class cheatsheet (extract from this [video](https://www.youtube.com/watch?v=ERB1TJBn32c&feature=youtu.be&t=17m49s))
 
