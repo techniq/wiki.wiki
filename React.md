@@ -283,6 +283,9 @@ Video
 ### Articles
 - [A step-by-step TDD approach on testing React components using Enzyme](http://thereignn.ghost.io/a-step-by-step-tdd-approach-on-testing-react-components-using-enzyme/)
 
+### Videos
+- [React Testing Cookbook](https://egghead.io/courses/react-testing-cookbook)
+
 ### Libraries
 - http://facebook.github.io/jest/
 - https://github.com/airbnb/enzyme
