@@ -31,9 +31,13 @@ More
 - [DC Motor Control with Raspberry Pi](http://circuitdigest.com/microcontroller-projects/controlling-dc-motor-using-raspberry-pi)
 
 ## Digital Potentiometer 
+### Articles
 - [Controlling the MCP4151 Digital Potentiometer with the Raspberry Pi](http://www.takaitra.com/posts/503)
 - [Controlling a 12v potentiometer with Arduino](http://electronics.stackexchange.com/questions/138980/controlling-a-12v-potentiometer-with-arduino)
+
+### Parts
 - [Digital Potentiometer - 10K](https://www.sparkfun.com/products/10613) - $1.50
+- [Digital Potentiometer ICs](http://www.mouser.com/Semiconductors/Digital-Potentiometer-ICs/_/N-4c498)
 
 ## Calculations
 - [Physics of the Flywheel Launcher](http://www.vexforum.com/index.php/14274-physics-of-the-flywheel-launcher/0)
