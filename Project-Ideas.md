@@ -1,0 +1,4 @@
+## react-flip-move
+- Update to support [Hero animations](https://github.com/joshwcomeau/react-flip-move/issues/69)
+- Support going deeper than just `props.children`
+- Check if works with Aphrodite, and if not, add support (issue with asap / `getBoundingClientRect()`)
