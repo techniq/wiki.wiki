@@ -213,6 +213,7 @@ Comparison
 - [Modular CSS with React](https://medium.com/@pioul/modular-css-with-react-61638ae9ea3e#.cgj8lrm60)
 - http://glenmaddern.com/articles/css-modules
 - https://speakerdeck.com/vjeux/react-css-in-js
+- http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/
 
 ### Libraries
 - Comparison
