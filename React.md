@@ -280,8 +280,13 @@ Video
   - https://medium.com/@rajaraodv/webpack-the-confusing-parts-58712f8fcad9#.m83puqt92
 
 ## Testing
-- https://github.com/airbnb/enzyme
+### Articles
+- [A step-by-step TDD approach on testing React components using Enzyme](http://thereignn.ghost.io/a-step-by-step-tdd-approach-on-testing-react-components-using-enzyme/)
+
+### Libraries
 - http://facebook.github.io/jest/
+- https://github.com/airbnb/enzyme
+
 
 ## Comparison with other frameworks
 - [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
