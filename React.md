@@ -217,6 +217,7 @@ Comparison
   - https://github.com/nashvail/ReactPathMenu
   - https://github.com/souporserious/react-motion-ui-pack
   - https://github.com/stoeffel/react-motion-drawer
+  - - https://github.com/nitive/react-motion-pack
 - https://github.com/bloodyowl/react-motion-flip
 - https://github.com/joshwcomeau/react-flip-move
   - https://medium.com/developers-writing/animating-the-unanimatable-1346a5aab3cd
@@ -292,6 +293,15 @@ Video
 - http://facebook.github.io/jest/
 - https://github.com/airbnb/enzyme
 
+## Documentation generation
+### Articles
+- [Write a documentation React and ES6 project by ESDoc](http://en.blog.koba04.com/2015/06/28/esdoc-documentation-for-react-and-es6/)
+- [Automating documentation for your React components](http://www.davidboyne.co.uk/2016/05/26/automating-react-documentation.html)
+
+### Libraries
+- https://github.com/reactjs/react-docgen
+- https://github.com/sapegin/react-styleguidist
+- https://github.com/FormidableLabs/ecology
 
 ## Comparison with other frameworks
 - [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
