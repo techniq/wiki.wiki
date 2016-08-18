@@ -63,6 +63,30 @@
 - https://github.com/friktor/react-material-icons
 - https://github.com/andreypopp/react-fa (Font Awesome)
 
+## Animation
+- https://facebook.github.io/react/docs/animation.html
+- https://github.com/chenglou/react-motion
+  - https://egghead.io/playlists/react-react-animation-using-react-motion
+  - https://medium.com/@nashvail/a-gentle-introduction-to-react-motion-dc50dd9f2459#.q85g2xq7e
+  - [SVG Toggler](http://codepen.io/monteirocode/pen/XdBrgW)
+  - https://github.com/nashvail/ReactPathMenu
+  - https://github.com/souporserious/react-motion-ui-pack
+  - https://github.com/stoeffel/react-motion-drawer
+  - - https://github.com/nitive/react-motion-pack
+- https://github.com/bloodyowl/react-motion-flip
+- https://github.com/joshwcomeau/react-flip-move
+  - https://medium.com/developers-writing/animating-the-unanimatable-1346a5aab3cd
+  - https://aerotwist.com/blog/flip-your-animations/
+- https://github.com/twitter-fabric/velocity-react
+- https://github.com/souporserious/react-measure
+- https://github.com/nkbt/react-collapse
+- https://github.com/nkbt/react-height
+- https://github.com/gilbox/react-imation
+- https://github.com/gilbox/react-track
+
+Related
+- https://css-tricks.com/comparison-animation-technologies/
+
 ## Visualizations
 ### d3
 #### Articles
