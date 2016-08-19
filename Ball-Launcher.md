@@ -29,6 +29,7 @@
 - http://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/?page_no=1
 - https://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/1-7-HP-12-VDC-3785-RPM-PM-MOTOR-10-2520.axd
 - http://www.ebay.co.uk/itm/Igarashi-N3657-Motor-12V-DC-4150-RPM-High-Torque-DC-Motor-Long-Shaft-/271465786940 - $9.95
+- http://www.ebay.com/itm/Mabuchi-555-12V-DC-Motor-Printer-Portable-Drill-Robotics-Hobby-Motor-/281551583214?hash=item418dc837ee:g:F-sAAOSwg3FUqLid - $7.95
 
 More
 - http://www.ebay.com/bhp/dc-variable-speed-motor-controller
