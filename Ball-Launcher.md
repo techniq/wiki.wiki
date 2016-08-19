@@ -11,7 +11,8 @@
 - [Pololu High-Power Motor Drivers](https://www.pololu.com/category/82/pololu-high-power-motor-drivers)
 - [Cytron 13A, 5-25V Single DC Motor Controller](http://www.robotshop.com/en/cytron-13a-5-30v-single-dc-motor-controller.html) - $13.82
 - [10A 5-25V Dual Channel DC Motor Driver](http://www.robotshop.com/en/10a-5-30v-dual-channel-dc-motor-driver.html) - $23.49
-- [30A 5-30V Single Brushed DC Motor Driver](http://www.robotshop.com/en/30a-5-30v-single-brushed-dc-motor-driver.html)
+- [30A 5-30V Single Brushed DC Motor Driver](http://www.robotshop.com/en/30a-5-30v-single-brushed-dc-motor-driver.html) - $33.13
+- [DC Motor Driver 2x15A, 4.8-35V](http://www.robotshop.com/en/dc-motor-driver-2-15a.html) - $44.95
 
 ### Motors
 - http://www.ebay.com/itm/1-hp-12-volt-electric-DC-motor-generator-2999-RPM-12mm-shaft-permanent-magnet-/301954434641 - $93.46
