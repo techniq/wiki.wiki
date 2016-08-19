@@ -8,6 +8,10 @@
 - [Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/product/2348)
 - [RasPi Robot Board v3 by MonkMakes](https://www.adafruit.com/products/1940) - $29.95
 
+## Drivers
+- [A4988 vs DRV8825 Chinese Stepper Driver Boards](http://reprap.org/wiki/A4988_vs_DRV8825_Chinese_Stepper_Driver_Boards)
+- [Stepper Driver Noise: A4988 vs DRV8825 (Updated)](https://www.youtube.com/watch?v=tGd2ulVkDTM)
+
 ## Stepper motors
 - [Small Reduction Stepper Motor - 12VDC 32-Step 1/16 Gearing](https://www.adafruit.com/products/918)
 - [Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA](https://www.adafruit.com/products/324)
