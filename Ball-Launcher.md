@@ -5,6 +5,8 @@
 - [12V 24V Max 20A PWM DC Motor Stepless Variable Speed Control Controller Switch](http://www.ebay.com/itm/12V-24V-Max-20A-PWM-DC-Motor-Stepless-Variable-Speed-Control-Controller-Switch-/111936836128) - $4.99
 - [Unique Goods -PWM DC Motor Speed Controller Adjustable Variable Speed Regulator](http://www.ebay.com/itm/Unique-Goods-PWM-DC-Motor-Speed-Controller-Adjustable-Variable-Speed-Regulator-/121827197089) - $14.19
 - [6V-24V 10A DC Motor Speed Driver PWM Adjustable Variable Controller Regulator](http://www.ebay.com/itm/6V-24V-10A-DC-Motor-Speed-Driver-PWM-Adjustable-Variable-Controller-Regulator-/111946214887) - $5.60
+- [Pololu Simple Motor Controllers](https://www.pololu.com/category/94/pololu-simple-motor-controllers) - $31.95 - $59.95
+- [Pololu High-Power Motor Drivers](https://www.pololu.com/category/82/pololu-high-power-motor-drivers)
 
 ### Motors
 - http://www.ebay.com/itm/1-hp-12-volt-electric-DC-motor-generator-2999-RPM-12mm-shaft-permanent-magnet-/301954434641 - $93.46
