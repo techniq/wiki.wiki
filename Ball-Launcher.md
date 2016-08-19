@@ -30,6 +30,10 @@
 - https://www.surpluscenter.com/Electrical/DC-Motors/DC-Motors-Face-Mount/1-7-HP-12-VDC-3785-RPM-PM-MOTOR-10-2520.axd
 - http://www.ebay.co.uk/itm/Igarashi-N3657-Motor-12V-DC-4150-RPM-High-Torque-DC-Motor-Long-Shaft-/271465786940 - $9.95
 - http://www.ebay.com/itm/Mabuchi-555-12V-DC-Motor-Printer-Portable-Drill-Robotics-Hobby-Motor-/281551583214?hash=item418dc837ee:g:F-sAAOSwg3FUqLid - $7.95
+- http://www.ebay.com/itm/NEW-12V-DC-Electric-Motor-0-65HP-at-3500RPM-CW-/361524972024?hash=item542c9149f8:g:UPYAAOSw6wRW~ux5 - $40.95
+- http://www.ebay.com/itm/300G-cm-DC-12V-0-58A-Brushed-Electric-Motor-3000RPM-New-Free-Shipping/252346722211?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D38636%26meid%3D44cd280cb76a4f5a80776d5a5d986481%26pid%3D100005%26rk%3D5%26rkt%3D6%26sd%3D361524972024 - $31.39
+- http://www.ebay.com/itm/NEW-12V-DC-Electric-Motor-0-09HP-at-2250RPM-CW/351695063429?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D38636%26meid%3D44cd280cb76a4f5a80776d5a5d986481%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D361524972024 - $34.47
+- http://www.ebay.com/itm/NEW-12V-DC-Electric-Motor-0-118HP-at-2800RPM-CW/281988995959?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D38636%26meid%3D44cd280cb76a4f5a80776d5a5d986481%26pid%3D100005%26rk%3D2%26rkt%3D6%26sd%3D361524972024 - $34.55
 
 More
 - http://www.ebay.com/bhp/dc-variable-speed-motor-controller
