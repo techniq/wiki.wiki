@@ -39,8 +39,6 @@ More
 ## Articles
 - [How To Make a Ball Launcher](http://www.instructables.com/id/How-To-Make-a-Ball-Launcher/?ALLSTEPS)
 - [Tennis Ball Machine (flickr album)](https://www.flickr.com/photos/76392020@N00/sets/72157594382860245/detail/)
-- [Adafruit's Raspberry Pi Lesson 9. Controlling a DC Motor](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-9-controlling-a-dc-motor/overview)
-- [DC Motor Control with Raspberry Pi](http://circuitdigest.com/microcontroller-projects/controlling-dc-motor-using-raspberry-pi)
 
 ## Digital Potentiometer 
 ### Articles
