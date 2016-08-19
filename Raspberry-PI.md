@@ -31,3 +31,11 @@ echo MODE > /sys/class/leds/led#/trigger
 - `/dev/ttyAMA0`
 - Remove `console=ttyAMA0,115200 kgdboc=ttyAMA0,115200` from `/boot/cmdline.txt`
 - http://elinux.org/RPi_Serial_Connection
+
+## Libraries
+### Node
+- https://github.com/fivdi/onoff
+- https://github.com/fivdi/pigpio
+- https://github.com/EnotionZ/GpiO
+- https://github.com/eugeneware/wiring-pi
+- https://github.com/tralves/raspi-soft-pwm
