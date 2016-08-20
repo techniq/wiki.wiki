@@ -188,6 +188,10 @@ ALTER TABLE "table_name" ALTER COLUMN "column_name" {SET DEFAULT literal | DROP 
 ALTER TABLE "table_name" CHANGE [COLUMN] "column_name" "new_column_name" column_definition
 [FIRST|AFTER column_name]
 ```
+SQL Server
+```sql
+EXEC sp_RENAME 'table_name.old_name', 'new_name', 'COLUMN'
+```
 
 ### Changing a column's data type and optionally changing the column order:
 ```sql
