@@ -51,6 +51,7 @@
 - [[Electronics]]
 - [[Linux USB Gadget API]]
 - [[Logic Level Shifting]]
+- [[Motors]]
 - [[NFC]]
 - [[Radio]]
 - [[Raspberry PI]]
