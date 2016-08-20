@@ -192,6 +192,7 @@ SQL Server
 ```sql
 EXEC sp_RENAME 'table_name.old_name', 'new_name', 'COLUMN'
 ```
+- http://stackoverflow.com/questions/16296622/rename-column-sql-server-2008
 
 ### Changing a column's data type and optionally changing the column order:
 ```sql
