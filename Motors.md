@@ -6,6 +6,12 @@
 - https://en.wikipedia.org/wiki/DC_motor
 - [Adafruit's Raspberry Pi Lesson 9. Controlling a DC Motor](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-9-controlling-a-dc-motor/overview)
 - [DC Motor Control with Raspberry Pi](http://circuitdigest.com/microcontroller-projects/controlling-dc-motor-using-raspberry-pi)
+- What is a CIM motor? [1](http://robotics.stackexchange.com/questions/9568/what-is-a-cim-motor) [2](https://www.chiefdelphi.com/forums/showthread.php?t=110767)
+  - CIM - CCL Industrial Motor Limited
+  - CCL - [Chiaphua Components Limited](http://www.cclmotors.com/website/eng/home)
+  - http://www.andymark.com/CIM-Motor-p/am-0255.htm
+  - http://www.robotshop.com/en/banebots-first-cim-motor.html
+  - http://www.vexrobotics.com/217-3371.html
 
 ## Stepper motors
 ### Articles
