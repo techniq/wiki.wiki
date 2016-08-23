@@ -25,6 +25,7 @@ UI
 - https://github.com/oblador/react-native-vector-icons
 - https://github.com/paramaggarwal/rn-paper-interface
 - https://github.com/brentvatne/react-native-video
+- https://github.com/knowbody/react-native-text
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
