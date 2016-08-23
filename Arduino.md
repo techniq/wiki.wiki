@@ -8,6 +8,8 @@
 
 ## ESP8266
 - https://github.com/esp8266/Arduino
+- http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-01
+
 ### Firmata
 - https://github.com/firmata/arduino/issues/257
 - https://github.com/firmata/arduino/wiki/WiFi-compatible-boards-and-shields
