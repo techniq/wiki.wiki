@@ -56,6 +56,7 @@
 - [[NFC]]
 - [[Radio]]
 - [[Raspberry PI]]
+- [[SPI]]
 - [[Zeroconf]]
 
 ## Command Line
