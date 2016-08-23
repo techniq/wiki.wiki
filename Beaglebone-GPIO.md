@@ -62,6 +62,7 @@ Maximum Current: 4mA - 6mA
 - [onoff](https://www.npmjs.org/package/onoff) - GPIO access and interrupt detection on the BeagleBone or Raspberry Pi
 - [GpiO](https://github.com/EnotionZ/GpiO)
 - [native-gpio](https://www.npmjs.org/package/native-gpio) - sysfs GPIO wrapper for node.js
+- [bot-io](https://github.com/fivdi/bot-io)
 
 ### Links
 - [GPIOs on the Beaglebone Black using the Device Tree Overlays](http://derekmolloy.ie/gpios-on-the-beaglebone-black-using-device-tree-overlays/)
