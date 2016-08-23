@@ -9,6 +9,10 @@
 ## ESP8266
 - https://github.com/esp8266/Arduino
 - http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-01
+- https://github.com/rwaldron/esp-io/blob/master/journal.md#io
+- http://randomnerdtutorials.com/esp8266-troubleshooting-guide/
+- https://hackaday.io/project/6049-esp8266-firmware-flashing-with-a-bus-pirate
+- http://blog.squix.org/2015/03/esp8266-module-comparison-esp-01-esp-05.html
 
 ### Firmata
 - https://github.com/firmata/arduino/issues/257
