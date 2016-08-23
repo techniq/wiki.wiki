@@ -1,3 +1,13 @@
+- http://gort.io/
+- https://github.com/noopkat/avrgirl-arduino
+- http://meow.noopkat.com/the-avrgirl-project-an-introduction/
+- http://www.nongnu.org/avrdude/
+- https://github.com/marcoschwartz/aREST
+
+## Firmata
+- https://github.com/firmata/firmata-builder
+- https://github.com/rwaldron/mock-firmata
+
 ## Teensy
 ### Firmata
 - http://www.pjrc.com/teensy/td_libs_Firmata.html
