@@ -1,5 +1,6 @@
 ## General
-- [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law]
+- [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)
+- [Lessons in Electric Circuits](http://www.allaboutcircuits.com/textbook/)
 
 ## Multimeter
 ### Videos
