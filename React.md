@@ -36,6 +36,7 @@ Videos
 
 ## Reference
 - http://reactcheatsheet.com/
+- https://github.com/timarney/react-faq
 
 ## Starter projects
 - https://github.com/facebookincubator/create-react-app
