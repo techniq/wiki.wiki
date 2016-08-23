@@ -1,3 +1,26 @@
+## Multimeter
+### Videos
+- [Electronic Basics #1: The Multimeter](https://www.youtube.com/watch?v=CBah3vz5b-U&index=15&list=WL)
+
+## Resistors
+### Videos
+- [Electronic Basics #16: Resistors](https://www.youtube.com/watch?v=7w5I-KbJ1Sg&list=WL&index=16)
+
+## LEDs
+### Videos
+- [Electronic Basics #8: Everything about LEDs and current limiting resistors](https://www.youtube.com/watch?v=Qlayua3yjuE&index=12&list=WL)
+- [Electronic Basics #2: Dimming all kinds of LEDs!?](https://www.youtube.com/watch?v=jQ3JHknsM4o&index=14&list=WL)
+
+## Capacitors
+### Videos
+- [Electronic Basics #14: Capacitors](https://www.youtube.com/watch?v=otQGdPLyF3w&index=11&list=WL)
+
+## Transistors
+### Videos
+- [Electronic Basics #22: Transistor (BJT) as a Switch](https://www.youtube.com/watch?v=WRm2oUw4owE&list=WL&index=15)
+- [Electronic Basics #23: Transistor (MOSFET) as a Switch](https://www.youtube.com/watch?v=o4_NeqlJgOs&list=WL&index=14)
+
+## More
 ### Videos
 - [Series parallel combination circuit on a bread board](https://www.youtube.com/watch?v=588jVVsxa0Q&index=18&list=WL)
 - [The 74HC595 Shift Register](https://www.youtube.com/watch?v=G1SzTGZ2l1c&index=18&list=WL)
