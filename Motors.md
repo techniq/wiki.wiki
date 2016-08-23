@@ -1,6 +1,7 @@
 ## Guides
 - [Adafruit Motor Selection Guide](https://learn.adafruit.com/adafruit-motor-selection-guide)
 - [Adafruit DC and Stepper Motor HAT for Raspberry Pi](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/overview)
+- [How to Make a Robot – Lesson 5: Choosing a Motor Controller](http://www.robotshop.com/blog/en/how-to-make-a-robot-lesson-5-motor-controller-3695)
 
 ## DC motors
 ### Articles
