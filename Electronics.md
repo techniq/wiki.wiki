@@ -1,3 +1,6 @@
+## General
+- [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law]
+
 ## Multimeter
 ### Videos
 - [Electronic Basics #1: The Multimeter](https://www.youtube.com/watch?v=CBah3vz5b-U&index=15&list=WL)
