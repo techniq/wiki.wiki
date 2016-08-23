@@ -39,6 +39,7 @@
 - [redux-observable](https://github.com/redux-observable/redux-observable)
 - https://github.com/fullstackreact/redux-modules
 - https://github.com/mjrussell/redux-auth-wrapper
+- https://github.com/jeffbski/redux-logic
 
 Persist state
 - [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
