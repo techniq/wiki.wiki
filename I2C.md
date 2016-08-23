@@ -1,0 +1,2 @@
+- https://learn.sparkfun.com/tutorials/i2c/i2c-at-the-hardware-level
+- http://www.edn.com/design/analog/4371297/Design-calculations-for-robust-I2C-communications
