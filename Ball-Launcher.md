@@ -1,3 +1,8 @@
+## Articles
+- [How To Make a Ball Launcher](http://www.instructables.com/id/How-To-Make-a-Ball-Launcher/?ALLSTEPS)
+- [Tennis Ball Machine (flickr album)](https://www.flickr.com/photos/76392020@N00/sets/72157594382860245/detail/)
+  - [Forums]http://web.archive.org/web/20120806030836/http://forums.makezine.com/comments.php?DiscussionID=782&page=3)
+
 ## Parts
 ### Controllers
 - [Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/products/2348?gclid=Cj0KEQjw88q9BRDB5qLcwLXr7_sBEiQAZsGja7tGhME5O6UWsvq0xgH9fu_P6XwkDCOSk8r9_-aCP5kaAnMb8P8HAQ) - $22.50
@@ -41,9 +46,22 @@ More
 ### Universal mounting hub
 - https://www.pololu.com/category/137/pololu-universal-mounting-hubs
 
-## Articles
-- [How To Make a Ball Launcher](http://www.instructables.com/id/How-To-Make-a-Ball-Launcher/?ALLSTEPS)
-- [Tennis Ball Machine (flickr album)](https://www.flickr.com/photos/76392020@N00/sets/72157594382860245/detail/)
+### Wheels
+- http://www.mcmaster.com/#catalog/122/1405/=13upjgx
+  - http://www.mcmaster.com/#catalog/122/3608/=13unksa
+- [Curt 28912 Marine Jack Caster Wheel with Bolt and Bushing](https://www.amazon.com/Curt-28912-Marine-Caster-Bushing/dp/B004QEJ6ZQ/ref=pd_sim_sbs_328_5?ie=UTF8&psc=1&refRID=3KR94XXS3WSPSRV6HKZ4) - $9.41 (Prime)
+- [SeaSense Jack Nylon Wheel, 6 X 2-Inch](https://www.amazon.com/SeaSense-Jack-Nylon-Wheel-2-Inch/dp/B000XQ0O2U/ref=pd_sbs_263_1?ie=UTF8&psc=1&refRID=WH1CNQ5XQJYJNB6T3V02) - $18.42 (Prime)
+- [Fulton 6-Inch Poly Wheel Kit](https://www.amazon.com/Fulton-6-Inch-Poly-Wheel-Kit/dp/B0055DPCOG/ref=pd_sbs_263_3?ie=UTF8&psc=1&refRID=WH1CNQ5XQJYJNB6T3V02) - $16.15 (Prime?)
+- [6 Inch Wheel Swivel 360 Degrees - Trailer Caster Wheel with Pin for Boat Hitch Replacement Removable](https://www.amazon.com/Inch-Wheel-Swivel-360-Degrees/dp/B01AOHH4TS/ref=pd_sbs_263_26?ie=UTF8&psc=1&refRID=WH1CNQ5XQJYJNB6T3V02) - $13.49 (Free shipping)
+- [6" x 2" Phenolic Resin Wheel for Casters and Equipment - 1200 Lbs Capacity - Roller Bearing 1/2" Bore](https://www.amazon.com/Phenolic-Resin-Wheel-Casters-Equipment/dp/B00B8Y9H4M/ref=sr_1_9?ie=UTF8&qid=1471973294&sr=8-9&keywords=6%22+x+2%22+wheel) - $6.99 (+$9.50 shipping)
+- [RWM Casters Performance TPR Rubber Wheel, Roller Bearing, 525 lbs Capacity, 6" Wheel, Dia, 2" Wheel, Width, 2-7/16" Plate Length](https://www.amazon.com/RWM-Casters-Performance-Bearing-Capacity/dp/B004071SXW/ref=sr_1_32?ie=UTF8&qid=1471974260&sr=8-32&keywords=Polypropylene+Wheel+6%22+2%22) - $21.70 (Prime)
+- [Albion PB0624112 6" Diameter Polypropylene Wheel, 2" Tread Width, Plain Bore, 2-3/16" Hub Length, 3/4" Bore ID, 3/4" Bearing ID, 650 lb. Capacity](https://www.amazon.com/Albion-PB0624112-Diameter-Polypropylene-Capacity/dp/B018SAQBRE/ref=sr_1_2?ie=UTF8&qid=1471973993&sr=8-2&keywords=Polypropylene+Wheel+6%22+2%22) - $8.62 (Prime - out of stock)
+- [Albion IS0620019 6" Empire Gray TPR on Polypropylene Flat Tread Wheel, 2" Tread Width, Plain Bore, 2-3/16" Hub Length, 1-3/16" Bore ID, 3/4" Bearing ID, 500 lb. Capacity](https://www.amazon.com/Albion-IS0620019-Polypropylene-Bearing-Capacity/dp/B018SAO9N2/ref=sr_1_4?ie=UTF8&qid=1471973993&sr=8-4&keywords=Polypropylene+Wheel+6%22+2%22) - $12.73 (Prime - out of stock)
+- [Albion IB0620112 6" Empire Polypropylene Caster Wheel, 2" Tread Width, Roller Bearing, 700 lb. Capacity](https://www.amazon.com/Albion-IB0620112-Polypropylene-Bearing-Capacity/dp/B016U9LO0Y/ref=sr_1_9?ie=UTF8&qid=1471973993&sr=8-9&keywords=Polypropylene+Wheel+6%22+2%22) - $14.57 (Prime - out of stock)
+- [Albion IX0620019 6" Empire Polyurethane on Polypropylene Flat Tread Wheel, 2" Tread Width, Plain Bore, 2-3/16" Hub Length, 1-3/16" Bore ID, 3/4" Bearing ID, 800 lb. Capacity](https://www.amazon.com/Albion-IX0620019-Polyurethane-Polypropylene-Capacity/dp/B018SAOEDW/ref=sr_1_11?ie=UTF8&qid=1471973993&sr=8-11&keywords=Polypropylene+Wheel+6%22+2%22) - $15.74 (Prime - out of stock)
+- [Albion IS0620112 6" Empire Gray TPR on Polypropylene Flat Tread Wheel, 2" Tread Width, Roller Bearing, 2-3/16" Hub Length, 1-3/16" Bore ID, 3/4" Bearing ID, 500 lb. Capacity](https://www.amazon.com/Albion-IS0620112-Polypropylene-Bearing-Capacity/dp/B018SAOC34/ref=sr_1_13?ie=UTF8&qid=1471973993&sr=8-13&keywords=Polypropylene+Wheel+6%22+2%22) - $16.93 (Prime - out of stock)
+- [( 2 each ) ALBION Caster Wheel, 8" x 2" extra soft](http://www.ebay.com/itm/2-each-ALBION-Caster-Wheel-8-x-2-extra-soft-/181993900355) - $16.00 ($11.00 expedited shipping)
+- http://www.albioncasters.com/wheels
 
 ## Digital Potentiometer 
 ### Articles
@@ -60,10 +78,11 @@ More
 - [Speed versus RPM calculator](https://wahiduddin.net/calc/calc_speed_rpm.htm)
 - [Possible formula to calculate ball speed from wheel speed & radius?](http://www.vexforum.com/index.php/14748-possible-formula-to-calculate-ball-speed-from-wheel-speed-radiu/0)
 
-## Patents
+## Design
 - [Tennis ball throwing machine](https://www.google.com/patents/US4086903)
 - [Soccer ball practice machine](https://www.google.com/patents/US4352348)
 - [Sports ball launcher](https://www.google.com/patents/US5575482)
+- http://web.archive.org/web/20121102195649/http://www.sptennis.com/manuals/BallMachines.pdf
 
 ## Extra links
 - [Google Images: tennis ball rpm speed](https://www.google.com/search?q=tennis+ball+rpm+speed&espv=2&biw=1737&bih=1343&tbm=isch&imgil=SaIr0g-eIPpMFM%253A%253BweiHzOomU7L-sM%253Bhttp%25253A%25252F%25252Ftwu.tennis-warehouse.com%25252Flearning_center%25252Fkickserve.php&source=iu&pf=m&fir=SaIr0g-eIPpMFM%253A%252CweiHzOomU7L-sM%252C_&usg=__CX7f1yAI2U_ZQlGYY1x8-d94LRs%3D&ved=0ahUKEwjMz5u11sbOAhXHph4KHYmwBJ8QyjcIYA&ei=KWqzV4yXG8fNeonhkvgJ#imgrc=SaIr0g-eIPpMFM%3A)
