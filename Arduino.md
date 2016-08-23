@@ -5,3 +5,9 @@
 - https://github.com/firmata/protocol
 - https://github.com/firmata/arduino
 - https://github.com/firmata/firmata.js
+
+## ESP8266
+- https://github.com/esp8266/Arduino
+### Firmata
+- https://github.com/firmata/arduino/issues/257
+- https://github.com/firmata/arduino/wiki/WiFi-compatible-boards-and-shields
