@@ -99,12 +99,18 @@ Videos
 - https://github.com/redfin/react-server
 - https://github.com/zen-js-code/react-universal-web-apps
 
-.NET
+### Benefits
+- Search Engine Optimization (SEO)
+- Performance (although can have negative impact)
+- Social stuff (Twitter Cards/Facebook Open Graph)
+- Progressive enhancement. Use the app without JS.
+
+### .NET
 - https://github.com/aspnet/JavaScriptServices
 - https://github.com/pauldotknopf/javascriptviewengine
   - https://github.com/pauldotknopf/react-aspnet-boilerplate
 
-Videos
+### Videos
 - [Reactjs - Speed up Server Side Rendering - Sasha Aickin](https://www.youtube.com/watch?v=PnpfGy7q96U&index=21&list=WL)
 
 ## Tools
