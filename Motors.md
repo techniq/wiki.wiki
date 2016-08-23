@@ -3,6 +3,7 @@
 - [Adafruit DC and Stepper Motor HAT for Raspberry Pi](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/overview)
 
 ## DC motors
+### Articles
 - https://en.wikipedia.org/wiki/DC_motor
 - [Adafruit's Raspberry Pi Lesson 9. Controlling a DC Motor](https://learn.adafruit.com/adafruit-raspberry-pi-lesson-9-controlling-a-dc-motor/overview)
 - [DC Motor Control with Raspberry Pi](http://circuitdigest.com/microcontroller-projects/controlling-dc-motor-using-raspberry-pi)
@@ -12,6 +13,9 @@
   - http://www.andymark.com/CIM-Motor-p/am-0255.htm
   - http://www.robotshop.com/en/banebots-first-cim-motor.html
   - http://www.vexrobotics.com/217-3371.html
+### Videos
+  - [Controlling a DC Motor with the Raspberry Pi](https://www.youtube.com/watch?v=W7cV9_W12sM&list=WL&index=10)
+
 
 ## Stepper motors
 ### Articles
