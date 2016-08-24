@@ -38,6 +38,9 @@
 - Reference
   - [Programming Languages](https://docs.google.com/spreadsheets/d/170jNcYxD-zSSAp68BZnD9pzOg9Tp2eK45CNiwN90_58/edit#gid=0)
 
+## Cloud
+- [[Azure]]
+
 ## IoT
 - [[Arduino]]
 - [Backup / Disk Cloning](Backup---Disk-Cloning)
