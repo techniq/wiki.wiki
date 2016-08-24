@@ -1,0 +1,3 @@
+- [Azure CLI commands in Azure Service Management (asm) mode](https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-command-line-tools/)
+- [Managing the Cloud from the Command Line](http://www.hanselman.com/blog/ManagingTheCloudFromTheCommandLine.aspx)
+- [Microsoft Azure Cross Platform Command Line](https://github.com/Azure/azure-xplat-cli)
