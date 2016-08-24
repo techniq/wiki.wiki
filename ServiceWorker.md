@@ -8,6 +8,7 @@
 - [Stuff I wish I'd known sooner about service workers](https://gist.github.com/Rich-Harris/fd6c3c73e6e707e312d7c5d7d0f3b2f9?imm_mid=0e64e6&cmp=em-webops-na-na-newsltr_20160729)
 - [The Service Worker Lifecycle](https://bitsofco.de/the-service-worker-lifecycle/)
 - [Indicating offline](https://justmarkup.com/log/2016/08/indicating-offline/#grey-out-things-not-available-offline)
+- [Offline content with service workers](https://madebymike.com.au//writing/service-workers/?utm_source=codropscollective)
 
 Videos
 - [Instant Loading: Building offline-first Progressive Web Apps - Google I/O 2016](https://www.youtube.com/watch?v=cmGr0RszHc8)
