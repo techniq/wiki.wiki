@@ -50,7 +50,7 @@ docker-machine create \
 ### Options
 #### Size
 ```sh
---azure-size "Standard_A2"
+--azure-size "Standard_A0"
 ```
 - https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-sizes/
 
