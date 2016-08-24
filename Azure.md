@@ -26,3 +26,36 @@
 
 # List all end points
     azure vm endpoint list <vm name>
+
+# List OS images
+    azure vm image list eastus canonical ubuntuserver
+- https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-cli-ps-findimage/
+
+# List subscription Id
+    azure account list
+
+# Docker machine
+```sh
+docker-machine create \
+  --driver azure \
+  --azure-subscription-id $SUB_ID \
+  --azure-image "canonical:ubuntuserver:16.04.0-LTS:16.04.201608150" \
+  --azure-location "eastus" \
+  azure-machine
+```
+
+## Size
+```sh
+--azure-size "Standard_A2"
+```
+- https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-sizes/
+
+## Other options
+### Assign a static public IP address to the machine
+    --azure-static-public-ip
+
+## Make the specified port number accessible from the Internet
+    --azure-open-port [port]
+
+### More
+    docker-machine create -d azure --help
