@@ -26,8 +26,8 @@ Tutorials
 - [Using create-react-app with React Router + Express.js](https://medium.com/@patriciolpezjuri/using-create-react-app-with-react-router-express-js-8fa658bf892d#.vduybyrwa)
 
 Videos
-- [Intro to Webpack, ES6, Babel, React, React-Router, Redux, and React-Redux](https://www.youtube.com/watch?v=DfRibIkjhew)
-  - https://github.com/bradwestfall/react-presentation
+- [Learn React](https://www.youtube.com/watch?v=ZkSV5IUqHMM&list=PLMve8qV_h5E8YuaoKG34145IuLRatslPU)
+  - https://github.com/bradwestfall/Learn-React
 - [React Fundamentals](https://egghead.io/series/react-fundamentals)
 - https://egghead.io/lessons/react-react-fundamentals-development-environment-setup
 - https://reactforbeginners.com/
