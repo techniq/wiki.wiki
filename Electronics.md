@@ -34,6 +34,7 @@
 ## Stores
 - https://www.adafruit.com/
 - https://www.sparkfun.com
-- http://www.robotshop.com/
 - https://www.pololu.com/
+- http://www.robotshop.com/
+- http://www.andymark.com/
 - http://www.robotmarketplace.com/
