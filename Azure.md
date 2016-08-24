@@ -3,38 +3,41 @@
 - [Microsoft Azure Cross Platform Command Line](https://github.com/Azure/azure-xplat-cli)
 - [How to Manage your Azure account from the command line](https://digitz.org/blog/azure-commandline-setup/)
 
-# List all your Virtual Machines
+# CLI
+
+## List all your Virtual Machines
     azure vm list
 
-# Show details about your VirtualMachine
+## Show details about your VirtualMachine
     azure vm show <name of your vm>
 
-# Start the VM
+## Start the VM
     azure vm start <vm name>
 
-# Stop the VM
+## Stop the VM
     azure vm shutdown <vm name>
 
-# Create an END point ( Means open a port )
+## Endpoints (port)
+### Create (open)
     azure vm endpoint create <vm name> <public-port> [local-port]
 
-# For example, if I wanted to open port 443 ( HTTPS ) on my vm named "centos7"
-    azure vm endpoint create centos7 443 443
+Example: open 80 on "azure-machine" VM
+    azure vm endpoint create azure-machine 80 80
 
-# Delete an end point
+### Delete
     azure vm endpoint delete [options] <vm-name> <endpoint-name>
 
-# List all end points
+### List
     azure vm endpoint list <vm name>
 
-# List OS images
+## List OS images
     azure vm image list eastus canonical ubuntuserver
 - https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-cli-ps-findimage/
 
-# List subscription Id
+## List subscription Id
     azure account list
 
-# Docker machine
+## Docker machine
 ```sh
 docker-machine create \
   --driver azure \
@@ -44,18 +47,18 @@ docker-machine create \
   azure-machine
 ```
 
-## Size
+### Size
 ```sh
 --azure-size "Standard_A2"
 ```
 - https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-sizes/
 
-## Other options
-### Assign a static public IP address to the machine
+### Other options
+#### Assign a static public IP address to the machine
     --azure-static-public-ip
 
-## Make the specified port number accessible from the Internet
+### Make the specified port number accessible from the Internet
     --azure-open-port [port]
 
-### More
+#### More
     docker-machine create -d azure --help
