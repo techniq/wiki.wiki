@@ -47,17 +47,17 @@ docker-machine create \
   azure-machine
 ```
 
-### Size
+### Options
+#### Size
 ```sh
 --azure-size "Standard_A2"
 ```
 - https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-sizes/
 
-### Other options
 #### Assign a static public IP address to the machine
     --azure-static-public-ip
 
-### Make the specified port number accessible from the Internet
+#### Make the specified port number accessible from the Internet
     --azure-open-port [port]
 
 #### More
