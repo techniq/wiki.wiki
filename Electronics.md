@@ -38,3 +38,4 @@
 - http://www.robotshop.com/
 - http://www.andymark.com/
 - http://www.robotmarketplace.com/
+- http://www.vexrobotics.com/
