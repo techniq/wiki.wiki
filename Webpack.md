@@ -5,6 +5,7 @@
 - https://github.com/abhijeetNmishra/webpack-step-by-step
 - http://www.pro-react.com/materials/appendixA/
 - http://survivejs.com/webpack/
+- [Webpack - The confusing parts](https://medium.com/@rajaraodv/webpack-the-confusing-parts-58712f8fcad9#.m3jexoez1)
 
 Videos
 - [Front End Center — Webpack from First Principles](https://www.youtube.com/watch?v=WQue1AN93YU)
