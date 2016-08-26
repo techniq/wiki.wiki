@@ -38,7 +38,8 @@
 - https://www.adafruit.com/
 - https://www.sparkfun.com
 - https://www.pololu.com/
-- http://www.robotshop.com/
-- http://www.andymark.com/
-- http://www.robotmarketplace.com/
-- http://www.vexrobotics.com/
+- https://www.robotshop.com/
+- https://www.andymark.com/
+- https://www.robotmarketplace.com/
+- https://www.vexrobotics.com/
+- https://www.banggood.com/
