@@ -27,8 +27,9 @@ html {
 - https://github.com/philipwalton/flexbugs
 - [Flexbox playground](http://codepen.io/enxaneta/full/adLPwv/)
 
-## Background properties
+## Background
 - [The Background Properties](https://bitsofco.de/the-background-properties/?utm_source=codropscollective)
+- [Use Cases for Fixed Backgrounds in CSS](https://css-tricks.com/use-cases-fixed-backgrounds-css/)
 
 
 ## Comma-Separated Lists
