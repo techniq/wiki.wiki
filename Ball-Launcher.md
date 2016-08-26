@@ -86,6 +86,7 @@ More
 - http://web.archive.org/web/20121102195649/http://www.sptennis.com/manuals/BallMachines.pdf
 
 ## Datasheets
+- [Teensy 3.2 Pins](http://pjrc.com/teensy/pinout.html)
 - [Cytron MDD10A Dual Channel 10A DC Motor Driver](http://www.robotshop.com/media/files/pdf/user-manual-mdd10a.pdf)
 
 ## Extra links
