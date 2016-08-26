@@ -59,6 +59,7 @@
 - [[NFC]]
 - [[Radio]]
 - [[Raspberry PI]]
+- [[SD Card]]
 - [[SPI]]
 - [[Zeroconf]]
 
