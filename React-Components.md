@@ -85,6 +85,7 @@
 - https://github.com/nkbt/react-height
 - https://github.com/gilbox/react-imation
 - https://github.com/gilbox/react-track
+- https://github.com/Jam3/react-f1
 
 Related
 - https://css-tricks.com/comparison-animation-technologies/
