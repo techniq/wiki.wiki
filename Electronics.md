@@ -25,6 +25,9 @@
 - [Electronic Basics #22: Transistor (BJT) as a Switch](https://www.youtube.com/watch?v=WRm2oUw4owE&list=WL&index=15)
 - [Electronic Basics #23: Transistor (MOSFET) as a Switch](https://www.youtube.com/watch?v=o4_NeqlJgOs&list=WL&index=14)
 
+## Batteries
+- [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
+
 ## More
 ### Videos
 - [Series parallel combination circuit on a bread board](https://www.youtube.com/watch?v=588jVVsxa0Q&index=18&list=WL)
