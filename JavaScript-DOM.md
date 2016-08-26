@@ -129,6 +129,9 @@ if (el.addEventListener) {
 ## Web Components
 - https://github.com/mateusortiz/webcomponents-the-right-way
 
+## Observing your web app
+- https://ericbidelman.tumblr.com/post/149032341876/observing-your-web-app
+
 ## Performance
 - [CSS Triggers](http://csstriggers.com/)
 - [How (not) to trigger a layout in WebKit](http://gent.ilcore.com/2011/03/how-not-to-trigger-layout-in-webkit.html)
