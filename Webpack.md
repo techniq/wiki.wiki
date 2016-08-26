@@ -13,6 +13,9 @@ Videos
 - [Webpack Tutorial - Replace Gulp/Grunt plugins with a single tool](https://www.youtube.com/watch?v=9kJVYpOqcVU&index=13&list=WL)
 - [Angular and Webpack for Modular Applications](https://egghead.io/courses/angular-and-webpack-for-modular-applications)
 
+## Tools
+- https://github.com/FormidableLabs/webpack-dashboard
+
 ## Loaders
 - [Using Loaders](http://webpack.github.io/docs/using-loaders.html)
 - [List of Loaders](https://webpack.github.io/docs/list-of-loaders.html)
