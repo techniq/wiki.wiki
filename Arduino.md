@@ -9,10 +9,10 @@
 - https://github.com/rwaldron/mock-firmata
 
 ## Teensy
-## Articles
+### Articles
 - [Using External Power and Battery](https://www.pjrc.com/teensy/external_power.html)
 
-## Reference
+### Reference
 - [Pinout](http://pjrc.com/teensy/pinout.html)
 
 ### Firmata
