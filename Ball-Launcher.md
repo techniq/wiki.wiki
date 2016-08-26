@@ -85,5 +85,8 @@ More
 - [Sports ball launcher](https://www.google.com/patents/US5575482)
 - http://web.archive.org/web/20121102195649/http://www.sptennis.com/manuals/BallMachines.pdf
 
+## Datasheets
+- [Cytron MDD10A Dual Channel 10A DC Motor Driver](http://www.robotshop.com/media/files/pdf/user-manual-mdd10a.pdf)
+
 ## Extra links
 - [Google Images: tennis ball rpm speed](https://www.google.com/search?q=tennis+ball+rpm+speed&espv=2&biw=1737&bih=1343&tbm=isch&imgil=SaIr0g-eIPpMFM%253A%253BweiHzOomU7L-sM%253Bhttp%25253A%25252F%25252Ftwu.tennis-warehouse.com%25252Flearning_center%25252Fkickserve.php&source=iu&pf=m&fir=SaIr0g-eIPpMFM%253A%252CweiHzOomU7L-sM%252C_&usg=__CX7f1yAI2U_ZQlGYY1x8-d94LRs%3D&ved=0ahUKEwjMz5u11sbOAhXHph4KHYmwBJ8QyjcIYA&ei=KWqzV4yXG8fNeonhkvgJ#imgrc=SaIr0g-eIPpMFM%3A)
