@@ -9,6 +9,9 @@
 - https://github.com/rwaldron/mock-firmata
 
 ## Teensy
+## Reference
+- [Pinout](http://pjrc.com/teensy/pinout.html)
+
 ### Firmata
 - http://www.pjrc.com/teensy/td_libs_Firmata.html
 - http://firmatabuilder.com/
