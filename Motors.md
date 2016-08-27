@@ -30,6 +30,9 @@
 - [Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA](https://www.adafruit.com/products/324)
 - [Adafruit TB6612 1.2A DC/Stepper Motor Driver Breakout Board](https://learn.adafruit.com/adafruit-tb6612-h-bridge-dc-stepper-motor-driver-breakout)
 
+## Servos
+- [Adafruit's Raspberry Pi Lesson 8. Using a Servo Motor](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-8-using-a-servo-motor/servo-motors)
+
 ## Controllers / Drivers
 - [A4988 vs DRV8825 Chinese Stepper Driver Boards](http://reprap.org/wiki/A4988_vs_DRV8825_Chinese_Stepper_Driver_Boards)
 - [Stepper Driver Noise: A4988 vs DRV8825 (Updated)](https://www.youtube.com/watch?v=tGd2ulVkDTM)
