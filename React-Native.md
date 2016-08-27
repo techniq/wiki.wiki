@@ -27,6 +27,12 @@ UI
 - https://github.com/brentvatne/react-native-video
 - https://github.com/knowbody/react-native-text
 - https://github.com/react-native-community/react-native-svg
+- https://github.com/react-native-community/react-native-tab-view
+- https://github.com/react-native-community/react-native-video
+- https://github.com/react-native-community/react-native-video
+- https://github.com/react-native-community/react-native-blur
+- https://github.com/react-native-community/react-native-blur
+- https://github.com/react-native-community/react-native-side-menu
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
