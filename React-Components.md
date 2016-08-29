@@ -36,6 +36,7 @@
 - https://github.com/brigade/react-waypoint
 - https://github.com/captivationsoftware/react-sticky
 - https://github.com/yahoo/react-stickynode
+- https://github.com/KyleAMathews/react-headroom
 
 ## Input
 - https://github.com/prometheusresearch/react-forms
