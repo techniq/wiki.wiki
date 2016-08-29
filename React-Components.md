@@ -37,6 +37,7 @@
 - https://github.com/captivationsoftware/react-sticky
 - https://github.com/yahoo/react-stickynode
 - https://github.com/KyleAMathews/react-headroom
+- https://github.com/fisshy/react-scroll
 
 ## Input
 - https://github.com/prometheusresearch/react-forms
