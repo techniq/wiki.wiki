@@ -25,6 +25,26 @@
 - [Electronic Basics #22: Transistor (BJT) as a Switch](https://www.youtube.com/watch?v=WRm2oUw4owE&list=WL&index=15)
 - [Electronic Basics #23: Transistor (MOSFET) as a Switch](https://www.youtube.com/watch?v=o4_NeqlJgOs&list=WL&index=14)
 
+## Boost Convertor
+Step up DC voltage efficiently
+
+### Videos
+- [DIY Boost Converter || How to step up DC voltage efficiently](https://www.youtube.com/watch?v=QnUhjnbZ0T8&list=WL&index=14)
+
+## Buck Convertor 
+Step down DC voltage efficiently.
+
+### Videos
+- [DIY Buck Converter || How to step down DC voltage efficiently](https://www.youtube.com/watch?v=m8rK9gU30v4&list=WL&index=15)
+
+## OpAmp (Operational Amplifier)
+### Videos
+- [Electronic Basics #21: OpAmp (Operational Amplifier)](https://www.youtube.com/watch?v=kqCV-HGJc6A&list=WL&index=6)
+
+## Oscillators
+### Videos
+- [Electronic Basics #17: Oscillators || RC, LC, Crystal](https://www.youtube.com/watch?v=eYVOdlK15Og&list=WL&index=11)
+
 ## Batteries
 - [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
 
