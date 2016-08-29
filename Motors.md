@@ -14,9 +14,11 @@
   - http://www.andymark.com/CIM-Motor-p/am-0255.htm
   - http://www.robotshop.com/en/banebots-first-cim-motor.html
   - http://www.vexrobotics.com/217-3371.html
+
 ### Videos
   - [Controlling a DC Motor with the Raspberry Pi](https://www.youtube.com/watch?v=W7cV9_W12sM&list=WL&index=10)
 - [Speed Controllers](http://homepages.which.net/~paul.hills/SpeedControl/SpeedControllersBody.html)
+
 
 ## Stepper motors
 ### Articles
