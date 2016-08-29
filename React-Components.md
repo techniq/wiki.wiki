@@ -1,4 +1,5 @@
 ## Collection
+- https://github.com/brillout/awesome-react-components
 - https://js.coach/react (old: https://react.parts)
 - https://github.com/react-bootstrap/react-bootstrap
   - https://github.com/react-bootstrap/react-router-bootstrap
