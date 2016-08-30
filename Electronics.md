@@ -50,6 +50,7 @@ Step down DC voltage efficiently.
 - [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
 
 ### Videos
+- [Li-Ion Capacity Test || DIY constant current load](https://www.youtube.com/watch?v=8uBcywBUTkw&list=WL&index=18)
 - [How dangerous are LiPo batteries? || Overcharge, Overdischarge, Short Circuit](https://www.youtube.com/watch?v=osfgkFyq7lA&list=WL&index=7)
 
 ## More
