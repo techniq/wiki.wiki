@@ -46,7 +46,11 @@ Step down DC voltage efficiently.
 - [Electronic Basics #17: Oscillators || RC, LC, Crystal](https://www.youtube.com/watch?v=eYVOdlK15Og&list=WL&index=11)
 
 ## Batteries
+### Articles
 - [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
+
+### Videos
+- [How dangerous are LiPo batteries? || Overcharge, Overdischarge, Short Circuit](https://www.youtube.com/watch?v=osfgkFyq7lA&list=WL&index=7)
 
 ## More
 ### Videos
