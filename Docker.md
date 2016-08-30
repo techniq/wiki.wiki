@@ -83,6 +83,12 @@ docker save <image> | bzip2 | pv | \
 
 ---
 
+## Docker registry
+- https://github.com/docker-oxford/local-registry
+- https://github.com/docker-oxford/registry-pi
+
+---
+
 ## docker-machine / boot2docker / VirtualBox
 
 ### Development environment
