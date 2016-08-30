@@ -16,9 +16,9 @@
   - http://www.vexrobotics.com/217-3371.html
 
 ### Videos
-  - [Controlling a DC Motor with the Raspberry Pi](https://www.youtube.com/watch?v=W7cV9_W12sM&list=WL&index=10)
+- [Electronic Basics #18: DC & Brushless DC Motor + ESC](https://www.youtube.com/watch?v=UteZJ_7C4Mg&list=WL&index=9)
+- [Controlling a DC Motor with the Raspberry Pi](https://www.youtube.com/watch?v=W7cV9_W12sM&list=WL&index=10)
 - [Speed Controllers](http://homepages.which.net/~paul.hills/SpeedControl/SpeedControllersBody.html)
-
 
 ## Stepper motors
 ### Articles
@@ -26,6 +26,8 @@
 
 ### Videos
 - [Stepper motor basics](https://www.youtube.com/watch?v=ePSCZ_DtF7c&index=20&list=WL)
+- [Stepper Motor Control with the Raspberry Pi](https://www.youtube.com/watch?v=Dc16mKFA7Fo&list=WL&index=28)
+- [Setting the Current Limit on Pololu Stepper Motor Driver Carriers](https://www.youtube.com/watch?v=89BHS9hfSUk&list=WL&index=22)
 
 ### Hardware
 - [Small Reduction Stepper Motor - 12VDC 32-Step 1/16 Gearing](https://www.adafruit.com/products/918)
@@ -33,7 +35,12 @@
 - [Adafruit TB6612 1.2A DC/Stepper Motor Driver Breakout Board](https://learn.adafruit.com/adafruit-tb6612-h-bridge-dc-stepper-motor-driver-breakout)
 
 ## Servos
+### Articles
 - [Adafruit's Raspberry Pi Lesson 8. Using a Servo Motor](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-8-using-a-servo-motor/servo-motors)
+
+### Videos
+- [Servo Control with the Raspberry Pi](https://www.youtube.com/watch?v=ddlDgUymbxc&list=WL&index=43)
+
 
 ## Controllers / Drivers
 - [A4988 vs DRV8825 Chinese Stepper Driver Boards](http://reprap.org/wiki/A4988_vs_DRV8825_Chinese_Stepper_Driver_Boards)
