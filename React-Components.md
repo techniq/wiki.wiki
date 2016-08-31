@@ -131,6 +131,7 @@ Related
 - https://github.com/ReactTraining/react-media
 - https://github.com/dantrain/react-stonecutter
 - https://github.com/roylee0704/react-flexbox-grid
+- https://github.com/STRML/react-grid-layout
 
 ## Other
 - https://github.com/gaearon/react-dnd
