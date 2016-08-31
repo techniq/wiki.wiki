@@ -8,6 +8,10 @@
 - [Electronic Basics #1: The Multimeter](https://www.youtube.com/watch?v=CBah3vz5b-U&index=15&list=WL)
 
 ## Resistors
+### Articles
+- [Voltage Dividers](https://learn.sparkfun.com/tutorials/voltage-dividers)
+- https://en.wikipedia.org/wiki/Voltage_divider
+
 ### Videos
 - [Electronic Basics #16: Resistors](https://www.youtube.com/watch?v=7w5I-KbJ1Sg&list=WL&index=16)
 
