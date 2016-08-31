@@ -26,6 +26,7 @@ html {
 - http://wesbos.com/flexbox-resources/
 - https://github.com/philipwalton/flexbugs
 - [Flexbox playground](http://codepen.io/enxaneta/full/adLPwv/)
+- https://railslove.github.io/react-flexbox-playground/
 
 ## Background
 - [The Background Properties](https://bitsofco.de/the-background-properties/?utm_source=codropscollective)
