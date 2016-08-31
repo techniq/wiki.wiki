@@ -65,5 +65,12 @@ ONBUILD COPY . /usr/src/app
 CMD [ "npm", "start" ]
 ```
 
+## Registry
+- https://hub.docker.com/r/dixonwille/rpi-registry/
+- https://hub.docker.com/r/nimblestratus/rpi-docker-registry/
+- http://matthewkwilliams.com/index.php/2015/03/29/swarming-raspberry-pi-part-2-registry-mirror/
+- https://github.com/docker-oxford/registry-pi
+- https://docs.docker.com/registry/deploying/
+
 ## See also
 - [[Docker]]
