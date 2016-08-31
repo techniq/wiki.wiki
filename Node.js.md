@@ -62,4 +62,5 @@ Packages:
 - [into-stream](https://github.com/sindresorhus/into-stream) - Convert a buffer/string/array/object into a stream
 
 ## Buffer
+### Videos
 - [Changes to Buffers in Node.js6](https://egghead.io/lessons/node-js-changes-to-buffers-in-node-js6?utm_content=buffer63dda&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
