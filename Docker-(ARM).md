@@ -11,6 +11,7 @@
 - Run `docker run --rm --privileged vicamo/binfmt-qemu:latest` to enable qemu binfmt support for VM 
 - or [setup containers](https://resin.io/blog/building-arm-containers-on-any-x86-machine-even-dockerhub/) to cross-compile themselves
 - see also: https://github.com/justincormack/cross-docker
+- [How to Use Docker to Cross Compile for Raspberry Pi (and More)](http://hackaday.com/2016/09/01/how-to-use-docker-to-cross-compile-for-raspberry-pi-and-more/)
 
 See also:
 - http://neophob.com/2014/10/run-arm-binaries-in-your-docker-container-using-boot2docker/
