@@ -157,11 +157,13 @@ VBoxManage sharedfolder remove himg-ncs --name ncs_home
 
 ### Resize disk
 - `brew install qemu`
+- Check space: `docker run --rm alpine df -h`
 - `qemu-img info Docker.qcow2` (maybe `/Applications/Docker.app/Contents/Resources/moby/data.qcow2`)
 - `qemu-img resize Docker.qcow2 +5g`
 - `qemu-img info Docker.qcow2`
 - Download gpartd iso from http://gparted.org/download.php
 - `qemu-system-x86_64 -drive file=Docker.qcow2  -m 512 -cdrom ~/Downloads/gparted-live-0.25.0-3-i686.iso -boot d -device usb-mouse -usb`
+
 - See:
   - https://forums.docker.com/t/consistently-out-of-disk-space-in-docker-beta/9438/9
   - https://forums.docker.com/t/no-space-left-on-device-error/10894/26
