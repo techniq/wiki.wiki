@@ -25,7 +25,14 @@
 ## ESP8266
 ### Firmware
 - https://github.com/esp8266/Arduino
+  - Firmata
+    - https://github.com/firmata/arduino/issues/257
+    - https://github.com/firmata/arduino/wiki/WiFi-compatible-boards-and-shields
 - https://github.com/nodemcu/nodemcu-firmware
+
+### Hardware
+- [ESP-201](http://www.ebay.com/itm/ESP8266-ESP-201-Remote-WIFI-Wireless-Module-Wireless-Transceiver-Module-AP-STA-/191607416804)
+- [Sparkfun Thing](https://www.sparkfun.com/products/13231)
 
 ### Articles
 - http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-01
@@ -35,13 +42,9 @@
 - http://blog.squix.org/2015/03/esp8266-module-comparison-esp-01-esp-05.html
 - [ESP8266 Guesswork](http://tech.scargill.net/esp8266-guesswork/)
 - [ESP8266 Troubleshooting Guide](http://randomnerdtutorials.com/esp8266-troubleshooting-guide/)
-- http://www.ebay.com/itm/ESP8266-ESP-201-Remote-WIFI-Wireless-Module-Wireless-Transceiver-Module-AP-STA-/191607416804
 - [ESP8266 ESP-201 module - first impressions](http://smarpl.com/content/esp8266-esp-201-module-first-impressions)
 - [Programming ESP8266- ESP-201 stand alone with Arduino IDE](http://www.instructables.com/id/Programming-ESP8266-ESP-201-stand-alone-with-Ardui/)
 
 ### Videos
 - [Programming an ESP-201 WiFi Module Using the Arduino IDE](https://www.youtube.com/watch?v=fsPZPv76gvw)
 
-### Firmata
-- https://github.com/firmata/arduino/issues/257
-- https://github.com/firmata/arduino/wiki/WiFi-compatible-boards-and-shields
