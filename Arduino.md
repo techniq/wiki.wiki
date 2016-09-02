@@ -50,3 +50,5 @@
 ### Videos
 - [Programming an ESP-201 WiFi Module Using the Arduino IDE](https://www.youtube.com/watch?v=fsPZPv76gvw)
 
+## ESP32
+- [First Impressions of the ESP32](https://www.sparkfun.com/news/2017)
