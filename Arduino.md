@@ -23,7 +23,11 @@
 - https://github.com/firmata/firmata.js
 
 ## ESP8266
+### Firmware
 - https://github.com/esp8266/Arduino
+- https://github.com/nodemcu/nodemcu-firmware
+
+### Articles
 - http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-01
 - https://github.com/rwaldron/esp-io/blob/master/journal.md#io
 - http://randomnerdtutorials.com/esp8266-troubleshooting-guide/
