@@ -33,6 +33,8 @@
 ### Hardware
 - [ESP-201](http://www.ebay.com/itm/ESP8266-ESP-201-Remote-WIFI-Wireless-Module-Wireless-Transceiver-Module-AP-STA-/191607416804)
 - [Sparkfun Thing](https://www.sparkfun.com/products/13231)
+- [Adafruit HUZZAH](https://www.adafruit.com/product/2471)
+- [Adafruit Feather HUZZAH](https://www.adafruit.com/product/2821)
 
 ### Articles
 - http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-01
