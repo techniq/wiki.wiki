@@ -24,6 +24,21 @@ JSON.parse(document.body.innerText)
 - [Easy URL manipulation with URLSearchParams](https://developers.google.com/web/updates/2016/01/urlsearchparams)
 - [Polyfill](https://github.com/WebReflection/url-search-params)
 
+## Performance timings
+- Navigation Timing - `window.performance.timing`
+  - [Measuring Page Load Speed with Navigation Timing](http://www.html5rocks.com/en/tutorials/webperformance/basics/)
+  - [caniuse](http://caniuse.com/#feat=nav-timing) - IE9+
+- Resource Timing - `window.performance.getEntries() / getEntriesByName(name)`
+  - [Measuring network performance with Resource Timing API](https://developers.googleblog.com/2013/12/measuring-network-performance-with.html)
+  - [caniuse](http://caniuse.com/#feat=resource-timing) - IE10+, No Safari
+- User Timing - `window.performance.mark(...) / measure() `
+  - [User Timing API](http://www.html5rocks.com/en/tutorials/webperformance/usertiming/)
+  - [caniuse)(http://caniuse.com/#feat=user-timing) - IE10+, No Safari
+- High Resolution Time - `window.performance.now()`
+  - More precise than `Date.now() - performance.timing.navigationStart`
+  - [caniuse](http://caniuse.com/#feat=high-resolution-time) - IE10+
+
+
 ## window.requestAnimationFrame polyfill
 ```js
 // requestAnimationFrame polyfill
