@@ -99,6 +99,8 @@ a[href^="http"]:empty::before {
 
 ## Examples
 - See: [[Examples|CSS Examples]]
+- [Pure CSS scrolling shadows with background-attachment: local](http://lea.verou.me/2012/04/background-attachment-local/)
+- [CSS only Responsive Tables](http://dbushell.com/2016/03/04/css-only-responsive-tables/)
 
 ## Resources
 - [Browser style defaults](http://codepen.io/techniq/pen/aOJMZy)
