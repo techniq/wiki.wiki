@@ -33,7 +33,7 @@ JSON.parse(document.body.innerText)
   - [caniuse](http://caniuse.com/#feat=resource-timing) - IE10+, No Safari
 - User Timing - `window.performance.mark(...) / measure() `
   - [User Timing API](http://www.html5rocks.com/en/tutorials/webperformance/usertiming/)
-  - [caniuse)(http://caniuse.com/#feat=user-timing) - IE10+, No Safari
+  - [caniuse](http://caniuse.com/#feat=user-timing) - IE10+, No Safari
 - High Resolution Time - `window.performance.now()`
   - More precise than `Date.now() - performance.timing.navigationStart`
   - [caniuse](http://caniuse.com/#feat=high-resolution-time) - IE10+
