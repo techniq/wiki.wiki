@@ -47,6 +47,7 @@ Videos
   - https://github.com/jeffposnick/create-react-pwa
 - https://github.com/insin/nwb
 - https://github.com/mxstbr/react-boilerplate
+- https://github.com/FormidableLabs/formidable-react-starter
 - https://github.com/jaredpalmer/react-production-starter
 - https://github.com/mozilla/neo
 - https://github.com/gaearon/react-hot-boilerplate
