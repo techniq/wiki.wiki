@@ -146,7 +146,7 @@ scrollToSelector(document.querySelector('#foo'));
 scrollToSelector(document.querySelector('section.about'));
 ```
 
-## Read file 
+## Reading a file 
 Useful for AJAX file upload
 ```html
 <input type="file" id="file" name="file"/>
@@ -166,6 +166,7 @@ fileReader.readAsArrayBuffer();
 ```
 
 - [Reading files in JavaScript using the File APIs](http://www.html5rocks.com/en/tutorials/file/dndfiles/)
+- https://developer.mozilla.org/en-US/docs/Web/API/FileReader
 - http://www.html5rocks.com/en/features/file_access
 
 ## Base64 image data
