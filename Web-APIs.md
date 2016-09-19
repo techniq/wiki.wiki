@@ -146,6 +146,28 @@ scrollToSelector(document.querySelector('#foo'));
 scrollToSelector(document.querySelector('section.about'));
 ```
 
+## Read file 
+Useful for AJAX file upload
+```html
+<input type="file" id="file" name="file"/>
+```
+```js
+var file = document.getElementById('file').files[0];
+var fileReader = new FileReader();
+fileReader.onloadend = function(e){
+  var data = e.target.result;
+  // send your binary data or do anything else with it
+}
+
+fileReader.readAsArrayBuffer();
+// fileReader.readAsDataURL();
+// fileReader.readAsText();
+// fileReader.readAsBinaryString(file); // deprecated
+```
+
+- [Reading files in JavaScript using the File APIs](http://www.html5rocks.com/en/tutorials/file/dndfiles/)
+- http://www.html5rocks.com/en/features/file_access
+
 ## Base64 image data
 Convert `<img>` to base64 url
 ```js
@@ -226,7 +248,7 @@ convertImageUrlToBase64('http://i.imgur.com/qIuEEhU.jpg', function(url) {
 ```
 
 ## Screenshot DOM
-using [html2canvas])https://github.com/niklasvh/html2canvas)
+using [html2canvas](https://github.com/niklasvh/html2canvas)
 ```js
 html2canvas(document.body).then(function(canvas) {
     document.body.appendChild(canvas);
