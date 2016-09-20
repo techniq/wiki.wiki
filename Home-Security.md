@@ -1,0 +1,4 @@
+- https://nest.com/camera/meet-nest-cam-outdoor/
+- https://canary.is/
+- https://home-assistant.io/
+- http://simplisafe.com/
