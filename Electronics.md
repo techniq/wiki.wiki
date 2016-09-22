@@ -57,6 +57,10 @@ Step down DC voltage efficiently.
 - [Li-Ion Capacity Test || DIY constant current load](https://www.youtube.com/watch?v=8uBcywBUTkw&list=WL&index=18)
 - [How dangerous are LiPo batteries? || Overcharge, Overdischarge, Short Circuit](https://www.youtube.com/watch?v=osfgkFyq7lA&list=WL&index=7)
 
+## ATX Power Supply to Bench Supply
+- [ATX to Lab Bench Power Supply Conversion](http://www.instructables.com/id/ATX--%3E-Lab-Bench-Power-Supply-Conversion/?ALLSTEPS)
+- [Convert ATX PSU to Bench Supply](http://www.electronics-tutorials.ws/blog/convert-atx-psu-to-bench-supply.html)
+
 ## More
 ### Videos
 - [Series parallel combination circuit on a bread board](https://www.youtube.com/watch?v=588jVVsxa0Q&index=18&list=WL)
