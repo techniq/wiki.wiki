@@ -62,6 +62,9 @@ Step down DC voltage efficiently.
 - [Convert ATX PSU to Bench Supply](http://www.electronics-tutorials.ws/blog/convert-atx-psu-to-bench-supply.html)
 
 ## More
+### Articles
+- http://www.electronics-tutorials.ws/
+
 ### Videos
 - [Series parallel combination circuit on a bread board](https://www.youtube.com/watch?v=588jVVsxa0Q&index=18&list=WL)
 - [The 74HC595 Shift Register](https://www.youtube.com/watch?v=G1SzTGZ2l1c&index=18&list=WL)
