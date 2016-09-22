@@ -53,6 +53,7 @@ Step down DC voltage efficiently.
 ## Batteries
 ### Articles
 - [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
+- http://www.batteryuniversity.com/
 
 ### Videos
 - [Li-Ion Capacity Test || DIY constant current load](https://www.youtube.com/watch?v=8uBcywBUTkw&list=WL&index=18)
