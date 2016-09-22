@@ -2,6 +2,7 @@
 - [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)
 - [Lessons in Electric Circuits](http://www.allaboutcircuits.com/textbook/)
 - http://www.electrical4u.com/
+- http://www.electronics-tutorials.ws/
 
 ## Multimeter
 ### Videos
@@ -62,8 +63,6 @@ Step down DC voltage efficiently.
 - [Convert ATX PSU to Bench Supply](http://www.electronics-tutorials.ws/blog/convert-atx-psu-to-bench-supply.html)
 
 ## More
-### Articles
-- http://www.electronics-tutorials.ws/
 
 ### Videos
 - [Series parallel combination circuit on a bread board](https://www.youtube.com/watch?v=588jVVsxa0Q&index=18&list=WL)
