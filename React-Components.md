@@ -57,6 +57,7 @@
 - https://github.com/airbnb/react-dates
 - https://github.com/airbnb/rheostat - A mobile, tablet, desktop, and accessible slider for the web.
 - https://github.com/msafi/text-mask
+- http://casesandberg.github.io/react-color/
 
 ## Images
 - https://github.com/jossmac/react-images
