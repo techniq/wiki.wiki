@@ -8,7 +8,12 @@
 ### Videos
 - [Electronic Basics #1: The Multimeter](https://www.youtube.com/watch?v=CBah3vz5b-U&index=15&list=WL)
 
-## Resistors
+## LEDs
+### Videos
+- [Electronic Basics #8: Everything about LEDs and current limiting resistors](https://www.youtube.com/watch?v=Qlayua3yjuE&index=12&list=WL)
+- [Electronic Basics #2: Dimming all kinds of LEDs!?](https://www.youtube.com/watch?v=jQ3JHknsM4o&index=14&list=WL)
+
+## Resistors (R)
 ### Articles
 - [Voltage Dividers](https://learn.sparkfun.com/tutorials/voltage-dividers)
 - https://en.wikipedia.org/wiki/Voltage_divider
@@ -16,14 +21,26 @@
 ### Videos
 - [Electronic Basics #16: Resistors](https://www.youtube.com/watch?v=7w5I-KbJ1Sg&list=WL&index=16)
 
-## LEDs
-### Videos
-- [Electronic Basics #8: Everything about LEDs and current limiting resistors](https://www.youtube.com/watch?v=Qlayua3yjuE&index=12&list=WL)
-- [Electronic Basics #2: Dimming all kinds of LEDs!?](https://www.youtube.com/watch?v=jQ3JHknsM4o&index=14&list=WL)
 
-## Capacitors
+## Capacitors (C)
+
+### Tips
+- Voltage in capacitor can not change instantly, because it needs to build up its electrostatic fields, but current will change immediately.
+- Used to keep voltages at a stable level at the output of the power supply
+- Decouple an IC in circuit. 
+- Also used in combination with a resistor to charge them up in a specific time, this way they can used to create different signals, such as a square wave with a 555 timer.
+- Used 
+- Anode
+- Cathode
+
 ### Videos
 - [Electronic Basics #14: Capacitors](https://www.youtube.com/watch?v=otQGdPLyF3w&index=11&list=WL)
+
+## Coils / Inductors (L)
+
+### Videos
+- [Electronic Basics #12: Coils / Inductors (Part 1)](https://www.youtube.com/watch?v=kdrP9WbJIb8&feature=youtu.be)
+- [Electronic Basics #12: Coils / Inductors (Part 2)](https://www.youtube.com/watch?v=XCnI6ZOYKes)
 
 ## Transistors
 ### Videos
