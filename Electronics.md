@@ -24,14 +24,18 @@
 
 ## Capacitors (C)
 
+### Articles 
+- [Capacitors - learn.sparkfun.com](https://learn.sparkfun.com/tutorials/capacitors)
+
 ### Tips
 - Voltage in capacitor can not change instantly, because it needs to build up its electrostatic fields, but current will change immediately.
-- Used to keep voltages at a stable level at the output of the power supply
-- Decouple an IC in circuit. 
-- Also used in combination with a resistor to charge them up in a specific time, this way they can used to create different signals, such as a square wave with a 555 timer.
-- Used 
-- Anode
-- Cathode
+- Usage
+  - Keep voltages at a stable level at the output of the power supply
+  - Decouple an IC in circuit. 
+  - Used in combination with a resistor to charge them up in a specific time, this way they can used to create different signals, such as a square wave with a 555 timer.
+- Electrolytic caps are usually polarized.
+  - Anode (+), usually longer leg
+  - Cathode (-), usually identified with a `-` marking, and a colored strip on the case
 
 ### Videos
 - [Electronic Basics #14: Capacitors](https://www.youtube.com/watch?v=otQGdPLyF3w&index=11&list=WL)
