@@ -71,6 +71,14 @@ Step down DC voltage efficiently.
 ### Videos
 - [Electronic Basics #17: Oscillators || RC, LC, Crystal](https://www.youtube.com/watch?v=eYVOdlK15Og&list=WL&index=11)
 
+## Potentiometers
+
+### Articles
+- [Measuring angle by potentiometer](http://support.sodaq.com/sodaq-one/mbili/serial-io-theory/using-a-potentiometer-to-measure-an-angle/)
+
+## Rotary encoders
+
+
 ## Batteries
 ### Articles
 - [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
