@@ -72,9 +72,11 @@ Step down DC voltage efficiently.
 - [Electronic Basics #17: Oscillators || RC, LC, Crystal](https://www.youtube.com/watch?v=eYVOdlK15Og&list=WL&index=11)
 
 ## Potentiometers
+aka variable resistor
 
 ### Articles
 - [Measuring angle by potentiometer](http://support.sodaq.com/sodaq-one/mbili/serial-io-theory/using-a-potentiometer-to-measure-an-angle/)
+- [Measuring variable resistor with Raspberry PI](http://razzpisampler.oreilly.com/ch08.html)
 
 ## Rotary encoders
 
