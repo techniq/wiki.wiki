@@ -32,6 +32,9 @@ echo MODE > /sys/class/leds/led#/trigger
 - Remove `console=ttyAMA0,115200 kgdboc=ttyAMA0,115200` from `/boot/cmdline.txt`
 - http://elinux.org/RPi_Serial_Connection
 
+## Johnny-Five
+- [Serial comms over hardware UART for Johnny-Five between Arduino and a Raspberry Pi](https://gist.github.com/ajfisher/8880882)
+
 ## Operating Systems
 - https://www.raspberrypi.org/downloads/raspbian/
 - https://ubuntu-mate.org/raspberry-pi/
