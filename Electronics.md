@@ -85,6 +85,7 @@ aka variable resistor
 ## Batteries
 ### Articles
 - [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
+- [Battery Bank Tutorial - Series and Parallel](https://www.batterystuff.com/kb/articles/battery-articles/battery-bank-tutorial.html)
 - http://www.batteryuniversity.com/
 
 ### Videos
