@@ -32,6 +32,10 @@ echo MODE > /sys/class/leds/led#/trigger
 - Remove `console=ttyAMA0,115200 kgdboc=ttyAMA0,115200` from `/boot/cmdline.txt`
 - http://elinux.org/RPi_Serial_Connection
 
+## Operating Systems
+- https://www.raspberrypi.org/downloads/raspbian/
+- https://ubuntu-mate.org/raspberry-pi/
+
 ## Libraries
 ### Node
 - https://github.com/fivdi/onoff
