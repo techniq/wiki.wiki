@@ -40,6 +40,7 @@ route add default gw 192.168.7.1
 ```
  
 ## Setup as an Access Point
+- https://frillip.com/using-your-raspberry-pi-3-as-a-wifi-access-point-with-hostapd/
 ```
 sudo apt-get install hostapd
 ```
