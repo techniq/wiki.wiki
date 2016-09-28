@@ -51,6 +51,9 @@ echo MODE > /sys/class/leds/led#/trigger
 
 ## Libraries
 ### Node
+Upgrade to latest version
+- `curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -`
+
 - https://github.com/fivdi/onoff
 - https://github.com/nebrius/raspi
   - https://github.com/nebrius/raspi-io
