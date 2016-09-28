@@ -59,6 +59,9 @@ echo MODE > /sys/class/leds/led#/trigger
 - https://github.com/eugeneware/wiring-pi
 - https://github.com/tralves/raspi-soft-pwm
 
+#### Stepper
+- https://github.com/nkolban/node-stepper-wiringpi
+
 #### Rotary Encoder
 - https://github.com/andrewn/raspi-rotary-encoder
 - https://github.com/pichfl/onoff-rotary
