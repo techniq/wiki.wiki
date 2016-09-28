@@ -39,11 +39,14 @@ echo MODE > /sys/class/leds/led#/trigger
 ## Libraries
 ### Node
 - https://github.com/fivdi/onoff
+- https://github.com/nebrius/raspi
+  - https://github.com/nebrius/raspi-io
 - https://github.com/fivdi/pigpio
 - https://github.com/EnotionZ/GpiO
 - https://github.com/eugeneware/wiring-pi
 - https://github.com/tralves/raspi-soft-pwm
 
 ### Johnny-Five
+- https://github.com/nebrius/raspi
 - [Serial comms over hardware UART for Johnny-Five between Arduino and a Raspberry Pi](https://gist.github.com/ajfisher/8880882)
 - [Configuring the Johnny-Five robotics library to work in Node-Red](https://timchooblog.wordpress.com/2016/06/14/configuring-the-johnny-five-robotics-library-to-work-in-node-red/)
