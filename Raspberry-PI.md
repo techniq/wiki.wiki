@@ -68,15 +68,3 @@ Upgrade to latest version
 #### Rotary Encoder
 - https://github.com/andrewn/raspi-rotary-encoder
 - https://github.com/pichfl/onoff-rotary
-
-### Johnny-Five
-- https://github.com/nebrius/raspi
-- [Serial comms over hardware UART for Johnny-Five between Arduino and a Raspberry Pi](https://gist.github.com/ajfisher/8880882)
-- [Configuring the Johnny-Five robotics library to work in Node-Red](https://timchooblog.wordpress.com/2016/06/14/configuring-the-johnny-five-robotics-library-to-work-in-node-red/)
-- https://github.com/ajfisher/node-pixel
-- https://github.com/rwaldron/j5-ds-touch
-
-#### Testing / mock
-- [Unit test in Johnny-Five nodebot apps](http://willmendesneto.github.io/2016/06/27/unit-test-in-johnny-five-nodebot-apps)
-- https://github.com/rwaldron/mock-firmata
-- https://github.com/achingbrain/board-io
