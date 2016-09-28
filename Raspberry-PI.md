@@ -73,6 +73,7 @@ Upgrade to latest version
 - https://github.com/nebrius/raspi
 - [Serial comms over hardware UART for Johnny-Five between Arduino and a Raspberry Pi](https://gist.github.com/ajfisher/8880882)
 - [Configuring the Johnny-Five robotics library to work in Node-Red](https://timchooblog.wordpress.com/2016/06/14/configuring-the-johnny-five-robotics-library-to-work-in-node-red/)
+- https://github.com/ajfisher/node-pixel
 
 #### Testing / mock
 - [Unit test in Johnny-Five nodebot apps](http://willmendesneto.github.io/2016/06/27/unit-test-in-johnny-five-nodebot-apps)
