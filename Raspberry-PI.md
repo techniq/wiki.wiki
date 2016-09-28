@@ -37,6 +37,8 @@ echo MODE > /sys/class/leds/led#/trigger
 - https://www.raspberrypi.org/downloads/raspbian/
 - https://www.raspberrypi.org/documentation/
 - `ssh pi@raspberrypi.local`, password: `raspberry`
+- Install Docker - `curl -sSL https://get.docker.com | sh`
+  - https://www.raspberrypi.org/blog/docker-comes-to-raspberry-pi/
 
 ### Hypriot
 - http://blog.hypriot.com/downloads/
