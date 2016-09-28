@@ -33,7 +33,16 @@ echo MODE > /sys/class/leds/led#/trigger
 - http://elinux.org/RPi_Serial_Connection
 
 ## Operating Systems
+### Raspbian
 - https://www.raspberrypi.org/downloads/raspbian/
+
+### Hypriot
+- http://blog.hypriot.com/downloads/
+
+### Resin
+- https://resin.io/
+
+### Ubuntu Mate
 - https://ubuntu-mate.org/raspberry-pi/
 
 ## Libraries
