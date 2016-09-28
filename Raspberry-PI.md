@@ -35,6 +35,8 @@ echo MODE > /sys/class/leds/led#/trigger
 ## Operating Systems
 ### Raspbian
 - https://www.raspberrypi.org/downloads/raspbian/
+- https://www.raspberrypi.org/documentation/
+- `ssh pi@raspberrypi.local`, password: `raspberry`
 
 ### Hypriot
 - http://blog.hypriot.com/downloads/
