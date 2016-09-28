@@ -56,6 +56,7 @@
 - [[Linux USB Gadget API]]
 - [[Logic Level Shifting]]
 - [[Motors]]
+- [[Network]]
 - [[NFC]]
 - [[Quadcopter]]
 - [[Radio]]
