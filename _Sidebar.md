@@ -53,6 +53,7 @@
   - [[Serial|Beaglebone Serial]]
 - [[Docker|Docker-(ARM)]]
 - [[Electronics]]
+- [[Johnny-Five]]
 - [[Linux USB Gadget API]]
 - [[Logic Level Shifting]]
 - [[Motors]]
