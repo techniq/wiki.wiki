@@ -46,6 +46,10 @@ echo MODE > /sys/class/leds/led#/trigger
 - https://github.com/eugeneware/wiring-pi
 - https://github.com/tralves/raspi-soft-pwm
 
+#### Rotary Encoder
+- https://github.com/andrewn/raspi-rotary-encoder
+- https://github.com/pichfl/onoff-rotary
+
 ### Johnny-Five
 - https://github.com/nebrius/raspi
 - [Serial comms over hardware UART for Johnny-Five between Arduino and a Raspberry Pi](https://gist.github.com/ajfisher/8880882)
