@@ -6,6 +6,8 @@
 
 ## Firmata
 - https://github.com/firmata/firmata-builder
+- https://github.com/firmata/ConfigurableFirmata
+- https://github.com/soundanalogous/AdvancedFirmata
 - https://github.com/rwaldron/mock-firmata
 
 ## Teensy
