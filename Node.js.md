@@ -64,3 +64,11 @@ Packages:
 ## Buffer
 ### Videos
 - [Changes to Buffers in Node.js6](https://egghead.io/lessons/node-js-changes-to-buffers-in-node-js6?utm_content=buffer63dda&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+
+## Run program on startup
+- `npm install -g forever`
+- `crontab -u testuser -e`
+- Add `@reboot /usr/bin/forever start /your/path/to/your/app.js`
+
+- http://stackoverflow.com/a/13388741/191902
+- See also: `https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps`
