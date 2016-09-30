@@ -66,9 +66,40 @@ Packages:
 - [Changes to Buffers in Node.js6](https://egghead.io/lessons/node-js-changes-to-buffers-in-node-js6?utm_content=buffer63dda&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 
 ## Run program on startup
+### Using cron
 - `npm install -g forever`
 - `crontab -u testuser -e`
 - Add `@reboot /usr/bin/forever start /your/path/to/your/app.js`
-
 - http://stackoverflow.com/a/13388741/191902
-- See also: `https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps`
+
+### Using systemd
+- create `/etc/systemd/system/myapp.service`
+```
+[Unit]
+Description=My Application
+After=docker.service
+Requires=docker.service
+
+[Service]
+Restart=always
+TimeoutStartSec=0
+EnvironmentFile=/etc/myapp-service.conf
+ExecStartPre=-/usr/bin/docker kill %n
+ExecStartPre=-/usr/bin/docker rm %n
+ExecStartPre=-/usr/bin/docker pull ${DOCKER_IMAGE}:${DOCKER_TAG}
+ExecStart=/usr/bin/docker run \
+    --name %n \
+    -e RINC_UUID=%H \
+    --env-file /etc/myapp.conf \
+    --privileged \
+    -v /lib/firmware:/lib/firmware \
+    ${DOCKER_IMAGE}:${DOCKER_TAG}
+ExecStop=/usr/bin/docker stop %n
+
+[Install]
+WantedBy=multi-user.target
+```
+
+
+### See also
+- `https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps`
