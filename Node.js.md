@@ -73,33 +73,44 @@ Packages:
 - http://stackoverflow.com/a/13388741/191902
 
 ### Using systemd
-- create `/etc/systemd/system/myapp.service`
+- Create `/etc/systemd/system/myapp.service`
 ```
 [Unit]
 Description=My Application
-After=docker.service
-Requires=docker.service
+#Requires=mysql.service  # Requires the mysql service to run first
 
 [Service]
+ExecStart=/usr/local/bin/node /home/app/myapp/server.js
 Restart=always
-TimeoutStartSec=0
-EnvironmentFile=/etc/myapp-service.conf
-ExecStartPre=-/usr/bin/docker kill %n
-ExecStartPre=-/usr/bin/docker rm %n
-ExecStartPre=-/usr/bin/docker pull ${DOCKER_IMAGE}:${DOCKER_TAG}
-ExecStart=/usr/bin/docker run \
-    --name %n \
-    -e RINC_UUID=%H \
-    --env-file /etc/myapp.conf \
-    --privileged \
-    -v /lib/firmware:/lib/firmware \
-    ${DOCKER_IMAGE}:${DOCKER_TAG}
-ExecStop=/usr/bin/docker stop %n
+RestartSec=10                       # Restart service after 10 seconds if node service crashes
+StandardOutput=syslog               # Output to syslog
+StandardError=syslog                # Output to syslog
+SyslogIdentifier=nodejs-example
+#User=<alternate user>
+#Group=<alternate group>
+Environment=NODE_ENV=production PORT=9000
+#EnvironmentFile=/etc/myapp-service.conf  # Or place in config file
 
 [Install]
 WantedBy=multi-user.target
 ```
 
+- Enable the service (at startup)
+```
+systemctl enable myapp.service
+```
+
+- Start the service
+```
+systemctl start myapp.service
+```
+
+- Verify it is running
+```
+systemctl status myapp.service
+```
+
+- https://www.axllent.org/docs/view/nodejs-service-with-systemd/
 
 ### See also
 - `https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps`
