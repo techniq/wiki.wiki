@@ -111,6 +111,7 @@ systemctl status myapp.service
 ```
 
 - https://www.axllent.org/docs/view/nodejs-service-with-systemd/
+- https://www.digitalocean.com/community/tutorials/how-to-deploy-node-js-applications-using-systemd-and-nginx
 
 ### See also
 - `https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps`
