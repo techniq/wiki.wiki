@@ -4,11 +4,22 @@
 - http://www.nongnu.org/avrdude/
 - https://github.com/marcoschwartz/aREST
 
+## Hardware
+- https://www.arduino.cc/en/Products/Compare
+- https://learn.sparkfun.com/tutorials/arduino-comparison-guide
+- http://arduino.stackexchange.com/questions/4480/are-there-any-reasons-to-pick-nano-over-micro
+- https://docs.google.com/spreadsheets/d/1DlmQOXew7QF1d0t542l7rvMFr3hID7xMk7nIHq7nk3Y/edit#gid=0
+
 ## Firmata
+- https://github.com/firmata/protocol
+- https://github.com/firmata/arduino/
 - https://github.com/firmata/firmata-builder
+  - http://firmatabuilder.com/
 - https://github.com/firmata/ConfigurableFirmata
+- https://github.com/firmata/firmata.js
 - https://github.com/soundanalogous/AdvancedFirmata
 - https://github.com/rwaldron/mock-firmata
+- See also: 
 
 ## Teensy
 ### Articles
@@ -19,10 +30,6 @@
 
 ### Firmata
 - http://www.pjrc.com/teensy/td_libs_Firmata.html
-- http://firmatabuilder.com/
-- https://github.com/firmata/protocol
-- https://github.com/firmata/arduino
-- https://github.com/firmata/firmata.js
 
 ## ESP8266
 ### Firmware
@@ -33,13 +40,14 @@
 - https://github.com/nodemcu/nodemcu-firmware
 
 ### Hardware
-- [ESP-201](http://www.ebay.com/itm/ESP8266-ESP-201-Remote-WIFI-Wireless-Module-Wireless-Transceiver-Module-AP-STA-/191607416804)
+- http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family
+- https://en.wikipedia.org/wiki/ESP8266
+- https://openhomeautomation.net/choose-esp8266-module/
 - [Sparkfun Thing](https://www.sparkfun.com/products/13231)
 - [Adafruit HUZZAH](https://www.adafruit.com/product/2471)
 - [Adafruit Feather HUZZAH](https://www.adafruit.com/product/2821)
 
 ### Articles
-- http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family#esp-01
 - https://github.com/rwaldron/esp-io/blob/master/journal.md#io
 - http://randomnerdtutorials.com/esp8266-troubleshooting-guide/
 - https://hackaday.io/project/6049-esp8266-firmware-flashing-with-a-bus-pirate
