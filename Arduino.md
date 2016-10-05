@@ -19,7 +19,9 @@
 - https://github.com/firmata/firmata.js
 - https://github.com/soundanalogous/AdvancedFirmata
 - https://github.com/rwaldron/mock-firmata
+- https://github.com/mwittig/etherport-client
 - See also: 
+  - [[Johnny-Five]]
 
 ## Teensy
 ### Articles
