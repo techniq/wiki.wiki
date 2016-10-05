@@ -120,3 +120,8 @@ aka variable resistor
 - https://www.robotmarketplace.com/
 - https://www.vexrobotics.com/
 - https://www.banggood.com/
+
+## Overcurrent Protection
+- Fuse, circuit breaker
+- http://www.allaboutcircuits.com/worksheets/overcurrent-protection/
+- http://www.allaboutcircuits.com/textbook/digital/chpt-5/protective-relays/
