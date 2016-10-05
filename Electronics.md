@@ -82,6 +82,14 @@ aka variable resistor
 ## Rotary encoders
 
 
+## Hall Effect Sensor
+- Detect presence of magnet
+- http://www.electronics-tutorials.ws/electromagnetism/hall-effect.html
+- http://www.instructables.com/id/Hall-Effect-Sensors-1-Position-Control/?ALLSTEPS
+
+## Reed Switch
+- https://en.wikipedia.org/wiki/Reed_switch
+
 ## Batteries
 ### Articles
 - [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
