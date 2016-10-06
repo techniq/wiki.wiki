@@ -9,6 +9,10 @@
 - [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc&index=3&list=WL)
 - [Basic/Advanced Tools & Materials for Electronics](https://www.youtube.com/watch?v=cL8FHz-TOzQ&index=6&list=WL)
 - [Basic Electricity - What is voltage?](https://www.youtube.com/watch?v=TBt-kxYfync&index=45&list=WL)
+- Series
+  - http://afrotechmods.com/tutorials/
+    - https://www.youtube.com/user/Afrotechmods
+
 
 ## Multimeter
 ### Videos
