@@ -4,7 +4,7 @@
 - [How to Make a Robot – Lesson 5: Choosing a Motor Controller](http://www.robotshop.com/blog/en/how-to-make-a-robot-lesson-5-motor-controller-3695)
 
 - [6 Ways to control Motors! Including with Arduino & Raspberry Pi! How To Tutorial from NYC CNC](https://www.youtube.com/watch?v=BiJMsMguv-M&index=13&list=WL)
-- [Servo control using Raspberry Pi.](https://www.youtube.com/watch?v=N5QmZ92uvUo&index=14&list=WL)
+
 
 ## DC motors
 ### Articles
@@ -50,6 +50,7 @@
 
 ### Videos
 - [Servo Control with the Raspberry Pi](https://www.youtube.com/watch?v=ddlDgUymbxc&list=WL&index=43)
+- [Servo control using Raspberry Pi.](https://www.youtube.com/watch?v=N5QmZ92uvUo&index=14&list=WL)
 
 ## Linear Servos & Leanr Actuators
 ### Videos
