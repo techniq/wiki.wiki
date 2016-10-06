@@ -3,6 +3,9 @@
 - [Adafruit DC and Stepper Motor HAT for Raspberry Pi](https://learn.adafruit.com/adafruit-dc-and-stepper-motor-hat-for-raspberry-pi/overview)
 - [How to Make a Robot – Lesson 5: Choosing a Motor Controller](http://www.robotshop.com/blog/en/how-to-make-a-robot-lesson-5-motor-controller-3695)
 
+- [6 Ways to control Motors! Including with Arduino & Raspberry Pi! How To Tutorial from NYC CNC](https://www.youtube.com/watch?v=BiJMsMguv-M&index=13&list=WL)
+- [Servo control using Raspberry Pi.](https://www.youtube.com/watch?v=N5QmZ92uvUo&index=14&list=WL)
+
 ## DC motors
 ### Articles
 - https://en.wikipedia.org/wiki/DC_motor
@@ -19,6 +22,7 @@
 - [Electronic Basics #18: DC & Brushless DC Motor + ESC](https://www.youtube.com/watch?v=UteZJ_7C4Mg&list=WL&index=9)
 - [Controlling a DC Motor with the Raspberry Pi](https://www.youtube.com/watch?v=W7cV9_W12sM&list=WL&index=10)
 - [Speed Controllers](http://homepages.which.net/~paul.hills/SpeedControl/SpeedControllersBody.html)
+- [How to - Measure DC Motor Current Draw](https://www.youtube.com/watch?v=FbdWZMsl9Eo&index=27&list=WL)
 
 ## Stepper motors
 ### Articles
@@ -26,8 +30,10 @@
 
 ### Videos
 - [Stepper motor basics](https://www.youtube.com/watch?v=ePSCZ_DtF7c&index=20&list=WL)
+- [Electronic Basics #24: Stepper Motors and how to use them](https://www.youtube.com/watch?v=bkqoKWP4Oy4&index=9&list=WL)
 - [Stepper Motor Control with the Raspberry Pi](https://www.youtube.com/watch?v=Dc16mKFA7Fo&list=WL&index=28)
 - [Setting the Current Limit on Pololu Stepper Motor Driver Carriers](https://www.youtube.com/watch?v=89BHS9hfSUk&list=WL&index=22)
+- [Stepper Motor Driver Overview from Proto-PIC](https://www.youtube.com/watch?v=t6kT0-oTo34&index=8&list=WL)
 
 ### Hardware
 - [Small Reduction Stepper Motor - 12VDC 32-Step 1/16 Gearing](https://www.adafruit.com/products/918)
@@ -44,6 +50,10 @@
 
 ### Videos
 - [Servo Control with the Raspberry Pi](https://www.youtube.com/watch?v=ddlDgUymbxc&list=WL&index=43)
+
+## Linear Servos & Leanr Actuators
+### Videos
+- [Comparing Linear Servos & Linear Actuators - with Kyle and Jason](https://www.youtube.com/watch?v=L5tx64G1ilQ&index=4&list=WL)
 
 
 ## Controllers / Drivers
