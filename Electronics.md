@@ -1,12 +1,20 @@
 ## General
+### Articles
 - [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)
 - [Lessons in Electric Circuits](http://www.allaboutcircuits.com/textbook/)
 - http://www.electrical4u.com/
 - http://www.electronics-tutorials.ws/
 
+### Videos
+- [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc&index=3&list=WL)
+- [Basic/Advanced Tools & Materials for Electronics](https://www.youtube.com/watch?v=cL8FHz-TOzQ&index=6&list=WL)
+- [Basic Electricity - What is voltage?](https://www.youtube.com/watch?v=TBt-kxYfync&index=45&list=WL)
+
 ## Multimeter
 ### Videos
+
 - [Electronic Basics #1: The Multimeter](https://www.youtube.com/watch?v=CBah3vz5b-U&index=15&list=WL)
+
 
 ## LEDs
 ### Videos
@@ -46,10 +54,17 @@
 - [Electronic Basics #12: Coils / Inductors (Part 1)](https://www.youtube.com/watch?v=kdrP9WbJIb8&feature=youtu.be)
 - [Electronic Basics #12: Coils / Inductors (Part 2)](https://www.youtube.com/watch?v=XCnI6ZOYKes)
 
-## Transistors
+## Diodes
+### Videos
+- [Electronic Basics #9: Diodes & Bridge Rectifiers](https://www.youtube.com/watch?v=46WSCihjoRI&index=20&list=WL)
+
+## Transistors / MOSFETs
 ### Videos
 - [Electronic Basics #22: Transistor (BJT) as a Switch](https://www.youtube.com/watch?v=WRm2oUw4owE&list=WL&index=15)
 - [Electronic Basics #23: Transistor (MOSFET) as a Switch](https://www.youtube.com/watch?v=o4_NeqlJgOs&list=WL&index=14)
+- [MOSFETs and How to Use Them | | AddOhms #11](https://www.youtube.com/watch?v=bkqoKWP4Oy4&index=9&list=WL)
+- [Using transistors with Arduino](https://www.youtube.com/watch?v=WxKBI96CY1Y&index=12&list=WL)
+
 
 ## Boost Convertor
 Step up DC voltage efficiently
@@ -84,8 +99,14 @@ aka variable resistor
 
 ## Hall Effect Sensor
 - Detect presence of magnet
+
+### Articles
 - http://www.electronics-tutorials.ws/electromagnetism/hall-effect.html
 - http://www.instructables.com/id/Hall-Effect-Sensors-1-Position-Control/?ALLSTEPS
+
+### Videos
+- [Hall effect sensor tutorial - 3D printer end stops](https://www.youtube.com/watch?v=9MegJCuHZjI&index=42&list=WL)
+- [Using a Hall Effect Sensor to Make a Tachometer](https://www.youtube.com/watch?v=C421U0IGb3M&index=43&list=WL)
 
 ## Reed Switch
 - https://en.wikipedia.org/wiki/Reed_switch
@@ -103,6 +124,9 @@ aka variable resistor
 ## ATX Power Supply to Bench Supply
 - [ATX to Lab Bench Power Supply Conversion](http://www.instructables.com/id/ATX--%3E-Lab-Bench-Power-Supply-Conversion/?ALLSTEPS)
 - [Convert ATX PSU to Bench Supply](http://www.electronics-tutorials.ws/blog/convert-atx-psu-to-bench-supply.html)
+
+### Videos
+- [DIY Lab Bench Power Supply](https://www.youtube.com/watch?v=QoGnOoTICGY&index=15&list=WL)
 
 ## More
 
@@ -125,3 +149,17 @@ aka variable resistor
 - Fuse, circuit breaker
 - http://www.allaboutcircuits.com/worksheets/overcurrent-protection/
 - http://www.allaboutcircuits.com/textbook/digital/chpt-5/protective-relays/
+
+## I2C
+- [Electronic Basics #19: I2C and how to use it](https://www.youtube.com/watch?v=_fgWQ3TIhyE&index=4&list=WL)
+
+## Relay
+### Videos
+- [Using Relays and Relay Boards with the Raspberry Pi](https://www.youtube.com/watch?v=b6ZagKRnRdM&index=11&list=WL)
+
+## Optocouplers
+### Videos
+- [Using Optocouplers with the Raspberry Pi](https://www.youtube.com/watch?v=pYENAGK8qH4&index=12&list=WL)
+
+## Printed Circuit Boards (PCBs)
+- [How to Make a Custom PCB - Part 1 - Making the Schematic](https://www.youtube.com/watch?v=_3jFsNffzxQ&index=37&list=WL)
