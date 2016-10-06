@@ -63,6 +63,11 @@
 - [Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/product/2348)
 - [RasPi Robot Board v3 by MonkMakes](https://www.adafruit.com/products/1940) - $29.95
 
+## Gears
+### Videos
+- [Gear and Wheels Part 1](https://www.youtube.com/watch?v=D_i3PJIYtuY)
+- [Gear and Wheels Part 2](https://www.youtube.com/watch?v=nYXCMs4a4BY)
+
 ## Conversions
 - 1 gram = ~0.01 Newtons (N) (0.009807...)
 - 1 cm = 0.01 m
