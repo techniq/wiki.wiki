@@ -102,6 +102,9 @@ Videos
 - https://loginflow.mxstbr.com/
 - [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
 
+## Progressive Web Apps
+- [Progressive Web Apps with React.js: Part I — Introduction](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-i-introduction-50679aef2b12#.wkohs4l34)
+
 ## Universal / server-side rendering
 - https://github.com/dimaip/server-side-rendering
 - https://github.com/redfin/react-server
