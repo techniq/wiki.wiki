@@ -61,6 +61,7 @@
 
 ### Videos
 - [Programming an ESP-201 WiFi Module Using the Arduino IDE](https://www.youtube.com/watch?v=fsPZPv76gvw)
+- [5$ Arduino WiFi Module!? ESP8266 mini Tutorial/Review](https://www.youtube.com/watch?v=9QZkCQSHnko&index=8&list=WL)
 
 ## ESP32
 - [First Impressions of the ESP32](https://www.sparkfun.com/news/2017)
