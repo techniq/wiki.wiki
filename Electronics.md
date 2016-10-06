@@ -10,8 +10,10 @@
 - [Basic/Advanced Tools & Materials for Electronics](https://www.youtube.com/watch?v=cL8FHz-TOzQ&index=6&list=WL)
 - [Basic Electricity - What is voltage?](https://www.youtube.com/watch?v=TBt-kxYfync&index=45&list=WL)
 - Series
+  - https://www.youtube.com/user/greatscottlab
   - http://afrotechmods.com/tutorials/
     - https://www.youtube.com/user/Afrotechmods
+  - [AddOhms](https://www.youtube.com/channel/UCi4UZoZM0Iw9_tTeRjZd_bA)
 
 
 ## Multimeter
