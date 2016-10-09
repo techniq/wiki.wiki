@@ -22,3 +22,5 @@
 - https://github.com/rwaldron/mock-firmata
 - https://github.com/achingbrain/board-io
 
+## Investigate
+- https://github.com/johnlauer/serial-port-json-server
