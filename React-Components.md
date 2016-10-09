@@ -134,6 +134,7 @@ Related
 - https://github.com/dantrain/react-stonecutter
 - https://github.com/roylee0704/react-flexbox-grid
 - https://github.com/STRML/react-grid-layout
+- http://jxnblk.com/reflexbox/
 
 ## Other
 - https://github.com/gaearon/react-dnd
