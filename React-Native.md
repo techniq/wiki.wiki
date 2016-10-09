@@ -33,10 +33,12 @@ UI
 - https://github.com/react-native-community/react-native-blur
 - https://github.com/react-native-community/react-native-side-menu
 - https://github.com/oblador/react-native-animatable
+- https://github.com/cesardeazevedo/react-native-bottom-sheet-behavior
 
 Other
 - https://github.com/axemclion/react-native-cordova-plugin
 - https://github.com/ayoubdev/react-native-responsive
+- https://github.com/rusel1989/react-native-bluetooth-serial
 
 ## Tools
 - https://github.com/skellock/reactotron
