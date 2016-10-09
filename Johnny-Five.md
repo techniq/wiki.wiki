@@ -4,9 +4,16 @@
 ## Articles
 - [Configuring the Johnny-Five robotics library to work in Node-Red](https://timchooblog.wordpress.com/2016/06/14/configuring-the-johnny-five-robotics-library-to-work-in-node-red/)
 
-## Raspberry PI
+## Boards
+### Raspberry PI
 - https://github.com/nebrius/raspi-io
 - [Serial comms over hardware UART for Johnny-Five between Arduino and a Raspberry Pi](https://gist.github.com/ajfisher/8880882)
+
+### Browser
+- https://wiki.mozilla.org/Browser_Johnny_Five
+- https://github.com/elin-moco/serialport-io
+- https://github.com/elin-moco/ble-serialport
+- https://github.com/garrows/browser-serialport
 
 ## Backpacks
 - [Introducing I2C Component Backpacks](http://johnny-five.io/news/introducing-i2c-component-backpacks/)
