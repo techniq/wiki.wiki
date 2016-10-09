@@ -39,6 +39,7 @@ Other
 - https://github.com/axemclion/react-native-cordova-plugin
 - https://github.com/ayoubdev/react-native-responsive
 - https://github.com/rusel1989/react-native-bluetooth-serial
+- https://github.com/xclassworks/react-native-usbserial
 
 ## Tools
 - https://github.com/skellock/reactotron
