@@ -8,12 +8,19 @@
 ### Raspberry PI
 - https://github.com/nebrius/raspi-io
 - [Serial comms over hardware UART for Johnny-Five between Arduino and a Raspberry Pi](https://gist.github.com/ajfisher/8880882)
+- https://github.com/monteslu/remotepi
 
 ### Browser
 - https://wiki.mozilla.org/Browser_Johnny_Five
 - https://github.com/elin-moco/serialport-io
 - https://github.com/elin-moco/ble-serialport
 - https://github.com/garrows/browser-serialport
+- https://github.com/monteslu/mqtt-serial
+- https://github.com/monteslu/webusb-serial
+- https://github.com/monteslu/socket.io-serial
+- https://github.com/monteslu/remote-io
+- https://github.com/monteslu/ble-serial
+- https://github.com/monteslu/udp-serial
 
 ## Backpacks
 - [Introducing I2C Component Backpacks](http://johnny-five.io/news/introducing-i2c-component-backpacks/)
