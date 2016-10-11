@@ -66,3 +66,6 @@
 
 ## ESP32
 - [First Impressions of the ESP32](https://www.sparkfun.com/news/2017)
+
+## Project Ideas
+- [Using IFTTT with Adafruit IO to Make an IoT Door Detector](https://learn.adafruit.com/using-ifttt-with-adafruit-io/overview)
