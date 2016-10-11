@@ -36,5 +36,8 @@
 - https://github.com/rwaldron/mock-firmata
 - https://github.com/achingbrain/board-io
 
+## node-red
+- https://github.com/rwaldron/johnny-five/wiki/Getting-started-with-Raspberry-Pi-node-red-and-IoT
+
 ## Investigate
 - https://github.com/johnlauer/serial-port-json-server
