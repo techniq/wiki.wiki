@@ -114,4 +114,5 @@ systemctl status myapp.service
 - https://www.digitalocean.com/community/tutorials/how-to-deploy-node-js-applications-using-systemd-and-nginx
 
 ### See also
+- Add script to bottom of `/etc/rc.local`
 - `https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps`
