@@ -1,0 +1,3 @@
+- [MQTT Essentials Part 5: MQTT Topics & Best Practices](http://www.hivemq.com/blog/mqtt-essentials-part-5-mqtt-topics-best-practices)
+- [MQTT topic naming convention](http://tinkerman.cat/mqtt-topic-naming-convention/)
+- [man page](https://mosquitto.org/man/mqtt-7.html)
