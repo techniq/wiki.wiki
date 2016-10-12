@@ -67,5 +67,8 @@
 ## ESP32
 - [First Impressions of the ESP32](https://www.sparkfun.com/news/2017)
 
+## Battery
+- [Arduino Low Power - How To Run ATmega328P For a Year On Coin Cell Battery](http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/)
+
 ## Project Ideas
 - [Using IFTTT with Adafruit IO to Make an IoT Door Detector](https://learn.adafruit.com/using-ifttt-with-adafruit-io/overview)
