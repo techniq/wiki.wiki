@@ -5,6 +5,7 @@
 - http://flows.nodered.org/
 - https://github.com/node-red/node-red-nodes
 - https://github.com/node-red/node-red-web-nodes
+- https://github.com/nidayand/norelite
 
 ### Hardware
 - https://github.com/monteslu/node-red-contrib-gpio
