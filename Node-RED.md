@@ -12,6 +12,7 @@
 ### Network
 - https://github.com/node-red/node-red-nodes/tree/master/io/ping
 - https://github.com/node-red/node-red-nodes/tree/master/io/mdns
+- https://github.com/node-red/node-red-node-swagger
 
 ### Social
 - https://github.com/node-red/node-red-nodes/tree/master/social/pushover
