@@ -1,3 +1,4 @@
 - [MQTT Essentials Part 5: MQTT Topics & Best Practices](http://www.hivemq.com/blog/mqtt-essentials-part-5-mqtt-topics-best-practices)
 - [MQTT topic naming convention](http://tinkerman.cat/mqtt-topic-naming-convention/)
+- [Getting Started with Node.js and MQTT](https://blog.risingstack.com/getting-started-with-nodejs-and-mqtt/)
 - [man page](https://mosquitto.org/man/mqtt-7.html)
