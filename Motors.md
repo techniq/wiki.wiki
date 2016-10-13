@@ -47,6 +47,7 @@
 ## Servos
 ### Articles
 - [Adafruit's Raspberry Pi Lesson 8. Using a Servo Motor](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-8-using-a-servo-motor/servo-motors)
+- https://learn.sparkfun.com/tutorials/servo-trigger-hookup-guide
 
 ### Videos
 - [Servo Control with the Raspberry Pi](https://www.youtube.com/watch?v=ddlDgUymbxc&list=WL&index=43)
