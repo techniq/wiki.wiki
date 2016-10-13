@@ -56,7 +56,7 @@
 ### Videos
 - [Comparing Linear Servos & Linear Actuators - with Kyle and Jason](https://www.youtube.com/watch?v=L5tx64G1ilQ&index=4&list=WL)
 
-## Solenoid & Relays
+## Solenoids & Relays
 ### Videos
 - [Solenoids & Relays](https://www.youtube.com/watch?v=i3lGy3MjUhY)
 - [Solenoid Basics - Part 1](https://www.youtube.com/watch?v=hsoggQOoG4s)
