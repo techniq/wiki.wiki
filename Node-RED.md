@@ -14,6 +14,7 @@
 - https://github.com/node-red/node-red-nodes/tree/master/social/pushover
 - https://github.com/node-red/node-red-nodes/tree/master/social/pushbullet
 - https://github.com/node-red/node-red-nodes/tree/master/social/pusher
+- https://github.com/node-red/node-red-nodes/tree/master/social/twilio
 
 ### Time-based
 - http://flows.nodered.org/node/node-red-node-timeswitch
