@@ -2,6 +2,7 @@
 - https://github.com/node-red/node-red-dashboard
 
 ## Nodes
+- http://flows.nodered.org/
 - https://github.com/node-red/node-red-nodes
 - https://github.com/node-red/node-red-web-nodes
 
