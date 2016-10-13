@@ -1,3 +1,5 @@
+## Dashboard
+- https://github.com/node-red/node-red-dashboard
 
 ## Nodes
 - https://github.com/node-red/node-red-nodes
