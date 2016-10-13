@@ -71,3 +71,10 @@
 ## Conversions
 - 1 gram = ~0.01 Newtons (N) (0.009807...)
 - 1 cm = 0.01 m
+
+### Quick chart
+- 1 N-m ~= 10 kg-cm
+
+### Tools
+- http://www.convertunits.com/from/kg-cm/to/N-m
+- http://www.numberfactory.com/nf_torque.html
