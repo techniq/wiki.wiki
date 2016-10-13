@@ -3,6 +3,7 @@
 
 ## Nodes
 - https://github.com/node-red/node-red-nodes
+- https://github.com/node-red/node-red-web-nodes
 
 ### Hardware
 - https://github.com/monteslu/node-red-contrib-gpio
