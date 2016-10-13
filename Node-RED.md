@@ -1,0 +1,24 @@
+
+## Nodes
+- https://github.com/node-red/node-red-nodes
+
+### Hardware
+- https://github.com/node-red/node-red-nodes/tree/master/hardware/neopixel
+
+## Network
+- https://github.com/node-red/node-red-nodes/tree/master/io/ping
+- https://github.com/node-red/node-red-nodes/tree/master/io/mdns
+
+## Social
+- https://github.com/node-red/node-red-nodes/tree/master/social/pushover
+- https://github.com/node-red/node-red-nodes/tree/master/social/pushbullet
+- https://github.com/node-red/node-red-nodes/tree/master/social/pusher
+
+### Time-based
+- http://flows.nodered.org/node/node-red-node-timeswitch
+- http://flows.nodered.org/node/node-red-node-suncalc
+- http://flows.nodered.org/node/node-red-contrib-sunevents
+
+### Storage
+- https://github.com/krisdaniels/node-red-contrib/tree/master/node-red-contrib-postgres
+- https://github.com/joakimbeng/node-red-contrib-rethinkdb
