@@ -3,6 +3,7 @@
 - https://github.com/node-red/node-red-nodes
 
 ### Hardware
+- https://github.com/monteslu/node-red-contrib-gpio
 - https://github.com/node-red/node-red-nodes/tree/master/hardware/neopixel
 
 ## Network
