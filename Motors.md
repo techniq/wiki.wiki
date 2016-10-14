@@ -77,9 +77,11 @@
 - 1 cm = 0.01 m
 
 ### Quick conversions
+- 10,000 g-cm ~= N-m
 - 10 kg-cm ~= 1 N-m
 - 140 oz-in ~= 1 N-m
 - 0.75 ft-lbs ~= 1 N-m
+
 
 ### Tools
 - http://www.numberfactory.com/nf_torque.html
