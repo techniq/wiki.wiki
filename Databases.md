@@ -74,6 +74,8 @@ SELECT * INTO newtable FROM table1;
 ```sql
 UPDATE <TABLE_NAME> SET column1=value, column2=value WHERE id = 1234
 ```
+### With joined table
+- http://stackoverflow.com/questions/1293330/how-can-i-do-an-update-statement-with-join-in-sql
 
 ### Permissions
 
