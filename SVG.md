@@ -12,5 +12,5 @@ Videos
 - [Multiline SVG Text](https://www.safaribooksonline.com/library/view/svg-text-layout/9781491933817/ch04.html#callout_multiline_svg_text_CO1-7)
 - [Auto line-wrapping in SVG text](http://stackoverflow.com/questions/4991171/auto-line-wrapping-in-svg-text)
 
-## Cubic Bézier Curve
-- http://blogs.sitepointstatic.com/examples/tech/svg-curves/cubic-curve.html
+## Paths
+- [Cubic Bézier Curve](http://blogs.sitepointstatic.com/examples/tech/svg-curves/cubic-curve.html)
