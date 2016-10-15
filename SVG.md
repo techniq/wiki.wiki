@@ -7,6 +7,11 @@
 Videos
 - [Chris Coyier - The Wonderful World of SVG](https://www.youtube.com/watch?v=tsGa-gcckwY&index=104&list=LL8LsnaSFWksRxzKE_BhIxrw)
 
+# Trace bitmaps
+- http://potrace.sourceforge.net/
+- DragPotrace
+- https://github.com/Iwasawafag/node-potrace
+
 # Examples
 ## Multiline text
 - [Multiline SVG Text](https://www.safaribooksonline.com/library/view/svg-text-layout/9781491933817/ch04.html#callout_multiline_svg_text_CO1-7)
