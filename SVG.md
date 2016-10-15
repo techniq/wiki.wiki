@@ -10,7 +10,9 @@ Videos
 # Trace bitmaps
 - http://potrace.sourceforge.net/
 - DragPotrace
+- https://github.com/migvel/color_trace
 - https://github.com/Iwasawafag/node-potrace
+
 
 # Examples
 ## Multiline text
