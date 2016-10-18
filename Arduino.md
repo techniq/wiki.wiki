@@ -45,7 +45,7 @@
   - https://nodemcu.readthedocs.io/en/master/en/flash/
   - https://github.com/themadinventor/esptool
   - `esptool.py --port <USB-port-with-ESP8266> write_flash 0x00000 <NodeMCU-firmware-directory>/bin/nodemcu_[integer|float]_<Git-branch>.bin`
-  - `esptool.py --port <serial-port-of-ESP8266> write_flash -fm <mode> -fs <size> 0x00000 <nodemcu-firmware>.bin`
+  - `esptool.py --port=/dev/tty.SLAB_USBtoUART write_flash -fm=dio -fs=32m 0x00000 nodemcu_integer_master_20161018-0345.bin`
     - `mode` is `qio` for 512 kByte modules and `dio` for 4 MByte modules (`qio` might work as well, YMMV).
     - `size` is given in bits. Specify `4m` for `512 kByte and `32m` for 4 MByte.
   - https://github.com/esp8266/at-command-set/blob/master/commands.txt
