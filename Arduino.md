@@ -48,8 +48,8 @@
   - `esptool.py --port <serial-port-of-ESP8266> write_flash -fm <mode> -fs <size> 0x00000 <nodemcu-firmware>.bin`
     - `mode` is `qio` for 512 kByte modules and `dio` for 4 MByte modules (`qio` might work as well, YMMV).
     - `size` is given in bits. Specify `4m` for `512 kByte and `32m` for 4 MByte.
+  - https://github.com/esp8266/at-command-set/blob/master/commands.txt
 - https://github.com/espruino/Espruino
-
 ### Hardware
 - http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family
 - https://en.wikipedia.org/wiki/ESP8266
