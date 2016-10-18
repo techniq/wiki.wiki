@@ -40,6 +40,7 @@
   - Firmata
     - https://github.com/firmata/arduino/issues/257
     - https://github.com/firmata/arduino/wiki/WiFi-compatible-boards-and-shields
+    - http://www.instructables.com/id/ESP8266-Firmata-J5-NodeBot/?ALLSTEPS
 - https://github.com/nodemcu/nodemcu-firmware
   - https://hub.docker.com/r/marcelstoer/nodemcu-build/
   - https://nodemcu.readthedocs.io/en/master/en/flash/
