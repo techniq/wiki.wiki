@@ -35,6 +35,7 @@
 
 ## ESP8266
 ### Firmware
+- [USB to UART Bridge driver](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
 - https://github.com/esp8266/Arduino
   - Firmata
     - https://github.com/firmata/arduino/issues/257
