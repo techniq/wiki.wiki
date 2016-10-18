@@ -51,6 +51,8 @@
     - `size` is given in bits. Specify `4m` for `512 kByte and `32m` for 4 MByte.
   - https://github.com/esp8266/at-command-set/blob/master/commands.txt
 - https://github.com/espruino/Espruino
+  - https://github.com/thingsSDK/flasher.js
+
 ### Hardware
 - http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family
 - https://en.wikipedia.org/wiki/ESP8266
