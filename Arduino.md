@@ -41,6 +41,13 @@
     - https://github.com/firmata/arduino/issues/257
     - https://github.com/firmata/arduino/wiki/WiFi-compatible-boards-and-shields
 - https://github.com/nodemcu/nodemcu-firmware
+  - https://hub.docker.com/r/marcelstoer/nodemcu-build/
+  - https://nodemcu.readthedocs.io/en/master/en/flash/
+  - https://github.com/themadinventor/esptool
+  - `esptool.py --port <USB-port-with-ESP8266> write_flash 0x00000 <NodeMCU-firmware-directory>/bin/nodemcu_[integer|float]_<Git-branch>.bin`
+  - `esptool.py --port <serial-port-of-ESP8266> write_flash -fm <mode> -fs <size> 0x00000 <nodemcu-firmware>.bin`
+    - `mode` is `qio` for 512 kByte modules and `dio` for 4 MByte modules (`qio` might work as well, YMMV).
+    - `size` is given in bits. Specify `4m` for `512 kByte and `32m` for 4 MByte.
 - https://github.com/espruino/Espruino
 
 ### Hardware
