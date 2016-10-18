@@ -1,7 +1,7 @@
 ## Videos
 - https://www.blender.org/support/tutorials/
 - https://www.youtube.com/user/blendercookie/playlists
-- https://www.youtube.com/user/BlenderForNoobs/videos
+- https://www.youtube.com/user/BlenderForNoobs/playlists
 
 
 ## 3d Printing
