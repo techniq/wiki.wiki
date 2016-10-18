@@ -40,6 +40,7 @@
     - https://github.com/firmata/arduino/issues/257
     - https://github.com/firmata/arduino/wiki/WiFi-compatible-boards-and-shields
 - https://github.com/nodemcu/nodemcu-firmware
+- https://github.com/espruino/Espruino
 
 ### Hardware
 - http://www.esp8266.com/wiki/doku.php?id=esp8266-module-family
