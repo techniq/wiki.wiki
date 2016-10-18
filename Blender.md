@@ -1,7 +1,14 @@
-## Blender
+## Videos
+- https://www.blender.org/support/tutorials/
+
+## 3d Printing
 ### Settings
 - [Clipping in the 3D Viewport](http://blender.stackexchange.com/questions/8553/why-does-part-of-my-model-disappear-when-i-zoom-in-on-it-in-the-3d-viewport)
 - [Settings units (inches, millimeters, etc)](http://www.katsbits.com/tutorials/blender/metric-imperial-units.php)
+
+## Articles
+- [How to change the grid's length values?](http://blender.stackexchange.com/questions/40224/how-to-change-the-grids-length-values)
+- [Precision work in Blender](http://blendermama.com/precision-work-in-blender.html)
 
 ### Videos
 - [Tutorial: 3D Printing setup in Blender](https://www.youtube.com/watch?v=KvW1TenCh5c&index=29&list=WL)
