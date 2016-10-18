@@ -1,6 +1,8 @@
 ## Videos
 - https://www.blender.org/support/tutorials/
+- https://www.youtube.com/user/blendercookie/playlists
 - https://www.youtube.com/user/BlenderForNoobs/videos
+
 
 ## 3d Printing
 ### Settings
