@@ -4,12 +4,14 @@
 - https://www.youtube.com/user/BlenderForNoobs/playlists
 - https://www.youtube.com/user/cgboorman/playlists
 
+## [How would you cut a shape out of an object using another object?](http://blender.stackexchange.com/questions/7928/how-would-you-cut-a-shape-out-of-an-object-using-another-object)
+
 ## 3d Printing
 ### Settings
 - [Clipping in the 3D Viewport](http://blender.stackexchange.com/questions/8553/why-does-part-of-my-model-disappear-when-i-zoom-in-on-it-in-the-3d-viewport)
 - [Settings units (inches, millimeters, etc)](http://www.katsbits.com/tutorials/blender/metric-imperial-units.php)
 
-## Articles
+### Articles
 - [How to change the grid's length values?](http://blender.stackexchange.com/questions/40224/how-to-change-the-grids-length-values)
 - [Precision work in Blender](http://blendermama.com/precision-work-in-blender.html)
 
@@ -19,3 +21,4 @@
 - [Top 10 3D Printing Tricks HD](https://www.youtube.com/watch?v=p3V90i8vo_k&index=24&list=WL)
 - [Blender Video Tip: Mesh Analysis](https://www.youtube.com/watch?v=0HFEHDNfLHQ)
 - [3D Printing on the Form 1+](https://cgcookie.com/course/3d-printing-on-the-form-1/)
+
