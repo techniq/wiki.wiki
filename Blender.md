@@ -18,3 +18,4 @@
 - [Modeling for 3D Printing with Shapeways](https://www.youtube.com/watch?v=ZnCf-5G7DYc&index=23&list=WL)
 - [Top 10 3D Printing Tricks HD](https://www.youtube.com/watch?v=p3V90i8vo_k&index=24&list=WL)
 - [Blender Video Tip: Mesh Analysis](https://www.youtube.com/watch?v=0HFEHDNfLHQ)
+- [3D Printing on the Form 1+](https://cgcookie.com/course/3d-printing-on-the-form-1/)
