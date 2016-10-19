@@ -4,7 +4,8 @@
 - https://www.youtube.com/user/BlenderForNoobs/playlists
 - https://www.youtube.com/user/cgboorman/playlists
 
-## [How would you cut a shape out of an object using another object?](http://blender.stackexchange.com/questions/7928/how-would-you-cut-a-shape-out-of-an-object-using-another-object)
+## Questions
+- [How would you cut a shape out of an object using another object?](http://blender.stackexchange.com/questions/7928/how-would-you-cut-a-shape-out-of-an-object-using-another-object)
 
 ## 3d Printing
 ### Settings
