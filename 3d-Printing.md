@@ -3,3 +3,4 @@
 - http://www.instructables.com/id/eWaste-60-3DPrinter/?ALLSTEPS
 - https://all3dp.com/diy-3d-printer-kit/
 - http://www.q3dprinter.com/
+- http://reprap.org/wiki/RepRap
