@@ -2,7 +2,7 @@
 - https://www.blender.org/support/tutorials/
 - https://www.youtube.com/user/blendercookie/playlists
 - https://www.youtube.com/user/BlenderForNoobs/playlists
-
+- https://www.youtube.com/user/cgboorman/playlists
 
 ## 3d Printing
 ### Settings
