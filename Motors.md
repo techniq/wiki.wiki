@@ -26,6 +26,7 @@
 ## Stepper motors
 ### Articles
 - [All About Stepper Motors](https://learn.adafruit.com/all-about-stepper-motors)
+- [A4988 vs DRV8825 Chinese Stepper Driver Boards](http://reprap.org/wiki/A4988_vs_DRV8825_Chinese_Stepper_Driver_Boards)
 
 ### Videos
 - [Stepper motor basics](https://www.youtube.com/watch?v=ePSCZ_DtF7c&index=20&list=WL)
