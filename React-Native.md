@@ -41,6 +41,7 @@ Other
 - https://github.com/rusel1989/react-native-bluetooth-serial
 - https://github.com/jacobrosenthal/react-native-ble
 - https://github.com/xclassworks/react-native-usbserial
+- https://github.com/mvayngrib/rn-nodeify - hack to allow react-native projects to use node core modules, and npm modules that use them
 
 ## Tools
 - https://github.com/skellock/reactotron
