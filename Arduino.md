@@ -61,6 +61,12 @@
 - [Adafruit HUZZAH](https://www.adafruit.com/product/2471)
 - [Adafruit Feather HUZZAH](https://www.adafruit.com/product/2821)
 
+### NodeMCU v2
+- Onboard LEDs:
+  - Blue: `pin 2`
+  - Red: `pin 16`
+- High (1) turns pin off, Low (0) turns pin on
+
 ### Articles
 - https://github.com/rwaldron/esp-io/blob/master/journal.md#io
 - http://randomnerdtutorials.com/esp8266-troubleshooting-guide/
