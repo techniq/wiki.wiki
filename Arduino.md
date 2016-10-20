@@ -30,6 +30,8 @@
 ### Reference
 - [Pinout](http://pjrc.com/teensy/pinout.html)
 
+![](http://pjrc.com/teensy/card7a_rev1.png)
+
 ### Firmata
 - http://www.pjrc.com/teensy/td_libs_Firmata.html
 
