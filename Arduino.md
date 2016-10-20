@@ -84,6 +84,10 @@
 - [5$ Arduino WiFi Module!? ESP8266 mini Tutorial/Review](https://www.youtube.com/watch?v=9QZkCQSHnko&index=8&list=WL)
 - [JavaScript on the ESP8266 (ESP-12E) using Espruino](https://www.youtube.com/watch?v=gFi_qdRK6Og)
 
+### Reference
+#### Pinout
+![](http://www.kloppenborg.net/images/blog/esp8266/esp8266-node-mcu-pinout.png)
+
 ## ESP32
 - [First Impressions of the ESP32](https://www.sparkfun.com/news/2017)
 
