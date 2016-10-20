@@ -77,6 +77,7 @@
 - [ESP8266 ESP-201 module - first impressions](http://smarpl.com/content/esp8266-esp-201-module-first-impressions)
 - [Programming ESP8266- ESP-201 stand alone with Arduino IDE](http://www.instructables.com/id/Programming-ESP8266-ESP-201-stand-alone-with-Ardui/)
 - [Running NodeMCU on a battery: ESP8266 low power consumption revisited](https://tinker.yeoman.com.au/2016/05/29/running-nodemcu-on-a-battery-esp8266-low-power-consumption-revisited/)
+- [Getting started with the esp8266 (ESP-12e)](http://www.kloppenborg.net/blog/microcontrollers/2016/08/02/getting-started-with-the-esp8266)
 
 ### Videos
 - [Programming an ESP-201 WiFi Module Using the Arduino IDE](https://www.youtube.com/watch?v=fsPZPv76gvw)
