@@ -12,7 +12,7 @@
 - [Any gears fastest way 3D model Blender](https://www.youtube.com/watch?v=hDNHAqcfh6k)
 - [Tutorial: How to Model Geometrically Correct (Involute) Gears in Blender](https://www.youtube.com/watch?v=DqBOva04lcE)
 - [Tutorial: How to Model a Planetary Gear Mechanism in Blender](https://www.youtube.com/watch?v=DqBOva04lcE)
-- [Blender 2.66 Gear rigging tutorial constraints and 1 machine controller](https://www.youtube.com/watch?v=j1WNbpX7HPo)
+- [Gear rigging tutorial constraints and 1 machine controller](https://www.youtube.com/watch?v=j1WNbpX7HPo)
 
 ## 3d Printing
 ### Settings
