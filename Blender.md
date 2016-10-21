@@ -7,6 +7,12 @@
 ## Questions
 - [How would you cut a shape out of an object using another object?](http://blender.stackexchange.com/questions/7928/how-would-you-cut-a-shape-out-of-an-object-using-another-object)
 
+## Modelings
+### Examples
+- [Any gears fastest way 3D model Blender](https://www.youtube.com/watch?v=hDNHAqcfh6k)
+- [Tutorial: How to Model Geometrically Correct (Involute) Gears in Blender](https://www.youtube.com/watch?v=DqBOva04lcE)
+- [Tutorial: How to Model a Planetary Gear Mechanism in Blender](https://www.youtube.com/watch?v=DqBOva04lcE)
+
 ## 3d Printing
 ### Settings
 - [Clipping in the 3D Viewport](http://blender.stackexchange.com/questions/8553/why-does-part-of-my-model-disappear-when-i-zoom-in-on-it-in-the-3d-viewport)
