@@ -72,6 +72,7 @@
 ### Videos
 - [Gear and Wheels Part 1](https://www.youtube.com/watch?v=D_i3PJIYtuY)
 - [Gear and Wheels Part 2](https://www.youtube.com/watch?v=nYXCMs4a4BY)
+- [Discovery of different types of gears](https://www.youtube.com/watch?v=uFjVWlyv6lU)
 
 ## Conversions
 - 1 gram = ~0.01 Newtons (N) (0.009807...)
