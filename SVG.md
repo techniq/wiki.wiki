@@ -12,6 +12,7 @@ Videos
 - DragPotrace
 - https://github.com/migvel/color_trace
 - https://github.com/Iwasawafag/node-potrace
+- http://stackoverflow.com/questions/1861382/convert-png-to-svg
 
 
 # Examples
