@@ -96,9 +96,9 @@ Step down DC voltage efficiently.
 aka variable resistor
 
 ### Articles
+- [Read Analog Voltage](https://www.arduino.cc/en/Tutorial/ReadAnalogVoltage)
 - [Measuring angle by potentiometer](http://support.sodaq.com/sodaq-one/mbili/serial-io-theory/using-a-potentiometer-to-measure-an-angle/)
 - [Measuring variable resistor with Raspberry PI](http://razzpisampler.oreilly.com/ch08.html)
-- [Measuring angle by potentiometer](http://support.sodaq.com/sodaq-one/mbili/serial-io-theory/using-a-potentiometer-to-measure-an-angle/)
 
 ## Rotary encoders
 
