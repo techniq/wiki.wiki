@@ -129,6 +129,7 @@ aka variable resistor
 - [Measuring DC Voltage using Arduino](https://startingelectronics.org/articles/arduino/measuring-voltage-with-arduino/)
 - [How to test battery level with Arduino?](https://forum.arduino.cc/index.php?topic=92074.0)
 - [DIY Amp / Watt Hour Volt Meter - Arduino](http://www.instructables.com/id/DIY-Amp-Hour-Meter-Arduino/)
+- [Arduino Digital Voltmeter 0V to 30V](http://www.electroschematics.com/9351/arduino-digital-voltmeter/)
 
 ### Videos
 - [Li-Ion Capacity Test || DIY constant current load](https://www.youtube.com/watch?v=8uBcywBUTkw&list=WL&index=18)
