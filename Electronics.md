@@ -126,6 +126,7 @@ aka variable resistor
 ### Reading battery levels
 - [rlogiacco/BatterySense](https://github.com/rlogiacco/BatterySense)Arduino library to monitor battery consumption
 - [Arduino Battery Voltage Indicator](http://www.instructables.com/id/Arduino-Battery-Voltage-Indicator/)
+- [How to test battery level with Arduino?](https://forum.arduino.cc/index.php?topic=92074.0)
 
 ### Videos
 - [Li-Ion Capacity Test || DIY constant current load](https://www.youtube.com/watch?v=8uBcywBUTkw&list=WL&index=18)
