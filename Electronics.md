@@ -122,7 +122,10 @@ aka variable resistor
 - [Understanding battery capacity: Ah is not A](https://www.pololu.com/blog/2/understanding-battery-capacity-ah-is-not-a)
 - [Battery Bank Tutorial - Series and Parallel](https://www.batterystuff.com/kb/articles/battery-articles/battery-bank-tutorial.html)
 - http://www.batteryuniversity.com/
+
+### Reading battery levels
 - [rlogiacco/BatterySense](https://github.com/rlogiacco/BatterySense)Arduino library to monitor battery consumption
+- [Arduino Battery Voltage Indicator](http://www.instructables.com/id/Arduino-Battery-Voltage-Indicator/)
 
 ### Videos
 - [Li-Ion Capacity Test || DIY constant current load](https://www.youtube.com/watch?v=8uBcywBUTkw&list=WL&index=18)
