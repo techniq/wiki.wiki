@@ -42,6 +42,7 @@ Reference:
 - https://github.com/sindresorhus/awesome-nodejs#streams
 - https://github.com/stephenplusplus/stream-faqs
 - http://bl.ocks.org/joyrexus/10026630
+- [A sketch-note guide to node.js streams; part 1](https://medium.com/@_lrlna/a-sketch-note-guide-to-node-js-streams-part-1-6db88e32623a#.50evvdpkh)
 
 Packages:
 - [through2](https://github.com/rvagg/through2) - A tiny wrapper around Node streams.Transform (Streams2) to avoid explicit subclassing noise
