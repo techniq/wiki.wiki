@@ -10,6 +10,8 @@
 - [Basic/Advanced Tools & Materials for Electronics](https://www.youtube.com/watch?v=cL8FHz-TOzQ&index=6&list=WL)
 - [Basic Electricity - What is voltage?](https://www.youtube.com/watch?v=TBt-kxYfync&index=45&list=WL)
 - [Basic Electricity - What is an ampt?](https://www.youtube.com/watch?v=8gvJzrjwjds&list=WL&index=5)
+- ["It's not the volts that kill you, it's the amps"](https://www.youtube.com/watch?v=8xONZcBJh5A&list=WL&index=5)
+- [Sparkfun - What is Voltage?](https://www.youtube.com/watch?v=z8qfhFXjsrw&list=WL&index=11)
 - Series
   - https://www.youtube.com/user/greatscottlab
   - http://afrotechmods.com/tutorials/
@@ -84,6 +86,7 @@ Step down DC voltage efficiently.
 
 ### Videos
 - [DIY Buck Converter || How to step down DC voltage efficiently](https://www.youtube.com/watch?v=m8rK9gU30v4&list=WL&index=15)
+- [Buck converter vs. linear voltage regulator - practical comparison](https://www.youtube.com/watch?v=giGRrODKJSE&list=WL&index=12)
 
 ## OpAmp (Operational Amplifier)
 ### Videos
@@ -185,3 +188,8 @@ aka variable resistor
 
 ## Printed Circuit Boards (PCBs)
 - [How to Make a Custom PCB - Part 1 - Making the Schematic](https://www.youtube.com/watch?v=_3jFsNffzxQ&index=37&list=WL)
+
+## Radio
+### Frequency Modulation (FM)
+#### Videos
+- [Frequency Modulation tutorial and FM radio transmitter circuit](https://www.youtube.com/watch?v=ZUxDXXBO3eA&list=WL&index=25)
