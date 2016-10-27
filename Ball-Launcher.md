@@ -1,3 +1,33 @@
+
+## Digital Potentiometer 
+### Articles
+- [Controlling the MCP4151 Digital Potentiometer with the Raspberry Pi](http://www.takaitra.com/posts/503)
+- [Controlling a 12v potentiometer with Arduino](http://electronics.stackexchange.com/questions/138980/controlling-a-12v-potentiometer-with-arduino)
+
+### Parts
+- [Digital Potentiometer - 10K](https://www.sparkfun.com/products/10613) - $1.50
+- [Digital Potentiometer ICs](http://www.mouser.com/Semiconductors/Digital-Potentiometer-ICs/_/N-4c498)
+- [DC 5V-12V Digital Potentiometer Volume Control Board Audio Encoder Switch Module](http://www.ebay.com/itm/like/172169819614?lpid=82&chn=ps&ul_noapp=true)
+
+## Calculations
+- [Physics of the Flywheel Launcher](http://www.vexforum.com/index.php/14274-physics-of-the-flywheel-launcher/0)
+- [Speed versus RPM calculator](https://wahiduddin.net/calc/calc_speed_rpm.htm)
+- [Possible formula to calculate ball speed from wheel speed & radius?](http://www.vexforum.com/index.php/14748-possible-formula-to-calculate-ball-speed-from-wheel-speed-radiu/0)
+
+## Design
+- [Tennis ball throwing machine](https://www.google.com/patents/US4086903)
+- [Soccer ball practice machine](https://www.google.com/patents/US4352348)
+- [Sports ball launcher](https://www.google.com/patents/US5575482)
+- http://web.archive.org/web/20121102195649/http://www.sptennis.com/manuals/BallMachines.pdf
+
+## Datasheets
+- [Teensy 3.2 Pins](http://pjrc.com/teensy/pinout.html)
+- [Arduino Nano Pinout](http://christianto.tjahyadi.com/wp-content/uploads/2014/11/nano.jpg)
+- [Cytron MDD10A Dual Channel 10A DC Motor Driver](http://www.robotshop.com/media/files/pdf/user-manual-mdd10a.pdf)
+- [DRV8825 Stepper Motor Driver Carrier, High Current](https://www.pololu.com/product/2133)
+- [A4988 Stepper Motor Driver Carrier](https://www.pololu.com/product/1182)
+- [DRV8833 Dual Motor Driver Carrier](https://www.pololu.com/product/2130)
+
 ## Articles
 - [How To Make a Ball Launcher](http://www.instructables.com/id/How-To-Make-a-Ball-Launcher/?ALLSTEPS)
 - [Tennis Ball Machine (flickr album)](https://www.flickr.com/photos/76392020@N00/sets/72157594382860245/detail/)
@@ -64,32 +94,6 @@ More
 - [( 2 each ) ALBION Caster Wheel, 8" x 2" extra soft](http://www.ebay.com/itm/2-each-ALBION-Caster-Wheel-8-x-2-extra-soft-/181993900355) - $16.00 ($11.00 expedited shipping)
 - http://www.albioncasters.com/wheels
 - http://www.vexrobotics.com/vexpro/all/colsonperforma.html
-
-## Digital Potentiometer 
-### Articles
-- [Controlling the MCP4151 Digital Potentiometer with the Raspberry Pi](http://www.takaitra.com/posts/503)
-- [Controlling a 12v potentiometer with Arduino](http://electronics.stackexchange.com/questions/138980/controlling-a-12v-potentiometer-with-arduino)
-
-### Parts
-- [Digital Potentiometer - 10K](https://www.sparkfun.com/products/10613) - $1.50
-- [Digital Potentiometer ICs](http://www.mouser.com/Semiconductors/Digital-Potentiometer-ICs/_/N-4c498)
-- [DC 5V-12V Digital Potentiometer Volume Control Board Audio Encoder Switch Module](http://www.ebay.com/itm/like/172169819614?lpid=82&chn=ps&ul_noapp=true)
-
-## Calculations
-- [Physics of the Flywheel Launcher](http://www.vexforum.com/index.php/14274-physics-of-the-flywheel-launcher/0)
-- [Speed versus RPM calculator](https://wahiduddin.net/calc/calc_speed_rpm.htm)
-- [Possible formula to calculate ball speed from wheel speed & radius?](http://www.vexforum.com/index.php/14748-possible-formula-to-calculate-ball-speed-from-wheel-speed-radiu/0)
-
-## Design
-- [Tennis ball throwing machine](https://www.google.com/patents/US4086903)
-- [Soccer ball practice machine](https://www.google.com/patents/US4352348)
-- [Sports ball launcher](https://www.google.com/patents/US5575482)
-- http://web.archive.org/web/20121102195649/http://www.sptennis.com/manuals/BallMachines.pdf
-
-## Datasheets
-- [Teensy 3.2 Pins](http://pjrc.com/teensy/pinout.html)
-- [Cytron MDD10A Dual Channel 10A DC Motor Driver](http://www.robotshop.com/media/files/pdf/user-manual-mdd10a.pdf)
-- [DRV8825 Stepper Motor Driver Carrier, High Current](https://www.pololu.com/product/2133)
 
 ## Extra links
 - [Google Images: tennis ball rpm speed](https://www.google.com/search?q=tennis+ball+rpm+speed&espv=2&biw=1737&bih=1343&tbm=isch&imgil=SaIr0g-eIPpMFM%253A%253BweiHzOomU7L-sM%253Bhttp%25253A%25252F%25252Ftwu.tennis-warehouse.com%25252Flearning_center%25252Fkickserve.php&source=iu&pf=m&fir=SaIr0g-eIPpMFM%253A%252CweiHzOomU7L-sM%252C_&usg=__CX7f1yAI2U_ZQlGYY1x8-d94LRs%3D&ved=0ahUKEwjMz5u11sbOAhXHph4KHYmwBJ8QyjcIYA&ei=KWqzV4yXG8fNeonhkvgJ#imgrc=SaIr0g-eIPpMFM%3A)
