@@ -64,7 +64,7 @@
 ### Videos
 - [Electronic Basics #9: Diodes & Bridge Rectifiers](https://www.youtube.com/watch?v=46WSCihjoRI&index=20&list=WL)
 
-## Transistors / MOSFETs
+## Transistors (BJT / MOSFETs)
 ### Videos
 - [Electronic Basics #22: Transistor (BJT) as a Switch](https://www.youtube.com/watch?v=WRm2oUw4owE&list=WL&index=15)
 - [Electronic Basics #23: Transistor (MOSFET) as a Switch](https://www.youtube.com/watch?v=o4_NeqlJgOs&list=WL&index=14)
