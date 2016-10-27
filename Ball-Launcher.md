@@ -1,19 +1,3 @@
-
-## Digital Potentiometer 
-### Articles
-- [Controlling the MCP4151 Digital Potentiometer with the Raspberry Pi](http://www.takaitra.com/posts/503)
-- [Controlling a 12v potentiometer with Arduino](http://electronics.stackexchange.com/questions/138980/controlling-a-12v-potentiometer-with-arduino)
-
-### Parts
-- [Digital Potentiometer - 10K](https://www.sparkfun.com/products/10613) - $1.50
-- [Digital Potentiometer ICs](http://www.mouser.com/Semiconductors/Digital-Potentiometer-ICs/_/N-4c498)
-- [DC 5V-12V Digital Potentiometer Volume Control Board Audio Encoder Switch Module](http://www.ebay.com/itm/like/172169819614?lpid=82&chn=ps&ul_noapp=true)
-
-## Calculations
-- [Physics of the Flywheel Launcher](http://www.vexforum.com/index.php/14274-physics-of-the-flywheel-launcher/0)
-- [Speed versus RPM calculator](https://wahiduddin.net/calc/calc_speed_rpm.htm)
-- [Possible formula to calculate ball speed from wheel speed & radius?](http://www.vexforum.com/index.php/14748-possible-formula-to-calculate-ball-speed-from-wheel-speed-radiu/0)
-
 ## Design
 - [Tennis ball throwing machine](https://www.google.com/patents/US4086903)
 - [Soccer ball practice machine](https://www.google.com/patents/US4352348)
@@ -27,6 +11,11 @@
 - [DRV8825 Stepper Motor Driver Carrier, High Current](https://www.pololu.com/product/2133)
 - [A4988 Stepper Motor Driver Carrier](https://www.pololu.com/product/1182)
 - [DRV8833 Dual Motor Driver Carrier](https://www.pololu.com/product/2130)
+
+## Calculations
+- [Physics of the Flywheel Launcher](http://www.vexforum.com/index.php/14274-physics-of-the-flywheel-launcher/0)
+- [Speed versus RPM calculator](https://wahiduddin.net/calc/calc_speed_rpm.htm)
+- [Possible formula to calculate ball speed from wheel speed & radius?](http://www.vexforum.com/index.php/14748-possible-formula-to-calculate-ball-speed-from-wheel-speed-radiu/0)
 
 ## Articles
 - [How To Make a Ball Launcher](http://www.instructables.com/id/How-To-Make-a-Ball-Launcher/?ALLSTEPS)
