@@ -36,10 +36,11 @@
 - [Stepper Motor Driver Overview from Proto-PIC](https://www.youtube.com/watch?v=t6kT0-oTo34&index=8&list=WL)
 - [Practical Insight in selecting stepper motors for your build](https://www.youtube.com/watch?v=AcLUopVZMco&list=WL&index=21)
 
-### Hardware
-- [Small Reduction Stepper Motor - 12VDC 32-Step 1/16 Gearing](https://www.adafruit.com/products/918)
-- [Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA](https://www.adafruit.com/products/324)
-- [Adafruit TB6612 1.2A DC/Stepper Motor Driver Breakout Board](https://learn.adafruit.com/adafruit-tb6612-h-bridge-dc-stepper-motor-driver-breakout)
+## Controllers / Drivers
+- A4988
+- DRV8825
+- [A4988 vs DRV8825 Chinese Stepper Driver Boards](http://reprap.org/wiki/A4988_vs_DRV8825_Chinese_Stepper_Driver_Boards)
+- [Stepper Driver Noise: A4988 vs DRV8825 (Updated)](https://www.youtube.com/watch?v=tGd2ulVkDTM)
 
 ### Reference
 - 1 inch ounce = 0.0071 newton meters
@@ -54,7 +55,7 @@
 - [Servo Control with the Raspberry Pi](https://www.youtube.com/watch?v=ddlDgUymbxc&list=WL&index=43)
 - [Servo control using Raspberry Pi.](https://www.youtube.com/watch?v=N5QmZ92uvUo&index=14&list=WL)
 
-## Linear Servos & Leanr Actuators
+## Linear Servos & Linear Actuators
 ### Videos
 - [Comparing Linear Servos & Linear Actuators - with Kyle and Jason](https://www.youtube.com/watch?v=L5tx64G1ilQ&index=4&list=WL)
 
@@ -62,12 +63,6 @@
 ### Videos
 - [Solenoids & Relays](https://www.youtube.com/watch?v=i3lGy3MjUhY)
 - [Solenoid Basics - Part 1](https://www.youtube.com/watch?v=hsoggQOoG4s)
-
-## Controllers / Drivers
-- [A4988 vs DRV8825 Chinese Stepper Driver Boards](http://reprap.org/wiki/A4988_vs_DRV8825_Chinese_Stepper_Driver_Boards)
-- [Stepper Driver Noise: A4988 vs DRV8825 (Updated)](https://www.youtube.com/watch?v=tGd2ulVkDTM)
-- [Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit](https://www.adafruit.com/product/2348)
-- [RasPi Robot Board v3 by MonkMakes](https://www.adafruit.com/products/1940) - $29.95
 
 ## Gears
 ### Videos
