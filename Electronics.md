@@ -29,6 +29,7 @@
 ### Videos
 - [Electronic Basics #8: Everything about LEDs and current limiting resistors](https://www.youtube.com/watch?v=Qlayua3yjuE&index=12&list=WL)
 - [Electronic Basics #2: Dimming all kinds of LEDs!?](https://www.youtube.com/watch?v=jQ3JHknsM4o&index=14&list=WL)
+- [LED Basics](https://www.youtube.com/watch?v=Yo6JI_bzUzo&list=WL&index=24)
 
 ## Resistors (R)
 ### Articles
