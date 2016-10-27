@@ -9,6 +9,7 @@
 - [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc&index=3&list=WL)
 - [Basic/Advanced Tools & Materials for Electronics](https://www.youtube.com/watch?v=cL8FHz-TOzQ&index=6&list=WL)
 - [Basic Electricity - What is voltage?](https://www.youtube.com/watch?v=TBt-kxYfync&index=45&list=WL)
+- [Basic Electricity - What is an ampt?](https://www.youtube.com/watch?v=8gvJzrjwjds&list=WL&index=5)
 - Series
   - https://www.youtube.com/user/greatscottlab
   - http://afrotechmods.com/tutorials/
@@ -132,6 +133,8 @@ aka variable resistor
 - [Arduino Digital Voltmeter 0V to 30V](http://www.electroschematics.com/9351/arduino-digital-voltmeter/)
 
 ### Videos
+- [Battery amp-hour, watt-hour and C rating tutorial](https://www.youtube.com/watch?v=cxkVxi9P0EA&list=WL&index=6)
+- [How to choose a battery: A battery chemistry tutorial](https://www.youtube.com/watch?v=saxYilLJ7yw&list=WL&index=7)
 - [Li-Ion Capacity Test || DIY constant current load](https://www.youtube.com/watch?v=8uBcywBUTkw&list=WL&index=18)
 - [How dangerous are LiPo batteries? || Overcharge, Overdischarge, Short Circuit](https://www.youtube.com/watch?v=osfgkFyq7lA&list=WL&index=7)
 
@@ -159,6 +162,10 @@ aka variable resistor
 - https://www.vexrobotics.com/
 - https://www.banggood.com/
 - https://www.servocity.com/
+
+## Reverse polarity
+### Videos
+- [How to protect circuits from reversed voltage polarity!](https://www.youtube.com/watch?v=IrB-FPcv1Dc&list=WL&index=6)
 
 ## Overcurrent Protection
 - Fuse, circuit breaker
