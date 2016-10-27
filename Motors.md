@@ -34,6 +34,7 @@
 - [Stepper Motor Control with the Raspberry Pi](https://www.youtube.com/watch?v=Dc16mKFA7Fo&list=WL&index=28)
 - [Setting the Current Limit on Pololu Stepper Motor Driver Carriers](https://www.youtube.com/watch?v=89BHS9hfSUk&list=WL&index=22)
 - [Stepper Motor Driver Overview from Proto-PIC](https://www.youtube.com/watch?v=t6kT0-oTo34&index=8&list=WL)
+- [Practical Insight in selecting stepper motors for your build](https://www.youtube.com/watch?v=AcLUopVZMco&list=WL&index=21)
 
 ### Hardware
 - [Small Reduction Stepper Motor - 12VDC 32-Step 1/16 Gearing](https://www.adafruit.com/products/918)
