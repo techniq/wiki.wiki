@@ -23,6 +23,14 @@
 - [Speed Controllers](http://homepages.which.net/~paul.hills/SpeedControl/SpeedControllersBody.html)
 - [How to - Measure DC Motor Current Draw](https://www.youtube.com/watch?v=FbdWZMsl9Eo&index=27&list=WL)
 
+### Controllers / Drivers
+- SN754410
+- L293D
+- DRV8835
+- DRV8833
+- TB6612
+- Any H-Bridge
+
 ## Stepper motors
 ### Articles
 - [All About Stepper Motors](https://learn.adafruit.com/all-about-stepper-motors)
@@ -36,9 +44,10 @@
 - [Stepper Motor Driver Overview from Proto-PIC](https://www.youtube.com/watch?v=t6kT0-oTo34&index=8&list=WL)
 - [Practical Insight in selecting stepper motors for your build](https://www.youtube.com/watch?v=AcLUopVZMco&list=WL&index=21)
 
-## Controllers / Drivers
+### Controllers / Drivers
 - A4988
 - DRV8825
+- TB6612 (dual H-Bridge)
 - [A4988 vs DRV8825 Chinese Stepper Driver Boards](http://reprap.org/wiki/A4988_vs_DRV8825_Chinese_Stepper_Driver_Boards)
 - [Stepper Driver Noise: A4988 vs DRV8825 (Updated)](https://www.youtube.com/watch?v=tGd2ulVkDTM)
 
