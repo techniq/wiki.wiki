@@ -1,4 +1,4 @@
-# ASP.NET 5
+# ASP.NET
 - https://github.com/aspnet/home
 - https://www.asp.net/vnext
 - https://docs.asp.net/en/latest/getting-started/index.html
