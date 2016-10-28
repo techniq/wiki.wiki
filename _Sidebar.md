@@ -1,6 +1,6 @@
 ## Development
 - [[.NET]]
-  - [[ASP.NET 5]]
+  - [[ASP.NET]]
   - [[MSBuild]]
   - [[Entity Framework]]
   - [[IIS Express]]
