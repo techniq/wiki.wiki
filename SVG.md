@@ -24,3 +24,6 @@ Videos
 - https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths
 - [Cubic Bézier Curve](http://blogs.sitepointstatic.com/examples/tech/svg-curves/cubic-curve.html)
 - [SVG Path Builder](http://codepen.io/anthonydugois/full/mewdyZ)
+
+## Tools
+- http://nytimes.github.io/svg-crowbar/
