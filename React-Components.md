@@ -95,6 +95,10 @@
 Related
 - https://css-tricks.com/comparison-animation-technologies/
 
+## Data fetching
+- https://gist.github.com/ryanflorence/544e1c2def634f8f8e658fed712a86ae
+  - https://gist.github.com/ryanflorence/4eff368134f7f47705a4c853f0fe8a6c
+
 ## Visualizations
 ### d3
 #### Articles
