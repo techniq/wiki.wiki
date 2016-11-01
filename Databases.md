@@ -65,7 +65,7 @@ Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/
 INSERT INTO <TABLE_NAME> ( column1, column2, ...) VALUES (value1, value2, ...)
 ```
 
-## Copy table
+## Copy/Backup table
 ```sql
 SELECT * INTO newtable FROM table1;
 ```
