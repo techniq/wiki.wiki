@@ -67,7 +67,7 @@ INSERT INTO <TABLE_NAME> ( column1, column2, ...) VALUES (value1, value2, ...)
 
 ## Copy / Backup table
 ```sql
-SELECT * INTO newtable FROM table1;
+SELECT * INTO newTable FROM origTable;
 ```
 
 ## Update rows
