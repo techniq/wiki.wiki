@@ -33,7 +33,7 @@
 - https://www.easycalculation.com/physics/electromagnetism/antenna-wavelength.php
 - http://ham.stackexchange.com/questions/283/calculating-antenna-length-on-the-fcc-exam-vs-in-reality/292#292?newreg=a43e88950f4d4de69acf07a28c505420
 
-## UHF RFID
+## UHF RFID (900Mhz)
 ### Hardware
 - https://www.amazon.com/CF-RU5106-902~928mhz-ISO18000-6C-Integrated-Application/dp/B00NN4XUTS/ref=pd_cp_147_1?_encoding=UTF8&pd_rd_i=B00NN4XUTS&pd_rd_r=BCF5CZWP4F26DKNA1JVM&pd_rd_w=Pjh8C&pd_rd_wg=sCm3e&psc=1&refRID=BCF5CZWP4F26DKNA1JVM
 - https://www.amazon.com/dp/B00NODUZ5U/ref=psdc_516872_t3_B00NN4XUTS
