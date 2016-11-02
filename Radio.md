@@ -44,5 +44,6 @@
 - http://www.robotshop.com/en/uhf-rfid-usb-reader.html
 
 ### Articles
+- [Inside a RFID race timing chip: die photos of the Monza R6](http://www.righto.com/2016/10/inside-rfid-race-timing-chip-die-photos.html)
 - [Long Range UHF RFID Item Tracking System](https://www.hackster.io/careypayette/long-range-uhf-rfid-item-tracking-system-fc5372)
   - https://github.com/codingbandit/RfidScanner/blob/master/CottonwoodRfidReader/Cottonwood.cs
