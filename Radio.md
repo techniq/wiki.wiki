@@ -35,6 +35,7 @@
 
 ## UHF RFID (900Mhz)
 ### Hardware
+- https://www.atlasrfidstore.com/u-grok-it-uhf-rfid-reader-for-smartphones/
 - https://www.amazon.com/CF-RU5106-902~928mhz-ISO18000-6C-Integrated-Application/dp/B00NN4XUTS/ref=pd_cp_147_1?_encoding=UTF8&pd_rd_i=B00NN4XUTS&pd_rd_r=BCF5CZWP4F26DKNA1JVM&pd_rd_w=Pjh8C&pd_rd_wg=sCm3e&psc=1&refRID=BCF5CZWP4F26DKNA1JVM
 - https://www.amazon.com/dp/B00NODUZ5U/ref=psdc_516872_t3_B00NN4XUTS
 - https://www.amazon.com/dp/B00M942F8K/ref=psdc_516872_t1_B00NN4XUTS
