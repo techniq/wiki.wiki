@@ -45,3 +45,4 @@
 
 ### Articles
 - [Long Range UHF RFID Item Tracking System](https://www.hackster.io/careypayette/long-range-uhf-rfid-item-tracking-system-fc5372)
+  - https://github.com/codingbandit/RfidScanner/blob/master/CottonwoodRfidReader/Cottonwood.cs
