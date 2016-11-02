@@ -513,6 +513,20 @@ SHOW CREATE TABLE "table_name"
 
 ## SQL Server
 - http://www.c-sharpcorner.com/article/50-important-queries-in-sql-server/
+### Delete duplicates
+```sql
+DLETE from someTable
+where id in (
+  select id from (
+    select
+      id,
+      RANK() over (partition by column1, column2, ... order by column3 desc) score
+    from someTable
+  ) a where score > 1
+)
+```
+- Set `column1`, `column2` to the columns you want to group by for uniqueness.
+- Set `column2` to the column you want to determine the rank/score by (typically a date column)
 
 ### Pivot table
 - https://www.youtube.com/watch?v=h3BtudZehuo
