@@ -32,3 +32,16 @@
 ## Antenna
 - https://www.easycalculation.com/physics/electromagnetism/antenna-wavelength.php
 - http://ham.stackexchange.com/questions/283/calculating-antenna-length-on-the-fcc-exam-vs-in-reality/292#292?newreg=a43e88950f4d4de69acf07a28c505420
+
+## UHF RFID
+### Hardware
+- https://www.amazon.com/CF-RU5106-902~928mhz-ISO18000-6C-Integrated-Application/dp/B00NN4XUTS/ref=pd_cp_147_1?_encoding=UTF8&pd_rd_i=B00NN4XUTS&pd_rd_r=BCF5CZWP4F26DKNA1JVM&pd_rd_w=Pjh8C&pd_rd_wg=sCm3e&psc=1&refRID=BCF5CZWP4F26DKNA1JVM
+- https://www.amazon.com/dp/B00NODUZ5U/ref=psdc_516872_t3_B00NN4XUTS
+- https://www.amazon.com/dp/B00M942F8K/ref=psdc_516872_t1_B00NN4XUTS
+- http://www.robotshop.com/en/cottonwood-long-range-uhf-rfid-reader.html
+- https://www.amazon.com/Cottonwood-UART-Range-reader-ISO18000-6C/dp/B0194ME32U
+- http://www.robotshop.com/en/adjustable-1m-to-5m-uhf-rfid-reader-with-rs-232.html
+- http://www.robotshop.com/en/uhf-rfid-usb-reader.html
+
+### Articles
+- [Long Range UHF RFID Item Tracking System](https://www.hackster.io/careypayette/long-range-uhf-rfid-item-tracking-system-fc5372)
