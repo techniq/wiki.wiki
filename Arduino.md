@@ -100,6 +100,7 @@
 ## USB to Serial
 - [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
 - [CH340](http://www.wch.cn/download/CH341SER_MAC_ZIP.html) - used in Arduino Nano knockoffs
+  - https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver
   - http://www.mblock.cc/posts/run-makeblock-ch340-ch341-on-mac-os-sierra
 
 ## Project Ideas
