@@ -11,19 +11,19 @@
 - [Basic Electricity - What is voltage?](https://www.youtube.com/watch?v=TBt-kxYfync&index=45&list=WL)
 - [Basic Electricity - What is an ampt?](https://www.youtube.com/watch?v=8gvJzrjwjds&list=WL&index=5)
 - ["It's not the volts that kill you, it's the amps"](https://www.youtube.com/watch?v=8xONZcBJh5A&list=WL&index=5)
-- [Sparkfun - What is Voltage?](https://www.youtube.com/watch?v=z8qfhFXjsrw&list=WL&index=11)
 - Series
   - https://www.youtube.com/user/greatscottlab
   - http://afrotechmods.com/tutorials/
     - https://www.youtube.com/user/Afrotechmods
   - [AddOhms](https://www.youtube.com/channel/UCi4UZoZM0Iw9_tTeRjZd_bA)
-
+  - SparkFun - Adventures in Science
+    - [Ohm's Law](https://www.youtube.com/watch?v=8jB6hDUqN0Y&list=WL&index=24)
+    - [What is Voltage?](https://www.youtube.com/watch?v=z8qfhFXjsrw&list=WL&index=11)
+    - [Electric Power](https://www.youtube.com/watch?v=p8JQTLkV5C8&list=WL&index=23)
 
 ## Multimeter
 ### Videos
-
 - [Electronic Basics #1: The Multimeter](https://www.youtube.com/watch?v=CBah3vz5b-U&index=15&list=WL)
-
 
 ## LEDs
 ### Videos
@@ -75,6 +75,9 @@
 - [MOSFETs and How to Use Them | | AddOhms #11](https://www.youtube.com/watch?v=bkqoKWP4Oy4&index=9&list=WL)
 - [Using transistors with Arduino](https://www.youtube.com/watch?v=WxKBI96CY1Y&index=12&list=WL)
 
+## Voltage divider
+### Videos
+- [Voltage divider tutorial](https://www.youtube.com/watch?v=XxLKfAZrhbM&list=WL&index=21)
 
 ## Boost Convertor
 Step up DC voltage efficiently
@@ -92,6 +95,7 @@ Step down DC voltage efficiently.
 ## OpAmp (Operational Amplifier)
 ### Videos
 - [Electronic Basics #21: OpAmp (Operational Amplifier)](https://www.youtube.com/watch?v=kqCV-HGJc6A&list=WL&index=6)
+- [What is an op amp? Operational Amplifier tutorial & super spy microphone circuit](https://www.youtube.com/watch?v=TQB1VlLBgJE&list=WL&index=26)
 
 ## Oscillators
 ### Videos
@@ -106,7 +110,6 @@ aka variable resistor
 - [Measuring variable resistor with Raspberry PI](http://razzpisampler.oreilly.com/ch08.html)
 
 ## Rotary encoders
-
 
 ## Hall Effect Sensor
 - Detect presence of magnet
@@ -156,17 +159,6 @@ aka variable resistor
 - [The 74HC595 Shift Register](https://www.youtube.com/watch?v=G1SzTGZ2l1c&index=18&list=WL)
 - [2 Minute Topic - Vias](https://www.youtube.com/watch?v=5lFjrnMaObo&index=19&list=WL)
 
-## Stores
-- https://www.adafruit.com/
-- https://www.sparkfun.com
-- https://www.pololu.com/
-- https://www.robotshop.com/
-- https://www.andymark.com/
-- https://www.robotmarketplace.com/
-- https://www.vexrobotics.com/
-- https://www.banggood.com/
-- https://www.servocity.com/
-
 ## Reverse polarity
 ### Videos
 - [How to protect circuits from reversed voltage polarity!](https://www.youtube.com/watch?v=IrB-FPcv1Dc&list=WL&index=6)
@@ -190,7 +182,22 @@ aka variable resistor
 ## Printed Circuit Boards (PCBs)
 - [How to Make a Custom PCB - Part 1 - Making the Schematic](https://www.youtube.com/watch?v=_3jFsNffzxQ&index=37&list=WL)
 
-## Radio
-### Frequency Modulation (FM)
-#### Videos
-- [Frequency Modulation tutorial and FM radio transmitter circuit](https://www.youtube.com/watch?v=ZUxDXXBO3eA&list=WL&index=25)
+## Soldering
+### Videos
+- [Soldering Basics - Popular Solder Connections](https://www.youtube.com/watch?v=aoD2aUvnQXg&list=WL&index=16)
+
+## Stores
+- https://www.adafruit.com/
+- https://www.sparkfun.com
+- https://www.pololu.com/
+- https://www.robotshop.com/
+- https://www.andymark.com/
+- https://www.robotmarketplace.com/
+- https://www.vexrobotics.com/
+- https://www.banggood.com/
+- https://www.servocity.com/
+
+## See also
+- [[Motors]]
+- [[Radio]]
+- [[Arduino]]
