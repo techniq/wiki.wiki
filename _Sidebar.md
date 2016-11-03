@@ -41,7 +41,7 @@
 ## Cloud
 - [[Azure]]
 
-## IoT
+## Electronics / IoT
 - [[Arduino]]
 - [Backup / Disk Cloning](Backup---Disk-Cloning)
 - BeagleBone Black / Green
