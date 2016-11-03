@@ -99,9 +99,9 @@
 
 ## USB to Serial
 - [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
-- [CH340](http://www.wch.cn/download/CH341SER_MAC_ZIP.html) - used in Arduino Nano knockoffs
-  - https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver
+- [CH340](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver) - used in Arduino Nano knockoffs
   - http://www.mblock.cc/posts/run-makeblock-ch340-ch341-on-mac-os-sierra
+- [CP210x](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) - used in NodeMCU ESP8266
 
 ## Project Ideas
 - [Using IFTTT with Adafruit IO to Make an IoT Door Detector](https://learn.adafruit.com/using-ifttt-with-adafruit-io/overview)
