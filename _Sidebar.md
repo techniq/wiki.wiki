@@ -42,15 +42,17 @@
 - [[Azure]]
 
 ## Electronics / IoT
-- [[Arduino]]
+- Boards
+  - [[Arduino]]
+  - BeagleBone Black / Green
+    - [[Device Tree Overlay|Beaglebone Device Tree Overlay]]
+    - [[GPIO|Beaglebone GPIO]]
+    - [[I2C|Beaglebone I2C]]
+    - [[LEDs|Beaglebone LEDs]]
+    - [[SD Card|Beaglebone SD Card]]
+    - [[Serial|Beaglebone Serial]]
+  - [[Raspberry PI]]
 - [Backup / Disk Cloning](Backup---Disk-Cloning)
-- BeagleBone Black / Green
-  - [[Device Tree Overlay|Beaglebone Device Tree Overlay]]
-  - [[GPIO|Beaglebone GPIO]]
-  - [[I2C|Beaglebone I2C]]
-  - [[LEDs|Beaglebone LEDs]]
-  - [[SD Card|Beaglebone SD Card]]
-  - [[Serial|Beaglebone Serial]]
 - [[Docker|Docker-(ARM)]]
 - [[Electronics]]
 - [[Johnny-Five]]
@@ -63,7 +65,6 @@
 - [[Node-RED]]
 - [[Quadcopter]]
 - [[Radio]]
-- [[Raspberry PI]]
 - [[SD Card]]
 - [[SPI]]
 - [[Zeroconf]]
