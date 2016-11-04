@@ -23,6 +23,9 @@
 - See also: 
   - [[Johnny-Five]]
 
+## Nano
+- [Powering Arduino Nano 12volts](http://electronics.stackexchange.com/questions/60199/powering-arduino-nano-12volts)
+
 ## Teensy
 ### Articles
 - [Using External Power and Battery](https://www.pjrc.com/teensy/external_power.html)
