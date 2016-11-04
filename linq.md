@@ -1,3 +1,6 @@
+## Reference
+- https://msdn.microsoft.com/en-us/library/bb310804.aspx
+
 ## Examples
 ### `IN` query
 ```c#
