@@ -1,3 +1,6 @@
+## Reference
+- [Manual](https://www.blender.org/manual/contents.html)
+
 ## Videos
 - https://www.blender.org/support/tutorials/
 - https://www.youtube.com/user/blendercookie/playlists
