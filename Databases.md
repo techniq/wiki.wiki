@@ -531,6 +531,13 @@ where id in (
 ### Pivot table
 - https://www.youtube.com/watch?v=h3BtudZehuo
 
+### List columns 
+```sql
+select column_name from information_schema.columns
+where table_name = 'some_table'
+order by column_name asc
+```
+
 ## Oracle
 
 ### Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) (32-bit needed for PL/SQL Developer)
