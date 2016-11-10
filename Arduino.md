@@ -100,6 +100,10 @@
 - [Arduino Low Power - How To Run ATmega328P For a Year On Coin Cell Battery](http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/)
 - [How can I get my atmega328 to run for a year on batteries?](http://electronics.stackexchange.com/questions/49182/how-can-i-get-my-atmega328-to-run-for-a-year-on-batteries)
 
+## PWM
+- [Secrets of Arduino PWM](http://www.righto.com/2009/07/secrets-of-arduino-pwm.html)
+- [Why do some pins have a different PWM frequency?](http://arduino.stackexchange.com/questions/210/why-do-some-pins-have-a-different-pwm-frequency)
+
 ## USB to Serial
 - [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
 - [CH340](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver) - used in Arduino Nano knockoffs
