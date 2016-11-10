@@ -25,6 +25,8 @@
 
 ## Nano
 - [Powering Arduino Nano 12volts](http://electronics.stackexchange.com/questions/60199/powering-arduino-nano-12volts)
+- Pinout
+![](http://www.pighixxx.com/test/wp-content/uploads/2014/11/nano.png)
 
 ## Teensy
 ### Articles
