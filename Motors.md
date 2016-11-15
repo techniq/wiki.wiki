@@ -22,6 +22,7 @@
 - [Controlling a DC Motor with the Raspberry Pi](https://www.youtube.com/watch?v=W7cV9_W12sM&list=WL&index=10)
 - [Speed Controllers](http://homepages.which.net/~paul.hills/SpeedControl/SpeedControllersBody.html)
 - [How to - Measure DC Motor Current Draw](https://www.youtube.com/watch?v=FbdWZMsl9Eo&index=27&list=WL)
+- [Brushless DC Motor, How it works ?](https://www.youtube.com/watch?v=bCEiOnuODac&index=14&list=WL)
 
 ### Controllers / Drivers
 - SN754410
