@@ -3,6 +3,7 @@
 - [SVG Basics—Creating Paths With Curve Commands](http://vanseodesign.com/web-design/svg-paths-curve-commands/)
 - [How to create a radial progress bar with SVG](http://bytes.babbel.com/en/articles/2015-03-19-radial-svg-progressbar.html)
 - [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
+- [SVG Line Animation for the Uninitiated](https://medium.com/bitmatica-lab/svg-line-animation-for-the-uninitiated-5a65d91c6044#.p2r79byhx)
 
 Videos
 - [Chris Coyier - The Wonderful World of SVG](https://www.youtube.com/watch?v=tsGa-gcckwY&index=104&list=LL8LsnaSFWksRxzKE_BhIxrw)
