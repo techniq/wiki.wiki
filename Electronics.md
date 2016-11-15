@@ -144,6 +144,7 @@ aka variable resistor
 - [How to choose a battery: A battery chemistry tutorial](https://www.youtube.com/watch?v=saxYilLJ7yw&list=WL&index=7)
 - [Li-Ion Capacity Test || DIY constant current load](https://www.youtube.com/watch?v=8uBcywBUTkw&list=WL&index=18)
 - [How dangerous are LiPo batteries? || Overcharge, Overdischarge, Short Circuit](https://www.youtube.com/watch?v=osfgkFyq7lA&list=WL&index=7)
+- [#64 What is the Ideal Battery Technology to Power 3.3V Devices like the ESP8266?](https://www.youtube.com/watch?v=heD1zw3bMhw&index=11&list=WL)
 
 ## ATX Power Supply to Bench Supply
 - [ATX to Lab Bench Power Supply Conversion](http://www.instructables.com/id/ATX--%3E-Lab-Bench-Power-Supply-Conversion/?ALLSTEPS)
