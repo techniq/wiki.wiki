@@ -3,6 +3,7 @@
 - http://meow.noopkat.com/the-avrgirl-project-an-introduction/
 - http://www.nongnu.org/avrdude/
 - https://github.com/marcoschwartz/aREST
+- https://github.com/johnny-five-io/nodebots-interchange
 
 ## Hardware
 - https://www.arduino.cc/en/Products/Compare
