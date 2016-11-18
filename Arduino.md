@@ -113,5 +113,8 @@
 - [CP210x](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) - used in NodeMCU ESP8266
 - [FTDI Friend](https://learn.adafruit.com/ftdi-friend/overview)
 
+## AVR programmers
+- [AVR Tutorial](http://www.ladyada.net/learn/avr/programmers.html) 
+
 ## Project Ideas
 - [Using IFTTT with Adafruit IO to Make an IoT Door Detector](https://learn.adafruit.com/using-ifttt-with-adafruit-io/overview)
