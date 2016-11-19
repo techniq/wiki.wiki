@@ -119,6 +119,14 @@
 - [Introducing the Adafruit Bluefruit LE UART Friend](https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend)
   - [Modified Firmata code to work with Adafruit's Bluefruit LE Modules](https://github.com/adafruit/Adafruit_BLE_PinIO)
   - [Bluefruit LE Connect for iOS](https://learn.adafruit.com/bluefruit-le-connect-for-ios/library-and-config)
+- BluefruitLE_nrf51822
+  - `BluefruitConfig.h`
+    - Changed `#ifdef Serial1` to `#ifdef Serial` and `BLUEFRUIT_HWSERIAL_NAME` from `Serial1` to `Serial`
+    - Changed `BLUEFRUIT_UART_MODE_PIN` from `12` to `2`
+  - `BluefruitLE_nrf51822`
+    - Uncommented `Adafruit_BluefruitLE_UART bluefruit(BLUEFRUIT_HWSERIAL_NAME, BLUEFRUIT_UART_MODE_PIN);`
+    - Commented `Adafruit_BluefruitLE_SPI bluefruit(BLUEFRUIT_SPI_CS, BLUEFRUIT_SPI_IRQ, BLUEFRUIT_SPI_RST);`
+    - Added `7,8` back to `boards_digitaliopins` since using hardware UART TX/RX pins and not SPI on 7/8
 
 ## AVR programmers
 - [AVR Tutorial](http://www.ladyada.net/learn/avr/programmers.html) 
