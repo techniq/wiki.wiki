@@ -1,0 +1,2 @@
+- [Adafruit NeoPixel Überguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/)
+- [The Problem with Neopixels](https://pi-plates.com/the-problem-with-neopixels/)
