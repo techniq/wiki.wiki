@@ -114,6 +114,12 @@
 - [CP210x](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) - used in NodeMCU ESP8266
 - [FTDI Friend](https://learn.adafruit.com/ftdi-friend/overview)
 
+## Bluetooth LE
+- [Introduction to Bluetooth Low Energy](https://learn.adafruit.com/introduction-to-bluetooth-low-energy)
+- [Introducing the Adafruit Bluefruit LE UART Friend](https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend)
+  - [Modified Firmata code to work with Adafruit's Bluefruit LE Modules](https://github.com/adafruit/Adafruit_BLE_PinIO)
+  - [Bluefruit LE Connect for iOS](https://learn.adafruit.com/bluefruit-le-connect-for-ios/library-and-config)
+
 ## AVR programmers
 - [AVR Tutorial](http://www.ladyada.net/learn/avr/programmers.html) 
 
