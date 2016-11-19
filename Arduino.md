@@ -17,6 +17,8 @@
 - https://github.com/firmata/firmata-builder
   - http://firmatabuilder.com/
 - https://github.com/firmata/ConfigurableFirmata
+- https://github.com/adafruit/Adafruit_BLE_PinIO
+  - Modified Firmata code to work with Adafruit's Bluefruit LE Modules
 - https://github.com/firmata/firmata.js
 - https://github.com/soundanalogous/AdvancedFirmata
 - https://github.com/rwaldron/mock-firmata
