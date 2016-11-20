@@ -129,6 +129,7 @@
     - Uncommented `Adafruit_BluefruitLE_UART bluefruit(BLUEFRUIT_HWSERIAL_NAME, BLUEFRUIT_UART_MODE_PIN);`
     - Commented `Adafruit_BluefruitLE_SPI bluefruit(BLUEFRUIT_SPI_CS, BLUEFRUIT_SPI_IRQ, BLUEFRUIT_SPI_RST);`
     - Added `7,8` back to `boards_digitaliopins` since using hardware UART TX/RX pins and not SPI on 7/8
+- https://developer.mbed.org/users/4180_1/notebook/adafruit-bluefruit-le-uart-friend---bluetooth-low-/
 
 ## AVR programmers
 - [AVR Tutorial](http://www.ladyada.net/learn/avr/programmers.html) 
