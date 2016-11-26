@@ -10,16 +10,21 @@
 - [Serial comms over hardware UART for Johnny-Five between Arduino and a Raspberry Pi](https://gist.github.com/ajfisher/8880882)
 - https://github.com/monteslu/remotepi
 
-### Browser
-- https://wiki.mozilla.org/Browser_Johnny_Five
-- https://github.com/elin-moco/serialport-io
+### Bluetooth Classic
+- https://github.com/eelcocramer/node-bluetooth-serial-port
+
+### Bluetooth Low Energy (BLE)
+- https://github.com/monteslu/ble-serial
 - https://github.com/elin-moco/ble-serialport
+
+### Other
+- https://wiki.mozilla.org/Browser_Johnny_Five
+- https://github.com/monteslu/remote-io
+- https://github.com/elin-moco/serialport-io
 - https://github.com/garrows/browser-serialport
 - https://github.com/monteslu/mqtt-serial
 - https://github.com/monteslu/webusb-serial
 - https://github.com/monteslu/socket.io-serial
-- https://github.com/monteslu/remote-io
-- https://github.com/monteslu/ble-serial
 - https://github.com/monteslu/udp-serial
 
 ## Backpacks
