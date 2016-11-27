@@ -27,6 +27,7 @@ https://github.com/firmata/protocol
 - https://github.com/monteslu/socket.io-serial
 - https://github.com/monteslu/udp-serial
 - https://github.com/johnlauer/serial-port-json-server
+- https://github.com/rwaldron/io-plugins
 
 ## Testing / mock
 - [Unit test in Johnny-Five nodebot apps](http://willmendesneto.github.io/2016/06/27/unit-test-in-johnny-five-nodebot-apps)
