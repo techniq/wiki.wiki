@@ -1,2 +1,3 @@
 - http://jamesreubenknowles.com/level-shifting-stragety-experments-1741
 - http://playground.arduino.cc/Main/I2CBi-directionalLevelShifter
+- http://www.breakoutbros.com/control-arduino-over-wifi-using-iot-device-photon/
