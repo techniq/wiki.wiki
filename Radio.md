@@ -35,6 +35,7 @@
 ## Antenna
 - https://www.easycalculation.com/physics/electromagnetism/antenna-wavelength.php
 - http://ham.stackexchange.com/questions/283/calculating-antenna-length-on-the-fcc-exam-vs-in-reality/292#292?newreg=a43e88950f4d4de69acf07a28c505420
+- http://www.allaboutcircuits.com/technical-articles/an-introduction-to-antenna-basics/
 
 ## UHF RFID (900Mhz)
 ### Hardware
