@@ -13,6 +13,8 @@ Videos
 ## Components
 - https://js.coach/react-native/
 - https://react.parts/native (old)
+- http://nativebase.io/
+- https://github.com/react-native-community/react-native-elements
 
 UI
 - https://shoutem.github.io/ui/
@@ -66,6 +68,10 @@ Android
 - Physical device
   - `adb devices`
   - `adb reverse tcp:8081 tcp:8081`
+
+## Other 
+- https://github.com/ptmt/react-native-macos
+- https://github.com/ReactWindows/react-native-windows
 
 ## Reference
 - https://github.com/jondot/awesome-react-native
