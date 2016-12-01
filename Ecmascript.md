@@ -7,16 +7,15 @@
 - https://github.com/cht8687/You-Dont-Need-Lodash-Underscore
 
 ## ES6 / ES2015
-- [Learn ES2015](http://babeljs.io/docs/learn-es2015/) / [Features](https://github.com/lukehoban/es6features)
-- Compatibility table
+
+### Compatibility
   - [Browsers](http://kangax.github.io/compat-table/es6/)
   - [Node](http://node.green/)
-- [The cost of transpiling es2015 in 2016](https://github.com/samccone/The-cost-of-transpiling-es2015-in-2016)
-- [Performance of ES6 features relative to the ES5 baseline operations per second.](https://kpdecker.github.io/six-speed/)
+
+### Overview
+- [Learn ES2015](http://babeljs.io/docs/learn-es2015/) / [Features](https://github.com/lukehoban/es6features)
 - https://ponyfoo.com/articles/all-aboard-the-es6-javascript-train
-- [Essential ES6 / ES2015 JavaScript](https://www.youtube.com/watch?v=CozSF5abcTA)
 - https://github.com/DrkSephy/es6-cheatsheet
-- https://github.com/declandewet/common-tags
 - [Six nifty ES6 tricks](http://www.2ality.com/2016/05/six-nifty-es6-tricks.html)
 - [First steps with ECMAScript 6](http://exploringjs.com/es6/ch_first-steps.html)
 - https://www.sitepoint.com/lodash-features-replace-es6/
@@ -26,8 +25,17 @@
 - https://jsfeatures.in/ES6
 - http://es6-features.org
 
-Videos
+### Tagged Template Literals
+  - https://github.com/declandewet/common-tags
+  - http://mxstbr.blog/2016/11/styled-components-magic-explained/
+
+### Performance
+  - [The cost of transpiling es2015 in 2016](https://github.com/samccone/The-cost-of-transpiling-es2015-in-2016)
+  - [Performance of ES6 features relative to the ES5 baseline operations per second.](https://kpdecker.github.io/six-speed/)
+
+### Videos
 - [ES2015 & Beyond with Jay Phelps at Modern Web UI](https://www.youtube.com/watch?v=6P7hwhvlwig&list=WL&index=5)
+- [Essential ES6 / ES2015 JavaScript](https://www.youtube.com/watch?v=CozSF5abcTA)
 
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
