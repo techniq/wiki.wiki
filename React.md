@@ -258,6 +258,8 @@ Comparison
   - [Inline CSS at Khan Academy: Aphrodite](http://engineering.khanacademy.org/posts/aphrodite-inline-css.htm)
   - [React Inline Styles are Fundamentally Flawed](https://byjoeybaker.com/react-inline-styles)
   - [JSS Benefits](https://github.com/cssinjs/jss/blob/master/docs/benefits.md)
+- https://github.com/styled-components/styled-components
+- https://github.com/zeit/styled-jsx
 - https://github.com/Khan/aphrodite
 - https://github.com/cssinjs/jss
 - https://github.com/cssinjs/aphrodisiac
