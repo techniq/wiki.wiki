@@ -158,6 +158,7 @@ Related
 - https://github.com/smartprogress/react-relative-portal
 - https://github.com/mehmetkose/react-websocket
 - https://github.com/bentatum/better-react-spinkit
+- https://github.com/tajo/react-portal
 
 ## Developer
 - https://github.com/xyc/react-inspector
