@@ -17,6 +17,7 @@
   - https://github.com/thejameskyle/spectacle-code-slide
 - https://github.com/keyanzhang/react-atv-img
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
+- https://github.com/orgsync/react-list
 - https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
 - http://orbjs.net/ - pivot table
 - https://github.com/chenglou/react-treeview
