@@ -159,6 +159,7 @@ Related
 - https://github.com/mehmetkose/react-websocket
 - https://github.com/bentatum/better-react-spinkit
 - https://github.com/tajo/react-portal
+- https://github.com/STRML/react-document-events
 
 ## Developer
 - https://github.com/xyc/react-inspector
