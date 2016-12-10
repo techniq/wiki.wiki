@@ -4,6 +4,7 @@
 - [How to create a radial progress bar with SVG](http://bytes.babbel.com/en/articles/2015-03-19-radial-svg-progressbar.html)
 - [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
 - [SVG Line Animation for the Uninitiated](https://medium.com/bitmatica-lab/svg-line-animation-for-the-uninitiated-5a65d91c6044#.p2r79byhx)
+- [An SVG Primer for Today's Browsers](https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html)
 
 Videos
 - [Chris Coyier - The Wonderful World of SVG](https://www.youtube.com/watch?v=tsGa-gcckwY&index=104&list=LL8LsnaSFWksRxzKE_BhIxrw)
@@ -15,6 +16,8 @@ Videos
 - https://github.com/Iwasawafag/node-potrace
 - http://stackoverflow.com/questions/1861382/convert-png-to-svg
 
+# Filters
+- [An SVG Primer for Today's Browsers - Filters](https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html#filters)
 
 # Examples
 ## Multiline text
@@ -25,6 +28,30 @@ Videos
 - https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths
 - [Cubic Bézier Curve](http://blogs.sitepointstatic.com/examples/tech/svg-curves/cubic-curve.html)
 - [SVG Path Builder](http://codepen.io/anthonydugois/full/mewdyZ)
+
+## Filters
+### Dropshadow
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-50 -50 200 200">
+  <title>svg arrow with dropshadow</title>
+  <desc>An svg example of an arrow shape with a dropshadow filter applied. The dropshadow filter effect uses feGaussianBlur, feOffset and feMerge.</desc>
+  <defs>
+    <filter id="dropshadow" height="130%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/> 
+      <feOffset dx="2" dy="2" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.2"/>
+      </feComponentTransfer>
+      <feMerge> 
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/> 
+      </feMerge>
+    </filter>
+  </defs>
+  <polygon points="58.263,0.056 100,41.85 58.263,83.641 30.662,83.641 62.438,51.866 0,51.866 0,31.611 62.213,31.611 30.605,0 58.263,0.056" fill="#EEE" filter="url(#dropshadow)"/>
+</svg>
+```
+See: [example](http://xn--dahlstrm-t4a.net/svg/filters/arrow-with-dropshadow-lighter.svg)
 
 ## Tools
 - http://nytimes.github.io/svg-crowbar/
