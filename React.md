@@ -79,10 +79,12 @@ Videos
   - Invoked when a component is receiving new props. This method is not called for the initial render
   - Use this as an opportunity to react to a prop transition before `render()` is called by updating the state using this.setState(). The old props can be accessed via `this.props`. Calling `this.setState()` within this function will not trigger an additional render.
 - `shouldComponentUpdate(nextProps, nextState)`
-  - Invoked before rendering when new props or state are being received. This method is not called for the initial render or when forceUpdate is used.
+  - Invoked before rendering when new props or state are being received.
+  - This method is not called for the initial render or when forceUpdate is used.
   - Use this as an opportunity to return false when you're certain that the transition to the new props and state will not require a component update.
 - `componentWillUpdate(nextProps, nextState)`
-  - Invoked immediately before rendering when new props or state are being received. This method is not called for the initial render.
+  - Invoked immediately before rendering when new props or state are being received.
+  - This method is not called for the initial render.
   - Use this as an opportunity to perform preparation before an update occurs.
 - `render()`
 - `componentDidUpdate(prevProps, prevState)`
