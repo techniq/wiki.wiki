@@ -12,6 +12,9 @@
 ## Mori
 - https://github.com/swannodette/mori
 
+## Baobab
+- https://github.com/Yomguithereal/baobab
+
 ## Videos
 - [React.js Conf 2015 - Immutable Data and React](https://www.youtube.com/watch?v=I7IdS-PbEgI)
 - [Immutable JavaScript: You can't change this](https://www.youtube.com/watch?v=wA98Coal4jk)
