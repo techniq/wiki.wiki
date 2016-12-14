@@ -5,6 +5,7 @@
 ## Immutable.js
 - https://facebook.github.io/immutable-js/
 - [Chrome Dev Tools for Immutable-js](https://github.com/andrewdavey/immutable-devtools)
+- [Immutable JS: worth the cost?](https://medium.com/@AlexFaunt/immutablejs-worth-the-price-66391b8742d4#.62g0rhii4)
 
 ## Seemless-immutable
 - https://github.com/rtfeldman/seamless-immutable
