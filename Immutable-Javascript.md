@@ -1,6 +1,5 @@
 - [Pros and Cons of using immutability with React.js](http://reactkungfu.com/2015/08/pros-and-cons-of-using-immutability-with-react-js/)
 - [Immutable Data Structures and JavaScript](http://jlongster.com/Using-Immutable-Data-Structures-in-JavaScript)
-- [Switching from immutable.js to seamless-immutable](http://tech.noredink.com/post/107617838018/switching-from-immutablejs-to-seamless-immutable)
 
 ## Immutable.js
 - https://facebook.github.io/immutable-js/
@@ -9,6 +8,7 @@
 
 ## Seemless-immutable
 - https://github.com/rtfeldman/seamless-immutable
+- [Switching from immutable.js to seamless-immutable](http://tech.noredink.com/post/107617838018/switching-from-immutablejs-to-seamless-immutable)
 
 ## Mori
 - https://github.com/swannodette/mori
