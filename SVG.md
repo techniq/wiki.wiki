@@ -8,6 +8,7 @@
 
 Videos
 - [Chris Coyier - The Wonderful World of SVG](https://www.youtube.com/watch?v=tsGa-gcckwY&index=104&list=LL8LsnaSFWksRxzKE_BhIxrw)
+- [Front End Center — Why Inline SVG is Best SVG](https://www.youtube.com/watch?v=af4ZQJ14yu8)
 
 # Trace bitmaps
 - http://potrace.sourceforge.net/
