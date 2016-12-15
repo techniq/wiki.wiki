@@ -143,6 +143,7 @@ Related
 - https://github.com/STRML/react-grid-layout
 - http://jxnblk.com/reflexbox/
 - https://github.com/ajainarayanan/react-dag
+- https://github.com/JSBros/hedron#example-usage
 
 ## Other
 - https://github.com/gaearon/react-dnd
