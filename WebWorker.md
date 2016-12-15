@@ -1,0 +1,1 @@
+- [things-you-can-do-in-a-web-worker](https://github.com/deebloo/things-you-can-do-in-a-web-worker?utm_content=buffer3e32f&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
