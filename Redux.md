@@ -6,6 +6,7 @@
 - [6 lessons learned from going to production with React-Redux](https://medium.com/@royisch/6-lessons-learned-from-going-to-production-with-react-redux-19257f6724f6#.arexef6fk)
 - [Where do I put my business logic in a React-Redux application?](https://medium.com/@jeffbski/where-do-i-put-my-business-logic-in-a-react-redux-application-9253ef91ce1#.eyss4auai)
 - [Still don't understand why you need Redux? Read this...](http://almerosteyn.com/2016/08/redux-explained-again)
+- [Syncing Redux Stores across Browser Tabs](https://medium.com/@Scarysize/syncing-redux-stores-across-browser-tabs-fff04f975423#.mzxqbkgyb)
 
 ## Videos
 - [Getting Started with Redux](https://egghead.io/series/getting-started-with-redux)
