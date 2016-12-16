@@ -14,6 +14,8 @@ Tutorials
 - ES6
   - [Some ES6+ features used in React development](http://www.saltycrane.com/blog/2016/03/es6-features-used-react-development/)
   - [React on ES6+](https://babeljs.io/blog/2015/06/07/react-on-es6-plus)
+- JSX
+  - [JSX (react) in depth - an interactive tutorial](http://blog.klipse.tech/javascript/2016/12/14/jsx.html?utm_content=bufferee8c4&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 - https://github.com/petehunt/react-howto
 - [8 no-Flux strategies for React component communication](http://andrewhfarmer.com/component-communication/)
 - http://buildwithreact.com/
