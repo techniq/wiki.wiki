@@ -60,6 +60,7 @@ Consuming APIs
 - https://github.com/raisemarketplace/ground-control
 - https://github.com/markerikson/react-redux-links/blob/master/redux-side-effects.md
 - https://github.com/markdalgleish/redial
+- https://github.com/lelandrichardson/redux-pack - Sensible promise handling and middleware for redux
 
 Other
 - https://github.com/philholden/redux-swarmlog - Sync Redux apps peer to peer over WebRTC via Swarmlog
