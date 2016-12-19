@@ -85,6 +85,11 @@ a[href^="http"]:empty::before {
 - https://dev.opera.com/articles/understanding-the-css-transforms-matrix/
 - http://www.useragentman.com/matrix/#
 
+## Colors
+- [Material colors](https://material.io/guidelines/style/color.html)
+- Dark colors
+  - `#272c30`, `#22272a`, `#1d2223`
+
 ## Modules
 - Webpack
   - https://github.com/webpack/css-loader
@@ -112,5 +117,4 @@ a[href^="http"]:empty::before {
 - http://alistapart.com/article/axiomatic-css-and-lobotomized-owls
 - http://desandro.github.io/3dtransforms/docs/introduction.html
 - https://fortawesome.github.io/Font-Awesome/icons/
-- https://www.google.com/design/spec/style/color.html
 - http://cssreference.io/
