@@ -10,6 +10,9 @@ Videos
 - [From React web to native mobile: mapping out the unknown unknowns](https://www.youtube.com/watch?v=-XxSCi8TKuk)
 - [React Native Fundamentals](https://egghead.io/courses/react-native-fundamentals)
 
+## Debugging
+- [Debugging React Native Applications](https://medium.com/reactnativeacademy/debugging-react-native-applications-6bff3f28c375#.1p6j71wgm)
+
 ## Components
 - https://js.coach/react-native/
 - https://react.parts/native (old)
