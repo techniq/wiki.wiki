@@ -153,6 +153,43 @@ String refs are bad in quite a few ways:
 This is why we want to move away from them in favor of callback refs that solve all those problems.
 - https://news.ycombinator.com/edit?id=12093234
 
+## Context
+
+```js
+import React, { Component, PropTypes } from 'react';
+
+class Parent extends Component {
+
+  static childContextTypes = {
+    foo: PropTypes.object.isRequired
+  };
+
+  getChildContext() {
+    return {
+      foo: this
+    }
+
+  ...
+}
+```
+
+```js
+import React, { Component, PropTypes } from 'react';
+
+class Child extends Component {
+
+  static contextTypes = {
+    foo: PropTypes.object
+  }
+  
+  render() {
+    const { foo } = this.context;
+    // ...
+}
+```
+- [Reference](https://facebook.github.io/react/docs/context.html)
+- [](https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076#.jv0dx5phc)
+
 ## Performance / Debugging
 ### Articles
 - https://facebook.github.io/react/docs/perf.html
