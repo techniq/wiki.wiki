@@ -88,6 +88,7 @@ a[href^="http"]:empty::before {
 ## Colors
 - [Material colors](https://material.io/guidelines/style/color.html)
 - Dark colors
+  - `#000000`, `#212121`, `#303030`, `#424242`
   - `#272c30`, `#22272a`, `#1d2223`
 
 ## Modules
