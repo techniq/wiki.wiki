@@ -188,7 +188,7 @@ class Child extends Component {
 }
 ```
 - [Reference](https://facebook.github.io/react/docs/context.html)
-- [](https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076#.jv0dx5phc)
+- [How to safely use React context](https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076#.jv0dx5phc)
 
 ## Performance / Debugging
 ### Articles
