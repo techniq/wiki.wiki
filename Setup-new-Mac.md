@@ -9,6 +9,10 @@
 - Visual Studio Code
 - Visual Studio
 - [Hyper](hyper.is)
+  - Edit `~/.hyper.js` and add the following to plugins:
+    - `hyper-material`,
+    - `hypercwd`,
+    - `hyper-statusline`
 
 ## Development
 - Install Homebrew (`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`)
