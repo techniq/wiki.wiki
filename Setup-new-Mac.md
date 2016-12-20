@@ -7,6 +7,12 @@
 - Install [Spectacle](https://github.com/eczarny/spectacle)
   - alternatives: [HyperDock](http://hyperdock.bahoom.com/)
 - Visual Studio Code
+  - Extensions
+    - Vim
+    - Atom One Dark Theme
+    - ESLint
+    - React Native Tools
+    - vscode-styled-compondents
 - Visual Studio
 - [Hyper](hyper.is)
   - Edit `~/.hyper.js` and add the following to plugins:
