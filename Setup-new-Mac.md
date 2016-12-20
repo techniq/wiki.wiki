@@ -12,7 +12,7 @@
 ## Development
 - Install Homebrew (`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`)
 - git (`brew install git`)
-- node
+- [node](https://nodejs.org/en/)
 - yarn
 - zsh
 - Install [SourceTree](http://www.sourcetreeapp.com/)
