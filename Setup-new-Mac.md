@@ -15,10 +15,7 @@
 - yarn
 - zsh
 - Install [SourceTree](http://www.sourcetreeapp.com/)
-- Install [Atom](https://atom.io/)
-  - Restore packages - `apm install --starred`
-- Install [VirtualBox](https://www.virtualbox.org/)
-- Install [Vagrant](https://www.vagrantup.com/)
+- Docker for Mac
 - Google Cloud cli
 - Android SDK
 - Blender
