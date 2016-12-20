@@ -7,6 +7,7 @@
 - Install [HyperDock](http://hyperdock.bahoom.com/)
 - Visual Studio Code
 - Visual Studio
+- [Hyper](hyper.is)
 
 ## Development
 - Install Homebrew (`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`)
