@@ -4,7 +4,8 @@
 - Install [Chrome](https://www.google.com/chrome/browser/)
 - Install [Google Drive](https://www.google.com/drive/download/)
 - Install [KeePassX](http://www.keepassx.org/)
-- Install [HyperDock](http://hyperdock.bahoom.com/)
+- Install [Spectacle](https://github.com/eczarny/spectacle)
+  - alternatives: [HyperDock](http://hyperdock.bahoom.com/)
 - Visual Studio Code
 - Visual Studio
 - [Hyper](hyper.is)
@@ -13,9 +14,13 @@
 - Install Homebrew (`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`)
 - git (`brew install git`)
   - `brew install hub`
-- [node](https://nodejs.org/en/)
-- yarn
+- yarn - `brew install yarn`
+  - `yarn global add n`
+- [node](https://nodejs.org/en/) (yarn should resolve this)
 - zsh
+  - `brew install zsh`
+  - Add `/usr/local/bin/zsh` to `/etc/shells
+  - `chsh -s $(which zsh)`
   - [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 - Install [SourceTree](http://www.sourcetreeapp.com/)
 - Docker for Mac
