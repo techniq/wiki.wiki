@@ -16,6 +16,7 @@
 - [node](https://nodejs.org/en/)
 - yarn
 - zsh
+  - [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 - Install [SourceTree](http://www.sourcetreeapp.com/)
 - Docker for Mac
 - Google Cloud cli
