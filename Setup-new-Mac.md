@@ -35,6 +35,9 @@
 - [SourceTree](http://www.sourcetreeapp.com/)
   - `ssh-add -K ~/.ssh/techniq_GitHub`
 - Docker for Mac
+- Virtualbox with Windows 10
+  - [Microsoft Keyboard Layout Creator](https://www.microsoft.com/en-us/download/details.aspx?id=22339)
+    - [.NET 3.5](https://www.microsoft.com/en-us/download/details.aspx?id=21)
 - Google Cloud cli
 - Android SDK
 - Blender
