@@ -7,3 +7,7 @@
 - [BMC MyIT Service Broker workflows](https://docs.bmc.com/docs/display/public/myitsb31/Workflows)
 - [jsplumb](https://jsplumbtoolkit.com/)
   - https://github.com/ajainarayanan/react-dag
+- http://js.cytoscape.org/
+- http://www.nomnoml.com/
+- https://github.com/projectstorm/react-diagrams
+- https://github.com/cpettitt/dagre-d3
