@@ -1,10 +1,10 @@
 
 
 ## Applications
-- Install [Chrome](https://www.google.com/chrome/browser/)
-- Install [Google Drive](https://www.google.com/drive/download/)
-- Install [KeePassX](http://www.keepassx.org/)
-- Install [Spectacle](https://github.com/eczarny/spectacle)
+- [Chrome](https://www.google.com/chrome/browser/)
+- [Google Drive](https://www.google.com/drive/download/)
+- [KeePassX](http://www.keepassx.org/)
+- [Spectacle](https://github.com/eczarny/spectacle)
   - alternatives: [HyperDock](http://hyperdock.bahoom.com/)
 - Visual Studio Code
   - Extensions
@@ -21,7 +21,7 @@
     - `hyper-statusline`
 
 ## Development
-- Install Homebrew (`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`)
+- Homebrew (`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`)
 - git (`brew install git`)
   - `brew install hub`
 - yarn - `brew install yarn`
@@ -32,13 +32,10 @@
   - Add `/usr/local/bin/zsh` to `/etc/shells
   - `chsh -s $(which zsh)`
   - [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
-- Install [SourceTree](http://www.sourcetreeapp.com/)
+- [SourceTree](http://www.sourcetreeapp.com/)
   - `ssh-add -K ~/.ssh/techniq_GitHub`
 - Docker for Mac
 - Google Cloud cli
 - Android SDK
 - Blender
 - `defaults write -g KeyRepeat -int 1`
-
-## Backup
-
