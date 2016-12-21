@@ -39,3 +39,9 @@
 - Android SDK
 - Blender
 - `defaults write -g KeyRepeat -int 1`
+
+## .NET
+- [Visual Studio for Mac](https://www.visualstudio.com/vs/visual-studio-mac/)
+- http://stackoverflow.com/questions/40639999/csc-error-cs0041-unexpected-error-writing-debug-information-operation-is-n
+- [How Web Publishing In Visual Studio Works](https://docs.microsoft.com/en-us/aspnet/core/publishing/web-publishing-vs)
+- https://weblog.west-wind.com/posts/2016/Jun/06/Publishing-and-Running-ASPNET-Core-Applications-with-IIS
