@@ -33,6 +33,7 @@
   - `chsh -s $(which zsh)`
   - [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 - Install [SourceTree](http://www.sourcetreeapp.com/)
+  - `ssh-add -K ~/.ssh/techniq_GitHub`
 - Docker for Mac
 - Google Cloud cli
 - Android SDK
