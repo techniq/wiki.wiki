@@ -6,14 +6,14 @@
 - [KeePassX](http://www.keepassx.org/)
 - [Spectacle](https://github.com/eczarny/spectacle)
   - alternatives: [HyperDock](http://hyperdock.bahoom.com/)
-- Visual Studio Code
+- [Visual Studio Code](http://code.visualstudio.com/)
   - Extensions
     - Vim
     - Atom One Dark Theme
     - ESLint
     - React Native Tools
     - vscode-styled-compondents
-- Visual Studio
+- [Visual Studio for Mac](https://www.visualstudio.com/vs/visual-studio-mac/)
 - [Hyper](hyper.is)
   - Edit `~/.hyper.js` and add the following to plugins:
     - `hyper-material`,
