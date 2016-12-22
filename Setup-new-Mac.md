@@ -26,6 +26,8 @@
   - `brew install hub`
 - yarn - `brew install yarn`
   - `yarn global add n`
+  - `yarn global add create-react-app`
+  - `yarn global add react-native-cli`
 - [node](https://nodejs.org/en/) (yarn should resolve this)
 - zsh
   - `brew install zsh`
@@ -36,8 +38,11 @@
   - `ssh-add -K ~/.ssh/techniq_GitHub`
 - Docker for Mac
 - Virtualbox with Windows 10
-  - [Microsoft Keyboard Layout Creator](https://www.microsoft.com/en-us/download/details.aspx?id=22339)
-    - [.NET 3.5](https://www.microsoft.com/en-us/download/details.aspx?id=21)
+  - [KeyTweak](http://www.majorgeeks.com/files/details/keytweak.html)
+    - alternatives: 
+      - SharpKeys
+      - [Microsoft Keyboard Layout Creator](https://www.microsoft.com/en-us/download/details.aspx?id=22339)
+        - [.NET 3.5](https://www.microsoft.com/en-us/download/details.aspx?id=21)
 - Google Cloud cli
 - Android SDK
 - Blender
