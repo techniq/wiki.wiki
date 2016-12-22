@@ -28,7 +28,7 @@
   - `yarn global add n`
   - `yarn global add create-react-app`
   - `yarn global add react-native-cli`
-- [node](https://nodejs.org/en/) (yarn should resolve this)
+- [node](https://nodejs.org/en/) (`brew install yarn` should already install this)
 - zsh
   - `brew install zsh`
   - Add `/usr/local/bin/zsh` to `/etc/shells
