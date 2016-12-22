@@ -1,5 +1,3 @@
-
-
 ## Applications
 - [Chrome](https://www.google.com/chrome/browser/)
 - [Google Drive](https://www.google.com/drive/download/)
@@ -19,6 +17,8 @@
     - `hyper-material`,
     - `hypercwd`,
     - `hyper-statusline`
+- Caffeine
+- Garmin Express
 
 ## Development
 - Homebrew (`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`)
