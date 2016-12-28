@@ -26,6 +26,9 @@
 - https://github.com/adafruit/Adafruit_BLE_PinIO
   - Modified Firmata code to work with Adafruit's Bluefruit LE Modules
 
+### nRF24L01+ (2.4ghz)
+- http://www.achingbrain.net/meatmon
+
 ### Other
 - https://wiki.mozilla.org/Browser_Johnny_Five
 - https://github.com/monteslu/remote-io
