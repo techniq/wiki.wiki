@@ -12,19 +12,7 @@
 - https://docs.google.com/spreadsheets/d/1DlmQOXew7QF1d0t542l7rvMFr3hID7xMk7nIHq7nk3Y/edit#gid=0
 
 ## Firmata
-- https://github.com/firmata/protocol
-- https://github.com/firmata/arduino/
-- https://github.com/firmata/firmata-builder
-  - http://firmatabuilder.com/
-- https://github.com/firmata/ConfigurableFirmata
-- https://github.com/adafruit/Adafruit_BLE_PinIO
-  - Modified Firmata code to work with Adafruit's Bluefruit LE Modules
-- https://github.com/firmata/firmata.js
-- https://github.com/soundanalogous/AdvancedFirmata
-- https://github.com/rwaldron/mock-firmata
-- https://github.com/mwittig/etherport-client
-- See also: 
-  - [[Johnny-Five]]
+- See [[Firmata]] and [[Johnny-Five]]
 
 ## Nano
 - [Powering Arduino Nano 12volts](http://electronics.stackexchange.com/questions/60199/powering-arduino-nano-12volts)
