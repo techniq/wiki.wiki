@@ -99,7 +99,7 @@
 
 ## USB to Serial
 - [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
-- [CH340](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver) - used in Arduino Nano knockoffs
+- [CH340](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver) - used in Arduino Nano knockoffs and MakeBlock Orion
   - http://www.mblock.cc/posts/run-makeblock-ch340-ch341-on-mac-os-sierra
 - [CP210x](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) - used in NodeMCU ESP8266
 - [FTDI Friend](https://learn.adafruit.com/ftdi-friend/overview)
