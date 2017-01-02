@@ -56,6 +56,7 @@
 - [Backup / Disk Cloning](Backup---Disk-Cloning)
 - [[Docker|Docker-(ARM)]]
 - [[Electronics]]
+- [[IR]]
 - [[Johnny-Five]]
 - [[Linux USB Gadget API]]
 - [[Logic Level Shifting]]
