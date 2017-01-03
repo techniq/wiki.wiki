@@ -22,3 +22,4 @@ Lessons
 - [sw-delta](https://github.com/gmetais/sw-delta)
 - https://developers.google.com/web/tools/service-worker-libraries/?hl=en
 - [swivel](https://github.com/bevacqua/swivel) - Message passing between ServiceWorker and pages made simple
+  - https://ponyfoo.com/articles/serviceworker-messagechannel-postmessage
