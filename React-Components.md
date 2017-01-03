@@ -168,6 +168,7 @@ Related
 - https://github.com/joelburget/react-live-editor
 - https://github.com/team-gryff/react-monocle
 - https://github.com/lahmatiy/component-inspector
+- https://github.com/bluejamesbond/FlameChart.js
 
 ## Non-DOM
 - https://facebook.github.io/react-native/
