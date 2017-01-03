@@ -64,7 +64,7 @@ Consuming APIs
 
 Other
 - https://github.com/philholden/redux-swarmlog - Sync Redux apps peer to peer over WebRTC via Swarmlog
-
+- https://github.com/unbounce/react-redux-feature-flag
 
 ## Tools
 - https://github.com/zalmoxisus/redux-devtools-extension
