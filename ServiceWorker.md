@@ -21,3 +21,4 @@ Lessons
 - [sw-precache](https://github.com/GoogleChrome/sw-precache)
 - [sw-delta](https://github.com/gmetais/sw-delta)
 - https://developers.google.com/web/tools/service-worker-libraries/?hl=en
+- [swivel](https://github.com/bevacqua/swivel) - Message passing between ServiceWorker and pages made simple
