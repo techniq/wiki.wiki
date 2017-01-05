@@ -8,7 +8,7 @@
   - `openssl req -nodes -newkey rsa:2048 -keyout www_example_com.key -out www_example_com.csr`
 - Upload CSR to Certificate Authority (CA).  Ex. GoDaddy
 - Go through verification process and download certificates as .zip
-- Extract and concatenate all of the .crt files in .zip from your CA into one file (order of certs matters)
+- Extract and concatenate all of the .crt files in .zip from your CA into one file (order of files is important)
   - `cat d008dc88914a2fb9.crt gd_bundle-g2-g1.crt > concat.crt`
 - Upload `www_example_com.key` and `concat.crt` to hosting via admin interface (ex. Google Cloud)
 
