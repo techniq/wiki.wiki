@@ -72,6 +72,9 @@
 - https://github.com/friktor/react-material-icons
 - https://github.com/andreypopp/react-fa (Font Awesome)
 
+## Video
+- https://github.com/troybetz/react-youtube
+
 ## Animation
 - https://facebook.github.io/react/docs/animation.html
 - https://github.com/chenglou/react-motion
