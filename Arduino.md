@@ -97,6 +97,17 @@
 - [Secrets of Arduino PWM](http://www.righto.com/2009/07/secrets-of-arduino-pwm.html)
 - [Why do some pins have a different PWM frequency?](http://arduino.stackexchange.com/questions/210/why-do-some-pins-have-a-different-pwm-frequency)
 
+## LCD
+- Image to C source
+  - http://www.piskelapp.com/ (see other export)
+  - Mac
+    - https://github.com/hoiberg/bitmapToC
+      - http://www.hangar42.nl/bitmap-to-array-mac
+      - http://forum.allaboutcircuits.com/threads/lcd-creator-for-mac-osx.98440/
+  - Windows
+    - http://en.radzio.dxp.pl/bitmap_converter/
+    - http://www.riuson.com/lcd-image-converter
+  - https://github.com/ehubin/Adafruit-GFX-Library/tree/master/Img2Code
 ## USB to Serial
 - [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
 - [CH340](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver) - used in Arduino Nano knockoffs and MakeBlock Orion
