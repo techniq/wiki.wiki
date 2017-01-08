@@ -122,5 +122,19 @@
 ## AVR programmers
 - [AVR Tutorial](http://www.ladyada.net/learn/avr/programmers.html) 
 
+## C language
+- [Arduino.h](https://github.com/arduino/Arduino/blob/master/hardware/arduino/avr/cores/arduino/Arduino.h)
+- https://oscarliang.com/arduino-difference-byte-uint8-t-unsigned-cha/
+
+|                |           |                 |                                   |
+| -------------- | --------- | --------------- | --------------------------------- |
+| `byte`         | `uint8_t` | 8-bit unsigned  | 0 to 255                          |
+| `int`          | `int16_t` | 16-bit signed   | -32,768 to 32,767 .               |
+| `short`        | `int16_t` | 16-bit signed   | -32,768 to 32,767 (Same as int)   |
+| `unsigned int` | `uint16_t`| 16-bit unsigned | 0 to 65,535                       |
+| `word`         | `uint16_t`| 16-bit unsigned | 0 to 65,535 (Same as unsigned int)|
+| `long`         | `int32_t` | 32-bit signed   | -2,147,483,648 to 2,147,483,647   |
+| `unsigned long`| `uint32_t`| 32 bit unsigned | 0 to 4,294,967,295                |
+
 ## Project Ideas
 - [Using IFTTT with Adafruit IO to Make an IoT Door Detector](https://learn.adafruit.com/using-ifttt-with-adafruit-io/overview)
