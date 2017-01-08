@@ -195,6 +195,15 @@ parseFloat(x);
 ```
 - http://stackoverflow.com/questions/12862624/whats-the-fastest-way-to-convert-string-to-number-in-javascript
 
+## Convert Base64 to byte array
+- https://github.com/beatgammit/base64-js
+- http://blog.danguer.com/2011/10/24/base64-binary-decoding-in-javascript/
+- https://gist.github.com/borismus/1032746
+- http://stackoverflow.com/questions/21797299/convert-base64-string-to-arraybuffer
+- http://stackoverflow.com/questions/16245767/creating-a-blob-from-a-base64-string-in-javascript
+- `Uint8Array.from(atob(base64_string), c => c.charCodeAt(0))`
+  - https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/TypedArray/from
+
 ## Decorators
 - https://github.com/wycats/javascript-decorators
 - https://github.com/jayphelps/core-decorators.js
