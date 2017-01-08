@@ -125,6 +125,7 @@
 ## C language
 - [Arduino.h](https://github.com/arduino/Arduino/blob/master/hardware/arduino/avr/cores/arduino/Arduino.h)
 - https://oscarliang.com/arduino-difference-byte-uint8-t-unsigned-cha/
+- http://forum.arduino.cc/index.php?topic=206959.0
 
 |                |           |                 |                                   |
 | -------------- | --------- | --------------- | --------------------------------- |
