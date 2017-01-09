@@ -198,6 +198,7 @@ aka variable resistor
 - https://www.vexrobotics.com/
 - https://www.banggood.com/
 - https://www.servocity.com/
+- http://www.instructables.com/id/Top-DIY-Electronics-Stores-Suppliers/
 
 ## See also
 - [[Motors]]
