@@ -97,7 +97,9 @@
 - [Secrets of Arduino PWM](http://www.righto.com/2009/07/secrets-of-arduino-pwm.html)
 - [Why do some pins have a different PWM frequency?](http://arduino.stackexchange.com/questions/210/why-do-some-pins-have-a-different-pwm-frequency)
 
-## LCD
+## LED Matrix
+- Libraries
+  - https://github.com/FastLED/FastLED
 - Image to C source
   - http://www.piskelapp.com/ (see other export)
   - Mac
@@ -107,7 +109,10 @@
   - Windows
     - http://en.radzio.dxp.pl/bitmap_converter/
     - http://www.riuson.com/lcd-image-converter
+    - http://www.solderlab.de/index.php/software/glediator
+    - [LED Matrix Control Software](https://www.youtube.com/watch?v=et7stJhh-Qk&t=235s)
   - https://github.com/ehubin/Adafruit-GFX-Library/tree/master/Img2Code
+
 ## USB to Serial
 - [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
 - [CH340](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver) - used in Arduino Nano knockoffs and MakeBlock Orion
