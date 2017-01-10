@@ -42,6 +42,7 @@
 - https://github.com/fullstackreact/redux-modules
 - https://github.com/mjrussell/redux-auth-wrapper
 - https://github.com/jeffbski/redux-logic
+- https://github.com/lelandrichardson/redux-injectable-store
 
 Persist state
 - [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
