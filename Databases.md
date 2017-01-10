@@ -341,6 +341,10 @@ SELECT z.zip,
 - http://www.plumislandmedia.net/mysql/haversine-mysql-nearest-loc/
 
 ## Postgres
+### GUIs
+- Mac
+  - http://www.psequel.com/
+
 ### Timezone
 Show timezone for connection
 ```sql
@@ -448,6 +452,8 @@ SELECT
 - https://github.com/jbranchaud/til#postgresql
 
 ## MySQL
+### GUI
+- http://sequelpro.com/
 
 ### Drop all data
 ```sql
