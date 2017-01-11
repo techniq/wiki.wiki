@@ -97,10 +97,14 @@
 - [Secrets of Arduino PWM](http://www.righto.com/2009/07/secrets-of-arduino-pwm.html)
 - [Why do some pins have a different PWM frequency?](http://arduino.stackexchange.com/questions/210/why-do-some-pins-have-a-different-pwm-frequency)
 
-## LED Matrix
-- Libraries
-  - https://github.com/FastLED/FastLED
-- Image to C source
+## LEDs
+### Articles
+- [Arduino and WS2812 LED](http://www.tweaking4all.com/hardware/arduino/arduino-ws2812-led/)
+
+### Libraries
+- https://github.com/FastLED/FastLED
+
+### Image to C source
   - http://www.piskelapp.com/ (see other export)
   - Mac
     - https://github.com/hoiberg/bitmapToC
@@ -112,6 +116,14 @@
     - http://www.solderlab.de/index.php/software/glediator
     - [LED Matrix Control Software](https://www.youtube.com/watch?v=et7stJhh-Qk&t=235s)
   - https://github.com/ehubin/Adafruit-GFX-Library/tree/master/Img2Code
+  - http://www.tweaking4all.com/hardware/arduino/the-last-boblight-config-maker/
+
+### Make
+- [Make your own 10x10 LED Matrix](Make your own 10x10 LED Matrix)
+
+### Products
+  - [ebay - WS2812B 5050 RGB LED Strip 5M 150 300 Leds 144 60LED/M Individual Addressable 5V](http://www.ebay.com/itm/371432213255?rmvSB=true)
+  - [amazon - ALITOVE 16.4FT 300 Pixels WS2812B Programmable Addressable LED Strip Light Black PCB 5050 RGB dream color flex LED Rope Light DC5V Not Waterproof](https://www.amazon.com/gp/product/B018XAELE4/ref=ox_sc_act_title_2?ie=UTF8&psc=1&smid=AA0YO4F2UD50F)
 
 ## USB to Serial
 - [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
