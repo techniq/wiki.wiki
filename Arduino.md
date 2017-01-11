@@ -117,6 +117,7 @@
     - [LED Matrix Control Software](https://www.youtube.com/watch?v=et7stJhh-Qk&t=235s)
   - https://github.com/ehubin/Adafruit-GFX-Library/tree/master/Img2Code
   - http://www.tweaking4all.com/hardware/arduino/the-last-boblight-config-maker/
+  - http://www.tweaking4all.com/hardware/arduino/adruino-led-strip-effects/
 
 ### Make
 - [Make your own 10x10 LED Matrix](Make your own 10x10 LED Matrix)
