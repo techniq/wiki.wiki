@@ -54,5 +54,10 @@ Videos
 ```
 See: [example](http://xn--dahlstrm-t4a.net/svg/filters/arrow-with-dropshadow-lighter.svg)
 
-## Tools
+# Libraries
+- https://github.com/maxwellito/vivus - JavaScript library to make drawing animation on SVG
+  - https://maxwellito.github.io/vivus-instant/
+- https://github.com/maxwellito/triangulart - Dummy graphic editor to make isometric illustrations
+
+# Tools
 - http://nytimes.github.io/svg-crowbar/
