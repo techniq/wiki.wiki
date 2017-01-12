@@ -186,6 +186,9 @@ Object.keys(obj).forEach((key,index) => ...)
 - http://stackoverflow.com/questions/8312459/iterate-through-object-properties
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in
 
+## Types
+- [Check if a value is an object in JavaScript](http://stackoverflow.com/questions/8511281/check-if-a-value-is-an-object-in-javascript)
+
 ## Convert string to number
 ```js
 Number(x);
