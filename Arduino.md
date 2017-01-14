@@ -100,6 +100,7 @@
 ## LEDs
 ### Articles
 - [Arduino and WS2812 LED](http://www.tweaking4all.com/hardware/arduino/arduino-ws2812-led/)
+- [FastLED series: getting started](http://jwhendy.blogspot.com/2015/10/fastled-series-getting-started.html)
 
 ### Libraries
 - https://github.com/FastLED/FastLED
