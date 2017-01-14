@@ -171,6 +171,14 @@ if (removeIndex > -1) {
 ```
 - http://stackoverflow.com/a/26327271/191902
 
+## Range
+```js
+[...Array(5).keys()]
+// or
+Array.from(new Array(20), (x,i) => i + LOWER_BOUND)
+```
+- [Reference](http://stackoverflow.com/questions/3895478/does-javascript-have-a-method-like-range-to-generate-an-array-based-on-suppl)
+
 ## Get object properties
 ```js
 for (var property in object) {
