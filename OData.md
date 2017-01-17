@@ -46,14 +46,14 @@ Using Excel
 - [Web Api Samples](https://github.com/xuzhg/WebApiSample)
 
 ```c#
-using System.Web.Http;
-using System.Web.Http.OData.Query;
+using System.Web.OData;
+using System.Web.OData.Query;
 
-[Queryable]
+[EnableQuery]
 public IQueryable<Item> Get(ODataQueryOptions<Item> query)
-{        
-    var items = query.ApplyTo(from item in context.Items select item);
-    return (IQueryable<Item>) items;
+{
+    var items = query.ApplyTo(from item in db.Set<Item>() select item);
+   return (IQueryable<Item>)items;
 }
 ```
 - http://stackoverflow.com/questions/15154469/is-there-a-odata-query-to-linq-where-expression-odata-to-linq
