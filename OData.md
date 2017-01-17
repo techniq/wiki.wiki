@@ -12,10 +12,8 @@ Options
 - `$expand`
 - `$top`
 - `$skip`
-- `$groupBy`
 - `$count`
 - `$apply=groupby((StatusId),aggregate(Id with countdistinct as Total))`
-- ...
 
 - [Open Data Protocol by Example](https://msdn.microsoft.com/en-us/library/ff478141.aspx)
 - [OData system query options using the OData endpoint](https://msdn.microsoft.com/en-us/library/gg309461(v=crm.7).aspx)
