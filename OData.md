@@ -14,7 +14,7 @@ Options
 - `$skip`
 - `$groupBy`
 - `$count`
-- `$apply=groupby((StatusId),aggregate(Id%20with%20countdistinct%20as%20Total))`
+- `$apply=groupby((StatusId),aggregate(Id with countdistinct as Total))`
 - ...
 
 - [Open Data Protocol by Example](https://msdn.microsoft.com/en-us/library/ff478141.aspx)
