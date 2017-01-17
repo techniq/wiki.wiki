@@ -96,22 +96,7 @@ More
 - https://github.com/OData/ODataSamples/tree/master/WebApi/v4/DynamicEdmModelCreation
 
 ## StackOverflow questions
-- [
-Stack Overflow
-Questions
- 
-Jobs
- 
-Documentation
- 
-Tags
- 
-Users
- 
-Badges
- 
-Ask Question
-How to pass Array to OData function in ASP.NET Web API implementation?](http://stackoverflow.com/questions/26634730/how-to-pass-array-to-odata-function-in-asp-net-web-api-implementation)
+- [How to pass Array to OData function in ASP.NET Web API implementation?](http://stackoverflow.com/questions/26634730/how-to-pass-array-to-odata-function-in-asp-net-web-api-implementation)
 
 ## Reference
 - Official docs
