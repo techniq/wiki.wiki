@@ -6,10 +6,10 @@
 
 ## Querying
 Options
-- `$expand`
+- `$select`
 - `$filter`
 - `$orderBy`
-- `$select`
+- `$expand`
 - `$top`
 - `$skip`
 - `$groupBy`
