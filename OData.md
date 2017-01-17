@@ -72,6 +72,7 @@ C#
 - https://github.com/object/Simple.OData.Client
 - [OData v4 Web API](http://odata.github.io/WebApi/)
 - [ODataLib](http://odata.github.io/odata.net/)
+- [Microsoft.AspNetCore.OData](http://www.nuget.org/packages/Microsoft.AspNetCore.OData/) - Unofficial with support for ASP.NET Core
 
 Javascript
 - https://github.com/janhommes/o.js
