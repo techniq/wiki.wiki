@@ -29,6 +29,7 @@ Tutorials
 - [Using create-react-app with React Router + Express.js](https://medium.com/@patriciolpezjuri/using-create-react-app-with-react-router-express-js-8fa658bf892d#.vduybyrwa)
 - http://www.reactenlightenment.com/
 - [Controlled and uncontrolled form inputs in React don't have to be complicated](http://goshakkk.name/controlled-vs-uncontrolled-inputs-react/)
+- https://github.com/timarney/react-faq
 
 Videos
 - [Learn React](https://www.youtube.com/watch?v=ZkSV5IUqHMM&list=PLMve8qV_h5E8YuaoKG34145IuLRatslPU)
