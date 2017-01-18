@@ -47,11 +47,23 @@ Using Excel
 using System.Web.OData;
 using System.Web.OData.Query;
 
-[EnableQuery]
-public IQueryable<Item> Get(ODataQueryOptions<Item> query)
-{
-    var items = query.ApplyTo(from item in db.Set<Item>() select item);
-   return (IQueryable<Item>)items;
+        //...
+        [HttpGet]
+        public IQueryable<ItemSummary> GetSummary(ODataQueryOptions<Item> queryOptions)
+        {
+            var query = queryOptions.ApplyTo(from i in db.Set<Item>() select i) as IQueryable<Item>;
+            return from i in query
+                   group s by new {
+                       s.CreatedAt.Year,
+                       s.CreatedAt.Month
+                   } into g
+                   select new ItemSummary{
+                       Year = g.Key.Year,   
+                       Month = g.Key.Month,
+                       Count = g.Count()
+                   };
+        }
+    }
 }
 ```
 - http://stackoverflow.com/questions/15154469/is-there-a-odata-query-to-linq-where-expression-odata-to-linq
