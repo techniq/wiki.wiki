@@ -4,7 +4,7 @@
 ## Examples
 ### Draw image from File Input
 
-#### Using URL.createObjectURL
+#### Using [URL.createObjectURL](https://developer.mozilla.org/en-US/docs/Web/API/URL/createObjectURL)
 ```js
 var input = document.getElementById('input');
 input.addEventListener('change', handleFiles);
@@ -21,7 +21,7 @@ function handleFiles(e) {
 ```
 http://jsfiddle.net/t7mv6/86/
 
-#### Using FileReader
+#### Using [FileReader](https://developer.mozilla.org/en-US/docs/Web/API/FileReader)
 ```js
 var input = document.getElementById('input');
 input.addEventListener('change', handleFiles);
@@ -44,3 +44,4 @@ function handleFiles(e) {
 
 #### Other
 - http://codepen.io/techniq/pen/mRWJWe
+- [StackOverflow](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
