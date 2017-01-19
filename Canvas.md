@@ -41,3 +41,6 @@ function handleFiles(e) {
 }
 ```
 - http://jsfiddle.net/t7mv6/
+
+#### Other
+- http://codepen.io/techniq/pen/mRWJWe
