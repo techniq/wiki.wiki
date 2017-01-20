@@ -1,5 +1,7 @@
-- http://konvajs.github.io/
--[How can I draw an image from the HTML5 File API on Canvas?](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
+## Reference
+- [2d Canvas](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)
+- [Pixel manipulation with canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas)
+- [How can I draw an image from the HTML5 File API on Canvas?](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
 
 ## Examples
 ### Draw image from File Input
@@ -45,3 +47,6 @@ function handleFiles(e) {
 #### Other
 - http://codepen.io/techniq/pen/mRWJWe
 - [StackOverflow](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
+
+## Libraries
+- http://konvajs.github.io/
