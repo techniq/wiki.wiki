@@ -8,6 +8,12 @@
 - http://phoboslab.org/log/2012/09/drawing-pixels-is-hard
 
 ## Examples
+### Save image of canvas [ref](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas#Saving_images)
+```js
+canvas.toDataURL('image/png')
+canvas.toDataURL('image/jpeg', quality)
+```
+
 ### Draw image from File Input
 
 #### Using [URL.createObjectURL](https://developer.mozilla.org/en-US/docs/Web/API/URL/createObjectURL)
