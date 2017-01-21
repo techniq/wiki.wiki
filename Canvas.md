@@ -1,7 +1,11 @@
 ## Reference
 - [2d Canvas](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D)
 - [Pixel manipulation with canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas)
+
+## Articles
 - [How can I draw an image from the HTML5 File API on Canvas?](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
+- [Retro, crisp pixel art in HTML 5 games](https://belenalbeza.com/retro-crisp-pixel-art-in-html-5-games/)
+- http://phoboslab.org/log/2012/09/drawing-pixels-is-hard
 
 ## Examples
 ### Draw image from File Input
@@ -48,5 +52,9 @@ function handleFiles(e) {
 - http://codepen.io/techniq/pen/mRWJWe
 - [StackOverflow](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
 
+## Apps
+- http://pixieengine.com/pixel-editor
+
 ## Libraries
 - http://konvajs.github.io/
+- https://github.com/pixelass/to-pixels - convert images to pixel art
