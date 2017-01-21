@@ -78,6 +78,7 @@ context.putImageData(imgd, x, y);
 ```
 
 ## Apps
+- http://www.piskelapp.com/
 - http://pixieengine.com/pixel-editor
 
 ## Libraries
