@@ -60,3 +60,16 @@ Watch interface `en4` for DNS packets
 ```
 sudo tcpdump -A -s0 -nni en4 port 53
 ```
+
+## Mount ssh partitions
+### Install osxfuse and sshfs
+```
+brew install Caskroom/cask/osxfuse
+brew install homebrew/fuse/sshfs\
+```
+### Mount ssh directory
+```
+sshfs pi@raspberrypi.local:/home/pi some_directory
+```
+### Unmount
+umount some_directory
