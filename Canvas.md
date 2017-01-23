@@ -5,6 +5,7 @@
 
 ## Images
 - [Using images](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Using_images)
+- [Image Smoothing](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/imageSmoothingEnabled)
 
 ## Articles
 - [How can I draw an image from the HTML5 File API on Canvas?](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
