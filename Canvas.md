@@ -8,11 +8,13 @@
 
 ## Articles
 - [How can I draw an image from the HTML5 File API on Canvas?](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
+- [HTML5 Canvas Resize (Downscale) Image High Quality?](http://stackoverflow.com/questions/18922880/html5-canvas-resize-downscale-image-high-quality)
 - [Retro, crisp pixel art in HTML 5 games](https://belenalbeza.com/retro-crisp-pixel-art-in-html-5-games/)
 - http://phoboslab.org/log/2012/09/drawing-pixels-is-hard
 
 ## Examples
-### Save image of canvas [ref](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas#Saving_images)
+### Save image of canvas
+[reference](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas#Saving_images)
 ```js
 canvas.toDataURL('image/png')
 canvas.toDataURL('image/jpeg', quality)
@@ -87,3 +89,4 @@ context.putImageData(imgd, x, y);
 ## Libraries
 - http://konvajs.github.io/
 - https://github.com/pixelass/to-pixels - convert images to pixel art
+- https://github.com/nodeca/pica - Resize image in browser with high quality and high speed
