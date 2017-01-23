@@ -3,6 +3,9 @@
 - [Pixel manipulation with canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas)
 - [HTML5 Canvas - The Basics](https://dev.opera.com/articles/html5-canvas-basics/)
 
+## Images
+- [Using images](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Using_images)
+
 ## Articles
 - [How can I draw an image from the HTML5 File API on Canvas?](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
 - [Retro, crisp pixel art in HTML 5 games](https://belenalbeza.com/retro-crisp-pixel-art-in-html-5-games/)
