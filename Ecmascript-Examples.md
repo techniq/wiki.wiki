@@ -170,3 +170,7 @@ copy(unescape(window.location.href))
 
 ## Easing functions
 - http://codepen.io/techniq/pen/ZGBNqB
+
+## See also
+- https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore
+- https://www.reindex.io/blog/you-might-not-need-underscore/
