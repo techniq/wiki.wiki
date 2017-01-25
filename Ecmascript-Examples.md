@@ -1,11 +1,11 @@
-
-## Convert object to query string
+## Object
+### Convert object to query string
 ```js
 var o = {a:1, b:2, c:3};
 var s = Object.keys(o).map(key => `${key}=${o[key]}`).join('&') // 'a=1&b=2&c=3'
 ```
 
-## Convert query string to object
+### Convert query string to object
 ```js
 var s = 'a=1&b=2&c=3';
 var o = s.split('&').reduce((results, i) => {
@@ -15,55 +15,49 @@ var o = s.split('&').reduce((results, i) => {
 }, {});
 ```
 
-## Get query string parameter
+### Destructuring
 ```js
-function getParameterByName(name, url) {
-    if (!url) url = window.location.href;
-    name = name.replace(/[\[\]]/g, "\\$&");
-    var regex = new RegExp("[?&]" + name + "(=([^&#]*)|&|#|$)"),
-        results = regex.exec(url);
-    if (!results) return null;
-    if (!results[2]) return '';
-    return decodeURIComponent(results[2].replace(/\+/g, " "));
+var {one, two} = {one: 1, two: 2}
+```
+
+### Shallow copy/clone
+```js
+var original = new SomeClass(/*...*/);
+var clone = Object.assign(Object.create(original), original);
+```
+- http://codepen.io/techniq/pen/qdZeZm
+
+
+### Get object properties
+```js
+for (var property in object) {
+  if (object.hasOwnProperty(property)) {
+    ...
+  }
 }
 ```
-- http://stackoverflow.com/questions/901115/how-can-i-get-query-string-values-in-javascript
-
-
-## Get current url unescaped and copy to copy buffer (Chrome)
+or
 ```js
-copy(unescape(window.location.href))
+Object.keys(obj).forEach((key,index) => ...)
+```
+- http://stackoverflow.com/questions/8312459/iterate-through-object-properties
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in
+
+### Retrieve submit of an object's properties
+```js
+function filterProps(obj, filter) {
+  return Object.keys(obj)
+               .filter(filter)
+               .map(key => ({ [key]: obj[key] }));
+}
+
+const propNames = ['foo', 'bar'];
+const pluckProps = filterProps(obj, prop => propNames.includes(prop));
+const omitProps =  filterProps(obj, prop => !propNames.includes(prop));
 ```
 
-## Convert JSON boolean strings ("true"/"false") to boolean values
-
-### Convert `undefined` to `false`
-```js
-JSON.parse(someVariable || false)
-```
-
-Returns
-  - `"true"` => `true`
-  - `"false"` => `false`
-  - `undefined` => `false`
-
----
-
-### Retain `undefined` as `undefined`
-```js
-someVariable && JSON.parse(someVariable)
-```
-
-Returns
-  - `"true"` => `true`
-  - `"false"` => `false`
-  - `undefined` => `undefined`
-
-
-## Easing functions
-- http://codepen.io/techniq/pen/ZGBNqB
-
-## First or undefined
+## Arrays
+### First or undefined
 ```js
 var array = ['one item array'];
 var foo = array && array[0];
@@ -74,18 +68,12 @@ let [foo] = ['one item array'];
 // foo === 'one item array'
 ```
 
-## Destructuring
-Array
+### Destructuring
 ```js
 let [first_name, last_name] = 'Sean Lynch'.split(' ')
 ```
-Object
-```js
-var {one, two} = {one: 1, two: 2}
-```
 
-
-## Group by
+### Group by
 ```js
 function groupBy(arr, propName) {
   return arr.reduce((results, i) => {
@@ -99,20 +87,14 @@ function groupBy(arr, propName) {
 }
 ```
 
-## Sort array of objects by property
+### Sort array of objects by property
 ```js
 arr.sort((a,b) => (a.prop > b.prop) ? 1 : (a.prop < b.prop ) ? -1 : 0); 
 ```
 - http://stackoverflow.com/questions/1129216/sort-array-of-objects-by-string-property-value-in-javascript
 
-## Shallow copy/clone
-```js
-var original = new SomeClass(/*...*/);
-var clone = Object.assign(Object.create(original), original);
-```
-- http://codepen.io/techniq/pen/qdZeZm
 
-## Remove object from array based on property value
+### Remove object from array based on property value
 ```js
 var removeIndex = arr.map(i => i.someProp).indexOf(valueOfPropToRemove);
 if (removeIndex > -1) {
@@ -129,23 +111,33 @@ Array.from(new Array(20), (x,i) => i + LOWER_BOUND)
 ```
 - [Reference](http://stackoverflow.com/questions/3895478/does-javascript-have-a-method-like-range-to-generate-an-array-based-on-suppl)
 
-## Get object properties
-```js
-for (var property in object) {
-  if (object.hasOwnProperty(property)) {
-    ...
-  }
-}
-```
-or
-```js
-Object.keys(obj).forEach((key,index) => ...)
-```
-- http://stackoverflow.com/questions/8312459/iterate-through-object-properties
-- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in
+## Boolean
+### Convert JSON boolean strings ("true"/"false") to boolean values
 
+#### Convert `undefined` to `false`
+```js
+JSON.parse(someVariable || false)
+```
 
-## Convert string to number
+Returns
+  - `"true"` => `true`
+  - `"false"` => `false`
+  - `undefined` => `false`
+
+---
+
+#### Retain `undefined` as `undefined`
+```js
+someVariable && JSON.parse(someVariable)
+```
+
+Returns
+  - `"true"` => `true`
+  - `"false"` => `false`
+  - `undefined` => `undefined`
+
+## Number
+### Convert string to number
 ```js
 Number(x);
 parseInt(x, 10);
@@ -153,3 +145,27 @@ parseFloat(x);
 +x;
 ```
 - http://stackoverflow.com/questions/12862624/whats-the-fastest-way-to-convert-string-to-number-in-javascript
+
+## Browser
+### Get query string parameter
+```js
+function getParameterByName(name, url) {
+    if (!url) url = window.location.href;
+    name = name.replace(/[\[\]]/g, "\\$&");
+    var regex = new RegExp("[?&]" + name + "(=([^&#]*)|&|#|$)"),
+        results = regex.exec(url);
+    if (!results) return null;
+    if (!results[2]) return '';
+    return decodeURIComponent(results[2].replace(/\+/g, " "));
+}
+```
+- http://stackoverflow.com/questions/901115/how-can-i-get-query-string-values-in-javascript
+
+
+### Get current url unescaped and copy to copy buffer (Chrome)
+```js
+copy(unescape(window.location.href))
+```
+
+## Easing functions
+- http://codepen.io/techniq/pen/ZGBNqB
