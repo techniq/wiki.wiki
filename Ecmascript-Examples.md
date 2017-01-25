@@ -46,9 +46,10 @@ Object.keys(obj).forEach((key,index) => ...)
 ### Retrieve submit of an object's properties
 ```js
 function filterProps(obj, filter) {
-  return Object.keys(obj)
-               .filter(filter)
-               .map(key => ({ [key]: obj[key] }));
+  const props = Object.keys(obj)
+                      .filter(filter)
+                      .map(key => ({ [key]: obj[key] }));
+  return Object.assign({}, ...props);
 }
 
 const propNames = ['foo', 'bar'];
