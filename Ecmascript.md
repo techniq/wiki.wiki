@@ -81,7 +81,7 @@ function getParameterByName(name, url) {
 - http://stackoverflow.com/questions/901115/how-can-i-get-query-string-values-in-javascript
 
 
-## Get current user unescaped and copy to copy buffer (Chrome)
+## Get current url unescaped and copy to copy buffer (Chrome)
 ```js
 copy(unescape(window.location.href))
 ```
