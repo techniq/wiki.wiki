@@ -10,7 +10,7 @@
 - Javascript
   - [[DOM|JavaScript DOM]]
   - [[Ecmascript]]
-    - [[Ecmascript Examples]]
+    - [[Examples|Ecmascript Examples]]
   - [[JWT]]
   - [[Node.js]]
   - [[Observables]]
