@@ -101,6 +101,12 @@ Step down DC voltage efficiently.
 ### Videos
 - [Electronic Basics #17: Oscillators || RC, LC, Crystal](https://www.youtube.com/watch?v=eYVOdlK15Og&list=WL&index=11)
 
+## Digital to Analog Convertors (DAC)
+- [Arduino Audio Output](http://www.instructables.com/id/Arduino-Audio-Output/)
+- [Stereo Audio with Arduino](http://www.instructables.com/id/Stereo-Audio-with-Arduino/)
+- [Tutorial: Digital to Analog Conversion – The R-2R DAC](http://www.tek.com/blog/tutorial-digital-analog-conversion-%E2%80%93-r-2r-dac)
+- [Resister Ladder - Wikipedia](https://en.wikipedia.org/wiki/Resistor_ladder)
+
 ## Potentiometers
 aka variable resistor
 
@@ -146,6 +152,7 @@ aka variable resistor
 - [How dangerous are LiPo batteries? || Overcharge, Overdischarge, Short Circuit](https://www.youtube.com/watch?v=osfgkFyq7lA&list=WL&index=7)
 - [#64 What is the Ideal Battery Technology to Power 3.3V Devices like the ESP8266?](https://www.youtube.com/watch?v=heD1zw3bMhw&index=11&list=WL)
 - [Battery Type Comparison || Lead Acid VS NiMH VS Li-Ion VS LiPo](https://www.youtube.com/watch?v=LqgP16JQ24I&index=17&list=WL)
+- [Collin's Lab: Battery Basics](https://www.youtube.com/watch?v=8ftkn7nZSDo&index=20&list=WL)
 
 ## ATX Power Supply to Bench Supply
 - [ATX to Lab Bench Power Supply Conversion](http://www.instructables.com/id/ATX--%3E-Lab-Bench-Power-Supply-Conversion/?ALLSTEPS)
