@@ -99,10 +99,11 @@ Step down DC voltage efficiently.
 - [Know Your IC: LM386](http://www.instructables.com/id/Know-Your-IC-LM386/)
 
 ## Digital to Analog Convertors (DAC)
+- [Resister Ladder - Wikipedia](https://en.wikipedia.org/wiki/Resistor_ladder)
 - [Arduino Audio Output](http://www.instructables.com/id/Arduino-Audio-Output/)
 - [Stereo Audio with Arduino](http://www.instructables.com/id/Stereo-Audio-with-Arduino/)
 - [Tutorial: Digital to Analog Conversion – The R-2R DAC](http://www.tek.com/blog/tutorial-digital-analog-conversion-%E2%80%93-r-2r-dac)
-- [Resister Ladder - Wikipedia](https://en.wikipedia.org/wiki/Resistor_ladder)
+- [TMRpcm](https://github.com/TMRh20/TMRpcm) - Arduino library for asynchronous playback of PCM/WAV files direct from SD card. Arduino Uno,Nano,Mega etc supported
 
 ## Oscillators
 ### Videos
