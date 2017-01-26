@@ -96,6 +96,7 @@ Step down DC voltage efficiently.
 ### Videos
 - [Electronic Basics #21: OpAmp (Operational Amplifier)](https://www.youtube.com/watch?v=kqCV-HGJc6A&list=WL&index=6)
 - [What is an op amp? Operational Amplifier tutorial & super spy microphone circuit](https://www.youtube.com/watch?v=TQB1VlLBgJE&list=WL&index=26)
+- [Know Your IC: LM386](http://www.instructables.com/id/Know-Your-IC-LM386/)
 
 ## Oscillators
 ### Videos
