@@ -98,15 +98,15 @@ Step down DC voltage efficiently.
 - [What is an op amp? Operational Amplifier tutorial & super spy microphone circuit](https://www.youtube.com/watch?v=TQB1VlLBgJE&list=WL&index=26)
 - [Know Your IC: LM386](http://www.instructables.com/id/Know-Your-IC-LM386/)
 
-## Oscillators
-### Videos
-- [Electronic Basics #17: Oscillators || RC, LC, Crystal](https://www.youtube.com/watch?v=eYVOdlK15Og&list=WL&index=11)
-
 ## Digital to Analog Convertors (DAC)
 - [Arduino Audio Output](http://www.instructables.com/id/Arduino-Audio-Output/)
 - [Stereo Audio with Arduino](http://www.instructables.com/id/Stereo-Audio-with-Arduino/)
 - [Tutorial: Digital to Analog Conversion – The R-2R DAC](http://www.tek.com/blog/tutorial-digital-analog-conversion-%E2%80%93-r-2r-dac)
 - [Resister Ladder - Wikipedia](https://en.wikipedia.org/wiki/Resistor_ladder)
+
+## Oscillators
+### Videos
+- [Electronic Basics #17: Oscillators || RC, LC, Crystal](https://www.youtube.com/watch?v=eYVOdlK15Og&list=WL&index=11)
 
 ## Potentiometers
 aka variable resistor
