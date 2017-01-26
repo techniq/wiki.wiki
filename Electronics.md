@@ -102,8 +102,10 @@ Step down DC voltage efficiently.
 - [Resister Ladder - Wikipedia](https://en.wikipedia.org/wiki/Resistor_ladder)
 - [Arduino Audio Output](http://www.instructables.com/id/Arduino-Audio-Output/)
 - [Stereo Audio with Arduino](http://www.instructables.com/id/Stereo-Audio-with-Arduino/)
+- [Playing Wave file using arduino](http://www.instructables.com/id/Playing-Wave-file-using-arduino/)
 - [Tutorial: Digital to Analog Conversion – The R-2R DAC](http://www.tek.com/blog/tutorial-digital-analog-conversion-%E2%80%93-r-2r-dac)
 - [TMRpcm](https://github.com/TMRh20/TMRpcm) - Arduino library for asynchronous playback of PCM/WAV files direct from SD card. Arduino Uno,Nano,Mega etc supported
+  - [How to play WAV audio files with Arduino Uno and MicroSD card](https://maxoffsky.com/maxoffsky-blog/how-to-play-wav-audio-files-with-arduino-uno-and-microsd-card/)
 
 ## Oscillators
 ### Videos
