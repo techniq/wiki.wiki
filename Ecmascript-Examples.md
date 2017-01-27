@@ -169,6 +169,7 @@ parseInt(`d4', 16)
 ```js
 0b11010100
 => 212
+```
 
 ### Octal literal
 ```js
