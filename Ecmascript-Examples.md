@@ -147,6 +147,36 @@ parseFloat(x);
 ```
 - http://stackoverflow.com/questions/12862624/whats-the-fastest-way-to-convert-string-to-number-in-javascript
 
+### Convert integer to hex
+```js
+(212).toString(16)
+=> d4
+```
+
+### Convert hex to integer
+```js
+parseInt(`d4', 16)
+=> 212
+```
+
+### Convert integer to binary
+```js
+(212).toString(2)
+=> 11010100
+```
+
+### Binary literal
+```js
+0b11010100
+=> 212
+
+### Octal literal
+```js
+0o324
+=> 324
+```
+
+
 ## Browser
 ### Get query string parameter
 ```js
