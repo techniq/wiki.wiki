@@ -319,6 +319,7 @@ Color
 
 Animation
 - https://github.com/FormidableLabs/react-animations
+- https://github.com/codepunkt/css-spring
 
 ### pseudo-class cheatsheet (extract from this [video](https://www.youtube.com/watch?v=ERB1TJBn32c&feature=youtu.be&t=17m49s))
 
