@@ -202,6 +202,25 @@ copy(unescape(window.location.href))
 ## Easing functions
 - http://codepen.io/techniq/pen/ZGBNqB
 
+### Generate unique Id
+```
+function uuid() {
+
+  function randomHex() {
+    return (Math.floor(Math.random() * 16)).toString(16);
+  }
+
+  var uuidTemplate = 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx';
+
+  return uuidTemplate.replace(/x/g, function(match) {
+    return randomHex();
+  });
+}
+
+console.log(uuid());
+```
+
+
 ## See also
 - https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore
 - https://www.reindex.io/blog/you-might-not-need-underscore/
