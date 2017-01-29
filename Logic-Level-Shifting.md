@@ -5,7 +5,9 @@
 ## Chips
 ### 5V to 3.3V
 - 74LVC245
-- https://www.adafruit.com/products/735
+  - https://www.adafruit.com/products/735
+- SN74LVC245A
+  - [datasheet](http://www.ti.com/lit/ds/symlink/sn74lvc245a.pdf)
 
 ### 3.3V to 5V
 - 74HCT245
