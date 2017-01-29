@@ -1,3 +1,4 @@
 - http://jamesreubenknowles.com/level-shifting-stragety-experments-1741
 - http://playground.arduino.cc/Main/I2CBi-directionalLevelShifter
 - http://www.breakoutbros.com/control-arduino-over-wifi-using-iot-device-photon/
+- [3.3v uC driving 5v pixels: why 74LVC245 rather than ACT or HCT 08 or 125?](https://forum.pjrc.com/threads/29282-3-3v-uC-driving-5v-pixels-why-74LVC245-rather-than-ACT-or-HCT-08-or-125)
