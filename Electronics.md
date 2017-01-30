@@ -4,6 +4,7 @@
 - [Lessons in Electric Circuits](http://www.allaboutcircuits.com/textbook/)
 - http://www.electrical4u.com/
 - http://www.electronics-tutorials.ws/
+- https://github.com/monostable/awesome-electronics
 
 ### Videos
 - [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc&index=3&list=WL)
