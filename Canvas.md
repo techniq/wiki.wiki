@@ -13,6 +13,9 @@
 - [Retro, crisp pixel art in HTML 5 games](https://belenalbeza.com/retro-crisp-pixel-art-in-html-5-games/)
 - http://phoboslab.org/log/2012/09/drawing-pixels-is-hard
 
+### High DPI / Retina
+- [High DPI Canvas](hhttps://www.html5rocks.com/en/tutorials/canvas/hidpi/)
+
 ## Examples
 ### Save image of canvas
 [reference](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas#Saving_images)
