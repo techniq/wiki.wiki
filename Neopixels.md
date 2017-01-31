@@ -7,3 +7,4 @@
 ## Libraries
 - https://github.com/jgarff/rpi_ws281x
 - https://github.com/beyondscreen/node-rpi-ws281x-native
+- https://github.com/ajfisher/node-pixel
