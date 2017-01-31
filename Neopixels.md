@@ -3,3 +3,7 @@
 - [The Problem with Neopixels](https://pi-plates.com/the-problem-with-neopixels/)
 - https://learn.adafruit.com/1500-neopixel-led-curtain-with-raspberry-pi-fadecandy/power-topology
 - https://electricimp.com/docs/resources/neopixels/
+
+## Libraries
+- https://github.com/jgarff/rpi_ws281x
+- https://github.com/beyondscreen/node-rpi-ws281x-native
