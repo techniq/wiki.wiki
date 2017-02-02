@@ -7,7 +7,7 @@
   - [[OData]]
   - [[OWIN]]
 - [[Databases]]
-  - [[mssql|SQL Server]]
+  - [[SQL Server|mssql]]
 - Javascript
   - [[DOM|JavaScript DOM]]
   - [[Ecmascript]]
