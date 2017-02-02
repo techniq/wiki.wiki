@@ -17,7 +17,7 @@ https://store.docker.com/images/6fee8cba-7b74-4159-992b-5e14937ad132?tab=descrip
 - [Use the mssql extension for Visual Studio Code](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-develop-use-vscode)
 - https://github.com/Microsoft/vscode-mssql
 
-### `sql-cli`
+### sql-cli (Cross platform / node)
 - `npm install -g sql-cli`
 - `mssql [options]`
 - https://github.com/hasankhan/sql-cli
