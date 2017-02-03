@@ -27,6 +27,7 @@ html {
 - https://github.com/philipwalton/flexbugs
 - [Flexbox playground](http://codepen.io/enxaneta/full/adLPwv/)
 - https://railslove.github.io/react-flexbox-playground/
+- [How Flexbox works — explained with big, colorful, animated gifs](https://medium.freecodecamp.com/an-animated-guide-to-flexbox-d280cf6afc35#.a8ch52uqu)
 
 ## Background
 - [The Background Properties](https://bitsofco.de/the-background-properties/?utm_source=codropscollective)
