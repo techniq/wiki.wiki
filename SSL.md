@@ -45,6 +45,14 @@ openssl x509 -x509toreq -in certificate.crt -out CSR.csr -signkey privateKey.key
 ```
 openssl rsa -in privateKey.pem -out newPrivateKey.pem
 ```
+Encrypted private keys will look like the following:
+```
+-----BEGIN RSA PRIVATE KEY-----
+Proc-Type: 4,ENCRYPTED
+DEK-Info: DES-EDE3-CBC,....
+....
+-----END RSA PRIVATE KEY-----
+```
 
 ### Checking Using OpenSSL
 If you need to check the information within a Certificate, CSR or Private Key, use these commands. You can also check CSRs and check certificates using our online tools.
