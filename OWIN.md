@@ -12,15 +12,20 @@
     - `Microsoft.Owin.Diagnostics`
     - `Microsoft.Owin.Cors`
 
-  - Copy Startup.cs (without OData configuration)
-    - `TODO`
+  - Copy files from another project
+    - `Startup.cs`
+    - `Middleware/NoCacheMiddleware.cs`
+    - `Middleware/Html5ServerMiddleware.cs`
 
-  - Install `Autofac.WebApi2.Owin`
+  - Setup Dependency injection
+    - Install NuGet packages:
+      `Autofac.WebApi2.Owin`
+    - Update `Startup.cs`
 
   - Setup Entity Framework / OData
     - Install NuGet packages:
-      - Microsoft.AspNet.OData
-      - EntityFramework
+      - `Microsoft.AspNet.OData`
+      - `EntityFramework`
 
   - Create Controllers
     - Copy BaseODataController and BaseEntityController
