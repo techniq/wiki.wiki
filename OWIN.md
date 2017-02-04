@@ -28,8 +28,8 @@
     - `Startup.cs`
 
   - Copy Base OData Controllers
-    - `BaseODataController.cs`
-    - `BaseEntityController.cs`
+    - `Controllers/OData/BaseODataController.cs`
+    - `Controllers/OData/BaseEntityController.cs`
 
 - Create new class library project call *.Data
   - Setup Entity Framework
