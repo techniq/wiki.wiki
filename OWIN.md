@@ -27,8 +27,9 @@
     - `Middleware/Html5ServerMiddleware.cs`
     - `Startup.cs`
 
-  - Create Controllers
-    - Copy BaseODataController and BaseEntityController
+  - Copy Base OData Controllers
+    - `BaseODataController.cs`
+    - `BaseEntityController.cs`
 
 - Create new class library project call *.Data
   - Setup Entity Framework
