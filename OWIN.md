@@ -38,6 +38,7 @@
   - Copy files
     - `*Context.cs`
     - `Models/BaseEntity.cs`
+  - Add project reference from `*.App` to `*.Data`
 
 - Setup Node/NPM
   - Install NuGet packages (*.App):
