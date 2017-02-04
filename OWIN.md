@@ -15,6 +15,8 @@
   - Copy Startup.cs (without OData configuration)
     - `TODO`
 
+  - Install `Autofac.WebApi2.Owin`
+
   - Setup Entity Framework / OData
     - Install NuGet packages:
       - Microsoft.AspNet.OData
