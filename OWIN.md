@@ -1,15 +1,44 @@
 ## WebApi with OWIN on System.Web
-First, .
-- Create a new project
+
+- Create new ASP.NET 4.5.x empty project called *.App
   - In Visual Studio 2012, use the `ASP.NET Empty Web Application` project type
-  - In Visual Studio 2013: Create `Visual C#` > `Web` >  `ASP.NET Web Application` project, then select the `Empty` template.
-- Add NuGet packages
-  - `Microsoft.AspNet.WebApi.Owin`
-  - `Microsoft.Owin.Host.SystemWeb`
-  - `Microsoft.Owin.Diagnostics`
-  - `Microsoft.Owin.FileSystems`
-  - `Microsoft.Owin.StaticFiles`
-  - `Microsoft.Owin.Cors`
+  - In Visual Studio 2013 / 2015: Create `Visual C#` > `Web` >  `ASP.NET Web Application` project, then select the `Empty` template.
+
+- Setup OWIN
+  - Add NuGet packages
+    - `Microsoft.AspNet.WebApi.Owin`
+    - `Microsoft.Owin.Host.SystemWeb`
+    - `Microsoft.Owin.StaticFiles`    
+    - `Microsoft.Owin.Diagnostics`
+    - `Microsoft.Owin.Cors`
+
+  - Copy Startup.cs (without OData configuration)
+    - `TODO`
+
+  - Setup Entity Framework / OData
+    - Install NuGet packages:
+      - Microsoft.AspNet.OData
+      - EntityFramework
+
+  - Create Controllers
+    - Copy BaseODataController and BaseEntityController
+
+- Create new class library project call *.Data
+  - Setup Entity Framework
+    - Install NuGet packages:
+      - EntityFramework
+
+- Setup Node/NPM
+  - Install NuGet packages (*.App):
+    - Npm (includes Node and NoGit)
+    - Update Npm from 0.12 to 5.x+
+  - `npm init -y`
+
+- Setup create-react-app
+  - `npm install -g create-react-app`
+  - `cd *.App` project root
+  - `..\packages\Node.js.5.3.0\create-react-app app`, the move contents up from `app` to *.App root (using `.` with create-react-app shows an error)
+
 
 - Create `Startup.cs` at the root of your project
 ```cs
