@@ -35,6 +35,9 @@
   - Setup Entity Framework
     - Install NuGet packages:
       - EntityFramework
+  - Copy files
+    - `*Context.cs`
+    - `Models/BaseEntity.cs`
 
 - Setup Node/NPM
   - Install NuGet packages (*.App):
