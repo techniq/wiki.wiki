@@ -12,11 +12,6 @@
     - `Microsoft.Owin.Diagnostics`
     - `Microsoft.Owin.Cors`
 
-  - Copy files from another project
-    - `Startup.cs`
-    - `Middleware/NoCacheMiddleware.cs`
-    - `Middleware/Html5ServerMiddleware.cs`
-
   - Setup Dependency injection
     - Install NuGet packages:
       `Autofac.WebApi2.Owin`
@@ -26,6 +21,11 @@
     - Install NuGet packages:
       - `Microsoft.AspNet.OData`
       - `EntityFramework`
+
+  - Copy files from another project
+    - `Middleware/NoCacheMiddleware.cs`
+    - `Middleware/Html5ServerMiddleware.cs`
+    - `Startup.cs`
 
   - Create Controllers
     - Copy BaseODataController and BaseEntityController
