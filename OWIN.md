@@ -14,7 +14,7 @@
 
   - Setup Dependency injection
     - Install NuGet packages:
-      `Autofac.WebApi2.Owin`
+      - `Autofac.WebApi2.Owin`
     - Update `Startup.cs`
 
   - Setup Entity Framework / OData
@@ -34,17 +34,17 @@
 - Create new class library project call *.Data
   - Setup Entity Framework
     - Install NuGet packages:
-      - EntityFramework
+      - `EntityFramework`
   - Copy files
     - `*Context.cs`
     - `Models/BaseEntity.cs`
   - Add project reference from `*.App` to `*.Data`
 
 - Add connection string to `*.App`'s `Web.config`
-```
+```xml
 <connectionStrings>
-    <add name="<NAME>" providerName="System.Data.SqlClient" connectionString="Server=<SERVER>;Database=<DATABASE>;User Id=<USER_ID>;Password=<PASSWORD>;MultipleActiveResultSets=True" />
-  </connectionStrings>
+  <add name="<NAME>" providerName="System.Data.SqlClient" connectionString="Server=<SERVER>;Database=<DATABASE>;User Id=<USER_ID>;Password=<PASSWORD>;MultipleActiveResultSets=True" />
+</connectionStrings>
 ```
 
 - Setup Node/NPM
