@@ -42,11 +42,11 @@
 
 - Update `Web.config` in `*.App` project
   - Add connection string to `*.App`'s `Web.config`
-    ```xml
-    <connectionStrings>
-      <add name="<NAME>" providerName="System.Data.SqlClient" connectionString="Server=<SERVER>;Database=<DATABASE>;User Id=<USER_ID>;Password=<PASSWORD>;MultipleActiveResultSets=True" />
-    </connectionStrings>
-    ```
+  ```xml
+  <connectionStrings>
+    <add name="<NAME>" providerName="System.Data.SqlClient" connectionString="Server=<SERVER>;Database=<DATABASE>;User Id=<USER_ID>;Password=<PASSWORD>;MultipleActiveResultSets=True" />
+  </connectionStrings>
+  ```
   - Add `<modules runAllManagedModulesForAllRequests="true" />` under `<system.webServer>`
 
 - Setup Node/NPM
