@@ -153,6 +153,7 @@ String refs are bad in quite a few ways:
 - String refs force React to keep track of currently executing component. This is problematic because it makes `react` module stateful, and thus causes weird errors when `react` module is duplicated in the bundle.
 This is why we want to move away from them in favor of callback refs that solve all those problems.
 - https://news.ycombinator.com/edit?id=12093234
+- https://facebook.github.io/react/docs/refs-and-the-dom.html
 
 ## Context
 
