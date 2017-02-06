@@ -19,6 +19,10 @@ JSON.parse(document.body.innerText)
 - [polyfill](https://github.com/github/fetch)
 - [Browser support](http://caniuse.com/#feat=fetch)
 - https://github.com/mjackson/http-client - Compose HTTP clients using JavaScript's fetch API
+- https://hacks.mozilla.org/2015/03/this-api-is-so-fetching/
+- Reference
+  - https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+  - https://developer.mozilla.org/en-US/docs/Web/API/Response
 
 ## URLSearchParams
 - [Easy URL manipulation with URLSearchParams](https://developers.google.com/web/updates/2016/01/urlsearchparams)
