@@ -5,3 +5,11 @@
 - Update to support [Hero animations](https://github.com/joshwcomeau/react-flip-move/issues/69)
 - Support going deeper than just `props.children`
 - Check if works with Aphrodite, and if not, add support (issue with asap / `getBoundingClientRect()`)
+
+## React Flexbox using styled-components
+Not limited to a grid (support row and column layouts)
+Inspiration:
+- https://github.com/jxnblk/grid-styled/blob/master/src/Grid.js
+- https://github.com/jxnblk/reflexbox
+- https://github.com/byronmwong/react-flexbox-layout
+- https://github.com/nachoaIvarez/flexbox-react
