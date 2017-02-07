@@ -1,0 +1,3 @@
+## Open Source
+- [How to Create and Publish Your First Node.js Module](https://medium.com/@jdaudier/how-to-create-and-publish-your-first-node-js-module-444e7585b738#.l1buq9ylh)
+- [README.md template](https://gist.github.com/jxson/1784669)
