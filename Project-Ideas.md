@@ -8,9 +8,10 @@
 
 ## React Flexbox using styled-components
 Not limited to a grid (support row and column layouts)
-Inspiration:
+Inspiration / Reference:
 - https://philipwalton.github.io/solved-by-flexbox/demos/grids/
 - https://github.com/jxnblk/grid-styled/blob/master/src/Grid.js
 - https://github.com/jxnblk/reflexbox
 - https://github.com/byronmwong/react-flexbox-layout
 - https://github.com/nachoaIvarez/flexbox-react
+- https://css-tricks.com/snippets/css/a-guide-to-flexbox/
