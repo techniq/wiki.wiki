@@ -120,3 +120,4 @@ a[href^="http"]:empty::before {
 - http://desandro.github.io/3dtransforms/docs/introduction.html
 - https://fortawesome.github.io/Font-Awesome/icons/
 - http://cssreference.io/
+- [Glyphs](https://css-tricks.com/snippets/html/glyphs/)
