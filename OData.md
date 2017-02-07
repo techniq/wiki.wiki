@@ -116,3 +116,6 @@ More
   - [4.0](http://www.odata.org/documentation/odata-version-4-0/)
 - [OData Extension for Data Aggregation Version 4.0](http://docs.oasis-open.org/odata/odata-data-aggregation-ext/v4.0/csprd02/odata-data-aggregation-ext-v4.0-csprd02.html)
 - [Why not OData](https://github.com/ServiceStack/ServiceStack/wiki/Why-not-OData)
+- Example Datasets
+  - http://services.odata.org/V4/Northwind/
+  - http://services.odata.org/V4/TripPinService/
