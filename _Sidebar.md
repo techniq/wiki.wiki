@@ -14,6 +14,7 @@
     - [[Examples|Ecmascript Examples]]
   - [[JWT]]
   - [[Node.js]]
+    - [[npm]]
   - [[Observables]]
   - [[Web APIs]]
 - Web
