@@ -8,3 +8,4 @@
 - https://github.com/sindresorhus/np
 - https://github.com/conventional-changelog/standard-version
 - http://stackoverflow.com/a/40727726/191902
+- https://github.com/ReactTraining/react-router/blob/v4/packages/react-router-dom/scripts/build.js
