@@ -65,6 +65,7 @@
 
 ## Binary data
 - ArrayBuffer / [Typed arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays)
+  - [Typed Arrays: Binary Data in the Browser](https://www.html5rocks.com/en/tutorials/webgl/typed_arrays/)
 - [Blob](https://developer.mozilla.org/en-US/docs/Web/API/Blob)
 - [What is the difference between an ArrayBuffer and a Blob?](http://stackoverflow.com/questions/11821096/what-is-the-difference-between-an-arraybuffer-and-a-blob)
 - [Sending and Receiving Binary Data](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Sending_and_Receiving_Binary_Data)
