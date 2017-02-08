@@ -63,6 +63,19 @@
 - `Uint8Array.from(atob(base64_string), c => c.charCodeAt(0))`
   - https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/TypedArray/from
 
+## Binary data
+- [Javascript types arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays)
+- [Sending and Receiving Binary Data](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Sending_and_Receiving_Binary_Data)
+- See also: [[Canvas]]
+
+## Dates
+Libraries
+- http://momentjs.com/
+- https://github.com/taylorhakes/fecha
+
+## Data Structures
+- [Data Structures in JavaScript](http://blog.benoitvallon.com/category/data-structures-in-javascript/)
+
 ## Decorators
 - https://github.com/wycats/javascript-decorators
 - https://github.com/jayphelps/core-decorators.js
@@ -77,14 +90,6 @@ Random
 - [Please.js](http://www.checkman.io/please/)
 - [COLOURlovers](http://www.colourlovers.com/palettes)
 - http://mediatemple.net/blog/tips/building-concentric-circles-with-nice-color-palettes-for-fun-and-science/
-
-## Dates
-Libraries
-- http://momentjs.com/
-- https://github.com/taylorhakes/fecha
-
-## Data Structures
-- [Data Structures in JavaScript](http://blog.benoitvallon.com/category/data-structures-in-javascript/)
 
 ## Reference
 - https://github.com/hemanth/functional-programming-jargon
