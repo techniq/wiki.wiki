@@ -9,6 +9,7 @@
 - [The Service Worker Lifecycle](https://bitsofco.de/the-service-worker-lifecycle/)
 - [Indicating offline](https://justmarkup.com/log/2016/08/indicating-offline/#grey-out-things-not-available-offline)
 - [Offline content with service workers](https://madebymike.com.au//writing/service-workers/?utm_source=codropscollective)
+- [Offline-first for Your Templated Site (Part Two)](https://jeffy.info/2017/01/24/offline-first-for-your-templated-site-part-2.html)
 
 Videos
 - [Instant Loading: Building offline-first Progressive Web Apps - Google I/O 2016](https://www.youtube.com/watch?v=cmGr0RszHc8)
