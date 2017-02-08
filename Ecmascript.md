@@ -64,8 +64,10 @@
   - https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/TypedArray/from
 
 ## Binary data
+- ArrayBuffer, Blob
 - [Typed arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays)
 - [Sending and Receiving Binary Data](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest/Sending_and_Receiving_Binary_Data)
+- [What is the difference between an ArrayBuffer and a Blob?](http://stackoverflow.com/questions/11821096/what-is-the-difference-between-an-arraybuffer-and-a-blob)
 - See also: [[Canvas]]
 
 ## Dates
