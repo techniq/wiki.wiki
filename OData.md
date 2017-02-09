@@ -15,19 +15,22 @@ Options
 - `$count`
 - `$apply=groupby((StatusId),aggregate(Id with countdistinct as Total))`
 
-- [Examples](https://github.com/ODataOrg/tutorials/tree/master/src)
-- [Open Data Protocol by Example](https://msdn.microsoft.com/en-us/library/ff478141.aspx)
+### Reference
 - [OData system query options using the OData endpoint](https://msdn.microsoft.com/en-us/library/gg309461(v=crm.7).aspx)
+- [Using Filter Expressions in OData URIs](https://msdn.microsoft.com/en-us/library/hh169248%28v=nav.90%29.aspx?f=255&MSPPError=-2147217396)
+- [Examples](https://github.com/ODataOrg/tutorials/tree/master/src)
 - [Basic Tutorial](http://www.odata.org/getting-started/basic-tutorial/)
+- [OData Version 4.0: URL Conventions - System Query Options[(http://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part2-url-conventions/odata-v4.0-errata03-os-part2-url-conventions-complete.html#_Toc453752357)
+
+### Aggregation
+- [OData Extension for Data Aggregation Version 4.0](http://scn.sap.com/people/ralf.handl/blog/2013/08/28/odata-extension-for-data-aggregation-version-40)
+
+### ASP.NET
 - [Supporting OData Query Options in ASP.NET Web API 2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options)
 - [Using $select, $expand, and $value in ASP.NET Web API 2 OData](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/using-select-expand-and-value)
-- [Using Filter Expressions in OData URIs](https://msdn.microsoft.com/en-us/library/hh169248%28v=nav.90%29.aspx?f=255&MSPPError=-2147217396)
 - [Routing Conventions in ASP.NET Web API 2 Odata](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-routing-conventions)
 - http://www.odata.org/documentation/odata-version-2-0/uri-conventions/#FilterSystemQueryOption
 - http://wiki.sensenet.com/OData_REST_API
-
-Aggregation
-- http://scn.sap.com/people/ralf.handl/blog/2013/08/28/odata-extension-for-data-aggregation-version-40
 
 Using Excel
 - http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
