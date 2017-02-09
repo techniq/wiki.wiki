@@ -20,7 +20,7 @@ Options
 - [Using Filter Expressions in OData URIs](https://msdn.microsoft.com/en-us/library/hh169248%28v=nav.90%29.aspx?f=255&MSPPError=-2147217396)
 - [Examples](https://github.com/ODataOrg/tutorials/tree/master/src)
 - [Basic Tutorial](http://www.odata.org/getting-started/basic-tutorial/)
-- [OData Version 4.0: URL Conventions - System Query Options[(http://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part2-url-conventions/odata-v4.0-errata03-os-part2-url-conventions-complete.html#_Toc453752357)
+- [OData Version 4.0: URL Conventions - System Query Options](http://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part2-url-conventions/odata-v4.0-errata03-os-part2-url-conventions-complete.html#_Toc453752357)
 
 ### Aggregation
 - [OData Extension for Data Aggregation Version 4.0](http://scn.sap.com/people/ralf.handl/blog/2013/08/28/odata-extension-for-data-aggregation-version-40)
