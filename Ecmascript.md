@@ -53,8 +53,9 @@
 
 ## Types
 ### instanceof
-`value instanceof Constructor` is the same as Constructor.prototype.isPrototypeOf(value) and both check the [[Prototype]]-chain of value for occurences of a specific object.
+`value instanceof Constructor` is the same as Constructor.prototype.isPrototypeOf(value) and both check the [[Prototype]]-chain of value for occurrences of a specific object.
 
+### typeof
 `typeof(value) === 'something'`
 
 - [Check if a value is an object in JavaScript](http://stackoverflow.com/questions/8511281/check-if-a-value-is-an-object-in-javascript)
