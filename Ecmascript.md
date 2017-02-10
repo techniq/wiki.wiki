@@ -81,7 +81,8 @@
 - See also: [[Canvas]]
 
 ## Dates
-Libraries
+### Libraries
+- https://github.com/date-fns/date-fns
 - http://momentjs.com/
 - https://github.com/taylorhakes/fecha
 
