@@ -32,7 +32,7 @@ Options
 - http://www.odata.org/documentation/odata-version-2-0/uri-conventions/#FilterSystemQueryOption
 - http://wiki.sensenet.com/OData_REST_API
 
-Using Excel
+### Using Excel
 - http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
 - [Microsoft Power Query for Excel](https://www.microsoft.com/en-us/download/details.aspx?id=39379)
 - http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
