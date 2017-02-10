@@ -87,6 +87,7 @@ new Date(Date.UTC(year, month, day, hour, minute, second))
 ```
 
 - [How do you create a JavaScript Date object with a set timezone without using a string representation](http://stackoverflow.com/questions/439630/how-do-you-create-a-javascript-date-object-with-a-set-timezone-without-using-a-s)
+- [Date - JavaScript MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
 
 ### Libraries
 - https://github.com/date-fns/date-fns
