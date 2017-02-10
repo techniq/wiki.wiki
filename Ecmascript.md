@@ -81,6 +81,11 @@
 - See also: [[Canvas]]
 
 ## Dates
+### Create Date from a specific UTC time
+```js
+new Date(Date.UTC(year, month, day, hour, minute, second))
+```
+
 ### Libraries
 - https://github.com/date-fns/date-fns
 - http://momentjs.com/
