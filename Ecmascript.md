@@ -52,7 +52,13 @@
 - https://github.com/declandewet/common-tags
 
 ## Types
+### instanceof
+`value instanceof Constructor` is the same as Constructor.prototype.isPrototypeOf(value) and both check the [[Prototype]]-chain of value for occurences of a specific object.
+
+`typeof(value) === 'something'`
+
 - [Check if a value is an object in JavaScript](http://stackoverflow.com/questions/8511281/check-if-a-value-is-an-object-in-javascript)
+- [](http://stackoverflow.com/questions/472418/why-is-4-not-an-instance-of-number)
 
 ## Convert Base64 to byte array
 - https://github.com/beatgammit/base64-js
