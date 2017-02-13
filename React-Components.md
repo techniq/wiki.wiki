@@ -9,7 +9,7 @@
 - https://github.com/react-toolbox/react-toolbox
 - https://www.muicss.com/docs/v1/react/introduction
 - http://elemental-ui.com/
-- http://www.grommet.io/docs/develop/
+- https://grommet.github.io/docs/components/
 - https://onsen.io/
 - https://ant.design/docs/react/introduce
 
