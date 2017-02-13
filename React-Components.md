@@ -135,6 +135,7 @@ Related
 ### Other
 - https://github.com/borisyankov/react-sparklines
 - https://github.com/patientslikeme/react-calendar-heatmap
+- https://github.com/intljusticemission/react-big-calendar
 
 ## SVG
 - https://github.com/moarwick/react-mt-svg-lines
