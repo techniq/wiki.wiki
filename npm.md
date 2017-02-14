@@ -7,6 +7,7 @@
 ### Building & Releasing
 - https://github.com/sindresorhus/np
 - https://github.com/conventional-changelog/standard-version
+- https://github.com/zeit/release
 - http://stackoverflow.com/a/40727726/191902
 - https://github.com/ReactTraining/react-router/blob/v4/packages/react-router-dom/scripts/build.js
 - [Introduction to Using NPM as a Build Tool](https://medium.com/@dabit3/introduction-to-using-npm-as-a-build-tool-b41076f488b0#.osxf3ys4h)
