@@ -15,3 +15,6 @@
 
 ## Videos
 - [Difference between tilde (~) and caret (^) in package.json](https://egghead.io/lessons/node-js-difference-between-tilde-and-caret-in-package-json?utm_content=buffer8619c&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+  - `1.1.0` only version `1.1.0`
+  - `~1.1.0` locks minor version `1.1.x`
+  - `^1.1.0` locks major version `1.x.x`
