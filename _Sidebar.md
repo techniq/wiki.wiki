@@ -22,6 +22,7 @@
   - [[CSS]]
     - [[Examples|CSS Examples]]
   - [[Fonts|Web Fonts]]
+  - [[HTML]]
   - [[HTTP]]
   - Libraries
     - [[Angular]]
