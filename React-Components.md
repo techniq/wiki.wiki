@@ -156,30 +156,6 @@ Related
 - https://facebook.github.io/fixed-data-table/
 - https://github.com/clauderic/react-sortable-hoc
 
-## Other
-- https://github.com/gaearon/react-dnd
-- https://github.com/okonet/react-dropzone
-- https://github.com/nfl/react-helmet
-- https://github.com/nfl/react-metrics
-- https://github.com/jasonslyvia/react-lazyload
-- https://github.com/mzabriskie/react-draggable
-- https://github.com/STRML/react-resizable
-- https://github.com/istarkov/google-map-react
-- https://github.com/ctrlplusb/react-sizeme
-- https://github.com/smartprogress/react-relative-portal
-- https://github.com/mehmetkose/react-websocket
-- https://github.com/bentatum/better-react-spinkit
-- https://github.com/tajo/react-portal
-- https://github.com/STRML/react-document-events
-
-## Developer
-- https://github.com/xyc/react-inspector
-- https://github.com/FormidableLabs/component-playground
-- https://github.com/joelburget/react-live-editor
-- https://github.com/team-gryff/react-monocle
-- https://github.com/lahmatiy/component-inspector
-- https://github.com/bluejamesbond/FlameChart.js
-
 ## Non-DOM
 - https://facebook.github.io/react-native/
 - https://github.com/Izzimach/react-three
@@ -203,3 +179,28 @@ Related
     - [react-router-transition](https://github.com/maisano/react-router-transition)
     - [react-easy-transition](https://github.com/misterfresh/react-easy-transition)
     - [Issue with examples](https://github.com/reactjs/react-router/issues/17)
+
+## Developer
+- https://github.com/xyc/react-inspector
+- https://github.com/FormidableLabs/component-playground
+- https://github.com/joelburget/react-live-editor
+- https://github.com/team-gryff/react-monocle
+- https://github.com/lahmatiy/component-inspector
+- https://github.com/bluejamesbond/FlameChart.js
+
+## Other
+- https://github.com/gaearon/react-dnd
+- https://github.com/okonet/react-dropzone
+- https://github.com/nfl/react-helmet
+- https://github.com/nfl/react-metrics
+- https://github.com/jasonslyvia/react-lazyload
+- https://github.com/mzabriskie/react-draggable
+- https://github.com/STRML/react-resizable
+- https://github.com/istarkov/google-map-react
+- https://github.com/ctrlplusb/react-sizeme
+- https://github.com/smartprogress/react-relative-portal
+- https://github.com/mehmetkose/react-websocket
+- https://github.com/bentatum/better-react-spinkit
+- https://github.com/tajo/react-portal
+- https://github.com/STRML/react-document-events
+- https://github.com/nkbt/react-copy-to-clipboard
