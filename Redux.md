@@ -44,11 +44,11 @@
 - https://github.com/jeffbski/redux-logic
 - https://github.com/lelandrichardson/redux-injectable-store
 
-Persist state
+### Persist state
 - [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
 - [redux-storage](https://github.com/michaelcontento/redux-storage) - Persistence layer for redux with flexible backends
 
-Consuming APIs
+### Consuming APIs
 - [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
 - [redux-saga](https://github.com/yelouafi/redux-saga)
   - [Using redux-saga To Simplify Your Growing React Native Codebase](https://shift.infinite.red/using-redux-saga-to-simplify-your-growing-react-native-codebase-2b8036f650de#.vif7zjfkf)
@@ -63,7 +63,10 @@ Consuming APIs
 - https://github.com/markdalgleish/redial
 - https://github.com/lelandrichardson/redux-pack - Sensible promise handling and middleware for redux
 
-Other
+### Testing
+- https://github.com/conorhastings/redux-test-recorder
+
+### Other
 - https://github.com/philholden/redux-swarmlog - Sync Redux apps peer to peer over WebRTC via Swarmlog
 - https://github.com/unbounce/react-redux-feature-flag
 
