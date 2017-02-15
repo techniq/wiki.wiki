@@ -47,6 +47,7 @@
 - [We have a problem with promises](https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html)
 - [MDN docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
 - https://github.com/sindresorhus/promise-fun
+- https://bevacqua.github.io/promisees/
 
 ## Template Literals
 - https://github.com/declandewet/common-tags
