@@ -153,7 +153,7 @@ Related
 - https://github.com/tomkp/react-split-pane
 - https://github.com/philholden/subdivide
 - https://facebook.github.io/fixed-data-table/
-
+- https://github.com/clauderic/react-sortable-hoc
 
 ## Other
 - https://github.com/gaearon/react-dnd
@@ -163,7 +163,6 @@ Related
 - https://github.com/jasonslyvia/react-lazyload
 - https://github.com/mzabriskie/react-draggable
 - https://github.com/STRML/react-resizable
-- https://github.com/clauderic/react-sortable-hoc
 - https://github.com/istarkov/google-map-react
 - https://github.com/ctrlplusb/react-sizeme
 - https://github.com/smartprogress/react-relative-portal
