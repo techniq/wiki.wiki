@@ -98,6 +98,7 @@
 - https://github.com/gilbox/react-track
 - https://github.com/Jam3/react-f1
 - https://github.com/clari/react-tween
+- https://github.com/bringking/react-web-animation
 
 Related
 - https://css-tricks.com/comparison-animation-technologies/
