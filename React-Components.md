@@ -133,6 +133,9 @@ Related
 - https://github.com/AnSavvides/d3act
 - https://github.com/bgrsquared/d3-react-squared
 
+### Timeline
+- https://github.com/yuanyan/react-timesheet
+
 ### Other
 - https://github.com/borisyankov/react-sparklines
 - https://github.com/patientslikeme/react-calendar-heatmap
