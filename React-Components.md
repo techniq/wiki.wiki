@@ -17,18 +17,17 @@
 - https://github.com/FormidableLabs/spectacle
   - https://github.com/thejameskyle/spectacle-code-slide
 - https://github.com/keyanzhang/react-atv-img
+- https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
+- https://github.com/chenglou/react-treeview
+- https://github.com/AdeleD/react-paginate
+- https://github.com/reactjs/react-modal
+
+## Lists and tables
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
 - https://github.com/orgsync/react-list
 - https://github.com/StreakYC/react-draggable-list
-- https://github.com/fatiherikli/react-designer - Easy to configure, lightweight, editable vector graphics in your react components
+- https://github.com/bokuweb/react-sortable-pane
 - http://orbjs.net/ - pivot table
-- https://github.com/chenglou/react-treeview
-- https://github.com/oliviertassinari/react-swipeable-views
-- https://github.com/AdeleD/react-paginate
-- https://github.com/reactjs/react-modal
-- https://github.com/tomkp/react-split-pane
-- https://github.com/philholden/subdivide
-- https://facebook.github.io/fixed-data-table/
 
 ## Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
@@ -150,6 +149,11 @@ Related
 - http://jxnblk.com/reflexbox/
 - https://github.com/ajainarayanan/react-dag
 - https://github.com/JSBros/hedron#example-usage
+- https://github.com/oliviertassinari/react-swipeable-views
+- https://github.com/tomkp/react-split-pane
+- https://github.com/philholden/subdivide
+- https://facebook.github.io/fixed-data-table/
+
 
 ## Other
 - https://github.com/gaearon/react-dnd
