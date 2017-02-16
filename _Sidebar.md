@@ -24,6 +24,7 @@
   - [[Fonts|Web Fonts]]
   - [[HTML]]
   - [[HTTP]]
+  - [[Images]]
   - Libraries
     - [[Angular]]
     - [[d3]]
