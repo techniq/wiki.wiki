@@ -92,6 +92,11 @@ a[href^="http"]:empty::before {
   - `#000000`, `#212121`, `#303030`, `#424242`
   - `#272c30`, `#22272a`, `#1d2223`
 
+## Icons
+- https://material.io/icons/
+  - http://google.github.io/material-design-icons/
+- https://fortawesome.github.io/Font-Awesome/icons/
+
 ## Modules
 - Webpack
   - https://github.com/webpack/css-loader
@@ -118,5 +123,4 @@ a[href^="http"]:empty::before {
 - https://github.com/AllThingsSmitty/css-protips
 - http://alistapart.com/article/axiomatic-css-and-lobotomized-owls
 - http://desandro.github.io/3dtransforms/docs/introduction.html
-- https://fortawesome.github.io/Font-Awesome/icons/
 - http://cssreference.io/
