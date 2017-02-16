@@ -11,7 +11,7 @@ Videos
 ## Animation
 - [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
 - [SVG Line Animation for the Uninitiated](https://medium.com/bitmatica-lab/svg-line-animation-for-the-uninitiated-5a65d91c6044#.p2r79byhx)
-- [Weighing SVG Animation Techniques (with Benchmarks)(https://css-tricks.com/weighing-svg-animation-techniques-benchmarks/)
+- [Weighing SVG Animation Techniques (with Benchmarks)](https://css-tricks.com/weighing-svg-animation-techniques-benchmarks/)
 
 ## Trace bitmaps
 - http://potrace.sourceforge.net/
