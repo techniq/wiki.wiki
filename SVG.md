@@ -1,37 +1,40 @@
-# Tutorials
+## Tutorials
 - [Styling SVG <use> Content with CSS](http://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/)
 - [SVG Basics—Creating Paths With Curve Commands](http://vanseodesign.com/web-design/svg-paths-curve-commands/)
 - [How to create a radial progress bar with SVG](http://bytes.babbel.com/en/articles/2015-03-19-radial-svg-progressbar.html)
-- [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
-- [SVG Line Animation for the Uninitiated](https://medium.com/bitmatica-lab/svg-line-animation-for-the-uninitiated-5a65d91c6044#.p2r79byhx)
 - [An SVG Primer for Today's Browsers](https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html)
 
 Videos
 - [Chris Coyier - The Wonderful World of SVG](https://www.youtube.com/watch?v=tsGa-gcckwY&index=104&list=LL8LsnaSFWksRxzKE_BhIxrw)
 - [Front End Center — Why Inline SVG is Best SVG](https://www.youtube.com/watch?v=af4ZQJ14yu8)
 
-# Trace bitmaps
+## Animation
+- [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
+- [SVG Line Animation for the Uninitiated](https://medium.com/bitmatica-lab/svg-line-animation-for-the-uninitiated-5a65d91c6044#.p2r79byhx)
+- [Weighing SVG Animation Techniques (with Benchmarks)(https://css-tricks.com/weighing-svg-animation-techniques-benchmarks/)
+
+## Trace bitmaps
 - http://potrace.sourceforge.net/
 - DragPotrace
 - https://github.com/migvel/color_trace
 - https://github.com/Iwasawafag/node-potrace
 - http://stackoverflow.com/questions/1861382/convert-png-to-svg
 
-# Filters
+## Filters
 - [An SVG Primer for Today's Browsers - Filters](https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html#filters)
 
-# Examples
-## Multiline text
+## Examples
+### Multiline text
 - [Multiline SVG Text](https://www.safaribooksonline.com/library/view/svg-text-layout/9781491933817/ch04.html#callout_multiline_svg_text_CO1-7)
 - [Auto line-wrapping in SVG text](http://stackoverflow.com/questions/4991171/auto-line-wrapping-in-svg-text)
 
-## Paths
+### Paths
 - https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths
 - [Cubic Bézier Curve](http://blogs.sitepointstatic.com/examples/tech/svg-curves/cubic-curve.html)
 - [SVG Path Builder](http://codepen.io/anthonydugois/full/mewdyZ)
 
-## Filters
-### Dropshadow
+### Filters
+#### Dropshadow
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-50 -50 200 200">
   <title>svg arrow with dropshadow</title>
@@ -54,10 +57,10 @@ Videos
 ```
 See: [example](http://xn--dahlstrm-t4a.net/svg/filters/arrow-with-dropshadow-lighter.svg)
 
-# Libraries
+## Libraries
 - https://github.com/maxwellito/vivus - JavaScript library to make drawing animation on SVG
   - https://maxwellito.github.io/vivus-instant/
 - https://github.com/maxwellito/triangulart - Dummy graphic editor to make isometric illustrations
 
-# Tools
+## Tools
 - http://nytimes.github.io/svg-crowbar/
