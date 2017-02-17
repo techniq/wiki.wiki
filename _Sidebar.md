@@ -19,6 +19,7 @@
   - [[Web APIs]]
 - Web
   - [[Canvas]]
+  - [[Chrome]]
   - [[CSS]]
     - [[Examples|CSS Examples]]
   - [[Fonts|Web Fonts]]
