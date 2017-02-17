@@ -76,7 +76,24 @@
 ## Video
 - https://github.com/troybetz/react-youtube
 
-## Animation
+## Style / CSS
+- https://github.com/styled-components/styled-components
+- https://github.com/zeit/styled-jsx
+- https://github.com/Khan/aphrodite
+- https://github.com/cssinjs/jss
+- https://github.com/cssinjs/aphrodisiac
+- https://github.com/threepointone/glamor
+- https://github.com/krasimir/cssx
+- https://github.com/FormidableLabs/radium
+- https://github.com/js-next/react-style
+- https://github.com/petehunt/jsxstyle
+- https://github.com/Wildhoney/ReactShadow
+
+### Color
+- https://github.com/Qix-/color
+- https://github.com/gka/chroma.js
+
+### Animation
 - https://facebook.github.io/react/docs/animation.html
 - https://github.com/chenglou/react-motion
   - https://egghead.io/playlists/react-react-animation-using-react-motion
@@ -101,12 +118,45 @@
 - https://github.com/bringking/react-web-animation
 - https://github.com/animatedjs/animated
 
-Related
+#### Related
 - https://css-tricks.com/comparison-animation-technologies/
+- https://github.com/FormidableLabs/react-animations
+- https://github.com/codepunkt/css-spring
+
+### pseudo-class cheatsheet (extract from this [video](https://www.youtube.com/watch?v=ERB1TJBn32c&feature=youtu.be&t=17m49s))
+
+selector                | equivalent
+----------------------- | ----------
+`:first-child`          | `i === 0`
+`:last-child`           | `i === arr.length - 1`
+`:only-child`           | `i === arr.length`
+`:nth-child(even)`      | `i % 2`
+`:nth-child(odd)`       | `!(i % 2)`
+`:nth-child(n)`         | `i === n - 1`
+`:nth-last-child(n)`    | `i === arr.length - n`
+`:nth-last-child(-n+3)` | `i < 3`
+
+Video
+- [Michael Chan - Inline Styles: themes, media queries, contexts, & when it's best to use CSS](https://www.youtube.com/watch?v=ERB1TJBn32c)
+- [React Inline Styles and the Future of CSS](https://www.youtube.com/watch?v=k3OF4A30jSQ&list=WL&index=18)
+
+
+### Comparison
+  - https://github.com/MicheleBertoli/css-in-js
+  - https://github.com/css-components/comparison
+  - https://github.com/FormidableLabs/radium/blob/master/docs/comparison/README.md
+  - http://andrewhfarmer.com/how-to-style-react/
+  - [Aphrodite vs. Radium](https://www.briefs.fm/3-minutes-with-kent/28)
+  - [Aphrodite vs. JSS](https://medium.com/@oleg008/aphrodite-vs-jss-a15761b91ee3#.eldmduqia)
+  - [Inline CSS at Khan Academy: Aphrodite](http://engineering.khanacademy.org/posts/aphrodite-inline-css.htm)
+  - [React Inline Styles are Fundamentally Flawed](https://byjoeybaker.com/react-inline-styles)
+  - [JSS Benefits](https://github.com/cssinjs/jss/blob/master/docs/benefits.md)
 
 ## Data fetching
-- https://gist.github.com/ryanflorence/544e1c2def634f8f8e658fed712a86ae
-  - https://gist.github.com/ryanflorence/4eff368134f7f47705a4c853f0fe8a6c
+- http://github.com/techniq/react-fetch-component
+  - https://gist.github.com/ryanflorence/544e1c2def634f8f8e658fed712a86ae
+    - https://gist.github.com/ryanflorence/4eff368134f7f47705a4c853f0fe8a6c
+- http://github.com/techniq/react-odata
 
 ## Visualizations
 ### d3
