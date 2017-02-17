@@ -22,12 +22,14 @@ html {
 - [A complete guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 - [Flexbox Dice](https://davidwalsh.name/flexbox-dice)
   - http://codepen.io/techniq/pen/doOeBz
+- http://flexboxfroggy.com/
 - [What the FlexBox?!](http://flexbox.io/#/) - 20 video tutorials
 - http://wesbos.com/flexbox-resources/
 - https://github.com/philipwalton/flexbugs
 - [Flexbox playground](http://codepen.io/enxaneta/full/adLPwv/)
 - https://railslove.github.io/react-flexbox-playground/
 - [How Flexbox works — explained with big, colorful, animated gifs](https://medium.freecodecamp.com/an-animated-guide-to-flexbox-d280cf6afc35#.a8ch52uqu)
+
 
 ## Background
 - [The Background Properties](https://bitsofco.de/the-background-properties/?utm_source=codropscollective)
