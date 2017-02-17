@@ -47,22 +47,6 @@ Videos
 - https://github.com/timarney/react-faq
 - https://gist.github.com/gaearon/7d0df4b2119af0560eec08ac427f2ea6
 
-## Starter projects
-- https://github.com/facebookincubator/create-react-app
-  - https://github.com/jeffposnick/create-react-pwa
-- https://github.com/insin/nwb
-- https://github.com/mxstbr/react-boilerplate
-- https://github.com/FormidableLabs/formidable-react-starter
-- https://github.com/jaredpalmer/react-production-starter
-- https://github.com/mozilla/neo
-- https://github.com/gaearon/react-hot-boilerplate
-- https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
-- https://github.com/erikras/react-redux-universal-hot-example
-- https://github.com/este/este
-- [http://geowarin.github.io/redux-data-with-shasta.html](Consuming APIs with Redux, the Shasta way)
-- https://github.com/ryanflorence/react-project
-- https://github.com/coryhouse/react-slingshot
-- https://github.com/codefoundries/UniversalRelayBoilerplate
 
 ## Component lifecycle
 ### Mounting
@@ -102,48 +86,6 @@ Videos
 - https://facebook.github.io/react/docs/component-specs.html
 - http://busypeoples.github.io/post/react-component-lifecycle/
 - http://javascript.tutorialhorizon.com/2014/09/13/execution-sequence-of-a-react-components-lifecycle-methods/
-
-
-## Auth
-- https://loginflow.mxstbr.com/
-- [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
-
-## Progressive Web Apps
-- [Progressive Web Apps with React.js: Part I — Introduction](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-i-introduction-50679aef2b12#.wkohs4l34)
-
-## Universal / server-side rendering
-- https://github.com/dimaip/server-side-rendering
-- https://github.com/redfin/react-server
-- https://github.com/zen-js-code/react-universal-web-apps
-
-### Benefits
-- Search Engine Optimization (SEO)
-- Performance (although can have negative impact)
-- Social stuff (Twitter Cards/Facebook Open Graph)
-- Progressive enhancement. Use the app without JS.
-
-### .NET
-- https://github.com/aspnet/JavaScriptServices
-- https://github.com/pauldotknopf/javascriptviewengine
-  - https://github.com/pauldotknopf/react-aspnet-boilerplate
-
-### Videos
-- [Reactjs - Speed up Server Side Rendering - Sasha Aickin](https://www.youtube.com/watch?v=PnpfGy7q96U&index=21&list=WL)
-
-## Tools
-- https://github.com/gaearon/react-hot-loader
-- [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
-- https://github.com/facebook/react/wiki/Complementary-Tools
-- https://github.com/andreypopp/autobind-decorator
-- https://github.com/yannickcr/eslint-plugin-react
-- [recompose](https://github.com/acdlite/recompose) - A React utility belt for function components and higher-order components
-
-Component viewing
-- [React Storybook](https://github.com/kadirahq/react-storybook)
-- [Carte Blanche](https://github.com/carteb/carte-blanche)
-- [Cosmos](https://github.com/skidding/cosmos)
-- [ui-harness](https://github.com/philcockfield/ui-harness)
-- [React Cards](https://github.com/steos/reactcards)
 
 ## Refs
 String refs are bad in quite a few ways:
@@ -191,6 +133,9 @@ class Child extends Component {
 ```
 - [Reference](https://facebook.github.io/react/docs/context.html)
 - [How to safely use React context](https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076#.jv0dx5phc)
+
+## Children
+- [A deep dive into children in React](http://mxstbr.blog/2017/02/react-children-deepdive/)
 
 ## Performance / Debugging
 ### Articles
@@ -291,7 +236,6 @@ Comparison
 ## Videos
 - [First Class Styles – Mark Dalgleish / Front-Trends 2016](https://www.youtube.com/watch?v=KmtgJ1d4zuY&index=9&list=WL)
 
-
 ## Building
 - Babel
   - https://github.com/loganfsmyth/babel-plugin-transform-decorators-legacy
@@ -319,12 +263,70 @@ Comparison
 - https://github.com/sapegin/react-styleguidist
 - https://github.com/FormidableLabs/ecology
 
+## Auth
+- https://loginflow.mxstbr.com/
+- [Secure Your React and Redux App with JWT Authentication](https://auth0.com/blog/2016/01/04/secure-your-react-and-redux-app-with-jwt-authentication/)
+
+## Progressive Web Apps
+- [Progressive Web Apps with React.js: Part I — Introduction](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-i-introduction-50679aef2b12#.wkohs4l34)
+
+## Universal / server-side rendering
+- https://github.com/dimaip/server-side-rendering
+- https://github.com/redfin/react-server
+- https://github.com/zen-js-code/react-universal-web-apps
+
+### Benefits
+- Search Engine Optimization (SEO)
+- Performance (although can have negative impact)
+- Social stuff (Twitter Cards/Facebook Open Graph)
+- Progressive enhancement. Use the app without JS.
+
+### .NET
+- https://github.com/aspnet/JavaScriptServices
+- https://github.com/pauldotknopf/javascriptviewengine
+  - https://github.com/pauldotknopf/react-aspnet-boilerplate
+
+### Videos
+- [Reactjs - Speed up Server Side Rendering - Sasha Aickin](https://www.youtube.com/watch?v=PnpfGy7q96U&index=21&list=WL)
+
+## Tools
+- https://github.com/gaearon/react-hot-loader
+- [jspm 0.17 Beta Guide](http://jspm.io/0.17-beta-guide/)
+- https://github.com/facebook/react/wiki/Complementary-Tools
+- https://github.com/andreypopp/autobind-decorator
+- https://github.com/yannickcr/eslint-plugin-react
+- [recompose](https://github.com/acdlite/recompose) - A React utility belt for function components and higher-order components
+
+Component viewing
+- [React Storybook](https://github.com/kadirahq/react-storybook)
+- [Carte Blanche](https://github.com/carteb/carte-blanche)
+- [Cosmos](https://github.com/skidding/cosmos)
+- [ui-harness](https://github.com/philcockfield/ui-harness)
+- [React Cards](https://github.com/steos/reactcards)
+
 ## Comparison with other frameworks
 - [Pros and Cons of Facebook's React vs. Web Components (Polymer)](http://programmers.stackexchange.com/questions/225400/pros-and-cons-of-facebooks-react-vs-web-components-polymer)
 - [Angular 2 versus React: There Will Be Blood](https://medium.freecodecamp.com/angular-2-versus-react-there-will-be-blood-66595faafd51)
 
 ## Components
 - See [[React Components]]
+
+## Starter projects
+- https://github.com/facebookincubator/create-react-app
+  - https://github.com/jeffposnick/create-react-pwa
+- https://github.com/insin/nwb
+- https://github.com/mxstbr/react-boilerplate
+- https://github.com/FormidableLabs/formidable-react-starter
+- https://github.com/jaredpalmer/react-production-starter
+- https://github.com/mozilla/neo
+- https://github.com/gaearon/react-hot-boilerplate
+- https://github.com/gaearon/react-hot-loader/blob/master/docs/README.md#starter-kits
+- https://github.com/erikras/react-redux-universal-hot-example
+- https://github.com/este/este
+- [http://geowarin.github.io/redux-data-with-shasta.html](Consuming APIs with Redux, the Shasta way)
+- https://github.com/ryanflorence/react-project
+- https://github.com/coryhouse/react-slingshot
+- https://github.com/codefoundries/UniversalRelayBoilerplate
 
 ## See also
 - [[React Native]]
