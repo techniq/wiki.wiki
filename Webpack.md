@@ -37,6 +37,7 @@ Videos
   - https://github.com/webpack/extract-text-webpack-plugin
   - https://github.com/peerigon/extract-loader
   - https://github.com/webpack/worker-loader
+  - https://github.com/boopathi/react-svg-loader
 
 ## Plugins
 - [Using Plugins](http://webpack.github.io/docs/using-plugins.html)
