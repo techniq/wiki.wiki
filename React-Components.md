@@ -196,6 +196,7 @@ Video
 - https://github.com/chrvadala/react-svg-pan-zoom
 - https://github.com/moarwick/react-mt-svg-lines
 - http://codepen.io/anthonydugois/full/mewdyZ
+- https://github.com/gorangajic/react-svg-morph
 
 ## Layout
 - https://github.com/ReactTraining/react-media
@@ -210,6 +211,11 @@ Video
 - https://github.com/philholden/subdivide
 - https://facebook.github.io/fixed-data-table/
 - https://github.com/clauderic/react-sortable-hoc
+
+### Component dimensions
+- https://github.com/digidem/react-dimensions
+- https://github.com/maslianok/react-resize-detector
+  - https://github.com/recharts/recharts/blob/master/src/component/ResponsiveContainer.js
 
 ## Non-DOM
 - https://facebook.github.io/react-native/
