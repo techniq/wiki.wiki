@@ -193,6 +193,7 @@ Video
 - https://github.com/intljusticemission/react-big-calendar
 
 ## SVG
+- https://github.com/chrvadala/react-svg-pan-zoom
 - https://github.com/moarwick/react-mt-svg-lines
 - http://codepen.io/anthonydugois/full/mewdyZ
 
