@@ -204,13 +204,14 @@ Video
 - https://github.com/roylee0704/react-flexbox-grid
 - https://github.com/STRML/react-grid-layout
 - http://jxnblk.com/reflexbox/
-- https://github.com/ajainarayanan/react-dag
 - https://github.com/JSBros/hedron#example-usage
 - https://github.com/oliviertassinari/react-swipeable-views
 - https://github.com/tomkp/react-split-pane
 - https://github.com/philholden/subdivide
 - https://facebook.github.io/fixed-data-table/
 - https://github.com/clauderic/react-sortable-hoc
+- https://github.com/ajainarayanan/react-dag
+- https://github.com/projectstorm/react-diagrams
 
 ### Component dimensions
 - https://github.com/digidem/react-dimensions
