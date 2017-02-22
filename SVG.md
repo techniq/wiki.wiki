@@ -64,3 +64,4 @@ See: [example](http://xn--dahlstrm-t4a.net/svg/filters/arrow-with-dropshadow-lig
 
 ## Tools
 - http://nytimes.github.io/svg-crowbar/
+- https://alexjlockwood.github.io/ShapeShifter/
