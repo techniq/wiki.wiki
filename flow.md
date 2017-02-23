@@ -1,0 +1,2 @@
+- [Why use static types in JavaScript? (part 1)](https://medium.freecodecamp.com/why-use-static-types-in-javascript-part-1-8382da1e0adb#.bimke0bg8)
+- [Why use static types in JavaScript? The Advantages and Disadvantages (part 2 & 3)](https://medium.freecodecamp.com/why-use-static-types-in-javascript-part-2-part-3-be699ee7be60#.sfzb90gko)
