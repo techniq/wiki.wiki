@@ -90,6 +90,7 @@ context.putImageData(imgd, x, y);
 ### Outline transparent PNG
 - [Sticker Effect on Transparent PNGs with HTML5 Canvas](http://artplustech.com/sticker-effect-on-transparent-pngs-with-html5-canvas/)
 - [Draw border around nontransparent part of image on canvas](http://stackoverflow.com/questions/28207232/draw-border-around-nontransparent-part-of-image-on-canvas)
+- [How to add stroke/outline to transparent PNG image in JavaScript canvas](http://stackoverflow.com/questions/24039599/how-to-add-stroke-outline-to-transparent-png-image-in-javascript-canvas)
 
 ### Create transparent images
 - [How to create transparency in images with canvas](https://www.patrick-wied.at/blog/how-to-create-transparency-in-images-with-html5canvas)
