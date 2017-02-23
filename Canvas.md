@@ -91,6 +91,9 @@ context.putImageData(imgd, x, y);
 - [Sticker Effect on Transparent PNGs with HTML5 Canvas](http://artplustech.com/sticker-effect-on-transparent-pngs-with-html5-canvas/)
 
 
+### Create transparent images
+- [How to create transparency in images with canvas](https://www.patrick-wied.at/blog/how-to-create-transparency-in-images-with-html5canvas)
+
 ## Apps
 - http://www.piskelapp.com/
 - http://pixieengine.com/pixel-editor
