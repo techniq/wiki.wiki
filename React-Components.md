@@ -177,6 +177,7 @@ Video
 #### Libraries
 - https://github.com/recharts/recharts
 - http://formidable.com/open-source/victory/
+- https://github.com/esnet/react-timeseries-charts
 - https://github.com/sghall/react-d3-transitions
 - https://github.com/codesuki/react-d3-components
 - https://github.com/uber/react-vis
