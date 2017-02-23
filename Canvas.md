@@ -95,6 +95,27 @@ context.putImageData(imgd, x, y);
 ### Create transparent images
 - [How to create transparency in images with canvas](https://www.patrick-wied.at/blog/how-to-create-transparency-in-images-with-html5canvas)
 
+### Stroke / outline text
+```js
+var can = document.getElementById('canvas1');
+var ctx = can.getContext('2d');
+
+ctx.fillStyle = 'gray';
+ctx.fillRect(0,0,500,500);
+
+function drawStroked(text, x, y) {
+    ctx.font = "80px Sans-serif"
+    ctx.strokeStyle = 'black';
+    ctx.lineWidth = 8;
+    ctx.strokeText(text, x, y);
+    ctx.fillStyle = 'white';
+    ctx.fillText(text, x, y);
+}
+
+drawStroked("37°", 50, 150);
+```
+- http://jsfiddle.net/vNWn6/
+
 ## Apps
 - http://www.piskelapp.com/
 - http://pixieengine.com/pixel-editor
