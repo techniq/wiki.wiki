@@ -213,6 +213,7 @@ Video
 - https://github.com/clauderic/react-sortable-hoc
 - https://github.com/ajainarayanan/react-dag
 - https://github.com/projectstorm/react-diagrams
+- https://github.com/jameslnewell/styled-components-grid
 
 ### Component dimensions
 - https://github.com/digidem/react-dimensions
