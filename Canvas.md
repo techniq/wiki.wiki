@@ -87,6 +87,10 @@ for (var i = 0, n = pix.length; i < n; i += 4) {
 context.putImageData(imgd, x, y);
 ```
 
+### Outline transparent PNG
+- [Sticker Effect on Transparent PNGs with HTML5 Canvas](http://artplustech.com/sticker-effect-on-transparent-pngs-with-html5-canvas/)
+
+
 ## Apps
 - http://www.piskelapp.com/
 - http://pixieengine.com/pixel-editor
