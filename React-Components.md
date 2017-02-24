@@ -270,3 +270,4 @@ Video
 - https://github.com/tajo/react-portal
 - https://github.com/STRML/react-document-events
 - https://github.com/nkbt/react-copy-to-clipboard
+- https://github.com/threepointone/react-debounce
