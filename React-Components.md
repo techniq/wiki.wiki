@@ -254,6 +254,10 @@ Video
 - https://github.com/lahmatiy/component-inspector
 - https://github.com/bluejamesbond/FlameChart.js
 
+## Code splitting
+- https://github.com/threepointone/react-modules
+- https://github.com/threepointone/react-router-modules
+
 ## Other
 - https://github.com/gaearon/react-dnd
 - https://github.com/okonet/react-dropzone
