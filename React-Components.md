@@ -118,6 +118,7 @@
 - https://github.com/clari/react-tween
 - https://github.com/bringking/react-web-animation
 - https://github.com/animatedjs/animated
+- https://github.com/hyperfuse/react-anime
 
 #### Related
 - https://css-tricks.com/comparison-animation-technologies/
