@@ -39,6 +39,8 @@
 
 ## React to scroll
 - https://github.com/brigade/react-waypoint
+- https://github.com/joshwnj/react-visibility-sensor/issues/10
+- https://github.com/AvraamMavridis/react-intersection-visible
 - https://github.com/captivationsoftware/react-sticky
 - https://github.com/yahoo/react-stickynode
 - https://github.com/KyleAMathews/react-headroom
