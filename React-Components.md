@@ -111,9 +111,7 @@
   - https://medium.com/developers-writing/animating-the-unanimatable-1346a5aab3cd
   - https://aerotwist.com/blog/flip-your-animations/
 - https://github.com/twitter-fabric/velocity-react
-- https://github.com/souporserious/react-measure
 - https://github.com/nkbt/react-collapse
-- https://github.com/nkbt/react-height
 - https://github.com/gilbox/react-imation
 - https://github.com/gilbox/react-track
 - https://github.com/Jam3/react-f1
@@ -223,6 +221,10 @@ Video
 - https://github.com/digidem/react-dimensions
 - https://github.com/maslianok/react-resize-detector
   - https://github.com/recharts/recharts/blob/master/src/component/ResponsiveContainer.js
+- https://github.com/souporserious/react-measure
+- https://github.com/nkbt/react-height
+- https://github.com/ctrlplusb/react-sizeme
+- https://github.com/ctrlplusb/react-component-queries
 
 ## Non-DOM
 - https://facebook.github.io/react-native/
