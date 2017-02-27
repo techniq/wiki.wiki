@@ -11,6 +11,7 @@
   - https://getmdl.io/
 - http://garth.github.io/material-components/#/
 - https://react-md.mlaursen.com/
+- https://react-materialize.github.io/
 - https://www.muicss.com/docs/v1/react/introduction
 
 ### Bootstrap
