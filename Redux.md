@@ -84,6 +84,29 @@
   - https://github.com/mobxjs/mobx/issues/199
   - [Mobx vs Reactive Stream Libraries (RxJS, Bacon, etc)](https://github.com/mobxjs/mobx/wiki/Mobx-vs-Reactive-Stream-Libraries-(RxJS,-Bacon,-etc))
 
+## Example reducer
+```js
+const reducer = (state = defaultState, action) => {
+  switch (action.type) {
+    case ADD_TODO: {
+      return { ...state, { [action.payload.id]: action.payload } }
+    }
+
+    case EDIT_TODO: {
+      return { ...state, { [action.payload.id]: action.payload } }
+    }
+
+    case REMOVE_TODO: {
+      const { [action.payload.id]: removedTodo, ...remainingTodos } = state;
+      return remainingTodos;
+    }
+
+    default:
+      return state;
+  }
+}
+```
+
 ## Reference
 - https://github.com/xgrommx/awesome-redux
 - https://github.com/markerikson/redux-ecosystem-links
