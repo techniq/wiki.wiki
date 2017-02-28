@@ -84,7 +84,7 @@
   - https://github.com/mobxjs/mobx/issues/199
   - [Mobx vs Reactive Stream Libraries (RxJS, Bacon, etc)](https://github.com/mobxjs/mobx/wiki/Mobx-vs-Reactive-Stream-Libraries-(RxJS,-Bacon,-etc))
 
-## Example reducer
+## Examples
 ```js
 const reducer = (state = defaultState, action) => {
   switch (action.type) {
@@ -106,6 +106,7 @@ const reducer = (state = defaultState, action) => {
   }
 }
 ```
+- [Official examples](https://github.com/reactjs/redux/tree/master/examples)
 
 ## Reference
 - https://github.com/xgrommx/awesome-redux
