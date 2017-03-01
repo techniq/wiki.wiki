@@ -11,6 +11,10 @@
 ## Web Crypto
 - [Securing TodoMVC Using the Web Cryptography API](https://www.youtube.com/watch?v=kqwaZ-LzDag)
 
+
+## Cross-Site Request Forgery (csrf)
+- https://scotthelme.co.uk/csrf-is-dead/
+
 ## Videos
 - [Crypto 101](https://www.youtube.com/watch?v=3rmCGsCYJF8&index=95&list=LL8LsnaSFWksRxzKE_BhIxrw)
 - [Public key cryptography - Diffie-Hellman Key Exchange](https://www.youtube.com/watch?v=YEBfamv-_do&index=20&list=WL)
