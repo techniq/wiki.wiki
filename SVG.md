@@ -19,6 +19,8 @@ Videos
 - https://github.com/migvel/color_trace
 - https://github.com/Iwasawafag/node-potrace
 - http://stackoverflow.com/questions/1861382/convert-png-to-svg
+- https://github.com/jankovicsandras/imagetracerjs
+- https://github.com/dunvi/potrace-js
 
 ## Filters
 - [An SVG Primer for Today's Browsers - Filters](https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html#filters)
