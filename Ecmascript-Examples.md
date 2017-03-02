@@ -1,4 +1,9 @@
 ## Object
+### Convert object to an array
+```js
+const arr = Object.keys(obj).map(key => obj[key])
+```
+
 ### Convert object to query string
 ```js
 var o = {a:1, b:2, c:3};
