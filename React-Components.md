@@ -34,6 +34,7 @@
 - https://github.com/chenglou/react-treeview
 - https://github.com/AdeleD/react-paginate
 - https://github.com/reactjs/react-modal
+- https://github.com/balloob/react-sidebar
 
 ## Lists and tables
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
