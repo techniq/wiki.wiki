@@ -35,6 +35,7 @@
 - https://github.com/AdeleD/react-paginate
 - https://github.com/reactjs/react-modal
 - https://github.com/balloob/react-sidebar
+- https://github.com/negomi/react-burger-menu
 
 ## Lists and tables
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
