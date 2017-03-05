@@ -1,5 +1,12 @@
 # IIS Express
 
+## Expose server outside of localhost
+- ```<bindings>
+  <binding protocol="http" bindingInformation="*:8080:*" />
+</bindings>```
+- `netsh http add urlacl url=http://*:8080/ user=DOMAIN\user`
+- http://stackoverflow.com/questions/5433786/configure-iis-express-for-external-access-to-vs2010-project
+
 ## Directories
 - Configuration file: `%USERPROFILE%\Documents\IIS Express\config\applicationHost.config`
 - IIS Express (where `appcmd.exe` resides): `C:\Program Files (x86)\IIS Express`
