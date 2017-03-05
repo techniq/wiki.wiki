@@ -6,6 +6,11 @@
 </bindings>```
 - `netsh http add urlacl url=http://*:8080/ user=DOMAIN\user`
 - http://stackoverflow.com/questions/5433786/configure-iis-express-for-external-access-to-vs2010-project
+- Errors
+  - Fixing the error “Unable to launch the IIS Express Web server. Failed to register URL. Access is denied.”
+  - To list all bindings: `netsh http show urlacl`
+  - To delete: `netsh http delet urlacl http://*:8080/`
+  - https://saintgimp.org/page/2/?app-download=android
 
 ## Directories
 - Configuration file: `%USERPROFILE%\Documents\IIS Express\config\applicationHost.config`
