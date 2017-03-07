@@ -206,6 +206,7 @@ Video
 
 ### Other
 - https://github.com/borisyankov/react-sparklines
+- https://github.com/unsplash/react-trend
 - https://github.com/patientslikeme/react-calendar-heatmap
 - https://github.com/intljusticemission/react-big-calendar
 
