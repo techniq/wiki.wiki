@@ -200,10 +200,18 @@ EXEC sp_RENAME 'table_name.old_name', 'new_name', 'COLUMN'
 ```sql
 ALTER TABLE "table_name" MODIFY [COLUMN] "column_name" column_definition [FIRST | AFTER column_name]
 ```
+SQL Server
+```sql
+ALTER TABLE "table_name" ALTER COLUMN "column_name" column_definition [FIRST | AFTER column_name]
+```
 
 ### Change a column to not allow null
 ```sql
 ALTER TABLE "table_name" MODIFY [COLUMN] "column_name" column_definition NOT NULL;
+```
+SQL Server
+```sql
+ALTER TABLE "table_name" ALTER COLUMN "column_name" column_definition NOT NULL;
 ```
 
 ### Create an index
