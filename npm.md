@@ -18,3 +18,4 @@
   - `1.1.0` only version `1.1.0`
   - `~1.1.0` locks minor version `1.1.x`
   - `^1.1.0` locks major version `1.x.x`
+- http://stackoverflow.com/questions/22343224/whats-the-difference-between-tilde-and-caret-in-package-json
