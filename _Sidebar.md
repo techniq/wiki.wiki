@@ -18,6 +18,7 @@
   - [[Observables]]
   - [[Web APIs]]
 - Web
+  - [[Accessibility]]
   - [[Canvas]]
   - [[Chrome]]
   - [[CSS]]
