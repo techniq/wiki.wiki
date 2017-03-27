@@ -6,6 +6,16 @@
 - Support going deeper than just `props.children`
 - Check if works with Aphrodite, and if not, add support (issue with asap / `getBoundingClientRect()`)
 
+## React/Recharts timeline component
+- https://github.com/recharts/recharts/issues/63
+  - http://jsfiddle.net/ntmm30gk/
+- https://github.com/emeeks/d3.layout.timeline
+- http://bl.ocks.org/rengel-de/5603464
+- http://recharts.org/#/en-US/api/BarChart
+- http://bl.ocks.org/bunkat/2338034
+- https://github.com/d-band/gantt
+
+
 ## React Flexbox using styled-components
 Not limited to a grid (support row and column layouts)
 Inspiration / Reference:
