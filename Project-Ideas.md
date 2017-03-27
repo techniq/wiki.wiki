@@ -16,6 +16,7 @@
 - http://recharts.org/#/en-US/api/BarChart
 - http://bl.ocks.org/bunkat/2338034
 - https://github.com/d-band/gantt
+- http://madscript.com/react-timesheet/
 
 
 ## React Flexbox using styled-components
