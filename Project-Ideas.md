@@ -9,6 +9,8 @@
 ## React/Recharts timeline component
 - https://github.com/recharts/recharts/issues/63
   - http://jsfiddle.net/ntmm30gk/
+- https://github.com/recharts/recharts/issues/252
+  - http://jsfiddle.net/1vzc18qt/
 - https://github.com/emeeks/d3.layout.timeline
 - http://bl.ocks.org/rengel-de/5603464
 - http://recharts.org/#/en-US/api/BarChart
