@@ -49,6 +49,7 @@
 ### Persist state
 - [redux-persist](https://github.com/rt2zz/redux-persist) - Persist and rehydrate a redux store
 - [redux-storage](https://github.com/michaelcontento/redux-storage) - Persistence layer for redux with flexible backends
+- [redux-offline](https://github.com/jevakallio/redux-offline) - Build Offline-First Apps for Web and React Native.  Built upon redux-persist
 
 ### Consuming APIs
 - [redux-async-connect](https://github.com/Rezonans/redux-async-connect) - It allows you to request async data, store them in redux state and connect them to your react component.
