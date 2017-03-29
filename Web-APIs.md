@@ -24,6 +24,10 @@ JSON.parse(document.body.innerText)
   - https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
   - https://developer.mozilla.org/en-US/docs/Web/API/Response
 
+### Content-Type
+- http://stackoverflow.com/questions/4007969/application-x-www-form-urlencoded-or-multipart-form-data
+- http://stackoverflow.com/questions/26723467/what-is-the-difference-between-form-data-x-www-form-urlencoded-and-raw-in-the-p
+
 ## URLSearchParams
 - [Easy URL manipulation with URLSearchParams](https://developers.google.com/web/updates/2016/01/urlsearchparams)
 - [Polyfill](https://github.com/WebReflection/url-search-params)
