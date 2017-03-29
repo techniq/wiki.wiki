@@ -27,6 +27,8 @@ JSON.parse(document.body.innerText)
 ### Content-Type
 - http://stackoverflow.com/questions/4007969/application-x-www-form-urlencoded-or-multipart-form-data
 - http://stackoverflow.com/questions/26723467/what-is-the-difference-between-form-data-x-www-form-urlencoded-and-raw-in-the-p
+- https://gist.github.com/joyrexus/524c7e811e4abf9afe56
+  - Includes curl examples
 
 ## URLSearchParams
 - [Easy URL manipulation with URLSearchParams](https://developers.google.com/web/updates/2016/01/urlsearchparams)
