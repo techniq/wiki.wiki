@@ -157,6 +157,9 @@ class Child extends Component {
   - [babel-plugin-transform-runtime](https://github.com/babel/babel/tree/master/packages/babel-plugin-transform-runtime)
   - [babel-react-optimize](https://github.com/thejameskyle/babel-react-optimize)
 
+### Profiling Components with Chrome Timeline
+- Add `?react_perf` to query string
+- https://facebook.github.io/react/blog/2016/11/16/react-v15.4.0.html
 
 ### Snippets
 Setup `react-addons-perf` and `why-did-you-update`
