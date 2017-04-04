@@ -1,0 +1,3 @@
+- https://www.udacity.com/course/front-end-web-developer-nanodegree--nd001
+- https://www.udacity.com/course/full-stack-web-developer-nanodegree--nd004
+- https://egghead.io/courses/react-fundamentals
