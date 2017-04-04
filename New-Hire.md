@@ -1,3 +1,5 @@
 - https://www.udacity.com/course/front-end-web-developer-nanodegree--nd001
 - https://www.udacity.com/course/full-stack-web-developer-nanodegree--nd004
 - https://egghead.io/courses/react-fundamentals
+- [Essential ES6 / ES2015 JavaScript](https://www.youtube.com/watch?v=CozSF5abcTA)
+- [What the Flexbox?!](https://flexbox.io/#/)
