@@ -44,6 +44,7 @@
 - [Oracle](#oracle)
 
 ## Quick command reference
+
                     | Postgres         | MySQL
 ------------------- | ---------------- | -----------------
 CLI                 | `psql -U <username> -p <password> -d <dbname>` | `mysql -u <username> -p <password> <dbname>`
@@ -55,6 +56,8 @@ List views          | `\dv`            | `show tables;`
 Describe table      | `\d table_name`  | `describe table_name`
 List users          | `\du`            | `select user from mysql.user`;
 Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/alternate-output-format-for-psql)]| `select * from table_name\G`
+
+See also: https://github.com/knq/usql
 
 ## Helpful links
 - [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
