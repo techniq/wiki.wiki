@@ -16,6 +16,10 @@ html {
 - http://www.paulirish.com/2012/box-sizing-border-box-ftw/
 - https://css-tricks.com/box-sizing/
 
+## Background
+- [The Background Properties](https://bitsofco.de/the-background-properties/?utm_source=codropscollective)
+- [Use Cases for Fixed Backgrounds in CSS](https://css-tricks.com/use-cases-fixed-backgrounds-css/)
+
 ## Flexbox
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
 - [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/)
@@ -31,10 +35,8 @@ html {
 - [How Flexbox works — explained with big, colorful, animated gifs](https://medium.freecodecamp.com/an-animated-guide-to-flexbox-d280cf6afc35#.a8ch52uqu)
 - http://yoksel.github.io/flex-cheatsheet/
 
-## Background
-- [The Background Properties](https://bitsofco.de/the-background-properties/?utm_source=codropscollective)
-- [Use Cases for Fixed Backgrounds in CSS](https://css-tricks.com/use-cases-fixed-backgrounds-css/)
-
+## Grid
+- http://cssgridgarden.com/
 
 ## Comma-Separated Lists
 Make list items look like a real, comma-separated list:
