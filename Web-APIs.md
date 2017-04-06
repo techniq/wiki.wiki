@@ -21,6 +21,7 @@ JSON.parse(document.body.innerText)
 - https://github.com/mjackson/http-client - Compose HTTP clients using JavaScript's fetch API
 - https://hacks.mozilla.org/2015/03/this-api-is-so-fetching/
 - Reference
+  - [Specification](https://fetch.spec.whatwg.org/)
   - https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
   - https://developer.mozilla.org/en-US/docs/Web/API/Response
 
