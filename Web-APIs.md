@@ -31,6 +31,7 @@ JSON.parse(document.body.innerText)
 - https://gist.github.com/joyrexus/524c7e811e4abf9afe56
   - Includes curl examples
 - https://fetch.spec.whatwg.org/#body-mixin
+  - https://github.com/github/fetch/issues/263#issuecomment-209548790
 
 ## URLSearchParams
 - [Easy URL manipulation with URLSearchParams](https://developers.google.com/web/updates/2016/01/urlsearchparams)
