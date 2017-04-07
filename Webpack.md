@@ -69,6 +69,7 @@ Videos
 - [A production-ready realtime SaaS with webpack](https://medium.com/@matt.krick/a-production-ready-realtime-saas-with-webpack-7b11ba2fa5b0#.ey3tlfhhb)
 - [Manually Tuning Webpack Builds](https://medium.com/@xjamundx/manually-tuning-webpack-builds-284923f47f44#.vpuymgnh8)
 - [webpack bits: Getting the most out of the CommonsChunkPlugin()](https://medium.com/webpack/webpack-bits-getting-the-most-out-of-the-commonschunkplugin-ab389e5f318)
+- https://webpack.js.org/guides/caching/#deterministic-hashes
 
 ## Sample config
 ```js
