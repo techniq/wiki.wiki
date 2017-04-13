@@ -3,7 +3,6 @@
 - https://blogs.msdn.microsoft.com/odatateam/2015/01/11/how-to-consume-sql-spatial-data-with-web-api-v2-2-for-odata-v4/
 - [Calling an OData Service From a .NET Client](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v3/calling-an-odata-service-from-a-net-client)
 - [Web API OData V4 Lessons Learned](https://blogs.msdn.microsoft.com/davidhardin/2014/12/17/web-api-odata-v4-lessons-learned/)
-- [How to Use Web API OData to Build an OData V4 Service without Entity Framework](http://www.odata.org/blog/how-to-use-web-api-odata-to-build-an-odata-v4-service-without-entity-framework/)
 
 ## Querying
 Options
