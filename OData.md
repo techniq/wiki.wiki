@@ -89,6 +89,8 @@ C#
 - [Microsoft.AspNetCore.OData](http://www.nuget.org/packages/Microsoft.AspNetCore.OData/) - Unofficial with support for ASP.NET Core
 
 Javascript
+- https://github.com/techniq/odata-query
+- https://github.com/techniq/react-odata
 - https://github.com/janhommes/o.js
 - https://github.com/devnixs/ODataAngularResources
 - http://olingo.apache.org/doc/javascript/
