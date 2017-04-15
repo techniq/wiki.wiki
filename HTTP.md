@@ -1,3 +1,7 @@
+## Headers
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers
+- https://en.wikipedia.org/wiki/List_of_HTTP_header_fields
+
 ## Cache
 - `Cache-Control` (HTTP 1.1)
   - `no-cache`, `no-store`, `max-age=60` (seconds), ...
