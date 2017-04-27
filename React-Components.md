@@ -21,6 +21,7 @@
 
 ### Other
 - http://elemental-ui.com/
+- http://instructure.github.io/instructure-ui/
 - https://grommet.github.io/docs/components/
 - https://onsen.io/
 - https://ant.design/docs/react/introduce
