@@ -70,6 +70,11 @@ a[href^="http"]:empty::before {
 }
 ```
 
+## Internet Explorer
+### Scrollbars
+- https://developer.mozilla.org/en-US/docs/Web/CSS/-ms-overflow-style
+- https://msdn.microsoft.com/en-us/library/windows/apps/hh441298.aspx
+
 ## Spinners
 - http://tobiasahlin.com/spinkit/
 - http://codepen.io/collection/HtAne/
