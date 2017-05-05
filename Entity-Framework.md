@@ -57,6 +57,13 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 ## Migrations
 - [Code First Migrations](https://msdn.microsoft.com/en-us/data/jj591621.aspx)
 - [Code First Migrations in Team Environments](https://msdn.microsoft.com/en-us/data/dn481501)
+- Commands
+  - Create a new migration from code changes
+    - `Add-Migration {MigrationName}`
+  - Update to latest
+    - `Update-Database`
+  - Rollback to empty database
+    - `Update-Database –TargetMigration: $InitialDatabase`
 
 ## Errors
 - `The model backing the <Database> context has changed since the database was created.`
