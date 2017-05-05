@@ -71,3 +71,6 @@ docker-machine create \
 - [Microsoft Azure Cross Platform Command Line](https://github.com/Azure/azure-xplat-cli)
 - [How to Manage your Azure account from the command line](https://digitz.org/blog/azure-commandline-setup/)
 - [Using CLI to Capture and Deploy VMs](https://alexandrebrisebois.wordpress.com/2015/08/22/using-azure-cli-to-capture-and-deploy-a-centos-virtual-machine/)
+
+## See also
+- [[Visual Studio Team Services|VSTS]]
