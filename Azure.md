@@ -1,3 +1,10 @@
+# Azure File Storage
+## Tools
+- [Storage Explorer](http://storageexplorer.com/)
+
+## Videos
+- [Azure File Storage with Windows](https://www.youtube.com/watch?v=B-mlFENkqfg)
+
 # CLI
 
 ## List all your Virtual Machines
