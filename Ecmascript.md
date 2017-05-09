@@ -26,12 +26,15 @@
 - http://es6-features.org
 
 ### Tagged Template Literals
-  - https://github.com/declandewet/common-tags
-  - http://mxstbr.blog/2016/11/styled-components-magic-explained/
+- https://github.com/declandewet/common-tags
+- http://mxstbr.blog/2016/11/styled-components-magic-explained/
+
+### Modules
+- [ECMAScript modules in browsers](https://jakearchibald.com/2017/es-modules-in-browsers/)
 
 ### Performance
-  - [The cost of transpiling es2015 in 2016](https://github.com/samccone/The-cost-of-transpiling-es2015-in-2016)
-  - [Performance of ES6 features relative to the ES5 baseline operations per second.](https://kpdecker.github.io/six-speed/)
+- [The cost of transpiling es2015 in 2016](https://github.com/samccone/The-cost-of-transpiling-es2015-in-2016)
+- [Performance of ES6 features relative to the ES5 baseline operations per second.](https://kpdecker.github.io/six-speed/)
 
 ### Videos
 - [ES2015 & Beyond with Jay Phelps at Modern Web UI](https://www.youtube.com/watch?v=6P7hwhvlwig&list=WL&index=5)
