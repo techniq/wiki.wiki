@@ -12,6 +12,8 @@
 - [EF Code First Migrations Deployment to an Azure Cloud Service](EF Code First Migrations Deployment to an Azure Cloud Service)
 - [How can I run Entity Framework's migrate.exe from Visual Studio Online?](http://stackoverflow.com/questions/35107531/how-can-i-run-entity-frameworks-migrate-exe-from-visual-studio-online)
 - [Executing Entity Framework migrations from VSTS Release Management](https://geeks.ms/lfraile/2016/10/29/im-back-executing-entity-framework-migrations-from-vsts-release-management/)
+- https://marketplace.visualstudio.com/items?itemName=tobania.EntityFrameworkMigrations
+- https://marketplace.visualstudio.com/items?itemName=westpeaksconsulting.ef6-tasks
 
 ## Examples
 ```
