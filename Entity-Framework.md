@@ -55,6 +55,7 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 - [Code First Migrations](https://msdn.microsoft.com/en-us/data/jj591621.aspx)
 - [Code First Migrations in Team Environments](https://msdn.microsoft.com/en-us/data/dn481501)
 - [Customizing the Migrations History Table](https://msdn.microsoft.com/en-us/data/dn456841.aspx)
+- [Entity Framework migrate.exe](https://msdn.microsoft.com/en-sg/data/jj618307.aspx)
 
 ### Commands
 #### Create a new migration from code changes
