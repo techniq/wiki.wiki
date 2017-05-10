@@ -68,6 +68,9 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 #### Rollback to empty database
 `Update-Database –TargetMigration: $InitialDatabase`
 
+#### Generate SQL script (instead of applying)
+`Update-Database -Script –SourceMigration: $InitialDatabase`
+
 ### Debug
 ```csharp
 if (System.Diagnostics.Debugger.IsAttached == false)
