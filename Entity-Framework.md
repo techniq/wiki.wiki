@@ -48,15 +48,13 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 - http://stackoverflow.com/questions/1412863/how-do-i-view-the-sql-generated-by-the-entity-framework
 - http://stackoverflow.com/questions/16880687/how-can-i-log-the-generated-sql-from-dbcontext-savechanges-in-my-program
 
-## Customizing the Migrations History Table (EF6 onwards)
-- https://msdn.microsoft.com/en-us/data/dn456841.aspx
-
 ## Code-Based Configuration (EF6 onwards)
 - https://msdn.microsoft.com/en-us/data/jj680699
 
 ## Migrations
 - [Code First Migrations](https://msdn.microsoft.com/en-us/data/jj591621.aspx)
 - [Code First Migrations in Team Environments](https://msdn.microsoft.com/en-us/data/dn481501)
+- [Customizing the Migrations History Table](https://msdn.microsoft.com/en-us/data/dn456841.aspx)
 
 ### Commands
 #### Create a new migration from code changes
@@ -71,7 +69,8 @@ var sql = ((System.Data.Entity.Core.Objects.ObjectQuery)query)
 #### Generate SQL script (instead of applying)
 `Update-Database -Script –SourceMigration: $InitialDatabase`
 
-### Debug
+### Debug migration / seed
+Add where you would like to force the debugger to attach
 ```csharp
 if (System.Diagnostics.Debugger.IsAttached == false)
 {
