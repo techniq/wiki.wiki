@@ -1,12 +1,16 @@
+## App Service
+- [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/)
+
+### Deployment slots
+- [Azure web app deployment slots and testing in production](https://ppolyzos.com/2016/10/09/azure-web-app-deployment-slots-and-testing-in-production/)
+- [Why Azure Deployment Slots are Awesome and How to Use Them](https://stackify.com/azure-deployment-slots/)
+
 ## Azure File Storage
 ### Tools
 - [Storage Explorer](http://storageexplorer.com/)
 
 ### Videos
 - [Azure File Storage with Windows](https://www.youtube.com/watch?v=B-mlFENkqfg)
-
-## Deployment slots
-- [Azure web app deployment slots and testing in production](https://ppolyzos.com/2016/10/09/azure-web-app-deployment-slots-and-testing-in-production/)
 
 ## CLI
 
