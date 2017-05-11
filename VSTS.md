@@ -19,3 +19,6 @@
 ```
 /p:DeployOnBuild=true /p:PublishProfile="rounding-dev - Web Deploy" /p:WebPublishMethod=Package /p:PackageAsSingleFile=true /p:SkipInvalidConfigurations=true /p:PackageLocation="$(build.artifactstagingdirectory)\\"
 ```
+
+## Documentation
+- [Variables](https://www.visualstudio.com/en-us/docs/build/concepts/definitions/release/variables#default-variables)
