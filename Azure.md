@@ -1,45 +1,48 @@
-# Azure File Storage
-## Tools
+## Azure File Storage
+### Tools
 - [Storage Explorer](http://storageexplorer.com/)
 
-## Videos
+### Videos
 - [Azure File Storage with Windows](https://www.youtube.com/watch?v=B-mlFENkqfg)
 
-# CLI
+## Deployment slots
+- [Azure web app deployment slots and testing in production](https://ppolyzos.com/2016/10/09/azure-web-app-deployment-slots-and-testing-in-production/)
 
-## List all your Virtual Machines
+## CLI
+
+### List all your Virtual Machines
     azure vm list
 
-## Show details about your VirtualMachine
+### Show details about your VirtualMachine
     azure vm show <name of your vm>
 
-## Start the VM
+### Start the VM
     azure vm start <vm name>
 
-## Stop the VM
+### Stop the VM
     azure vm shutdown <vm name>
 
-## Endpoints (port)
-### Create (open)
+### Endpoints (port)
+#### Create (open)
     azure vm endpoint create <vm name> <public-port> [local-port]
 
 Example: open 80 on "azure-machine" VM
     azure vm endpoint create azure-machine 80 80
 
-### Delete
+#### Delete
     azure vm endpoint delete [options] <vm-name> <endpoint-name>
 
-### List
+#### List
     azure vm endpoint list <vm name>
 
-## List OS images
+### List OS images
     azure vm image list eastus canonical ubuntuserver
 - https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-cli-ps-findimage/
 
-## List subscription Id
+### List subscription Id
     azure account list
 
-## Docker machine
+### Docker machine
 ```sh
 docker-machine create \
   --driver azure \
@@ -49,23 +52,23 @@ docker-machine create \
   azure-machine
 ```
 
-### Options
-#### Size
+#### Options
+##### Size
 ```sh
 --azure-size "Standard_A0"
 ```
 - https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-sizes/
 
-#### Assign a static public IP address to the machine
+##### Assign a static public IP address to the machine
     --azure-static-public-ip
 
-#### Make the specified port number accessible from the Internet
+##### Make the specified port number accessible from the Internet
     --azure-open-port [port]
 
-#### More
+##### More
     docker-machine create -d azure --help
 
-# Reference
+## Reference
 - [Azure CLI commands in Azure Service Management (asm) mode](https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-command-line-tools/)
 - [Managing the Cloud from the Command Line](http://www.hanselman.com/blog/ManagingTheCloudFromTheCommandLine.aspx)
 - [Microsoft Azure Cross Platform Command Line](https://github.com/Azure/azure-xplat-cli)
