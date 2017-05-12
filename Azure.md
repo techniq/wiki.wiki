@@ -13,6 +13,15 @@
 ### Videos
 - [Azure File Storage with Windows](https://www.youtube.com/watch?v=B-mlFENkqfg)
 
+## Application Insights
+- [Monitor Azure web app performance](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-azure-web-apps)
+- [Set up Application Insights for your ASP.NET website](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-asp-net)
+- [Instrument web apps at runtime with Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-monitor-performance-live-website-now)
+- [Application Insights for web pages](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-javascript)
+- [Diagnose exceptions in your web apps with Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-asp-net-exceptions)
+- [Explore .NET trace logs in Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-asp-net-trace-logs)
+- [Debug Snapshots on Exceptions in .NET Apps](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-snapshot-debugger)
+
 ## CLI
 
 ### List all your Virtual Machines
