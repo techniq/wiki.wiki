@@ -27,6 +27,9 @@
 - [Explore .NET trace logs in Application Insights](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-asp-net-trace-logs)
 - [Debug Snapshots on Exceptions in .NET Apps](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-snapshot-debugger)
 
+### Resources
+- https://github.com/marcinbudny/applicationinsights-owinextensions
+
 ## CLI
 
 ### List all your Virtual Machines
