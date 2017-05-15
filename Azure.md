@@ -29,6 +29,7 @@
 
 ### Resources
 - https://github.com/marcinbudny/applicationinsights-owinextensions
+- https://github.com/Microsoft/ApplicationInsights-JS
 
 ## CLI
 
