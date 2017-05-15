@@ -97,6 +97,7 @@ docker-machine create \
 
 ## Training
 - [Microsoft Visual Academy](https://mva.microsoft.com/)
+  - [Introduction to Azure IoT](https://mva.microsoft.com/en-US/training-courses/introduction-to-azure-iot-17611?l=uxXUIs4rD_606218965)
 - [Microsoft Azure IaaS Monitoring and Management - Getting Started](https://www.pluralsight.com/courses/azure-iaas-monitoring-management-getting-started?twoid=1af2b97f-60fe-462c-887a-3285f8a41447)
 - [Managing Infrastructure with Microsoft Azure - Getting Started](https://www.pluralsight.com/courses/managing-infrastructure-microsoft-azure-getting-started?twoid=1af2b97f-60fe-462c-887a-3285f8a41447)
 - [Microsoft Azure Virtual Machines - Getting Started](https://www.pluralsight.com/courses/azure-vms-getting-started?twoid=1af2b97f-60fe-462c-887a-3285f8a41447)
