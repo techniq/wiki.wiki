@@ -32,6 +32,7 @@
 - https://github.com/Microsoft/ApplicationInsights-JS
 
 ## CLI
+- [Azure CLI 2.0: Command reference](https://docs.microsoft.com/en-us/cli/azure/)
 
 ### List all your Virtual Machines
     azure vm list
