@@ -108,6 +108,7 @@ docker-machine create \
 - [Microsoft Azure Virtual Machines - Getting Started](https://www.pluralsight.com/courses/azure-vms-getting-started?twoid=1af2b97f-60fe-462c-887a-3285f8a41447)
 - [Developing with .NET on Microsoft Azure - Getting Started](https://www.pluralsight.com/courses/developing-dotnet-microsoft-azure-getting-started?twoid=1af2b97f-60fe-462c-887a-3285f8a41447)
 - [Developing with Node.js on Microsoft Azure - Getting Started](https://www.pluralsight.com/courses/developing-nodejs-microsoft-azure-getting-started?twoid=1af2b97f-60fe-462c-887a-3285f8a41447)
+- [Azure Friday](https://azure.microsoft.com/en-us/resources/videos/index/?series=azure-friday)
 
 ## See also
 - [[Visual Studio Team Services|VSTS]]
