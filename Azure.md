@@ -1,5 +1,7 @@
 ## Azure Active Directory
 - [Github organization](https://github.com/azuread)
+- [Help protect a web API by using bearer tokens from Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devquickstarts-webapi-dotnet)
+  - [Example](https://github.com/AzureADQuickStarts/WebAPI-Bearer-DotNet/
 
 ## App Service
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/)
