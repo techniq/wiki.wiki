@@ -4,6 +4,8 @@
 ### Articles
 - [Help protect a web API by using bearer tokens from Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devquickstarts-webapi-dotnet)
   - [Example](https://github.com/AzureADQuickStarts/WebAPI-Bearer-DotNet/)
+- [Multiple Domain Support for Federating with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/connect/active-directory-aadconnect-multiple-domains)
+
 ### Libraries
 #### .NET
 - https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
