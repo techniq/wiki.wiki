@@ -1,7 +1,19 @@
 ## Azure Active Directory
 - [Github organization](https://github.com/azuread)
+
+### Articles
 - [Help protect a web API by using bearer tokens from Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devquickstarts-webapi-dotnet)
   - [Example](https://github.com/AzureADQuickStarts/WebAPI-Bearer-DotNet/)
+### Libraries
+#### .NET
+- https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet
+- https://github.com/AzureAD/microsoft-authentication-library-for-dotnet
+- https://github.com/AzureAD/azure-activedirectory-library-for-dotnet
+
+#### Javascript
+- https://github.com/AzureAD/azure-activedirectory-library-for-nodejs
+- https://github.com/AzureAD/azure-activedirectory-library-for-js
+- https://github.com/AzureAD/microsoft-authentication-library-for-js
 
 ## App Service
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/)
@@ -104,6 +116,8 @@ docker-machine create \
 - [How to Manage your Azure account from the command line](https://digitz.org/blog/azure-commandline-setup/)
 - [Using CLI to Capture and Deploy VMs](https://alexandrebrisebois.wordpress.com/2015/08/22/using-azure-cli-to-capture-and-deploy-a-centos-virtual-machine/)
 
+## Tools
+- [Azure Node SDK Essentials for VS Code](https://marketplace.visualstudio.com/items?itemName=azuresdkteam.azurenodeessentials)
 
 ## Training
 - [Microsoft Visual Academy](https://mva.microsoft.com/)
