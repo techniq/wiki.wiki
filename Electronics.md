@@ -45,6 +45,7 @@
 
 ### Articles 
 - [Capacitors - learn.sparkfun.com](https://learn.sparkfun.com/tutorials/capacitors)
+- [How To Select a Capacitor](https://blog.octopart.com/archives/2016/03/how-to-select-a-capacitor)
 
 ### Tips
 - Voltage in capacitor can not change instantly, because it needs to build up its electrostatic fields, but current will change immediately.
