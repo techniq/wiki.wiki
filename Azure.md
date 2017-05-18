@@ -129,6 +129,9 @@ docker-machine create \
 - [Developing with Node.js on Microsoft Azure - Getting Started](https://www.pluralsight.com/courses/developing-nodejs-microsoft-azure-getting-started?twoid=1af2b97f-60fe-462c-887a-3285f8a41447)
 - [Azure Friday](https://azure.microsoft.com/en-us/resources/videos/index/?series=azure-friday)
 
+### Certification
+- [Advance your skills with Azure training and certification](https://azure.microsoft.com/en-us/learn/skills/?wt.mc_id=AID605646_QSG_PD_SCL_156084&utm_source=t.co&utm_medium=referral)
+
 ## MSDN
 - [Monthly Azure credit for Visual Studio Enterprise subscribers](https://azure.microsoft.com/en-us/offers/ms-azr-0063p/)
 
