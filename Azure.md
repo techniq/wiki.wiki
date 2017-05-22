@@ -25,6 +25,14 @@
 - [Azure web app deployment slots and testing in production](https://ppolyzos.com/2016/10/09/azure-web-app-deployment-slots-and-testing-in-production/)
 - [Why Azure Deployment Slots are Awesome and How to Use Them](https://stackify.com/azure-deployment-slots/)
 
+### WebJobs
+- [What is the Azure WebJobs SDK](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk)
+- [Deploy WebJobs using Visual Studio](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-deploy-webjobs)
+- [Run Background tasks with WebJobs](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-create-web-jobs)
+
+## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
+- [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
+
 ## Azure File Storage
 ### Tools
 - [Storage Explorer](http://storageexplorer.com/)
@@ -36,6 +44,7 @@
 - [Choose between Flow, Logic Apps, Functions, and WebJobs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
 - [Azure Webjobs vs Azure Functions : How to choose](http://stackoverflow.com/questions/36610952/azure-webjobs-vs-azure-functions-how-to-choose)
 - [Introducing Windows Azure WebJobs](http://www.hanselman.com/blog/IntroducingWindowsAzureWebJobs.aspx)
+- [Schedule code execution with Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer)
 
 ## Application Insights
 - [Monitor Azure web app performance](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-azure-web-apps)
