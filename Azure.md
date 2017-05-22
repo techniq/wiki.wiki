@@ -32,6 +32,7 @@
 - [Create a .NET WebJob in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk-get-started)
 - [Azure WebJobs SDK Extensions](https://github.com/Azure/azure-webjobs-sdk-extensions)
   - [Samples](https://github.com/Azure/azure-webjobs-sdk-extensions/tree/dev/src/ExtensionsSample/Samples)
+- [Deploying and Schedule Azure WebJobs from VSTS to Azure Web App (With bonus CRON Scheduling)](https://blogs.msdn.microsoft.com/tfssetup/2016/05/18/deploying-and-schedule-azure-webjobs-from-vsts-to-azure-web-app-with-bonus-cron-scheduling/)
 
 ## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
 - [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
