@@ -50,6 +50,10 @@
 - https://github.com/marcinbudny/applicationinsights-owinextensions
 - https://github.com/Microsoft/ApplicationInsights-JS
 
+## Third party services
+- [How to Send Email Using SendGrid with Azure](https://docs.microsoft.com/en-us/azure/app-service-web/sendgrid-dotnet-how-to-send-email)
+- [How to use Twilio for voice and SMS capabilities from Azure](https://docs.microsoft.com/en-us/azure/twilio-dotnet-how-to-use-for-voice-sms)
+
 ## CLI
 - [Azure CLI 2.0: Command reference](https://docs.microsoft.com/en-us/cli/azure/)
 
