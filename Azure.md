@@ -30,6 +30,8 @@
 - [Deploy WebJobs using Visual Studio](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-deploy-webjobs)
 - [Run Background tasks with WebJobs](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-create-web-jobs)
 - [Create a .NET WebJob in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk-get-started)
+- [Azure WebJobs SDK Extensions](https://github.com/Azure/azure-webjobs-sdk-extensions)
+  - [Samples](https://github.com/Azure/azure-webjobs-sdk-extensions/tree/dev/src/ExtensionsSample/Samples)
 
 ## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
 - [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
