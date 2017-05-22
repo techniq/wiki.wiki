@@ -7,6 +7,7 @@
 - [Private](https://marketplace.visualstudio.com/items?itemName=ms.build-release-private-pipelines)
   - Install agent software supplied by Microsoft on machines that you run and manage
   - $15/month
+  - [Setting up a Private Build Agent in Visual Studio Team Services](http://www.nullfactory.net/2016/11/setting-up-a-private-build-agent-in-visual-studio-team-services/)
 - [Hosted](https://marketplace.visualstudio.com/items?itemName=ms.build-release-hosted-pipelines)
   - Uses a pool of agents managed by Microsoft. Microsoft is responsible for patching and updating these machines
   - $40/month
