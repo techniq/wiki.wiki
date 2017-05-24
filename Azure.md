@@ -49,11 +49,24 @@
 ## Messaging Queues
 
 ### Comparison
+- [What messaging queue should I use in Azure?](https://www.todaysoftmag.com/article/1260/what-messaging-queue-should-i-use-in-azure)
 - [Comparison of Azure IoT Hub and Azure Event Hubs](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-compare-event-hubs)
 
-### IoT Hub
-### Event Hubs
+### [Azure Storage Queues](https://azure.microsoft.com/en-us/services/storage/queues/)
+- [Pricing](https://azure.microsoft.com/en-us/pricing/details/storage/queues/)
 
+### [Azure Service Bus Queues](https://azure.microsoft.com/en-us/services/service-bus/)
+- [Getting started](https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dotnet-get-started-with-queues)
+- [Pricing](https://azure.microsoft.com/en-us/pricing/details/service-bus/)
+
+### [Azure Service Bus Topics](https://azure.microsoft.com/en-us/services/service-bus/)
+- [Pricing](https://azure.microsoft.com/en-us/pricing/details/service-bus/)
+
+### [Azure Event Hubs](https://azure.microsoft.com/en-us/services/event-hubs/)
+- [Pricing](https://azure.microsoft.com/en-us/pricing/details/event-hubs/)
+
+### [Azure IoT Hub](https://azure.microsoft.com/en-us/services/iot-hub/)
+- [Pricing](https://azure.microsoft.com/en-us/pricing/details/iot-hub/)
 
 ## Azure Functions and WebJobs
 - [Choose between Flow, Logic Apps, Functions, and WebJobs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
