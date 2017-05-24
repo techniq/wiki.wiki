@@ -35,6 +35,21 @@
   - [Samples](https://github.com/Azure/azure-webjobs-sdk-extensions/tree/dev/src/ExtensionsSample/Samples)
 - [Deploying and Schedule Azure WebJobs from VSTS to Azure Web App (With bonus CRON Scheduling)](https://blogs.msdn.microsoft.com/tfssetup/2016/05/18/deploying-and-schedule-azure-webjobs-from-vsts-to-azure-web-app-with-bonus-cron-scheduling/)
 - [How to use Azure queue storage with the WebJobs SDK](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk-storage-queues-how-to)
+- [Introducing Windows Azure WebJobs](http://www.hanselman.com/blog/IntroducingWindowsAzureWebJobs.aspx)
+
+### Azure Functions and WebJobs
+- [Choose between Flow, Logic Apps, Functions, and WebJobs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
+- [Azure Webjobs vs Azure Functions : How to choose](http://stackoverflow.com/questions/36610952/azure-webjobs-vs-azure-functions-how-to-choose)
+
+### Azure Functions
+#### Overview
+- Built upon WebJobs SDK 
+- Can be serverless (pay per execution) or ran on a specific App Service plan (manual scale)
+
+#### Articles
+- [Go serverless for the enterprise with Microsoft Azure Functions](https://www.youtube.com/watch?v=8x5sBBUP6pM)
+- [A Step-by-Step Guide to Creating Functions Within Azure’s IoT Hub](https://www.10thmagnitude.com/tech-blog/step-step-guide-creating-functions-within-azures-iot-hub/)
+- [Schedule code execution with Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer)
 
 ## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
 - [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
@@ -75,16 +90,6 @@ Mobile push notifications
 - [Azure Notification Hubs - Should I save the device token in my server?](https://stackoverflow.com/questions/29679529/azure-notification-hubs-should-i-save-the-device-token-in-my-server)
 - [Push notification flow with Azure Notification Hubs](https://dzimchuk.net/push-notification-flow-with-azure-notification-hubs/)
 - [Azure Notification Hubs Notify Users for Android with .NET backend](https://docs.microsoft.com/en-us/azure/notification-hubs/notification-hubs-aspnet-backend-gcm-android-push-to-user-google-notification)
-
-## Azure Functions and WebJobs
-- [Choose between Flow, Logic Apps, Functions, and WebJobs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
-- [Azure Webjobs vs Azure Functions : How to choose](http://stackoverflow.com/questions/36610952/azure-webjobs-vs-azure-functions-how-to-choose)
-- [Introducing Windows Azure WebJobs](http://www.hanselman.com/blog/IntroducingWindowsAzureWebJobs.aspx)
-- [Schedule code execution with Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer)
-
-### Azure Functions
-- [Go serverless for the enterprise with Microsoft Azure Functions](https://www.youtube.com/watch?v=8x5sBBUP6pM)
-- [A Step-by-Step Guide to Creating Functions Within Azure’s IoT Hub](https://www.10thmagnitude.com/tech-blog/step-step-guide-creating-functions-within-azures-iot-hub/)
 
 ## Application Insights
 - [Monitor Azure web app performance](https://docs.microsoft.com/en-us/azure/application-insights/app-insights-azure-web-apps)
