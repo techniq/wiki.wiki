@@ -46,7 +46,7 @@
 ### Videos
 - [Azure File Storage with Windows](https://www.youtube.com/watch?v=B-mlFENkqfg)
 
-## Messaging Queues
+## Messaging / Queues
 
 ### Comparison
 - [What messaging queue should I use in Azure?](https://www.todaysoftmag.com/article/1260/what-messaging-queue-should-i-use-in-azure)
@@ -68,7 +68,9 @@
 ### [Azure IoT Hub](https://azure.microsoft.com/en-us/services/iot-hub/)
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/iot-hub/)
 
-## Azure Notification Hubs
+### Azure Notification Hubs
+Mobile push notifications
+
 - [Microsoft Azure - Azure Notification Hubs: Best Practices for Managing Devices](https://msdn.microsoft.com/en-us/magazine/dn948105.aspx)
 - [Azure Notification Hubs - Should I save the device token in my server?](https://stackoverflow.com/questions/29679529/azure-notification-hubs-should-i-save-the-device-token-in-my-server)
 - [Push notification flow with Azure Notification Hubs](https://dzimchuk.net/push-notification-flow-with-azure-notification-hubs/)
