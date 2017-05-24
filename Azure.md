@@ -71,7 +71,7 @@
 ## Azure Notification Hubs
 - [Microsoft Azure - Azure Notification Hubs: Best Practices for Managing Devices](https://msdn.microsoft.com/en-us/magazine/dn948105.aspx)
 - [Azure Notification Hubs - Should I save the device token in my server?](https://stackoverflow.com/questions/29679529/azure-notification-hubs-should-i-save-the-device-token-in-my-server)
-
+- [Push notification flow with Azure Notification Hubs](https://dzimchuk.net/push-notification-flow-with-azure-notification-hubs/)
 
 ## Azure Functions and WebJobs
 - [Choose between Flow, Logic Apps, Functions, and WebJobs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
