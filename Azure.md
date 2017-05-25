@@ -71,6 +71,7 @@
 ### Comparison
 - [What messaging queue should I use in Azure?](https://www.todaysoftmag.com/article/1260/what-messaging-queue-should-i-use-in-azure)
 - [Comparison of Azure IoT Hub and Azure Event Hubs](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-compare-event-hubs)
+- [Storage queues and Service Bus queues - compared and contrasted](https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-azure-and-service-bus-queues-compared-contrasted)
 
 ### [Azure Storage Queues](https://azure.microsoft.com/en-us/services/storage/queues/)
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/storage/queues/)
