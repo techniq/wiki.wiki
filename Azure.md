@@ -58,6 +58,9 @@
 
 #### Examples
 - http://functionlibrary.azurewebsites.net/
+- [Serving Static Files from Azure Functions](http://anthonychu.ca/post/azure-functions-static-file-server/)
+- [Running Scheduled Executables in Azure Functions](http://anthonychu.ca/post/azure-functions-scheduled-executables/)
+
 
 ## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
 - [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
