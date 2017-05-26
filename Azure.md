@@ -34,6 +34,7 @@
 - [Azure WebJobs SDK Extensions](https://github.com/Azure/azure-webjobs-sdk-extensions)
   - [Samples](https://github.com/Azure/azure-webjobs-sdk-extensions/tree/dev/src/ExtensionsSample/Samples)
 - [Deploying and Schedule Azure WebJobs from VSTS to Azure Web App (With bonus CRON Scheduling)](https://blogs.msdn.microsoft.com/tfssetup/2016/05/18/deploying-and-schedule-azure-webjobs-from-vsts-to-azure-web-app-with-bonus-cron-scheduling/)
+- [Building and Deploying Azure WebJobs via Visual Studio Online](https://www.skylinetechnologies.com/Blog/Skyline-Blog/November-2015/%E2%80%8BBuilding-and-Deploying-Azure-WebJobs-via-Visual-S)
 - [How to use Azure queue storage with the WebJobs SDK](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk-storage-queues-how-to)
 - [Introducing Windows Azure WebJobs](http://www.hanselman.com/blog/IntroducingWindowsAzureWebJobs.aspx)
 
