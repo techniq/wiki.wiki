@@ -209,5 +209,8 @@ docker-machine create \
 ## MSDN
 - [Monthly Azure credit for Visual Studio Enterprise subscribers](https://azure.microsoft.com/en-us/offers/ms-azr-0063p/)
 
+## Comparison
+- [AWS re:Invent 2016 Announcements - an Azure Perspective](http://anthonychu.ca/post/aws-reinvent-2016-announcements/)
+
 ## See also
 - [[Visual Studio Team Services|VSTS]]
