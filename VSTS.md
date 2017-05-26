@@ -12,6 +12,7 @@
 - [Hosted](https://marketplace.visualstudio.com/items?itemName=ms.build-release-hosted-pipelines)
   - Uses a pool of agents managed by Microsoft. Microsoft is responsible for patching and updating these machines
   - $40/month
+  - [Software installed](https://www.visualstudio.com/en-us/docs/build/concepts/agents/hosted#software)
 
 ## Entity Framework Migrations
 - [EF Code First Migrations Deployment to an Azure Cloud Service](EF Code First Migrations Deployment to an Azure Cloud Service)
