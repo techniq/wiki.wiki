@@ -1,12 +1,14 @@
 ## Development
 - [[.NET]]
   - [[ASP.NET]]
+  - [[Azure]]
   - [[C#|CSharp]]
   - [[MSBuild]]
   - [[Entity Framework]]
   - [[IIS Express]]
   - [[OData]]
   - [[OWIN]]
+  - [[Visual Studio Team Services|vsts]]
 - [[Databases]]
   - [[SQL Server|mssql]]
 - Javascript
