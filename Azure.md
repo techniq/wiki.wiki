@@ -56,6 +56,9 @@
 - [Azure Functions C# developer reference](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-csharp)
 - [Azure Functions JavaScript developer guide](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
 
+#### Examples
+- http://functionlibrary.azurewebsites.net/
+
 ## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
 - [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
 
