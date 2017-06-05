@@ -30,5 +30,7 @@
 - Run using a Bitnami image on a VM of your choice
 - Use MongoDB Atlas hosting
 
+## Redis
+
 ## Comparisons
 - [Pricing](https://docs.google.com/spreadsheets/d/10rxl9pz4AXRZ0VYEtCEsRuwHTs1CIf6iQCOxANwWXjI/edit#gid=394868504)
