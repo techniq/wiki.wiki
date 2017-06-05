@@ -19,7 +19,12 @@
 - Reliable messaging system at scale for cloud services
 - No limit on number of queues or messages
 
-## Azure Files
+## Azure File Storage
+### Tools
+- [Storage Explorer](http://storageexplorer.com/)
+
+### Videos
+- [Azure File Storage with Windows](https://www.youtube.com/watch?v=B-mlFENkqfg)
 
 ## Comparison
 - [Deep Dive into Azure Storage Blobs, Disks, Files, Tables and Queues](https://www.youtube.com/watch?v=X2DFSVrDqIU)
