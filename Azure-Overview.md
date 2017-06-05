@@ -8,7 +8,7 @@
 - [Discount for MSDN accounts](https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits-details/)
 - App Service Plan (server)
 - Scale up / Scale out
-- Kudu
+- Kudu (`*.scm.azurewebsites.net`)
 - Deployments
   - Publishing Profile (VS)
   - Github
