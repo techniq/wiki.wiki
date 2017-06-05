@@ -1,5 +1,3 @@
-# Azure Databases
-
 ## SQL Server
 
 ## MySQL
