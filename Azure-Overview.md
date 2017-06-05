@@ -53,10 +53,14 @@
 - `azure` / `az`
 - `func`
 
-## Visual Studio Team Services (VSTS)
+## Networking
+- Virtual Networks
+- Site to Site VPN
 
 ## Azure Marketplace
 - Typically billable to subscription (ex. Sendgrid) although Twilio is not
+
+## Visual Studio Team Services (VSTS)
 
 ## Other
 - Azure Batch, Azure Scheduler
