@@ -6,3 +6,39 @@
 - [Visual Studio Dev Essentials](https://my.visualstudio.com)
   - $150/month per developer
 - [Discount for MSDN accounts](https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits-details/)
+- App Service Plan
+- Deployments
+  - Publishing Profile (VS)
+  - Github
+  - Local git (heroku-style)
+  - FTP
+  - VSTS deployment
+
+## WebJobs SDK
+
+## Azure Functions
+- Event driven - HTTP/Webhook, Message (Storage Queue, Service Bus, Event Hub, ...), Timer, Blob/File upload
+  - Github hooks, IFTTT, scheduled jobs, background jobs, notifications (email, sms, push)
+  - Sendgrid, Twilio
+- Built upon WebJobs SDK
+- Support C#, Node, Python, PHP, Bash, any executable format
+- Pricing
+  - Pay per execution ($0.20 per million executions, $0.000016 per GB-s).
+    - Free: 1 million executions, 400,000 GB-s
+  - or run on an App Service Plan
+
+## Azure Active Directory
+
+## Application Insights
+
+## Visual Studio
+- Cloud Explorer panel
+  - Files
+  - Logs
+- Remote Debugger / Snapshot Debugger
+
+## CLI
+- `azure` / `az`
+- `func`
+
+## Visual Studio Team Services (VSTS)
