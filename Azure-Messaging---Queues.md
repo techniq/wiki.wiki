@@ -5,13 +5,13 @@
 - [Looking for clarity on Event Hubs vs Topics in Azure Service Bus](https://stackoverflow.com/questions/28183020/looking-for-clarity-on-event-hubs-vs-topics-in-azure-service-bus)
 - [Azure Event Hubs vs Azure Messaging](http://microsoftintegration.guru/2015/03/03/azure-event-hubs-vs-azure-messaging/)
 
-### [Azure Storage Queues](https://azure.microsoft.com/en-us/services/storage/queues/)
+## [Azure Storage Queues](https://azure.microsoft.com/en-us/services/storage/queues/)
 - Can store a large amount of data in queues (200TB), but must be consumed within 7 days
 - Messages can only be consumed by a single consumer (competing for messages)
 - 64KB message size limit, but used in conjunction with blobs can reach 200GB
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/storage/queues/)
 
-### [Azure Service Bus Queues](https://azure.microsoft.com/en-us/services/service-bus/)
+## [Azure Service Bus Queues](https://azure.microsoft.com/en-us/services/service-bus/)
 ![service queue](http://microsoftintegration.guru/wp-content/uploads/2015/03/queue.png)
 - [Getting started](https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-dotnet-get-started-with-queues)
 - Queue size limited to 80GB
@@ -28,7 +28,7 @@
 - Not built upon Azure Storage Queues
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/service-bus/)
 
-### [Azure Service Bus Topics](https://azure.microsoft.com/en-us/services/service-bus/)
+## [Azure Service Bus Topics](https://azure.microsoft.com/en-us/services/service-bus/)
 ![service bus topics](http://microsoftintegration.guru/wp-content/uploads/2015/03/image2015-2-24-23-52-38.png)
 - Supports one-to-many delivery of messages
   - Deliver the same message to multiple clients (ie. subscribers)
@@ -38,7 +38,7 @@
 - Supports forwarding messages from a subscription to another queue
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/service-bus/)
 
-### [Azure Event Hubs](https://azure.microsoft.com/en-us/services/event-hubs/)
+## [Azure Event Hubs](https://azure.microsoft.com/en-us/services/event-hubs/)
 ![event hub](http://microsoftintegration.guru/wp-content/uploads/2015/03/Hub.png)
 
 - Built upon Azure Service Bus, but with the special capability of ingesting up to 1M messages per second
@@ -50,10 +50,10 @@
 - Useful for high volumes of message processing, like telemetry and IoT use cases
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/event-hubs/)
 
-### [Azure IoT Hub](https://azure.microsoft.com/en-us/services/iot-hub/)
+## [Azure IoT Hub](https://azure.microsoft.com/en-us/services/iot-hub/)
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/iot-hub/)
 
-### Azure Notification Hubs
+## Azure Notification Hubs
 Mobile push notifications
 
 - [Microsoft Azure - Azure Notification Hubs: Best Practices for Managing Devices](https://msdn.microsoft.com/en-us/magazine/dn948105.aspx)
