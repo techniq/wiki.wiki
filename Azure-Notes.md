@@ -32,6 +32,12 @@
 ## Azure Container Service
 - Docker Swarm, DCOS, Kubernetes 
 
+## Services
+- [[Messaging & Queues|Azure-Messaging-&-Queues]] - Storage Queues, Service Bus, Notification Hub, IoT Hub
+- [[Compute|Azure-Compute]] - App Service, WebJobs, Functions
+- [[Storage|Azure-Storage]] - Blobs, Disks, Files, Queues, Tables
+- [[Databases|Azure-Databases]] - SQL Server, MySQL, Postgres, CosmosDB, MongoDB
+
 ## Azure Active Directory
 
 ## Application Insights
@@ -47,3 +53,9 @@
 - `func`
 
 ## Visual Studio Team Services (VSTS)
+
+## Azure Marketplace
+- Typically billable to subscription (ex. Sendgrid) although Twilio is not
+
+## Other
+- Azure Batch, Azure Scheduler
