@@ -23,6 +23,9 @@
 ### Restrictions
 - No column ordering
 
+### Reference
+- [Table Design Guide](https://docs.microsoft.com/en-us/azure/storage/storage-table-design-guide)
+
 ## MongoDB
 - Run using a Bitnami image on a VM of your choice
 - Use MongoDB Atlas hosting
