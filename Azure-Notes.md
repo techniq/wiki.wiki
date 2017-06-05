@@ -33,10 +33,9 @@
 - Docker Swarm, DCOS, Kubernetes 
 
 ## Services
-- [[Messaging & Queues|Azure-Messaging-&-Queues]] - Storage Queues, Service Bus, Notification Hub, IoT Hub
-- [[Compute|Azure-Compute]] - App Service, WebJobs, Functions
 - [[Storage|Azure-Storage]] - Blobs, Disks, Files, Queues, Tables
 - [[Databases|Azure-Databases]] - SQL Server, MySQL, Postgres, CosmosDB, MongoDB
+- [[Messaging & Queues|Azure-Messaging-&-Queues]] - Storage Queues, Service Bus, Notification Hub, IoT Hub
 
 ## Azure Active Directory
 
