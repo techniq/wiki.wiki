@@ -2,7 +2,7 @@
 - Links not always hierarchal, confusing deep link at first
 - Pinning of services
 
-## App Service
+## App Service (formally Web App)
 - [Visual Studio Dev Essentials](https://my.visualstudio.com)
   - $150/month per developer
 - [Discount for MSDN accounts](https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits-details/)
@@ -13,6 +13,8 @@
   - Local git (heroku-style)
   - FTP
   - VSTS deployment
+- Web App On Linux
+  - Uses Docker
 
 ## WebJobs SDK
 
@@ -26,6 +28,9 @@
   - Pay per execution ($0.20 per million executions, $0.000016 per GB-s).
     - Free: 1 million executions, 400,000 GB-s
   - or run on an App Service Plan
+
+## Azure Container Service
+- Docker Swarm, DCOS, Kubernetes 
 
 ## Azure Active Directory
 
