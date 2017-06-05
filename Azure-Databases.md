@@ -1,4 +1,5 @@
 ## SQL Server
+- Basic (2GB max) available for $5/month
 
 ## MySQL
 ### Options 
@@ -27,4 +28,4 @@
 - Use MongoDB Atlas hosting
 
 ## Comparisons
-- [Google Spreadsheet](https://docs.google.com/spreadsheets/d/10rxl9pz4AXRZ0VYEtCEsRuwHTs1CIf6iQCOxANwWXjI/edit#gid=394868504)
+- [Pricing](https://docs.google.com/spreadsheets/d/10rxl9pz4AXRZ0VYEtCEsRuwHTs1CIf6iQCOxANwWXjI/edit#gid=394868504)
