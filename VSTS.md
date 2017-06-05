@@ -15,7 +15,7 @@
   - [Software installed](https://www.visualstudio.com/en-us/docs/build/concepts/agents/hosted#software)
 
 ## Entity Framework Migrations
-- [EF Code First Migrations Deployment to an Azure Cloud Service](EF Code First Migrations Deployment to an Azure Cloud Service)
+- [EF Code First Migrations Deployment to an Azure Cloud Service](https://blogs.msdn.microsoft.com/webdev/2014/04/08/ef-code-first-migrations-deployment-to-an-azure-cloud-service/)
 - [How can I run Entity Framework's migrate.exe from Visual Studio Online?](http://stackoverflow.com/questions/35107531/how-can-i-run-entity-frameworks-migrate-exe-from-visual-studio-online)
 - [Executing Entity Framework migrations from VSTS Release Management](https://geeks.ms/lfraile/2016/10/29/im-back-executing-entity-framework-migrations-from-vsts-release-management/)
 - https://marketplace.visualstudio.com/items?itemName=tobania.EntityFrameworkMigrations
