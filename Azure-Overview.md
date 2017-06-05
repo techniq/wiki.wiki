@@ -2,6 +2,10 @@
 - Links not always hierarchal, confusing deep link at first
 - Pinning of services
 
+## IaaS / PaaS
+- IaaS - VMs
+- PaaS - App Service
+
 ## App Service (formally Web App)
 - [Visual Studio Dev Essentials](https://my.visualstudio.com)
   - $150/month per developer
