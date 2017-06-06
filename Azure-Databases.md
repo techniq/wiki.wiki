@@ -15,7 +15,13 @@
 
 ## Azure Tables
 - Key-value storage
-- OData filtering
+- Indexes on `PartitionKey` and `RowKey` only
+- Supports OData filtering but not ordering
+  - Use `RowKey` to keep items sorted, such as in [reverse chronological](https://stackoverflow.com/questions/40593939/how-to-retrieve-latest-record-using-rowkey-or-timestamp-in-azure-table-storage)
+    - C#: `DateTime.MaxValue.Ticks - DateTime.UtcNow.Ticks`
+    - Javascript: `new Date(864e13).getTime() - new Date().getTime()`
+      - `864e13` is the max javascript date
+    - Values should also be left padded with `0`, but not really an issue for either implementation for a few hundred years
 
 ### Use cases
 - Caching
