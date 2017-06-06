@@ -21,6 +21,7 @@
     - [Ohm's Law](https://www.youtube.com/watch?v=8jB6hDUqN0Y&list=WL&index=24)
     - [What is Voltage?](https://www.youtube.com/watch?v=z8qfhFXjsrw&list=WL&index=11)
     - [Electric Power](https://www.youtube.com/watch?v=p8JQTLkV5C8&list=WL&index=23)
+- [How to Read a Schematic](https://www.youtube.com/watch?v=_HZ-EQ8Hc8E)
 
 ## Multimeter
 ### Videos
