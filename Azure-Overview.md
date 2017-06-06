@@ -68,3 +68,10 @@
 
 ## Other
 - Azure Batch, Azure Scheduler
+
+## Development Options
+- Use App Service
+  - With managed database service (SQL Database, Azure Database for MySQL, CosmosDB, ...)
+  - With MySQL in App (no additional cost, not great for production use cases)
+- Use standard VM with configured image, or setup from scratch
+- Use Container Service to run containers for Web, Database, etc (or in conjunction with a database service, for example)
