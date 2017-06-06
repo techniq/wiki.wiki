@@ -18,6 +18,7 @@
 - [Building and Deploying Azure WebJobs via Visual Studio Online](https://www.skylinetechnologies.com/Blog/Skyline-Blog/November-2015/%E2%80%8BBuilding-and-Deploying-Azure-WebJobs-via-Visual-S)
 - [How to use Azure queue storage with the WebJobs SDK](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk-storage-queues-how-to)
 - [Introducing Windows Azure WebJobs](http://www.hanselman.com/blog/IntroducingWindowsAzureWebJobs.aspx)
+- [Azure WebJobs are awesome and you should start using them right now!](https://www.troyhunt.com/azure-webjobs-are-awesome-and-you/)
 
 ### Azure Functions and WebJobs
 - [Choose between Flow, Logic Apps, Functions, and WebJobs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
