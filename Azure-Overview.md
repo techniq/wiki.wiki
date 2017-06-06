@@ -67,7 +67,7 @@
 ## Visual Studio Team Services (VSTS)
 
 ## Other
-- Azure Batch, Azure Scheduler, Performance Tests
+- Azure Batch, Azure Scheduler, Performance Tests, Microsoft Flow (IFTTT)
 
 ## Development Options
 - Use App Service
