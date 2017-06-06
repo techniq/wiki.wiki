@@ -3,6 +3,7 @@
 
 ### Websockets
 - [Create a Node.js chat application with Socket.IO in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-nodejs-chat-app-socketio)
+- [Enabling Websockets for Socket.io Node apps on Microsoft Azure](https://www.hanselman.com/blog/EnablingWebsocketsForSocketioNodeAppsOnMicrosoftAzure.aspx)
 
 ### Deployment slots
 - [Set up staging environments in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-staged-publishing)
