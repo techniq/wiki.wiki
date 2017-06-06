@@ -208,3 +208,4 @@ Reference
 - http://stackoverflow.com/questions/6157550/what-is-the-difference-between-a-pkcs12-keystore-and-a-pkcs11-keystore
 - https://en.wikipedia.org/wiki/PKCS
 - https://movingtohttps.com/
+- https://www.troyhunt.com/new-pluralsight-course-what-every-developer-must-know-about-https/
