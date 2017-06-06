@@ -1,5 +1,6 @@
 ## SQL Server
 - Basic (2GB max) available for $5/month
+- [The ongoing scourge that is SQL injection and Azure’s new SQL Database Threat Detection](https://www.troyhunt.com/the-ongoing-scourge-that-is-sql/)
 
 ## MySQL
 ### Options 
