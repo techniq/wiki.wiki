@@ -34,13 +34,16 @@
 - [Schedule code execution with Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer)
 -[How can I use NuGet packages in my Azure Functions?](https://stackoverflow.com/questions/36411536/how-can-i-use-nuget-packages-in-my-azure-functions)
 
+#### Routing / static content
+- https://github.com/yvele/azure-function-express
+- [Serving Static Files from Azure Functions](http://anthonychu.ca/post/azure-functions-static-file-server/)
+
 #### Reference
 - [Azure Functions C# developer reference](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-csharp)
 - [Azure Functions JavaScript developer guide](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
 
 #### Examples
 - http://functionlibrary.azurewebsites.net/
-- [Serving Static Files from Azure Functions](http://anthonychu.ca/post/azure-functions-static-file-server/)
 - [Running Scheduled Executables in Azure Functions](http://anthonychu.ca/post/azure-functions-scheduled-executables/)
 
 
