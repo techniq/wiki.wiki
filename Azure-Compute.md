@@ -1,6 +1,9 @@
 ## App Service
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/)
 
+### Websockets
+- [Create a Node.js chat application with Socket.IO in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-nodejs-chat-app-socketio)
+
 ### Deployment slots
 - [Set up staging environments in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-staged-publishing)
 - [Azure web app deployment slots and testing in production](https://ppolyzos.com/2016/10/09/azure-web-app-deployment-slots-and-testing-in-production/)
