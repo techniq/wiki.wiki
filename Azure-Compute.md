@@ -37,6 +37,7 @@
 #### Routing / static content
 - https://github.com/yvele/azure-function-express
 - [Serving Static Files from Azure Functions](http://anthonychu.ca/post/azure-functions-static-file-server/)
+- https://stackoverflow.com/questions/39430279/how-can-i-do-routing-in-azure-functions
 
 #### Reference
 - [Azure Functions C# developer reference](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-csharp)
@@ -45,7 +46,6 @@
 #### Examples
 - http://functionlibrary.azurewebsites.net/
 - [Running Scheduled Executables in Azure Functions](http://anthonychu.ca/post/azure-functions-scheduled-executables/)
-
 
 ## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
 - [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
