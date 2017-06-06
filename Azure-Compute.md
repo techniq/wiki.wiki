@@ -6,6 +6,10 @@
 - [Azure web app deployment slots and testing in production](https://ppolyzos.com/2016/10/09/azure-web-app-deployment-slots-and-testing-in-production/)
 - [Why Azure Deployment Slots are Awesome and How to Use Them](https://stackify.com/azure-deployment-slots/)
 
+### SSL
+- https://github.com/sjkp/letsencrypt-siteextension
+- [The complete guide to loading a free SSL certificate into an Azure website](https://www.troyhunt.com/the-complete-guide-to-loading-free-ssl/)
+
 ### WebJobs
 - [What is the Azure WebJobs SDK](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk)
 - [Using WebJobs in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/app-service-webjobs-readme)
