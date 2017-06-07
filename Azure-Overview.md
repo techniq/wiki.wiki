@@ -41,7 +41,9 @@
   - or run on an App Service Plan
 
 ## Azure Container Service
-- Docker Swarm, DCOS, Kubernetes 
+- Docker Swarm, DCOS, Kubernetes
+- Container Registry
+- See also: Service Fabric, App Service on Linux
 
 ## Services
 - [[Storage|Azure-Storage]] - Blobs, Disks, Files, Queues, Tables
