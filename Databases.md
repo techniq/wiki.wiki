@@ -559,10 +559,10 @@ WITH tree (empid, name, level) AS  (
 
   SELECT child.empid, child.name, parent.level + 1
   FROM emp as child
-    JOIN tree parent on parent.empid = child.mgrid
+  JOIN tree parent on parent.empid = child.mgrid
 )
-SELECT name 
-FROM tree;
+
+SELECT name FROM tree;
 ```
 See:
 - [SQL Server Equivalent of Oracle 'CONNECT BY PRIOR', and 'ORDER SIBLINGS BY'](https://stackoverflow.com/questions/31827817/sql-server-equivalent-of-oracle-connect-by-prior-and-order-siblings-by)
