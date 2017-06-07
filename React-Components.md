@@ -20,6 +20,7 @@
   - https://github.com/react-bootstrap/react-router-bootstrap
 
 ### Other
+- http://reactdesktop.js.org/
 - http://elemental-ui.com/
 - http://instructure.github.io/instructure-ui/
 - https://grommet.github.io/docs/components/
