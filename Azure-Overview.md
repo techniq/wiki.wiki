@@ -1,6 +1,7 @@
 ## Portal
 - Links not always hierarchal, confusing deep link at first
 - Pinning of services
+- Resource Groups
 
 ## IaaS / PaaS
 - IaaS - VMs
