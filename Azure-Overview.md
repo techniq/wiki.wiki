@@ -26,6 +26,8 @@
   - Uses Docker
 
 ## WebJobs SDK
+- Built upon App Service
+- Useful for long running or time-based jobs
 
 ## Azure Functions
 - Event driven - HTTP/Webhook, Message (Storage Queue, Service Bus, Event Hub, ...), Timer, Blob/File upload
