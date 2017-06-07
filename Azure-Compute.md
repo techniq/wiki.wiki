@@ -7,6 +7,8 @@
 
 ### Deploying
 - [Deploying create-react-app on Microsoft Azure](https://medium.com/@to_pe/deploying-create-react-app-on-microsoft-azure-c0f6686a4321)
+- [How to get a React.js app running on Azure App Services?](https://stackoverflow.com/questions/41677900/how-to-get-a-react-js-app-running-on-azure-app-services)
+- [Deploy static create-react-app site to Azure AppService](https://github.com/ulrikstrid/azure-appservice-static)
 
 #### Deployment slots
 - [Set up staging environments in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-staged-publishing)
