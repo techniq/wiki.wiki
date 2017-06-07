@@ -70,9 +70,9 @@
 ## Visual Studio Team Services (VSTS)
 
 ## Other
-- Azure Batch, Azure Scheduler, Performance Tests, Microsoft Flow (IFTTT)
+- Azure Batch, Azure Scheduler, Performance Tests, Microsoft Flow (IFTTT), Traffic Manager
 
-## Development Options
+## Architecture Options
 - Use App Service
   - With managed database service (SQL Database, Azure Database for MySQL, CosmosDB, ...)
   - With MySQL in App (no additional cost, not great for production use cases)
