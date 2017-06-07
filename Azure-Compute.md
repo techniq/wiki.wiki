@@ -14,7 +14,6 @@
 - [Run a web application in multiple regions](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/managed-web-app/multi-region-web-app)
 - [Configuring a custom domain name for a web app in Azure App Service using Traffic Manager](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-traffic-manager-custom-domain-name?toc=%2fazure%2fapp-service%2ftoc.json)
 - [Geo Distributed Scale with App Service Environments](https://docs.microsoft.com/en-us/azure/app-service-web/app-service-app-service-environment-geo-distributed-scale)
-
 - [Cloud Power: How to scale Azure Websites globally with Traffic Manager](https://www.hanselman.com/blog/CloudPowerHowToScaleAzureWebsitesGloballyWithTrafficManager.aspx)
 
 ### SSL
