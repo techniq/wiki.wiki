@@ -1,6 +1,30 @@
-# IIS Express
+## Configuration
+### Client-side routing
+```xml
+<?xml version=”1.0"?>
+<configuration>
+  <system.webServer>
+    <rewrite>
+      <rules>
+        <rule name=”Client Routes” stopProcessing=”true”>
+          <match url=”.*” />
+          <conditions logicalGrouping=”MatchAll”>
+            <add input=”{REQUEST_FILENAME}” matchType=”IsFile” negate=”true” />
+            <add input=”{REQUEST_FILENAME}” matchType=”IsDirectory” negate=”true” />
+            <add input=”{REQUEST_URI}” pattern=”^/(api)” negate=”true” />
+          </conditions>
+          <action type=”Rewrite” url=”/” />
+        </rule>
+      </rules>
+    </rewrite>
+  </system.webServer>
+</configuration>
+```
+- See: [Deploying create-react-app on Microsoft Azure](https://medium.com/@to_pe/deploying-create-react-app-on-microsoft-azure-c0f6686a4321)
 
-## Expose server outside of localhost
+## IIS Express
+
+### Expose server outside of localhost
 - [Conveyor by Keyoti](https://marketplace.visualstudio.com/items?itemName=vs-publisher-1448185.ConveyorbyKeyoti) Visual Studio extension is the easiest way.
 - Hard way that still caused me problems
   - ```<bindings>
@@ -14,11 +38,11 @@
     - To delete: `netsh http delet urlacl http://*:8080/`
     - https://saintgimp.org/page/2/?app-download=android
 
-## Directories
+### Directories
 - Configuration file: `%USERPROFILE%\Documents\IIS Express\config\applicationHost.config`
 - IIS Express (where `appcmd.exe` resides): `C:\Program Files (x86)\IIS Express`
 
-## Commands
+### Commands
 - `appcmd list site`
 - `appcmd list vdir`
 - `appcmd set site WebSite1(1) -name:Master`
@@ -27,5 +51,5 @@
   - Delete all sites
 https://gyorgybalassy.wordpress.com/2013/12/02/cleaning-up-iis-express-configuration/
 
-## 401 response for CORS request in IIS with Windows Auth enabled
+### 401 response for CORS request in IIS with Windows Auth enabled
 https://stackoverflow.com/questions/10723088/401-response-for-cors-request-in-iis-with-windows-auth-enabled
