@@ -6,6 +6,7 @@
 - http://www.pro-react.com/materials/appendixA/
 - http://survivejs.com/webpack/
 - [Webpack - The confusing parts](https://medium.com/@rajaraodv/webpack-the-confusing-parts-58712f8fcad9#.m3jexoez1)
+- [Predictable long term caching with Webpack](https://medium.com/webpack/predictable-long-term-caching-with-webpack-d3eee1d3fa31)
 
 Videos
 - [Front End Center — Webpack from First Principles](https://www.youtube.com/watch?v=WQue1AN93YU)
