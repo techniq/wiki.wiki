@@ -1,10 +1,6 @@
 ## App Service
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/)
 
-### Websockets
-- [Create a Node.js chat application with Socket.IO in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-nodejs-chat-app-socketio)
-- [Enabling Websockets for Socket.io Node apps on Microsoft Azure](https://www.hanselman.com/blog/EnablingWebsocketsForSocketioNodeAppsOnMicrosoftAzure.aspx)
-
 ### Deploying
 - [Deploying create-react-app on Microsoft Azure](https://medium.com/@to_pe/deploying-create-react-app-on-microsoft-azure-c0f6686a4321)
 - [How to get a React.js app running on Azure App Services?](https://stackoverflow.com/questions/41677900/how-to-get-a-react-js-app-running-on-azure-app-services)
@@ -15,6 +11,10 @@
 - [Set up staging environments in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-staged-publishing)
 - [Azure web app deployment slots and testing in production](https://ppolyzos.com/2016/10/09/azure-web-app-deployment-slots-and-testing-in-production/)
 - [Why Azure Deployment Slots are Awesome and How to Use Them](https://stackify.com/azure-deployment-slots/)
+
+### Websockets
+- [Create a Node.js chat application with Socket.IO in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-nodejs-chat-app-socketio)
+- [Enabling Websockets for Socket.io Node apps on Microsoft Azure](https://www.hanselman.com/blog/EnablingWebsocketsForSocketioNodeAppsOnMicrosoftAzure.aspx)
 
 ### Multiple regions
 - [Run a web application in multiple regions](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/managed-web-app/multi-region-web-app)
