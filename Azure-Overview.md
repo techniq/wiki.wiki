@@ -72,7 +72,12 @@
 ## Visual Studio Team Services (VSTS)
 
 ## Other
-- Azure Batch, Azure Scheduler, Performance Tests, Microsoft Flow (IFTTT), Traffic Manager
+- Azure CDN
+- Azure Batch
+- Azure Scheduler
+- Performance Tests
+- Microsoft Flow (IFTTT)
+- Traffic Manager
 
 ## Architecture Options
 - Use App Service
