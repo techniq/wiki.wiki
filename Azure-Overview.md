@@ -14,6 +14,8 @@
 - App Service Plan (server)
 - Scale up / Scale out
 - Kudu (`*.scm.azurewebsites.net`)
+  - command prompt, environment variables, customize deployment script, ...
+- Visual Studio Integration (Cloud Explorer)
 - Deployments
   - Publishing Profile (VS)
   - Github
