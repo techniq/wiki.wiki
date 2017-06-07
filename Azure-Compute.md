@@ -12,10 +12,6 @@
 - [Azure web app deployment slots and testing in production](https://ppolyzos.com/2016/10/09/azure-web-app-deployment-slots-and-testing-in-production/)
 - [Why Azure Deployment Slots are Awesome and How to Use Them](https://stackify.com/azure-deployment-slots/)
 
-### Websockets
-- [Create a Node.js chat application with Socket.IO in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-nodejs-chat-app-socketio)
-- [Enabling Websockets for Socket.io Node apps on Microsoft Azure](https://www.hanselman.com/blog/EnablingWebsocketsForSocketioNodeAppsOnMicrosoftAzure.aspx)
-
 ### Multiple regions
 - [Run a web application in multiple regions](https://docs.microsoft.com/en-us/azure/architecture/reference-architectures/managed-web-app/multi-region-web-app)
 - [Configuring a custom domain name for a web app in Azure App Service using Traffic Manager](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-traffic-manager-custom-domain-name?toc=%2fazure%2fapp-service%2ftoc.json)
@@ -25,6 +21,10 @@
 ### SSL
 - https://github.com/sjkp/letsencrypt-siteextension
 - [The complete guide to loading a free SSL certificate into an Azure website](https://www.troyhunt.com/the-complete-guide-to-loading-free-ssl/)
+
+### WebSockets
+- [Create a Node.js chat application with Socket.IO in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-nodejs-chat-app-socketio)
+- [Enabling Websockets for Socket.io Node apps on Microsoft Azure](https://www.hanselman.com/blog/EnablingWebsocketsForSocketioNodeAppsOnMicrosoftAzure.aspx)
 
 ### WebJobs
 - [What is the Azure WebJobs SDK](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk)
