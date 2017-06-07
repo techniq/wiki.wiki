@@ -4,7 +4,8 @@
 ### Deploying
 - [Deploying create-react-app on Microsoft Azure](https://medium.com/@to_pe/deploying-create-react-app-on-microsoft-azure-c0f6686a4321)
 - [How to get a React.js app running on Azure App Services?](https://stackoverflow.com/questions/41677900/how-to-get-a-react-js-app-running-on-azure-app-services)
-- [Deploy static create-react-app site to Azure AppService](https://github.com/ulrikstrid/azure-appservice-static)
+- [Host create react app on azure](https://medium.com/@strid/host-create-react-app-on-azure-986bc40d5bf2)
+  - [Deploy static create-react-app site to Azure AppService](https://github.com/ulrikstrid/azure-appservice-static)
 - [Deploying a Create React App project to Azure with VSTS Build and Release](https://sethreid.co.nz/deploying-create-react-app-project-azure-vsts-build-release/)
 
 #### Deployment slots
