@@ -49,6 +49,7 @@
 #### Overview
 - Built upon WebJobs SDK 
 - Can be serverless (pay per execution) or ran on a specific App Service plan (manual scale)
+- [Azure Functions Challenge](https://functionschallenge.azure.com/)
 
 #### Articles
 - [Go serverless for the enterprise with Microsoft Azure Functions](https://www.youtube.com/watch?v=8x5sBBUP6pM)
