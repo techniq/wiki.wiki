@@ -78,7 +78,7 @@
 - Azure CDN
 - Azure Batch
 - Azure Scheduler
-- Performance Tests
+- Performance / Load Tests
 - Microsoft Flow (IFTTT)
 - Traffic Manager
 - Cloud Shell
