@@ -81,6 +81,7 @@
 - Performance Tests
 - Microsoft Flow (IFTTT)
 - Traffic Manager
+- Cloud Shell
 
 ## Architecture Options
 - Use App Service
