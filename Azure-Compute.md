@@ -69,6 +69,7 @@
 #### Examples
 - http://functionlibrary.azurewebsites.net/
 - [Running Scheduled Executables in Azure Functions](http://anthonychu.ca/post/azure-functions-scheduled-executables/)
+- [Try Azure Functions](https://functions.azure.com/try)
 
 ## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
 - [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
