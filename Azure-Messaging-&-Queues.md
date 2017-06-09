@@ -52,6 +52,10 @@
 
 ## [Azure IoT Hub](https://azure.microsoft.com/en-us/services/iot-hub/)
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/iot-hub/)
+- [Azure IoT Hub developer guide](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-devguide)
+- [Connect to Azure IoT Hub in browser (using AMQP over WebSockets)](https://blogs.msdn.microsoft.com/zhiqing/2017/03/14/connect-to-azure-iot-hub-in-browser-using-amqp-over-websockets/)
+- [Web-based Azure IoT Hub Developer Tool](https://blogs.msdn.microsoft.com/zheli/2017/03/06/web-based-azure-iot-hub-developer-tool/)
+  - https://azure-iothub.github.io/v2/
 
 ## Azure Notification Hubs
 Mobile push notifications
