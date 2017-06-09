@@ -51,6 +51,7 @@
   - Azure Storage Explorer, `net use`, cli
 - [[Databases|Azure-Databases]] - SQL Server, MySQL, Postgres, CosmosDB, MongoDB, Redis
 - [[Messaging & Queues|Azure-Messaging-&-Queues]] - Storage Queues, Service Bus, Notification Hub, IoT Hub
+- [Comparison](https://docs.google.com/spreadsheets/d/10rxl9pz4AXRZ0VYEtCEsRuwHTs1CIf6iQCOxANwWXjI/edit#gid=0)
 
 ## Azure Active Directory
 
