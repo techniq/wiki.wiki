@@ -56,6 +56,9 @@
 ## Azure Active Directory
 
 ## Application Insights
+- Alerts, reports, Google Analytics features
+- Dependencies between services
+- Search interface
 
 ## Visual Studio
 - Cloud Explorer panel
