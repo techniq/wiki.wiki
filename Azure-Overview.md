@@ -70,7 +70,7 @@
 - Site to Site VPN
 
 ## Azure Marketplace
-- Typically billable to subscription (ex. Sendgrid) although Twilio is not
+- Typically supports billing to subscription (ex. Sendgrid) which makes it convenient, although some do not (Twilio)
 
 ## Visual Studio Team Services (VSTS)
 
