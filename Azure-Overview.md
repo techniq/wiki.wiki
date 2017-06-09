@@ -48,6 +48,7 @@
 
 ## Services
 - [[Storage|Azure-Storage]] - Blobs, Disks, Files, Queues, Tables
+  - Azure Storage Explorer, `net use`, cli
 - [[Databases|Azure-Databases]] - SQL Server, MySQL, Postgres, CosmosDB, MongoDB, Redis
 - [[Messaging & Queues|Azure-Messaging-&-Queues]] - Storage Queues, Service Bus, Notification Hub, IoT Hub
 
