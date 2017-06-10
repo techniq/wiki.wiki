@@ -1,0 +1,2 @@
+- [Gateway](https://powerbi.microsoft.com/en-us/gateway/)
+  - Personal mode (does not support DirectQuery)
