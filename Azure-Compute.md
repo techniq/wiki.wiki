@@ -27,7 +27,11 @@
 - [Create a Node.js chat application with Socket.IO in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/web-sites-nodejs-chat-app-socketio)
 - [Enabling Websockets for Socket.io Node apps on Microsoft Azure](https://www.hanselman.com/blog/EnablingWebsocketsForSocketioNodeAppsOnMicrosoftAzure.aspx)
 
-### WebJobs
+### App Service Environments
+- [Introduction to App Service Environment](https://docs.microsoft.com/en-us/azure/app-service-web/app-service-app-service-environment-intro)
+- [The New Azure App Service Environment](https://msdn.microsoft.com/en-us/magazine/mt797651.aspx)
+
+## WebJobs
 - [What is the Azure WebJobs SDK](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk)
 - [Using WebJobs in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/app-service-webjobs-readme)
 - [Deploy WebJobs using Visual Studio](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-deploy-webjobs)
@@ -41,33 +45,33 @@
 - [Introducing Windows Azure WebJobs](http://www.hanselman.com/blog/IntroducingWindowsAzureWebJobs.aspx)
 - [Azure WebJobs are awesome and you should start using them right now!](https://www.troyhunt.com/azure-webjobs-are-awesome-and-you/)
 
-### Azure Functions and WebJobs
+## Azure Functions and WebJobs
 - [Choose between Flow, Logic Apps, Functions, and WebJobs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
 - [Azure Webjobs vs Azure Functions : How to choose](http://stackoverflow.com/questions/36610952/azure-webjobs-vs-azure-functions-how-to-choose)
 
-### Azure Functions
-#### Overview
+## Azure Functions
+### Overview
 - Built upon WebJobs SDK 
 - Can be serverless (pay per execution) or ran on a specific App Service plan (manual scale)
 - [Azure Functions Challenge](https://functionschallenge.azure.com/)
 
-#### Articles
+### Articles
 - [Go serverless for the enterprise with Microsoft Azure Functions](https://www.youtube.com/watch?v=8x5sBBUP6pM)
 - [A Step-by-Step Guide to Creating Functions Within Azure’s IoT Hub](https://www.10thmagnitude.com/tech-blog/step-step-guide-creating-functions-within-azures-iot-hub/)
 - [Schedule code execution with Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer)
 -[How can I use NuGet packages in my Azure Functions?](https://stackoverflow.com/questions/36411536/how-can-i-use-nuget-packages-in-my-azure-functions)
 - [Deploying Visual Studio 2017 Function Projects with VSTS](https://blogs.msdn.microsoft.com/appserviceteam/2017/06/01/deploying-visual-studio-2017-function-projects-with-vsts/)
 
-#### Routing / static content
+### Routing / static content
 - https://github.com/yvele/azure-function-express
 - [Serving Static Files from Azure Functions](http://anthonychu.ca/post/azure-functions-static-file-server/)
 - https://stackoverflow.com/questions/39430279/how-can-i-do-routing-in-azure-functions
 
-#### Reference
+### Reference
 - [Azure Functions C# developer reference](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-csharp)
 - [Azure Functions JavaScript developer guide](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-node)
 
-#### Examples
+### Examples
 - http://functionlibrary.azurewebsites.net/
 - [Running Scheduled Executables in Azure Functions](http://anthonychu.ca/post/azure-functions-scheduled-executables/)
 - [Try Azure Functions](https://functions.azure.com/try)
