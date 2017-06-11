@@ -52,5 +52,8 @@
 ## Data Lake
 - https://azure.microsoft.com/en-us/solutions/data-lake/
 
+### Videos
+- [Azure Data Lake: Making Big Data Easy](https://azure.microsoft.com/en-us/resources/videos/azure-data-lake-making-big-data-easy/)
+
 ## Comparisons
 - [Pricing](https://docs.google.com/spreadsheets/d/10rxl9pz4AXRZ0VYEtCEsRuwHTs1CIf6iQCOxANwWXjI/edit#gid=394868504)
