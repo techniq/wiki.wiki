@@ -1,13 +1,17 @@
 ## SQL Server
 - Basic (2GB max) available for $5/month
+- Smallest Standard (250GB max) available for $15/month
 - [The ongoing scourge that is SQL injection and Azure’s new SQL Database Threat Detection](https://www.troyhunt.com/the-ongoing-scourge-that-is-sql/)
 
 ## MySQL
 ### Options 
 - Azure Database for MySQL (currently preview)
+  - Smallest Basic (50GB included) starts at $15/month
 - MySQL in App
 
 ## Postgres
+- Azure Database for Postgres (currently preview)
+  - Smallest Basic (50GB included) starts at $15/month
 
 ## Cosmos DB
 - Used to be called DocumentDB
