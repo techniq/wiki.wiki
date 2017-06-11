@@ -47,8 +47,10 @@
 ## Redis
 
 ## SQL Data Warehouse
+- https://azure.microsoft.com/en-us/services/sql-data-warehouse/
 
 ## Data Lake
+- https://azure.microsoft.com/en-us/solutions/data-lake/
 
 ## Comparisons
 - [Pricing](https://docs.google.com/spreadsheets/d/10rxl9pz4AXRZ0VYEtCEsRuwHTs1CIf6iQCOxANwWXjI/edit#gid=394868504)
