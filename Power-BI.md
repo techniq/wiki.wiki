@@ -13,3 +13,6 @@
 
 ## OData
 - [Connect to OData feeds in Power BI Desktop](https://powerbi.microsoft.com/en-us/integrations/odata/)
+
+## Videos
+- [Getting Started with Power BI](https://www.pluralsight.com/courses/getting-started-power-bi)
