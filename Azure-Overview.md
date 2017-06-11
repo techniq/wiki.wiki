@@ -25,6 +25,7 @@
   - VSTS deployment
 - Web App On Linux
   - Uses Docker
+- App Service Environment
 
 ## WebJobs SDK
 - Built upon App Service
