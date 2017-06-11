@@ -46,8 +46,8 @@
 
 ## Redis
 
-## SQL Data Warehouse
-- https://azure.microsoft.com/en-us/services/sql-data-warehouse/
+## [SQL Data Warehouse](https://azure.microsoft.com/en-us/services/sql-data-warehouse/)
+- [What is Azure SQL Data Warehouse?](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/sql-data-warehouse-overview-what-is)
 
 ## Data Lake
 - https://azure.microsoft.com/en-us/solutions/data-lake/
