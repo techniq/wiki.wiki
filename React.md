@@ -231,6 +231,7 @@ Comparison
 - http://glenmaddern.com/articles/css-modules
 - https://speakerdeck.com/vjeux/react-css-in-js
 - http://jxnblk.com/writing/posts/patterns-for-style-composition-in-react/
+- [A Unified Styling Language](https://medium.com/seek-blog/a-unified-styling-language-d0c208de2660)
 
 ## Videos
 - [First Class Styles – Mark Dalgleish / Front-Trends 2016](https://www.youtube.com/watch?v=KmtgJ1d4zuY&index=9&list=WL)
