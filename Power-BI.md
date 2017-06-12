@@ -6,6 +6,7 @@
 ## Premium
 - [Power BI Premium - what is it?](https://powerbi.microsoft.com/en-us/documentation/powerbi-premium/)
 - [Power BI Premium calculator](https://powerbi.microsoft.com/en-us/calculator/)
+- [Whitepaper](https://aka.ms/pbipremiumwhitepaper)
 
 ## [Report Server](https://powerbi.microsoft.com/en-us/report-server/)
 - Included with Premium
