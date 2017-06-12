@@ -3,6 +3,7 @@
 - Smallest Standard (250GB max) available for $15/month
 - [The ongoing scourge that is SQL injection and Azure’s new SQL Database Threat Detection](https://www.troyhunt.com/the-ongoing-scourge-that-is-sql/)
 - [Elastic queries](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-elastic-query-overview)
+- [Sync data](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-get-started-sql-data-sync)
 
 ## MySQL
 ### Options 
