@@ -13,3 +13,36 @@ var value = System.Environment.GetEnvironmentVariable("key");
 ```c#
 var value = System.Configuration.ConfigurationManager.AppSettings[key];
 ```
+
+## Group by property
+- [What is the difference between LINQ ToDictionary and ToLookup](https://stackoverflow.com/questions/5659066/what-is-the-difference-between-linq-todictionary-and-tolookup)
+  - Dictionary
+    - 1:1 map (each key is mapped to a single value) and is mutable
+  - Lookup
+    - 1:many map (multi-map; each key is mapped to an `IEnumerable<>` of the values with that key) and is not mutable via the `ILookup<,>` interface.
+    - An overly simplified way of looking at it is that a `Lookup<TKey,TValue>` is roughly comparable to a  `Dictionary<TKey,IEnumerable<TValue>>`
+
+### Dictionary
+```c#
+var itemsByProperty = items.ToDictionary(i => i.SomeProperty);
+
+foreach(KeyValuePair<int, dynamic> pair in itemsByProperty)
+{
+    int key = pair.Key;
+    dynamic value = pair.Value;
+}
+```
+- [What is the best way to iterate over a Dictionary in C#?](https://stackoverflow.com/questions/141088/what-is-the-best-way-to-iterate-over-a-dictionary-in-c)
+- [Looping through dictionary object](https://stackoverflow.com/questions/14719955/looping-through-dictionary-object)
+
+### Lookup
+```c#
+var itemsByProperty = items.ToLookup(i => i.SomeProperty);
+
+foreach(IGrouping<string, List<CustomObject>> groupItem in itemsByProperty)
+{
+    groupItem.Key;
+    // groupItem is <IEnumerable<List<CustomObject>>
+    var customers = groupItem.SelectMany(item => item);
+}
+```
