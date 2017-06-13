@@ -72,7 +72,8 @@
 - New Relic APM
 
 ## Virtual Machines
-- IOPS
+- Availability sets
+- IOPS per disk
 
 ## Visual Studio
 - Cloud Explorer panel
