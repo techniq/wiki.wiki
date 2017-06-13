@@ -3,6 +3,7 @@
 - PaaS - App Service
 
 ## Portal
+- Blades / side scrolling
 - Links not always hierarchal, confusing deep linking at first
 - Pinning of services
 - Dashboards (pinning)
@@ -61,13 +62,16 @@
 
 ## Azure Active Directory
 
-## Application Insights
-- Alerts, reports, Google Analytics features
-- Dependencies between services
-- Search interface
+## Monitoring
+- Metrics and Alerts
+- Application Insights
+  - Alerts, reports, Google Analytics features
+  - Dependencies between services
+  - Search interface
 
 ## Virtual Machines
-- 
+- IOPS
+
 ## Visual Studio
 - Cloud Explorer panel
   - Files
