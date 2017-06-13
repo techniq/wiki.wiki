@@ -95,6 +95,8 @@
 ## Visual Studio Team Services (VSTS)
 
 ## Other
+- [Regions](https://azure.microsoft.com/en-us/regions/?v=17.23h)
+  - Azure Gov
 - Azure CDN
 - Azure Batch
 - Azure Scheduler
