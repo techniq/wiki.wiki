@@ -5,7 +5,7 @@
 ## Portal
 - Blades / side scrolling
 - Links not always hierarchal, confusing deep linking at first
-- Pinning of services
+- Favoriting services
 - Dashboards (pinning)
 - Directory
   - Subscriptions
@@ -69,6 +69,7 @@
   - Dependencies between services
   - Search interface
 - Log Analytics
+- New Relic APM
 
 ## Virtual Machines
 - IOPS
@@ -102,6 +103,7 @@
 - Traffic Manager
 - Cloud Shell
 - API Management - track usages, protect against abuse
+- IoT Hub
 
 ## Architecture Options
 - Use App Service
