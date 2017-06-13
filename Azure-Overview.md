@@ -1,12 +1,15 @@
-## Portal
-- Links not always hierarchal, confusing deep link at first
-- Pinning of services
-- Resource Groups
-- Dashboards (pinning)
-
 ## IaaS / PaaS
 - IaaS - VMs
 - PaaS - App Service
+
+## Portal
+- Links not always hierarchal, confusing deep linking at first
+- Pinning of services
+- Dashboards (pinning)
+- Directory
+  - Subscriptions
+    - Resource Groups
+      - Resources
 
 ## App Service (formally Web App)
 - [Visual Studio Dev Essentials](https://my.visualstudio.com)
@@ -19,13 +22,15 @@
 - Visual Studio Integration (Cloud Explorer)
 - Deployments
   - Publishing Profile (VS)
-  - Github
+  - Github (webhook)
   - Local git (heroku-style)
   - FTP
   - VSTS deployment
 - Web App On Linux
   - Uses Docker
 - App Service Environment
+  - Premium tier
+  - Virtual Network support / Private hosting
 
 ## WebJobs SDK
 - Built upon App Service
@@ -61,6 +66,8 @@
 - Dependencies between services
 - Search interface
 
+## Virtual Machines
+- 
 ## Visual Studio
 - Cloud Explorer panel
   - Files
