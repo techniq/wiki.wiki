@@ -68,6 +68,7 @@
   - Alerts, reports, Google Analytics features
   - Dependencies between services
   - Search interface
+- Log Analytics
 
 ## Virtual Machines
 - IOPS
@@ -85,6 +86,7 @@
 ## Networking
 - Virtual Networks
 - Site to Site VPN
+- ExpressRoute
 
 ## Azure Marketplace
 - Typically supports billing to subscription (ex. Sendgrid) which makes it convenient, although some do not (Twilio)
@@ -99,6 +101,7 @@
 - Microsoft Flow (IFTTT)
 - Traffic Manager
 - Cloud Shell
+- API Management - track usages, protect against abuse
 
 ## Architecture Options
 - Use App Service
