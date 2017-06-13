@@ -29,7 +29,7 @@
       - `864e13` is the max javascript date
     - Values should also be left padded with `0`, but not really an issue for either implementation for a few hundred years
     - See also
-      - [Using Numbers as Keys in Windows Azure](Using Numbers as Keys in Windows Azure)
+      - [Using Numbers as Keys in Windows Azure](http://blog.smarx.com/posts/using-numbers-as-keys-in-windows-azure)
       - [Effective way of fetching diagnostics data from Windows Azure Diagnostics Table (Hint: Use PartitionKey)](http://gauravmantri.com/2012/02/17/effective-way-of-fetching-diagnostics-data-from-windows-azure-diagnostics-table-hint-use-partitionkey/)
 
 ### Use cases
