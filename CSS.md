@@ -35,6 +35,7 @@ html {
 - [How Flexbox works — explained with big, colorful, animated gifs](https://medium.freecodecamp.com/an-animated-guide-to-flexbox-d280cf6afc35#.a8ch52uqu)
 - http://yoksel.github.io/flex-cheatsheet/
 - http://flexboxzombies.com/p/flexbox-zombies
+- http://vudav.github.io/flexbox-cheatsheet/
 
 ## Grid
 - http://cssgridgarden.com/
