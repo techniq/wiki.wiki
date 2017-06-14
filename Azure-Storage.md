@@ -28,3 +28,7 @@
 
 ## Comparison
 - [Deep Dive into Azure Storage Blobs, Disks, Files, Tables and Queues](https://www.youtube.com/watch?v=X2DFSVrDqIU)
+
+## Azure CDN
+- [Pricing](https://azure.microsoft.com/en-us/pricing/details/cdn/)
+- [Overview](https://docs.microsoft.com/en-us/azure/cdn/cdn-overview)
