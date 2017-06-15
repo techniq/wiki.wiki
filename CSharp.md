@@ -46,3 +46,19 @@ foreach(IGrouping<string, List<CustomObject>> groupItem in itemsByProperty)
     var customers = groupItem.SelectMany(item => item);
 }
 ```
+
+## Strip Html
+```c#
+string htmlContents = new System.IO.StreamReader(resultsStream,Encoding.UTF8,true).ReadToEnd();
+
+var doc = new HtmlAgilityPack.HtmlDocument();
+doc.LoadHtml(htmlContents);
+if (doc == null) return null;
+
+var output = "";
+foreach (var node in doc.DocumentNode.ChildNodes)
+{
+  output += node.InnerText;
+}
+```
+- https://stackoverflow.com/questions/785715/how-can-i-strip-html-tags-from-a-string-in-asp-net
