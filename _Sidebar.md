@@ -51,6 +51,7 @@
 
 ## Cloud
 - [[Azure]]
+- [[Firebase]]
 
 ## Electronics / IoT
 - Boards
