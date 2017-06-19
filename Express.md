@@ -1,0 +1,1 @@
+- [What does `app.use(bodyParser.json())` do?](https://stackoverflow.com/questions/39870867/what-does-app-usebodyparser-json-do)
