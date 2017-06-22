@@ -28,3 +28,8 @@ Inspiration / Reference:
 - https://github.com/byronmwong/react-flexbox-layout
 - https://github.com/nachoaIvarez/flexbox-react
 - https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+## Security system
+- https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
+- http://www.imagemagick.org/Usage/compare/
+- http://docs.opencv.org/2.4/modules/video/doc/motion_analysis_and_object_tracking.html#backgroundsubtractor
