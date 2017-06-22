@@ -2,6 +2,9 @@
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/)
 - [Sandbox](https://github.com/projectkudu/kudu/wiki/Azure-Web-App-sandbox)
 
+### Node
+- [Specifying a Node.js version in an Azure application](https://docs.microsoft.com/en-us/azure/nodejs-specify-node-version-azure-apps)
+
 ### Deploying
 - [Deploying create-react-app on Microsoft Azure](https://medium.com/@to_pe/deploying-create-react-app-on-microsoft-azure-c0f6686a4321)
 - [How to get a React.js app running on Azure App Services?](https://stackoverflow.com/questions/41677900/how-to-get-a-react-js-app-running-on-azure-app-services)
