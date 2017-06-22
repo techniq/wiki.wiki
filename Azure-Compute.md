@@ -1,5 +1,6 @@
 ## App Service
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/)
+- [Sandbox](https://github.com/projectkudu/kudu/wiki/Azure-Web-App-sandbox)
 
 ### Deploying
 - [Deploying create-react-app on Microsoft Azure](https://medium.com/@to_pe/deploying-create-react-app-on-microsoft-azure-c0f6686a4321)
