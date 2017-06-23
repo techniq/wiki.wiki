@@ -17,3 +17,4 @@
 
 ## Videos
 - [Getting Started with Power BI](https://www.pluralsight.com/courses/getting-started-power-bi)
+- [Microsoft Power BI - Youtube](https://www.youtube.com/channel/UCy--PYvwBwAeuYaR8JLmrfg)
