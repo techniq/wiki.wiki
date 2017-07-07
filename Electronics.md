@@ -10,7 +10,7 @@
 - [A simple guide to electronic components](https://www.youtube.com/watch?v=6Maq5IyHSuc&index=3&list=WL)
 - [Basic/Advanced Tools & Materials for Electronics](https://www.youtube.com/watch?v=cL8FHz-TOzQ&index=6&list=WL)
 - [Basic Electricity - What is voltage?](https://www.youtube.com/watch?v=TBt-kxYfync&index=45&list=WL)
-- [Basic Electricity - What is an ampt?](https://www.youtube.com/watch?v=8gvJzrjwjds&list=WL&index=5)
+- [Basic Electricity - What is an amp?](https://www.youtube.com/watch?v=8gvJzrjwjds&list=WL&index=5)
 - ["It's not the volts that kill you, it's the amps"](https://www.youtube.com/watch?v=8xONZcBJh5A&list=WL&index=5)
 - Series
   - https://www.youtube.com/user/greatscottlab
