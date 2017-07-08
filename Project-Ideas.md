@@ -32,6 +32,16 @@ Support HTTP posting (sendgrid, etc) and FTP uploading
 ### Express middleware
 - https://github.com/mckalexee/multer-azure
 - https://github.com/MantaCodeDevs/multer-azure-storage
+
 ### Node ftp server
 - https://github.com/nodeftpd/nodeftpd
 - https://github.com/trs/ftp-srv
+
+### Consider Azure AD integration
+Would work for HTTP posting, not sure about FTP uploading
+- [https://github.com/AzureAD/passport-azure-ad](https://github.com/AzureAD/passport-azure-ad)
+- [Integrating Azure AD into a NodeJS web application](https://github.com/Azure-Samples/active-directory-node-webapp-openidconnect)
+- [What is the difference between passport-azure-ad vs passport-azure-ad-oauth2](https://stackoverflow.com/questions/36631122/what-is-the-difference-between-passport-azure-ad-vs-passport-azure-ad-oauth2)
+- [passport-azure-ad: which strategy to use](https://stackoverflow.com/questions/36653812/passport-azure-ad-which-strategy-to-use)
+- [Get started with web APIs for Node.js](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devquickstarts-webapi-nodejs)
+- [Node.js web app sign-in and sign-out with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devquickstarts-openidconnect-nodejs)
