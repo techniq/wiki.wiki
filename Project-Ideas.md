@@ -39,7 +39,7 @@ Support HTTP posting (sendgrid, etc) and FTP uploading
 
 ### Consider Azure AD integration
 Would work for HTTP posting, not sure about FTP uploading
-- [https://github.com/AzureAD/passport-azure-ad](https://github.com/AzureAD/passport-azure-ad)
+- [passport-azure-ad](https://github.com/AzureAD/passport-azure-ad)
 - [Integrating Azure AD into a NodeJS web application](https://github.com/Azure-Samples/active-directory-node-webapp-openidconnect)
 - [What is the difference between passport-azure-ad vs passport-azure-ad-oauth2](https://stackoverflow.com/questions/36631122/what-is-the-difference-between-passport-azure-ad-vs-passport-azure-ad-oauth2)
 - [passport-azure-ad: which strategy to use](https://stackoverflow.com/questions/36653812/passport-azure-ad-which-strategy-to-use)
