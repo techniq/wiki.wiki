@@ -26,8 +26,12 @@ Inspiration / Reference:
 - http://www.imagemagick.org/Usage/compare/
 - http://docs.opencv.org/2.4/modules/video/doc/motion_analysis_and_object_tracking.html#backgroundsubtractor
 
-## Node ftp server to Azure blob storage
-- https://github.com/nodeftpd/nodeftpd
-- https://github.com/trs/ftp-srv
+## Easy upload to Azure blop storage
+Support HTTP posting (sendgrid, etc) and FTP uploading
+
+### Express middleware
 - https://github.com/mckalexee/multer-azure
 - https://github.com/MantaCodeDevs/multer-azure-storage
+### Node ftp server
+- https://github.com/nodeftpd/nodeftpd
+- https://github.com/trs/ftp-srv
