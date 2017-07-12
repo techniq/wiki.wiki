@@ -45,3 +45,95 @@ Would work for HTTP posting, not sure about FTP uploading
 - [passport-azure-ad: which strategy to use](https://stackoverflow.com/questions/36653812/passport-azure-ad-which-strategy-to-use)
 - [Get started with web APIs for Node.js](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devquickstarts-webapi-nodejs)
 - [Node.js web app sign-in and sign-out with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devquickstarts-openidconnect-nodejs)
+
+## react-websocket-component
+```js
+import React, { PropTypes } from 'react';
+
+class Websocket extends React.Component {
+  static defaultProps = {
+    debug: false,
+    reconnect: true,
+    json: true
+  }
+
+  static propTypes = {
+    url: PropTypes.string.isRequired,
+    onMessage: PropTypes.func.isRequired,
+    debug: PropTypes.bool,
+    reconnect: PropTypes.bool,
+    protocol: PropTypes.string,
+    json: PropTypes.bool
+  }
+
+  constructor(props) {
+    super(props);
+    this.ws = new WebSocket(this.props.url, this.props.protocol);
+    this.attempts = 1;
+  }
+
+  logging(logline) {
+    if (this.props.debug === true) {
+      console.log(logline);
+    }
+  }
+
+  generateInterval(k) {
+    return Math.min(30, (Math.pow(2, k) - 1)) * 1000;
+  }
+
+  send(data) {
+    this.ws.send(this.props.json ? JSON.stringify(data) : data);
+  }
+
+  setupWebsocket() {
+    this.ws.onopen = () => {
+      this.logging('Websocket connected');
+    };
+
+    this.ws.onmessage = (evt) => {
+      this.props.onMessage(this.props.json ? JSON.parse(evt.data) : evt.data);
+    };
+
+    this.ws.onclose = () => {
+      this.logging('Websocket disconnected');
+
+      if (this.props.reconnect) {
+        let time = this.generateInterval(this.attempts);
+        setTimeout(() => {
+          this.attempt++;
+          this.setupWebsocket();
+        }, time);
+      }
+    }
+  }
+
+  componentDidMount() {
+    this.setupWebsocket();
+  }
+
+  componentWillUnmount() {
+    this.ws.close();
+  }
+
+  render() {
+    return null;
+  }
+}
+
+export default Websocket;
+```
+
+```js
+<Websocket url='ws://localhost:8888/live/product/12345/' onMessage={data => this.setState({data})} />
+```
+or
+```js
+<Websocket url='ws://localhost:8888/live/product/12345/' onMessage={data => this.setState({data})} />
+{({send, connect, status}) => (
+  <button onClick={send} />
+)}
+```
+- See https://github.com/mehmetkose/react-websocket
+- https://www.npmjs.com/package/mock-socket
+- Use lowercase `socket` since `WebSocket` is global (and used within `Websocket`)
