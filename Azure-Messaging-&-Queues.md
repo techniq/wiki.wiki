@@ -56,6 +56,9 @@
 - [Connect to Azure IoT Hub in browser (using AMQP over WebSockets)](https://blogs.msdn.microsoft.com/zhiqing/2017/03/14/connect-to-azure-iot-hub-in-browser-using-amqp-over-websockets/)
 - [Web-based Azure IoT Hub Developer Tool](https://blogs.msdn.microsoft.com/zheli/2017/03/06/web-based-azure-iot-hub-developer-tool/)
   - https://azure-iothub.github.io/v2/
+- [IoT DevTool](https://iotdevtool.com/)
+  - [Developing Azure IoT Hub in browser](https://medium.com/@Sneezry/developing-azure-iot-hub-in-browser-a56804c571b)
+- [iothub-explorer](https://github.com/Azure/iothub-explorer)
 
 ## Azure Notification Hubs
 Mobile push notifications
