@@ -135,6 +135,7 @@
 - https://github.com/bringking/react-web-animation
 - https://github.com/animatedjs/animated
 - https://github.com/hyperfuse/react-anime
+- https://github.com/berzniz/react-overdrive
 
 #### Related
 - https://css-tricks.com/comparison-animation-technologies/
