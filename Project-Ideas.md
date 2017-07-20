@@ -25,6 +25,7 @@ Inspiration / Reference:
 - https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
 - http://www.imagemagick.org/Usage/compare/
 - http://docs.opencv.org/2.4/modules/video/doc/motion_analysis_and_object_tracking.html#backgroundsubtractor
+- http://www.modernworkplacesolutions.rocks/raspberry-pi-cognitive-services-microsoft-teams-how-a-pi-informs-us-about-lunch/
 
 ## Easy upload to Azure blop storage
 Support HTTP posting (sendgrid, etc) and FTP uploading
