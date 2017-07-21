@@ -59,6 +59,10 @@
 - [IoT DevTool](https://iotdevtool.com/)
   - [Developing Azure IoT Hub in browser](https://medium.com/@Sneezry/developing-azure-iot-hub-in-browser-a56804c571b)
 - [iothub-explorer](https://github.com/Azure/iothub-explorer)
+- Accessing over Web
+  - [Azure IoT Hub : retrieving messages via browser-side javascript API](https://stackoverflow.com/questions/35910242/azure-iot-hub-retrieving-messages-via-browser-side-javascript-api/42874954)
+  - [Using MQTT over Websockets on port 443](https://social.microsoft.com/Forums/azure/en-US/ca68041a-d098-4d11-b108-fe3c76420281/using-mqtt-over-websockets-on-port-443)
+  - [Unable to connect Azure IoT Hub over AMQP using any custom library](https://social.microsoft.com/Forums/azure/en-US/d2a78704-a19d-485a-9856-c553e3021868/unable-to-connect-azure-iot-hub-over-amqp-using-any-custom-library)
 
 ## Azure Notification Hubs
 Mobile push notifications
