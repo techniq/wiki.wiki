@@ -138,3 +138,20 @@ or
 - See https://github.com/mehmetkose/react-websocket
 - https://www.npmjs.com/package/mock-socket
 - Use lowercase `socket` since `WebSocket` is global (and used within `Websocket`)
+
+## Maker competition
+### Pixel array
+- 16x16 WS2812/NeoPixel pixel array/grid
+- Features
+  - Upload image (game art: mario, link, metroid, memes, ...)
+  - Live draw using editor
+    - Upload and start with existing image
+  - Create animations using editor
+    - Upload gif
+  - Take picture from camera and show in 256 pixels
+  - Take picture, upload to vision api, show emoji based on expression (happy, sad, angry, ...)
+  - Take picture, upload to vision api, show image based on identified content
+    - See sword, show link holding sword, see red hat, show mario, ...
+  - Show live video from camera
+  - Add sounds
+- https://ledseq.com/product/game-frame/
