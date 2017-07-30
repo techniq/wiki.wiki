@@ -122,6 +122,22 @@ Array.from(new Array(20), (x,i) => i + LOWER_BOUND)
 const uniq = [...new Set(arr)]
 ```
 
+### Chunk / bucket items
+```js
+arr.reduce((result, item, index) => {
+  const bucket = Math.floor(index/16);
+
+  if(!result[bucket]) {
+    result[bucket] = [];
+  }
+  result[bucket].push(item);
+  
+  return result;
+},[])
+```
+- See: https://stackoverflow.com/questions/8495687/split-array-into-chunks
+- See: [Lodash#chunk](https://lodash.com/docs/4.17.4#chunk)
+
 ## Boolean
 ### Convert JSON boolean strings ("true"/"false") to boolean values
 
