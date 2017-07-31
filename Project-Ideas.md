@@ -150,6 +150,11 @@ or
     - Upload gif
   - Take picture from camera and show in 256 pixels
   - Take picture, upload to vision api, show emoji based on expression (happy, sad, angry, ...)
+    - Consider using OpenCV
+      - http://www.paulvangent.com/2016/04/01/emotion-recognition-with-python-opencv-and-a-face-dataset/
+      - https://github.com/peterbraden/node-opencv
+        - https://github.com/ugiacoman/react-native-opencv
+
   - Take picture, upload to vision api, show image based on identified content
     - See sword, show link holding sword, see red hat, show mario, ...
   - Show live video from camera
