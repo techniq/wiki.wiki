@@ -154,7 +154,7 @@ or
       - http://www.paulvangent.com/2016/04/01/emotion-recognition-with-python-opencv-and-a-face-dataset/
       - https://github.com/peterbraden/node-opencv
         - https://github.com/ugiacoman/react-native-opencv
-
+        - Might be best to run this on a server (Raspberry PI, etc) exposed as an API (upload image, get back info)
   - Take picture, upload to vision api, show image based on identified content
     - See sword, show link holding sword, see red hat, show mario, ...
   - Show live video from camera
