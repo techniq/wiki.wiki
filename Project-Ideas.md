@@ -153,6 +153,7 @@ or
   - Take picture, upload to vision api, show image based on identified content
     - See sword, show link holding sword, see red hat, show mario, ...
   - Show live video from camera
+  - Integrate with IFTTT (twitter, google home, ...)
   - Add sounds
 - Build frame/chasis from foam core, balsa wood, ...
 - https://ledseq.com/product/game-frame/
