@@ -162,3 +162,7 @@ or
   - Add sounds
 - Build frame/chasis from foam core, balsa wood, ...
 - https://ledseq.com/product/game-frame/
+- Libraries
+  - https://github.com/IjzerenHein/pnglib-es6
+  - https://github.com/lukeapage/pngjs
+  - https://github.com/yahoo/pngjs-image
