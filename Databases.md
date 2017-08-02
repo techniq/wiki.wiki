@@ -45,23 +45,24 @@
 
 ## Quick command reference
 
-                    | Postgres         | MySQL
-------------------- | ---------------- | -----------------
-CLI                 | `psql -U <username> -p <password> -d <dbname>` | `mysql -u <username> -p <password> <dbname>`
-CLI backup          | `pg_dump`        | `mysqldump`
-List databases      | `\l`             | `show databases;`
-Connect to database | `\c DBNAME`      | `use DBNAME`
-List tables         | `\dt`            | `show tables;`
-List views          | `\dv`            | `show tables;`
-Describe table      | `\d table_name`  | `describe table_name`
-List users          | `\du`            | `select user from mysql.user`;
-Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/alternate-output-format-for-psql)]| `select * from table_name\G`
+|                     | Postgres         | MySQL
+| ------------------- | ---------------- | -----------------
+| CLI                 | `psql -U <username> -p <password> -d <dbname>` | `mysql -u <username> -p <password> <dbname>`
+| CLI backup          | `pg_dump`        | `mysqldump`
+| List databases      | `\l`             | `show databases;`
+| Connect to database | `\c DBNAME`      | `use DBNAME`
+| List tables         | `\dt`            | `show tables;`
+| List views          | `\dv`            | `show tables;`
+| Describe table      | `\d table_name`  | `describe table_name`
+| List users          | `\du`            | `select user from mysql.user`;
+| Display vertical    | `\x auto` [[1](http://stackoverflow.com/questions/9604723/alternate-output-format-for-psql)]| `select * from table_name\G`
 
 See also: https://github.com/knq/usql
 
 ## Helpful links
 - [A Visual Explanation of SQL Joins](http://blog.codinghorror.com/a-visual-explanation-of-sql-joins/)
 - http://sqlfiddle.com/
+- [Database comparison spreadsheet](https://docs.google.com/spreadsheets/d/1ydzdzD_RrJmEfr1FOIX5Vt7-JV6VqOmvEiZI0cpxfZE/edit#gid=0)
 
 ## Insert rows
 ```sql
