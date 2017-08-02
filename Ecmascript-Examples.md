@@ -251,3 +251,4 @@ console.log(uuid());
 - https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore
 - https://www.reindex.io/blog/you-might-not-need-underscore/
 - https://surma.github.io/underdash/
+- https://github.com/denysdovhan/wtfjs
