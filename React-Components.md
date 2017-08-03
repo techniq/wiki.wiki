@@ -220,6 +220,11 @@ Video
 - http://codepen.io/anthonydugois/full/mewdyZ
 - https://github.com/gorangajic/react-svg-morph
 
+## Drawing
+- https://github.com/jvalen/pixel-art-react
+- https://github.com/tbolis/react-sketch
+- [How to Build Free-Hand Drawing Using React](https://pspdfkit.com/blog/2017/how-to-build-free-hand-drawing-using-react/)
+  - https://codepen.io/philipp-spiess/pen/WpQpGr?editors=0010
 ## Layout
 - https://github.com/ReactTraining/react-media
 - https://github.com/dantrain/react-stonecutter
