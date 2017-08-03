@@ -168,10 +168,15 @@ or
     - https://github.com/IjzerenHein/pnglib-es6
     - https://github.com/lukeapage/pngjs
     - https://github.com/yahoo/pngjs-image
+  - JPG
+    - https://github.com/eugeneware/jpeg-js
   - React drawing
     - https://github.com/jvalen/pixel-art-react
+  - Other
+    - https://github.com/oliver-moran/jimp
 
 ## React Pixel Editor
 - Examples
   - https://github.com/piskelapp/piskel
   - https://pixieengine.com/pixel-editor
+  - https://www.pixelartcss.com/
