@@ -174,3 +174,4 @@ or
 ## React Pixel Editor
 - Examples
   - https://github.com/piskelapp/piskel
+  - https://pixieengine.com/pixel-editor
