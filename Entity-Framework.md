@@ -1,5 +1,6 @@
 ## Reference
 - [Loading Related Entities](https://msdn.microsoft.com/en-us/data/jj574232.aspx?f=255&MSPPError=-2147217396)
+- [Entity Framework: Storing complex properties as JSON text in database](https://www.codeproject.com/Articles/1166099/Entity-Framework-Storing-complex-properties-as-JSO)
 
 ## Specify schema for table
 ```cs
