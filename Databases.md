@@ -576,6 +576,9 @@ where table_name = 'some_table'
 order by column_name asc
 ```
 
+### JSON
+- [JSON Support in SQL Server 2016](https://blogs.msdn.microsoft.com/jocapc/2015/05/16/json-support-in-sql-server-2016/)
+
 ## Oracle
 
 ### Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) (32-bit needed for PL/SQL Developer)
