@@ -160,7 +160,7 @@ or
   - Show live video from camera
   - Integrate with IFTTT (twitter, google home, ...)
   - Add sounds
-  - Replaceable led dividers (squares, [triangles](https://codepen.io/pixelass/pen/aNezjP?editors=0010), [hexagons](http://www.redblobgames.com/grids/hexagons/)[[1](http://talldan.github.io/hex-demo/)])
+  - Replaceable led dividers (squares, [triangles](https://codepen.io/pixelass/pen/aNezjP?editors=0010), [hexagons](http://www.redblobgames.com/grids/hexagons/) [[1](http://talldan.github.io/hex-demo/)])
 - Build frame/chasis from foam core, balsa wood, ...
 - https://ledseq.com/product/game-frame/
 - Libraries
