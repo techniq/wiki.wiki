@@ -160,9 +160,13 @@ or
   - Show live video from camera
   - Integrate with IFTTT (twitter, google home, ...)
   - Add sounds
+  - Replaceable led dividers (squares, [triangles](https://codepen.io/pixelass/pen/aNezjP?editors=0010), [hexagons](http://talldan.github.io/hex-demo/))
 - Build frame/chasis from foam core, balsa wood, ...
 - https://ledseq.com/product/game-frame/
 - Libraries
-  - https://github.com/IjzerenHein/pnglib-es6
-  - https://github.com/lukeapage/pngjs
-  - https://github.com/yahoo/pngjs-image
+  - PNG
+    - https://github.com/IjzerenHein/pnglib-es6
+    - https://github.com/lukeapage/pngjs
+    - https://github.com/yahoo/pngjs-image
+  - React drawing
+    - https://github.com/jvalen/pixel-art-react
