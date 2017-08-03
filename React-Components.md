@@ -138,6 +138,7 @@
 - https://github.com/animatedjs/animated
 - https://github.com/hyperfuse/react-anime
 - https://github.com/berzniz/react-overdrive
+- https://github.com/javierbyte/react-number-easing
 
 #### Related
 - https://css-tricks.com/comparison-animation-technologies/
