@@ -225,6 +225,10 @@ Video
 - https://github.com/tbolis/react-sketch
 - [How to Build Free-Hand Drawing Using React](https://pspdfkit.com/blog/2017/how-to-build-free-hand-drawing-using-react/)
   - https://codepen.io/philipp-spiess/pen/WpQpGr?editors=0010
+https://blog.logrocket.com/creating-canvas-graphics-in-react-cad70cd5b210
+- https://github.com/lavrton/react-konva (canvas)
+  - [Creating Canvas Graphics in React](https://blog.logrocket.com/creating-canvas-graphics-in-react-cad70cd5b210)
+
 ## Layout
 - https://github.com/ReactTraining/react-media
 - https://github.com/dantrain/react-stonecutter
@@ -254,7 +258,6 @@ Video
 - https://facebook.github.io/react-native/
 - https://github.com/Izzimach/react-three
 - https://github.com/Flipboard/react-canvas
-- https://github.com/lavrton/react-konva (canvas)
 - https://github.com/iamdustan/react-hardware
 
 ## React Router
