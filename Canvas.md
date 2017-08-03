@@ -19,11 +19,13 @@
 
 ## Examples
 ### Save image of canvas
-[reference](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas#Saving_images)
 ```js
 canvas.toDataURL('image/png')
 canvas.toDataURL('image/jpeg', quality)
 ```
+- [reference](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Pixel_manipulation_with_canvas#Saving_images)
+- https://stackoverflow.com/questions/12796513/html5-canvas-to-png-file
+- https://stackoverflow.com/questions/11112321/how-to-save-canvas-as-png-image
 
 ### Draw image from File Input
 
