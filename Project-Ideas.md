@@ -170,3 +170,7 @@ or
     - https://github.com/yahoo/pngjs-image
   - React drawing
     - https://github.com/jvalen/pixel-art-react
+
+## React Pixel Editor
+- Examples
+  - https://github.com/piskelapp/piskel
