@@ -161,6 +161,8 @@ or
   - Integrate with IFTTT (twitter, google home, ...)
   - Add sounds
   - Replaceable led dividers (squares, [triangles](https://codepen.io/pixelass/pen/aNezjP?editors=0010) [[1](https://github.com/JamesParkNINJA/triangle-grid)], [hexagons](http://www.redblobgames.com/grids/hexagons/) [[1](https://codepen.io/elbarto84/pen/wrcob?editors=1100)] [[2](https://github.com/web-tiki/responsive-grid-of-hexagons/blob/master/hexagons.css)] [[3](http://talldan.github.io/hex-demo/)])
+    - leds would need to be offset for other grid types...
+      - support sliding each row?
 - Build frame/chasis from foam core, balsa wood, ...
 - https://ledseq.com/product/game-frame/
 - Libraries
