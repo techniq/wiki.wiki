@@ -87,6 +87,7 @@
 - https://github.com/neptunian/react-photo-gallery
 - https://github.com/xiaolin/react-image-gallery
 - https://github.com/MattMcFarland/react-darkroom
+- https://github.com/javierbyte/react-blur
 
 ## Icons
 - https://github.com/gorangajic/react-icons
