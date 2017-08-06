@@ -71,6 +71,27 @@ function handleFiles(e) {
 - http://codepen.io/techniq/pen/mRWJWe
 - [StackOverflow](http://stackoverflow.com/questions/6775767/how-can-i-draw-an-image-from-the-html5-file-api-on-canvas)
 
+### Draw image from pixel array
+Pixel data is store as `[r1,g1,b1,a1,r2,g2,b2,a2,...]`
+```js
+const canvas = document.getElementById('canvas');
+const ctx = canvas.getContext('2d');
+var dataLength = 100 * 100 * 4;
+
+var pixelData = new Uint8ClampedArray(dataLength);
+for (var i = 0; i < dataLength; i += 4) {
+  pixelData[i] = 0;     // red
+  pixelData[i+1] = 128; // green
+  pixelData[i+2] = 128; // blue
+  pixelData[i+3] = 255; // alpha
+}
+
+var imgData = new ImageData(pixelData, 100, 100);
+
+ctx.putImageData(imgData, 0, 0);
+```
+- [StackOverflow](https://stackoverflow.com/questions/15908179/draw-image-from-pixel-array-on-canvas-with-putimagedata)
+
 ### Invert image
 ```js
 // Get the CanvasPixelArray from the given coordinates and dimensions.
