@@ -16,7 +16,7 @@
 - [Faster Canvas Pixel Manipulation with Typed Arrays](https://hacks.mozilla.org/2011/12/faster-canvas-pixel-manipulation-with-typed-arrays/)
 
 ### High DPI / Retina
-- [High DPI Canvas](hhttps://www.html5rocks.com/en/tutorials/canvas/hidpi/)
+- [High DPI Canvas](https://www.html5rocks.com/en/tutorials/canvas/hidpi/)
 
 ## Examples
 ### Save image of canvas
