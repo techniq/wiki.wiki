@@ -25,12 +25,15 @@ html {
 - `clip: rect(10px, 290px, 190px, 10px);`
   - only supports rectangular clipping
   - element must also be `position: absolute;`
+  - deprecated: use `clip-path`
+  - [mdn](https://developer.mozilla.org/en-US/docs/Web/CSS/clip)
 - `clip-path: url(#clipping);`
   - References `<clipPath id="clipping">...</clipPath>` in SVG or basic shapes like `insert`, `circle`, `ellipse`, and `polygon`
   - can be animated
+  - [mdn](https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path)
   - [caniuse](https://caniuse.com/#feat=css-clip-path)
 - `mask`
-  - [caniuse](https://caniuse.com/#search=mask)
+  - [caniuse](https://caniuse.com/#feat=css-masks)
 - `mask-image`
 - `mask-border`
 
