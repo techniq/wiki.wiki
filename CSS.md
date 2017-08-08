@@ -20,6 +20,20 @@ html {
 - [The Background Properties](https://bitsofco.de/the-background-properties/?utm_source=codropscollective)
 - [Use Cases for Fixed Backgrounds in CSS](https://css-tricks.com/use-cases-fixed-backgrounds-css/)
 
+## Masking / Clipping
+- [CSS Masking](https://www.html5rocks.com/en/tutorials/masking/adobe/)
+- `clip: rect(10px, 290px, 190px, 10px);`
+  - only supports rectangular clipping
+  - element must also be `position: absolute;`
+- `clip-path: url(#clipping);`
+  - References `<clipPath id="clipping">...</clipPath>` in SVG or basic shapes like `insert`, `circle`, `ellipse`, and `polygon`
+  - can be animated
+  - [caniuse](https://caniuse.com/#feat=css-clip-path)
+- `mask`
+  - [caniuse](https://caniuse.com/#search=mask)
+- `mask-image`
+- `mask-border`
+
 ## Flexbox
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
 - [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/)
@@ -88,10 +102,6 @@ a[href^="http"]:empty::before {
 ## Animations
 - https://github.com/sparkbox/bouncy-ball - Kind of like TodoMVC, but for web animation
 
-## Bootstrap
-- http://getbootstrap.com/
-- http://fezvrasta.github.io/bootstrap-material-design/bootstrap-elements.html
-
 ## 2D and 3D Transforms
 - http://franklinta.com/2014/09/08/computing-css-matrix3d-transforms/
 - https://dev.opera.com/articles/understanding-the-css-transforms-matrix/
@@ -107,18 +117,6 @@ a[href^="http"]:empty::before {
 - https://material.io/icons/
   - http://google.github.io/material-design-icons/
 - https://fortawesome.github.io/Font-Awesome/icons/
-
-## Modules
-- Webpack
-  - https://github.com/webpack/css-loader
-    - https://github.com/gajus/react-css-modules
-- JSPM
-  - https://github.com/geelen/jspm-loader-css
-  - https://github.com/geelen/jspm-loader-css-modules
-- Babel
-  - https://github.com/michalkvasnicak/babel-plugin-css-modules-transform
-    - https://github.com/css-modules/css-modules-require-hook
-- [react-pacomo](https://github.com/unicorn-standard/react-pacomo) - transform component `className` props without a build step
 
 ## Examples
 - See: [[Examples|CSS Examples]]
