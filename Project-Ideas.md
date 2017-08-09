@@ -146,6 +146,9 @@ or
   - Upload image (game art: mario, link, metroid, memes, ...)
   - Live draw using editor
     - Upload and start with existing image
+  - Use alpha of pixel to control brightness
+    - Support changing global brightness as well
+    - Transparent pixels should keep LED off
   - Create animations using editor
     - Upload gif
   - Take picture from camera and show in 256 pixels
