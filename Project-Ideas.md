@@ -178,6 +178,13 @@ or
     - https://github.com/oliver-moran/jimp
 
 ## React Pixel Editor
+- Tools
+  - Fill
+  - Change brush size
+  - Eye dropper
+  - palette / switch between fg/bg colors
+  - frames / animations
+  - layers
 - Examples
   - https://github.com/piskelapp/piskel
   - https://pixieengine.com/pixel-editor
