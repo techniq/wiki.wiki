@@ -192,3 +192,4 @@ or
   - https://github.com/piskelapp/piskel
   - https://pixieengine.com/pixel-editor
   - https://www.pixelartcss.com/
+  - https://boxy-svg.com/main.html
