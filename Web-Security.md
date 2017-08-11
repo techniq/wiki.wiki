@@ -14,6 +14,7 @@
 
 ## Cross-Site Request Forgery (csrf)
 - https://scotthelme.co.uk/csrf-is-dead/
+- [What are CSRF tokens and how do they work?](https://github.com/pillarjs/understanding-csrf)
 
 ## Videos
 - [Crypto 101](https://www.youtube.com/watch?v=3rmCGsCYJF8&index=95&list=LL8LsnaSFWksRxzKE_BhIxrw)
