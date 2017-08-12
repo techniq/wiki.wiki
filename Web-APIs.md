@@ -268,12 +268,6 @@ html2canvas(document.body).then(function(canvas) {
     document.body.appendChild(canvas);
 });
 ```
-
-## Bluetooth
-- https://developers.google.com/web/updates/2015/07/interact-with-ble-devices-on-the-web
-- https://elements.polymer-project.org/elements/platinum-bluetooth
-- https://blog.polymer-project.org/announcements/2015/09/10/discover-and-communicate-with-nearby-bluetooth-devices/
-
 ## Current executing script
 `document.currentScript` or [polyfill](https://github.com/JamesMGreene/document.currentScript)
 - See also: https://gist.github.com/cphoover/6228063 and http://stackoverflow.com/questions/984510/what-is-my-script-src-url
@@ -288,11 +282,10 @@ html2canvas(document.body).then(function(canvas) {
 ## Reference
 - https://developer.mozilla.org/en-US/docs/Web/API
 
-
 Blogs
 - https://jakearchibald.com/
 - https://davidwalsh.name/
 - https://aerotwist.com/
 
-Other
-- https://davidwalsh.name/essential-javascript-functions
+Related
+- [Web Api Hardware](https://github.com/techniq/wiki/wiki/Web-API---Hardware)
