@@ -20,6 +20,7 @@
     - [[npm]]
   - [[Observables]]
   - [[Web APIs]]
+    - [[Hardware|Web APIs Hardware]]
 - Web
   - [[Accessibility]]
   - [[Canvas]]
