@@ -122,6 +122,7 @@ Random
 
 ## Reference
 - https://github.com/hemanth/functional-programming-jargon
+- https://davidwalsh.name/essential-javascript-functions
 - [AlgorithmVisualizer](http://jasonpark.me/AlgorithmVisualizer/)
 
 ## Related
