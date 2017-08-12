@@ -170,3 +170,58 @@ figure {
 ## Evenly distribute elements
 - https://css-tricks.com/equidistant-objects-with-css/
 - http://stackoverflow.com/questions/7245018/how-to-evenly-distribute-elements-in-a-div-next-to-each-other
+
+## Checkerboard
+### Using `linear-gradient`
+```scss
+$color1: #444;
+$color2: #333;
+$size: 50px; // or 50vw or 50vh
+
+body {
+    background-image:
+      linear-gradient(45deg, $color1 25%, transparent 25%, transparent 75%, $color1 75%),
+      linear-gradient(45deg, $color1 25%, $color2 25%, $color2 75%, $color1 75%);
+  
+    background-size: $size $size;
+    
+    background-position:
+      0 0,
+      $size/2 $size/2
+}
+```
+- https://codepen.io/techniq/pen/XaRbNJ
+
+### Using `nth-child()` if items wrap and are a known width
+```css
+div:nth-child(8n+1),
+div:nth-child(8n+3),
+div:nth-child(8n+6),
+div:nth-child(8n) {
+    background-color:black
+}
+
+div:nth-child(8n+2),
+div:nth-child(8n+4),
+div:nth-child(8n+5),
+div:nth-child(8n+7) {
+    background-color:gray
+}
+```
+- https://stackoverflow.com/questions/23394734/css-nth-child-checkered
+
+### Using `nth-child()` if items are groups by row
+```css
+tr:nth-child(odd) {
+  background: rgba(0,0,255,0.5);
+}
+
+td:nth-child(even) {
+  background: rgba(255,0,0,0.5);
+}
+
+tr:nth-child(odd) td:nth-child(even) {
+  background: #fff;
+}
+```
+- http://www.the-art-of-web.com/css/nth-child-selector/
