@@ -142,6 +142,31 @@ drawStroked("37°", 50, 150);
 ```
 - http://jsfiddle.net/vNWn6/
 
+## Resize ImageData
+```js
+function scaleImageData(imageData, scale) {
+    var scaled = ctx.createImageData(imageData.width * scale, imageData.height * scale);
+    var subLine = ctx.createImageData(scale, 1).data
+    for (var row = 0; row < imageData.height; row++) {
+        for (var col = 0; col < imageData.width; col++) {
+            var sourcePixel = imageData.data.subarray(
+                (row * imageData.width + col) * 4,
+                (row * imageData.width + col) * 4 + 4
+            );
+            for (var x = 0; x < scale; x++) subLine.set(sourcePixel, x*4)
+            for (var y = 0; y < scale; y++) {
+                var destRow = row * scale + y;
+                var destCol = col * scale;
+                scaled.data.set(subLine, (destRow * scaled.width + destCol) * 4)
+            }
+        }
+    }
+
+    return scaled;
+}
+```
+- https://stackoverflow.com/questions/3448347/how-to-scale-an-imagedata-in-html-canvas
+
 ## Apps
 - http://www.piskelapp.com/
 - http://pixieengine.com/pixel-editor
