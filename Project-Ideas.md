@@ -188,10 +188,14 @@ or
   - palette / switch between fg/bg colors
   - frames / animations
   - layers
-- Examples
+- Similar editors
   - https://github.com/piskelapp/piskel
   - https://pixieengine.com/pixel-editor
   - https://www.pixelartcss.com/
   - http://www.drawbang.com/
   - https://boxy-svg.com/main.html
   - https://github.com/marian42/pixelpi
+- Artwork
+  - https://madgharr.deviantart.com/art/Office-guy-running-animation-16x16-366369927
+  - https://madgharr.deviantart.com/art/8bit-Commando-424874219
+  
