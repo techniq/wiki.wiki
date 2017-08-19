@@ -192,5 +192,6 @@ or
   - https://github.com/piskelapp/piskel
   - https://pixieengine.com/pixel-editor
   - https://www.pixelartcss.com/
+  - http://www.drawbang.com/
   - https://boxy-svg.com/main.html
   - https://github.com/marian42/pixelpi
