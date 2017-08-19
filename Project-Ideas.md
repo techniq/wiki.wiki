@@ -193,3 +193,4 @@ or
   - https://pixieengine.com/pixel-editor
   - https://www.pixelartcss.com/
   - https://boxy-svg.com/main.html
+  - https://github.com/marian42/pixelpi
