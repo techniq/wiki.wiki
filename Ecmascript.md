@@ -94,6 +94,24 @@
 new Date(Date.UTC(year, month, day, hour, minute, second))
 ```
 
+### JSON.parse with ability to restore ISO-8601 strings as `Date` objects`
+```js
+/**
+ * JSON.parse with ability to restore ISO-8601 strings as `Date` objects`
+ * reference: https://blog.mariusschulz.com/2016/04/28/deserializing-json-strings-as-javascript-date-objects
+ */
+const dateFormat = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}.\d{3}Z$/;
+function reviver(key, value) {
+  if (typeof value === 'string' && dateFormat.test(value)) {
+    return new Date(value);
+  }
+
+  return value;
+}
+export function parseJSON(str) {
+  return JSON.parse(str, reviver);
+}
+```
 - [How do you create a JavaScript Date object with a set timezone without using a string representation](http://stackoverflow.com/questions/439630/how-do-you-create-a-javascript-date-object-with-a-set-timezone-without-using-a-s)
 - [Date - JavaScript MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
 
