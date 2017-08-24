@@ -308,3 +308,4 @@ https://blog.logrocket.com/creating-canvas-graphics-in-react-cad70cd5b210
 - https://github.com/STRML/react-document-events
 - https://github.com/nkbt/react-copy-to-clipboard
 - https://github.com/threepointone/react-debounce
+- https://github.com/kingofthestack/react-chat-window
