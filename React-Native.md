@@ -5,6 +5,7 @@
 - http://www.reactnativeexpress.com/
 - https://medium.com/the-exponent-log/coding-apps-with-react-native-at-exponent-7a5922da27bf#.o5oqmk3jq
 - https://github.com/bonniee/learning-react-native
+- https://github.com/hsavit1/Awesome-React-Native-Education
 
 Videos
 - [From React web to native mobile: mapping out the unknown unknowns](https://www.youtube.com/watch?v=-XxSCi8TKuk)
