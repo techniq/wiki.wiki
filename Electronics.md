@@ -82,6 +82,9 @@
 ### Videos
 - [Voltage divider tutorial](https://www.youtube.com/watch?v=XxLKfAZrhbM&list=WL&index=21)
 
+## Voltage Regulator
+- [How to Select a Voltage Regulator](https://blog.octopart.com/archives/2017/08/how-to-select-voltage-regulator)
+
 ## Boost Convertor
 Step up DC voltage efficiently
 
