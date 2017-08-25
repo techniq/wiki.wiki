@@ -206,6 +206,7 @@ Video
 - https://github.com/react-d3-library/react-d3-library
 - https://github.com/AnSavvides/d3act
 - https://github.com/bgrsquared/d3-react-squared
+- http://nivo.rocks
 
 ### Timeline
 - https://github.com/yuanyan/react-timesheet
