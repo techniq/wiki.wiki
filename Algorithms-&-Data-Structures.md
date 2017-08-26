@@ -3,6 +3,9 @@
   - https://github.com/skidding/illustrated-algorithms
 - https://www.toptal.com/developers/sorting-algorithms/
 - [Write a hash table in C](https://github.com/jamesroutley/write-a-hash-table)
+- [Maze Generation – Depth-First Search](https://plaxdev.wordpress.com/2017/08/17/maze-generation-depth-first-search-part-1/)
+- https://github.com/jiayihu/pretty-algorithms
+- https://github.com/tayllan/awesome-algorithms
 
 ## Videos
 - [James Kyle - From Zero to Binary Search Tree](https://www.youtube.com/watch?v=rG9jQ5yQvKQ&index=29&list=WL)
