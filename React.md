@@ -37,6 +37,7 @@ Videos
 - [Andrew Clark - Recomposing your React application at react-europe 2016](https://www.youtube.com/watch?v=zD_judE-bXk) - Higher-Order Components
 - [Recompose: Override Styles & Elements Types in React](https://egghead.io/lessons/react-recompose-override-styles-elements-types-in-react?utm_content=buffer981ef&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 - [Build Your First React.js App](https://egghead.io/courses/build-your-first-react-js-application?utm_content=bufferb4bda&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
+- [React "Aha" Moments](https://tylermcginnis.com/react-aha-moments/)
 
 ## Reference
 - http://reactcheatsheet.com/
