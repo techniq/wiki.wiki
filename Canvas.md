@@ -167,6 +167,9 @@ function scaleImageData(imageData, scale) {
 ```
 - https://stackoverflow.com/questions/3448347/how-to-scale-an-imagedata-in-html-canvas
 
+## Create a Paint Bucket Tool
+- http://www.williammalone.com/articles/html5-canvas-javascript-paint-bucket-tool/
+
 ## Apps
 - http://www.piskelapp.com/
 - http://pixieengine.com/pixel-editor
