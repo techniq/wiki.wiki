@@ -1,3 +1,4 @@
 - [Access Git Information from MSBuild and Code](http://www.cazzulino.com/git-info-from-msbuild-and-code.html)
   - https://github.com/kzu/GitInfo
 - [Add line numbers to stack trace of ASP.NET web site that is deployed in release mode](http://stackoverflow.com/questions/20069409/add-line-numbers-to-stack-trace-of-asp-net-web-site-that-is-deployed-in-release)
+- [How to package a web project for deployment from the command line](https://blogs.endjin.com/2016/10/how-to-package-a-web-project-for-deployment-from-the-command-line/)
