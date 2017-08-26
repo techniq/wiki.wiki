@@ -75,7 +75,7 @@
 - [[Logic Level Shifting]]
 - [[Motors]]
 - [[MQTT]]
-- [[Neopixels]]
+- [[Neopixels|Neopixels---WS2812]]
 - [[Network]]
 - [[Node-RED]]
 - [[Quadcopter]]
