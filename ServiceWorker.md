@@ -12,6 +12,7 @@
 - [Offline-first for Your Templated Site (Part Two)](https://jeffy.info/2017/01/24/offline-first-for-your-templated-site-part-2.html)
 - [Getting Started with Service Workers](https://dev.to/tarun_garg2/getting-started-with-service-worker)
 - [Service Worker gotchas](https://labs.kollegorna.se/blog/2017/06/service-worker-gotchas/)
+- [Testing Service Workers](https://medium.com/dev-channel/testing-service-workers-318d7b016b19)
 
 Videos
 - [Instant Loading: Building offline-first Progressive Web Apps - Google I/O 2016](https://www.youtube.com/watch?v=cmGr0RszHc8)
@@ -26,3 +27,4 @@ Lessons
 - https://developers.google.com/web/tools/service-worker-libraries/?hl=en
 - [swivel](https://github.com/bevacqua/swivel) - Message passing between ServiceWorker and pages made simple
   - https://ponyfoo.com/articles/serviceworker-messagechannel-postmessage
+- https://github.com/pinterest/service-workers
