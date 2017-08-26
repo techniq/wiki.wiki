@@ -1,0 +1,1 @@
+- [The Great Programming Jargon Bake-off](https://medium.freecodecamp.org/programming-mental-models-47ccc65eb334)
