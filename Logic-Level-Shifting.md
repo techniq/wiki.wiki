@@ -1,6 +1,7 @@
 - http://jamesreubenknowles.com/level-shifting-stragety-experments-1741
 - http://playground.arduino.cc/Main/I2CBi-directionalLevelShifter
 - http://www.breakoutbros.com/control-arduino-over-wifi-using-iot-device-photon/
+- [Single transistor level up shifter](https://electronics.stackexchange.com/questions/82104/single-transistor-level-up-shifter)
 
 ## Chips
 ### 5V to 3.3V
