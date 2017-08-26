@@ -46,6 +46,7 @@
 - https://github.com/orgsync/react-list
 - https://github.com/bokuweb/react-sortable-pane
 - http://orbjs.net/ - pivot table
+- https://devexpress.github.io/devextreme-reactive/react/grid/
 
 ## Drag and drop
 - https://github.com/gaearon/react-dnd
