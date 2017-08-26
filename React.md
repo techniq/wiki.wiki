@@ -144,6 +144,7 @@ class Child extends Component {
 - [Tips to optimise rendering of a set of elements in React](https://medium.com/@lavrton/how-to-optimise-rendering-of-a-set-of-elements-in-react-ad01f5b161ae)
 - [Component Rendering Performance in React](https://medium.com/modus-create-front-end-development/component-rendering-performance-in-react-df859b474adc)
 - [React at 60fps](https://medium.com/@okonetchnikov/react-at-60fps-4e36b8189a4c#.rlrnr2lnw)
+- [Make React Fast Again [Part 1]: Performance Timeline](https://hackernoon.com/make-react-fast-again-part-1-performance-timeline-b70176a1df5f)
 
 ### Libraries
 - [react-addons-perf](https://facebook.github.io/react/docs/perf.html)
