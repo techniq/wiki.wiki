@@ -1,0 +1,6 @@
+- [Explaining React's license](https://code.facebook.com/posts/112130496157735/explaining-react-s-license/)
+- [Open Source License FAQ](https://code.facebook.com/pages/850928938376556)
+- [Ask me anything - Christopher Chedeau](https://hashnode.com/ama/with-christopher-chedeau-cj6jrp1pj00173kwumzke4sq3#cj6l2w3b9006a4ewtpx6a7ubp)
+- [Facebook’s BSD+Patents License and how it affects your company or side-project](https://hackernoon.com/facebooks-bsd-patents-license-and-how-it-affects-you-66088e052845)
+- [Understanding the Facebook vs Apache Software Foundation License Kerfuffle](http://writing.jan.io/2017/08/19/understanding-the-facebook-vs-asf-license-kerfuffle.html)
+- [If you’re a startup, you should not use React (reflecting on the BSD + patents license)](https://medium.com/@raulk/if-youre-a-startup-you-should-not-use-react-reflecting-on-the-bsd-patents-license-b049d4a67dd2)
