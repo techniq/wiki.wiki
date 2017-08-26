@@ -19,6 +19,9 @@
 ## Mewt
 - https://github.com/sdgluck/mewt
 
+## Updeep
+- https://github.com/substantial/updeep
+
 ## Videos
 - [React.js Conf 2015 - Immutable Data and React](https://www.youtube.com/watch?v=I7IdS-PbEgI)
 - [Immutable JavaScript: You can't change this](https://www.youtube.com/watch?v=wA98Coal4jk)
