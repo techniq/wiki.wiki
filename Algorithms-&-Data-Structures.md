@@ -6,6 +6,7 @@
 - [Maze Generation – Depth-First Search](https://plaxdev.wordpress.com/2017/08/17/maze-generation-depth-first-search-part-1/)
 - https://github.com/jiayihu/pretty-algorithms
 - https://github.com/tayllan/awesome-algorithms
+- [Visualizing Garbage Collection Algorithms](https://spin.atomicobject.com/2014/09/03/visualizing-garbage-collection-algorithms/)
 
 ## Videos
 - [James Kyle - From Zero to Binary Search Tree](https://www.youtube.com/watch?v=rG9jQ5yQvKQ&index=29&list=WL)
