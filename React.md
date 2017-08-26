@@ -43,7 +43,7 @@ Videos
 - https://github.com/timarney/react-faq
 - https://gist.github.com/gaearon/7d0df4b2119af0560eec08ac427f2ea6
 - http://reactpatterns.com/
-
+- [React patterns, techniques, tips and tricks](https://github.com/vasanthk/react-bits)
 
 ## Component lifecycle
 ### Mounting
