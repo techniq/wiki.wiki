@@ -50,6 +50,8 @@
 
 ## [SQL Data Warehouse](https://azure.microsoft.com/en-us/services/sql-data-warehouse/)
 - [What is Azure SQL Data Warehouse?](https://docs.microsoft.com/en-us/azure/sql-data-warehouse/sql-data-warehouse-overview-what-is)
+### Videos
+- [Overview of Azure SQL Data Warehouse](https://azure.microsoft.com/en-us/resources/videos/azurecon-2015-overview-of-azure-sql-data-warehouse/)
 
 ## Data Lake
 - https://azure.microsoft.com/en-us/solutions/data-lake/
