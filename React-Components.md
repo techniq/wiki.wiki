@@ -43,9 +43,15 @@
 ## Lists and tables
 - https://github.com/bvaughn/react-virtualized - React components for efficiently rendering large lists and tabular data
 - https://github.com/orgsync/react-list
-- https://github.com/StreakYC/react-draggable-list
 - https://github.com/bokuweb/react-sortable-pane
 - http://orbjs.net/ - pivot table
+
+## Drag and drop
+- https://github.com/gaearon/react-dnd
+- https://github.com/atlassian/react-beautiful-dnd
+- https://github.com/StreakYC/react-draggable-list
+- https://github.com/okonet/react-dropzone
+- https://github.com/mzabriskie/react-draggable
 
 ## Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
@@ -293,12 +299,9 @@ https://blog.logrocket.com/creating-canvas-graphics-in-react-cad70cd5b210
 - https://github.com/threepointone/react-router-modules
 
 ## Other
-- https://github.com/gaearon/react-dnd
-- https://github.com/okonet/react-dropzone
 - https://github.com/nfl/react-helmet
 - https://github.com/nfl/react-metrics
 - https://github.com/jasonslyvia/react-lazyload
-- https://github.com/mzabriskie/react-draggable
 - https://github.com/STRML/react-resizable
 - https://github.com/istarkov/google-map-react
 - https://github.com/ctrlplusb/react-sizeme
