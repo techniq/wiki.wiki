@@ -65,6 +65,7 @@
 - [Schedule code execution with Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer)
 -[How can I use NuGet packages in my Azure Functions?](https://stackoverflow.com/questions/36411536/how-can-i-use-nuget-packages-in-my-azure-functions)
 - [Deploying Visual Studio 2017 Function Projects with VSTS](https://blogs.msdn.microsoft.com/appserviceteam/2017/06/01/deploying-visual-studio-2017-function-projects-with-vsts/)
+- [Azure Functions - Entity Framework](https://social.technet.microsoft.com/wiki/contents/articles/37625.azure-functions-entity-framework.aspx)
 
 ### Routing / static content
 - https://github.com/yvele/azure-function-express
