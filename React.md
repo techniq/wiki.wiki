@@ -331,6 +331,9 @@ Component viewing
 - https://github.com/coryhouse/react-slingshot
 - https://github.com/codefoundries/UniversalRelayBoilerplate
 
+## Electron
+- [From React to an Electron app ready for production](https://medium.com/@kitze/%EF%B8%8F-from-react-to-an-electron-app-ready-for-production-a0468ecb1da3)
+
 ## See also
 - [[React Native]]
 - [[Redux]]
