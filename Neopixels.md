@@ -9,3 +9,4 @@
 - https://github.com/beyondscreen/node-rpi-ws281x-native
 - https://github.com/ajfisher/node-pixel
 - https://github.com/ajfisher/espixel
+- https://github.com/nlamprian/ArduinoPixel
