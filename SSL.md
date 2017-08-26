@@ -209,3 +209,4 @@ Reference
 - https://en.wikipedia.org/wiki/PKCS
 - https://movingtohttps.com/
 - https://www.troyhunt.com/new-pluralsight-course-what-every-developer-must-know-about-https/
+- [Dissecting an SSL certificate](https://jvns.ca/blog/2017/01/31/whats-tls/)
