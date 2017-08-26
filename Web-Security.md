@@ -15,7 +15,9 @@
 - https://scotthelme.co.uk/csrf-is-dead/
 - [What are CSRF tokens and how do they work?](https://github.com/pillarjs/understanding-csrf)
 
-## Kerberos
+## Authentication
+- [Become an Auth Boss. Learn about different authentication methodologies on the web.](https://github.com/teesloane/Auth-Boss)
+### Kerberos
 - [Kerberos explained in pictures](https://dev.to/danlebrero/kerberos-explained-in-pictures)
 
 ## Videos
