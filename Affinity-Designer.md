@@ -1,0 +1,1 @@
+- [Official Affinity Designer Video Tutorials (70+)](https://forum.affinity.serif.com/index.php?/topic/10815-official-affinity-designer-video-tutorials-70/)
