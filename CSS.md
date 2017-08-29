@@ -118,6 +118,8 @@ a[href^="http"]:empty::before {
 - Dark colors
   - `#000000`, `#212121`, `#303030`, `#424242`
   - `#272c30`, `#22272a`, `#1d2223`
+- [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
+- [Human Friendly Colours using HSL](https://medium.com/samsung-internet-dev/human-friendly-colours-using-hsl-4944bcdb6e27)
 
 ## Icons
 - https://material.io/icons/
