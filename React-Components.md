@@ -206,6 +206,8 @@ Video
 
 #### Libraries
 - https://github.com/recharts/recharts
+- https://github.com/hshoff/vx
+  - [react + d3 = vx - A new open source library for building visualizations with react](https://medium.com/vx-code/react-d3-vx-6f2705d4daf2)
 - http://formidable.com/open-source/victory/
 - https://github.com/esnet/react-timeseries-charts
 - https://github.com/sghall/react-d3-transitions
