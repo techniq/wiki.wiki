@@ -12,6 +12,10 @@
 ### Neural Network
 - Multiple slices
 
+#### Videos
+- [A friendly introduction to Deep Learning and Neural Networks](https://www.youtube.com/watch?v=BR9h47Jtqyw)
+- [A friendly introduction to Convolutional Neural Networks and Image Recognition](https://www.youtube.com/watch?v=2-Ol7ZB0MmU)
+
 ### Naive Bayes Algorithm
 - Looking at previuos data
 - Example: detect spam emails
