@@ -38,3 +38,7 @@ Reference
 - https://msdn.microsoft.com/en-us/magazine/dn879354.aspx
 - http://www.talkingdotnet.com/summary-what-changed-in-aspnet5/
 - https://github.com/aspnet/Announcements/issues/4
+
+## ASP.NET Core
+- https://github.com/dotnet/core/blob/master/release-notes/download-archives/2.0.0-download.md
+- https://github.com/tintoy/msbuild-project-tools-vscode
