@@ -42,3 +42,8 @@ Reference
 ## ASP.NET Core
 - https://github.com/dotnet/core/blob/master/release-notes/download-archives/2.0.0-download.md
 - https://github.com/tintoy/msbuild-project-tools-vscode
+
+## Identity Server
+### Videos
+- [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
+- [How to secure an API site using Identity Server 4](https://www.youtube.com/watch?v=LKLbBQjpUTk)
