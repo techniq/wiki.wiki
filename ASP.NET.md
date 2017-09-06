@@ -1,45 +1,9 @@
-# ASP.NET
+## ASP.NET
 - https://github.com/aspnet/home
-- https://docs.microsoft.com/en-us/aspnet/core/
-- https://docs.microsoft.com/en-us/aspnet/core/getting-started
-
-## dnvm
-.NET Version Manager
-
-- Previously kvm
-- DNVM can be used to download versions of the .NET Execution Environment and manage which version you are using
-- `dnvm list`
-- `dnvm install ...`
-- `dnvm uninstall ...`
-- `dnvm upgrade`
-- `dnvm use ...`
-- `dnvm run ...`
-- `dnvm exec ...`
-
-## dnx 
-.NET Execution environment 
-
-- https://docs.asp.net/en/latest/dnx/overview.html
-- Previously kre
-- `dnx web`
-- `dnx ef`
-  - See `commands` under `project.json`
-
-## dnu
-.NET Development Utility
-- Previously kpm
-- `dnu build`
-- `dnu install <name>`
-- `dnu list`
-- `dnu restore`
-
-Reference
-- http://weblogs.asp.net/scottgu/introducing-asp-net-5
-- https://msdn.microsoft.com/en-us/magazine/dn879354.aspx
-- http://www.talkingdotnet.com/summary-what-changed-in-aspnet5/
-- https://github.com/aspnet/Announcements/issues/4
 
 ## ASP.NET Core
+- https://docs.microsoft.com/en-us/aspnet/core/
+- https://docs.microsoft.com/en-us/aspnet/core/getting-started
 - https://github.com/dotnet/core/blob/master/release-notes/download-archives/2.0.0-download.md
 - https://github.com/tintoy/msbuild-project-tools-vscode
 
@@ -55,3 +19,40 @@ Reference
 
 ### OpenIddict
 - https://github.com/openiddict/openiddict-core
+
+## Deprecated
+### dnvm
+.NET Version Manager
+
+- Previously kvm
+- DNVM can be used to download versions of the .NET Execution Environment and manage which version you are using
+- `dnvm list`
+- `dnvm install ...`
+- `dnvm uninstall ...`
+- `dnvm upgrade`
+- `dnvm use ...`
+- `dnvm run ...`
+- `dnvm exec ...`
+
+### dnx 
+.NET Execution environment 
+
+- https://docs.asp.net/en/latest/dnx/overview.html
+- Previously kre
+- `dnx web`
+- `dnx ef`
+  - See `commands` under `project.json`
+
+### dnu
+.NET Development Utility
+- Previously kpm
+- `dnu build`
+- `dnu install <name>`
+- `dnu list`
+- `dnu restore`
+
+Reference
+- http://weblogs.asp.net/scottgu/introducing-asp-net-5
+- https://msdn.microsoft.com/en-us/magazine/dn879354.aspx
+- http://www.talkingdotnet.com/summary-what-changed-in-aspnet5/
+- https://github.com/aspnet/Announcements/issues/4
