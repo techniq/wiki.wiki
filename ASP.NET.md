@@ -13,6 +13,9 @@
 - http://identityserver.io/
 - http://identityserver4.readthedocs.io/
 - [Extending IdentityServer4 with WS-Federation Support](https://leastprivilege.com/2017/03/03/extending-identityserver4-with-ws-federation-support/)
+- [Identity vs Permissions](https://leastprivilege.com/2016/12/16/identity-vs-permissions/)
+- [Why does my Authorize Attribute not work?](https://leastprivilege.com/2016/08/21/why-does-my-authorize-attribute-not-work/)
+- [OpenID Connect Playground](https://openidconnect.net/)
 
 #### Videos
 - [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
