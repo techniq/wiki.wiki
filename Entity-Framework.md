@@ -111,3 +111,6 @@ if (System.Diagnostics.Debugger.IsAttached == false)
 
 ## Reference
 - http://www.entityframeworktutorial.net/
+
+## See also
+- [[Entity Framework Core]]
