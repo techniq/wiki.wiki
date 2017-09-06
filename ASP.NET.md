@@ -16,6 +16,7 @@
 - [Identity vs Permissions](https://leastprivilege.com/2016/12/16/identity-vs-permissions/)
 - [Why does my Authorize Attribute not work?](https://leastprivilege.com/2016/08/21/why-does-my-authorize-attribute-not-work/)
 - [OpenID Connect Playground](https://openidconnect.net/)
+- [2.0 breaking changes list](https://github.com/IdentityServer/IdentityServer4/issues/1057)
 
 #### Videos
 - [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
