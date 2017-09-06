@@ -47,6 +47,7 @@ Reference
 ### Identity Server
 - http://identityserver.io/
 - http://identityserver4.readthedocs.io/
+- [Extending IdentityServer4 with WS-Federation Support](https://leastprivilege.com/2017/03/03/extending-identityserver4-with-ws-federation-support/)
 
 #### Videos
 - [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
