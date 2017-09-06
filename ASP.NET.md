@@ -6,6 +6,7 @@
 - https://docs.microsoft.com/en-us/aspnet/core/getting-started
 - https://github.com/dotnet/core/blob/master/release-notes/download-archives/2.0.0-download.md
 - https://github.com/tintoy/msbuild-project-tools-vscode
+- [How to create your own templates for dotnet new](https://blogs.msdn.microsoft.com/dotnet/2017/04/02/how-to-create-your-own-templates-for-dotnet-new/)
 
 ## Authentication
 ### Identity Server
