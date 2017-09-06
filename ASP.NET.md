@@ -1,7 +1,7 @@
 # ASP.NET
 - https://github.com/aspnet/home
-- https://www.asp.net/vnext
-- https://docs.asp.net/en/latest/getting-started/index.html
+- https://docs.microsoft.com/en-us/aspnet/core/
+- https://docs.microsoft.com/en-us/aspnet/core/getting-started
 
 ## dnvm
 .NET Version Manager
