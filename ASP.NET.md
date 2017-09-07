@@ -10,6 +10,7 @@
 
 ## Authentication
 ### General
+- [Docs](https://docs.microsoft.com/en-us/aspnet/core/security/authentication/)
 - [Which OpenID Connect/OAuth 2.0 Flow is the right One?](https://leastprivilege.com/2016/01/17/which-openid-connectoauth-2-o-flow-is-the-right-one/)
 - [Identity vs Permissions](https://leastprivilege.com/2016/12/16/identity-vs-permissions/)
 
@@ -31,6 +32,8 @@
 - - [OpenID Connect Playground](https://openidconnect.net/)
 
 ## Authorization
+### General
+- [Docs](https://docs.microsoft.com/en-us/aspnet/core/security/authorization/)
 
 ### Videos
 - [implementing authorization in web applications and APIs - Dominick Baier & Brock Allen](https://www.youtube.com/watch?v=EJeZ3YNnqz8&t=2325s)
