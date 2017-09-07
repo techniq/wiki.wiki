@@ -26,6 +26,8 @@
 - https://github.com/openiddict/openiddict-core
 
 ## Authorization
+
+### Videos
 - [implementing authorization in web applications and APIs - Dominick Baier & Brock Allen](https://www.youtube.com/watch?v=EJeZ3YNnqz8&t=2325s)
 
 ## Deprecated
