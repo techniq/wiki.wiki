@@ -9,13 +9,15 @@
 - [How to create your own templates for dotnet new](https://blogs.msdn.microsoft.com/dotnet/2017/04/02/how-to-create-your-own-templates-for-dotnet-new/)
 
 ## Authentication
+### General
+- [Which OpenID Connect/OAuth 2.0 Flow is the right One?](https://leastprivilege.com/2016/01/17/which-openid-connectoauth-2-o-flow-is-the-right-one/)
+- [Identity vs Permissions](https://leastprivilege.com/2016/12/16/identity-vs-permissions/)
+
 ### Identity Server
 - http://identityserver.io/
 - http://identityserver4.readthedocs.io/
 - [Extending IdentityServer4 with WS-Federation Support](https://leastprivilege.com/2017/03/03/extending-identityserver4-with-ws-federation-support/)
-- [Identity vs Permissions](https://leastprivilege.com/2016/12/16/identity-vs-permissions/)
 - [Why does my Authorize Attribute not work?](https://leastprivilege.com/2016/08/21/why-does-my-authorize-attribute-not-work/)
-- [OpenID Connect Playground](https://openidconnect.net/)
 - [2.0 breaking changes list](https://github.com/IdentityServer/IdentityServer4/issues/1057)
 
 #### Videos
@@ -24,6 +26,9 @@
 
 ### OpenIddict
 - https://github.com/openiddict/openiddict-core
+
+### Tools
+- - [OpenID Connect Playground](https://openidconnect.net/)
 
 ## Authorization
 
