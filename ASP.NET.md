@@ -34,6 +34,7 @@
 ## Authorization
 ### General
 - [Docs](https://docs.microsoft.com/en-us/aspnet/core/security/authorization/)
+- [ASP.NET Core Authorization Lab](https://github.com/blowdart/AspNetAuthorizationWorkshop) - A workshop for moving through the various new pieces in ASP.NET Core Authorization
 
 ### Videos
 - [implementing authorization in web applications and APIs - Dominick Baier & Brock Allen](https://www.youtube.com/watch?v=EJeZ3YNnqz8&t=2325s)
