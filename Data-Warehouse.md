@@ -1,3 +1,6 @@
+## Star Schemas
+- [Understanding Star Schemas](http://gkmc.utah.edu/ebis_class/2003s/Oracle/DMB26/A73318/schemas.htm)
+
 ## Videos
 - [Azure SQL Data Warehouse: First Look](https://app.pluralsight.com/library/courses/azure-sql-data-warehouse-first-look/table-of-contents)
 - [HDInsight Deep Dive: Storm, HBase, and Hive](https://app.pluralsight.com/library/courses/hdinsight-deep-dive-storm-hbase-hive/table-of-contents)
