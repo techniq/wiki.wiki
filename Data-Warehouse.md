@@ -8,6 +8,48 @@
 - [Database Normalization Explained in Simple English](https://www.essentialsql.com/get-ready-to-learn-sql-database-normalization-explained-in-simple-english/)
 
 ## Azure Data Warehouse
+## Modeling
+- Data Types
+  - Use the smallest data type which will support your data
+  - Avoid defining all character columns to a large default length
+  - Define columns as VARCHAR rather than NVARCHAR if you don't need Unicode
+  - Goal is not to not only to save space but also move data as efficiently as possible
+- Good Hash Key
+  - Distributes evenly
+  - Used for grouping
+  - Used as join condition
+  - Is not updated
+  - Has more than 60 distinct values
+- Lower granularity (week, month) can perform better depending on how much data you have
+  - Example
+    - 60 distributions x 365 partitions = 21900 data buckets
+    - 21900 data buckets x ideal segment size (1M rows) = 21,900,000,000 rows
+- Keys
+  - Clustered Columnstore
+    - Default table type
+    - High compression ratio
+    - Ideally segments of 1M rows
+    - No secondary indexes
+  - Heap
+    - No index on the data
+    - Fast load
+    - No compression
+    - Allows secondary indexes
+  - Clustered B-Tree
+    - Sorted index on the data
+    - Fast singleton looup
+    - No compression
+    - Allows secondary indexes
+- Fact tables
+  - Large ones are better as Columnstores
+  - Distributed through Hash key as much as possible as long as it is even
+  - Partitioned only if the table is large enough to fill up each segment
+- Dimension tables
+  - Can be hash distributed or Round-Robin if there's no clear candidate join key
+  - Columnstore for large dimensions
+  - Heap or Clustered index for small dimensions
+  - Add secondary indexes for alternate join columns
+  - Partitioning is not recommended
 
 ### Videos
 - [Azure SQL Data Warehouse: First Look](https://app.pluralsight.com/library/courses/azure-sql-data-warehouse-first-look/table-of-contents)
