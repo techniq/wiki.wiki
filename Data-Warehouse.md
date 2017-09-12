@@ -62,3 +62,7 @@
 - [HDInsight Deep Dive: Storm, HBase, and Hive](https://app.pluralsight.com/library/courses/hdinsight-deep-dive-storm-hbase-hive/table-of-contents)
 - [SQL on Hadoop - Analyzing Big Data with Hive](https://app.pluralsight.com/library/courses/sql-hadoop-analyzing-big-data-hive/table-of-contents)
 - [Getting Started with Hive for Relational Database Developers](https://app.pluralsight.com/library/courses/hive-relational-database-developers-getting-started/table-of-contents)
+
+## Azure Data Lake
+- [Data Lake Store](https://azure.microsoft.com/en-us/services/data-lake-store/)
+- [Data Lake Analytics](https://azure.microsoft.com/en-us/services/data-lake-analytics/)
