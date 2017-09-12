@@ -86,8 +86,13 @@
 - https://github.com/chenglou/react-radio-group
 - https://github.com/alexkuz/react-input-enhancements
 - https://github.com/airbnb/rheostat - A mobile, tablet, desktop, and accessible slider for the web.
-- https://github.com/msafi/text-mask
 - http://casesandberg.github.io/react-color/
+- https://github.com/amarofashion/react-credit-cards
+
+### Masking
+- https://github.com/msafi/text-mask
+- https://github.com/insin/react-maskedinput
+- https://github.com/sanniassin/react-input-mask
 
 ## Date & Calendar
 - https://github.com/airbnb/react-dates
