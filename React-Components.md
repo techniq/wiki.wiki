@@ -85,11 +85,21 @@
 - https://github.com/furqanZafar/react-selectize
 - https://github.com/chenglou/react-radio-group
 - https://github.com/alexkuz/react-input-enhancements
-- https://github.com/Hacker0x01/react-datepicker
-- https://github.com/airbnb/react-dates
 - https://github.com/airbnb/rheostat - A mobile, tablet, desktop, and accessible slider for the web.
 - https://github.com/msafi/text-mask
 - http://casesandberg.github.io/react-color/
+
+## Date & Calendar
+- https://github.com/airbnb/react-dates
+- https://github.com/Hacker0x01/react-datepicker
+- https://github.com/patientslikeme/react-calendar-heatmap
+- https://github.com/intljusticemission/react-big-calendar
+- https://ant.design/components/calendar/
+- http://react-day-picker.js.org/
+- http://react-component.github.io/calendar/
+- https://github.com/erikthedeveloper/react-calendar-components
+- https://github.com/brillout/awesome-react-components#date--time-picker
+- https://github.com/wangzuo/input-moment
 
 ## Images
 - https://github.com/jossmac/react-images
@@ -188,15 +198,6 @@ Video
   - https://gist.github.com/ryanflorence/544e1c2def634f8f8e658fed712a86ae
     - https://gist.github.com/ryanflorence/4eff368134f7f47705a4c853f0fe8a6c
 - http://github.com/techniq/react-odata
-
-## Calendar
-- https://github.com/patientslikeme/react-calendar-heatmap
-- https://github.com/intljusticemission/react-big-calendar
-- https://ant.design/components/calendar/
-- http://react-day-picker.js.org/
-- http://react-component.github.io/calendar/
-- https://github.com/erikthedeveloper/react-calendar-components
-- https://github.com/brillout/awesome-react-components#date--time-picker
 
 ## Timeline
 - https://github.com/yuanyan/react-timesheet
