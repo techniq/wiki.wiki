@@ -56,6 +56,8 @@
 - [Azure Data Lake and Azure Data Warehouse: Applying Modern Practices to Your App](https://azure.microsoft.com/en-us/resources/videos/build-2016-azure-data-lake-and-azure-data-warehouse-applying-modern-practices-to-your-app/)
 
 ## Hadoop
+- [Marketers ask: What can Hadoop do that my data warehouse can’t?](http://blogs.sas.com/content/customeranalytics/2015/07/10/marketers-ask-what-can-hadoop-do-that-my-data-warehouse-cant/)
+
 ### Videos
 - [HDInsight Deep Dive: Storm, HBase, and Hive](https://app.pluralsight.com/library/courses/hdinsight-deep-dive-storm-hbase-hive/table-of-contents)
 - [SQL on Hadoop - Analyzing Big Data with Hive](https://app.pluralsight.com/library/courses/sql-hadoop-analyzing-big-data-hive/table-of-contents)
