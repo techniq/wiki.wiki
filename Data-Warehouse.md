@@ -53,6 +53,7 @@
 
 ### Videos
 - [Azure SQL Data Warehouse: First Look](https://app.pluralsight.com/library/courses/azure-sql-data-warehouse-first-look/table-of-contents)
+- [Azure Data Lake and Azure Data Warehouse: Applying Modern Practices to Your App](https://azure.microsoft.com/en-us/resources/videos/build-2016-azure-data-lake-and-azure-data-warehouse-applying-modern-practices-to-your-app/)
 
 ## Hadoop
 ### Videos
