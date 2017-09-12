@@ -189,6 +189,17 @@ Video
     - https://gist.github.com/ryanflorence/4eff368134f7f47705a4c853f0fe8a6c
 - http://github.com/techniq/react-odata
 
+## Calendar
+- https://github.com/patientslikeme/react-calendar-heatmap
+- https://github.com/intljusticemission/react-big-calendar
+- https://ant.design/components/calendar/
+- http://react-day-picker.js.org/
+- http://react-component.github.io/calendar/
+- https://github.com/erikthedeveloper/react-calendar-components
+
+## Timeline
+- https://github.com/yuanyan/react-timesheet
+
 ## Visualizations
 ### d3
 #### Articles
@@ -219,14 +230,9 @@ Video
 - https://github.com/bgrsquared/d3-react-squared
 - http://nivo.rocks
 
-### Timeline
-- https://github.com/yuanyan/react-timesheet
-
 ### Other
 - https://github.com/borisyankov/react-sparklines
 - https://github.com/unsplash/react-trend
-- https://github.com/patientslikeme/react-calendar-heatmap
-- https://github.com/intljusticemission/react-big-calendar
 
 ## SVG
 - https://github.com/chrvadala/react-svg-pan-zoom
