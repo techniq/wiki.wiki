@@ -57,6 +57,7 @@
 
 ## Hadoop
 - [Marketers ask: What can Hadoop do that my data warehouse can’t?](http://blogs.sas.com/content/customeranalytics/2015/07/10/marketers-ask-what-can-hadoop-do-that-my-data-warehouse-cant/)
+- [Marketers ask: Why do we need Hadoop if we’re not doing big data?](http://blogs.sas.com/content/customeranalytics/2015/07/24/marketers-ask-why-do-we-need-hadoop-if-were-not-doing-big-data/)
 
 ### Videos
 - [HDInsight Deep Dive: Storm, HBase, and Hive](https://app.pluralsight.com/library/courses/hdinsight-deep-dive-storm-hbase-hive/table-of-contents)
