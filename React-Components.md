@@ -196,6 +196,7 @@ Video
 - http://react-day-picker.js.org/
 - http://react-component.github.io/calendar/
 - https://github.com/erikthedeveloper/react-calendar-components
+- https://github.com/brillout/awesome-react-components#date--time-picker
 
 ## Timeline
 - https://github.com/yuanyan/react-timesheet
