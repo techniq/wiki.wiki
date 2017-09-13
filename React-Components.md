@@ -163,6 +163,7 @@
 - https://github.com/hyperfuse/react-anime
 - https://github.com/berzniz/react-overdrive
 - https://github.com/javierbyte/react-number-easing
+- https://github.com/react-tools/react-move
 
 #### Related
 - https://css-tricks.com/comparison-animation-technologies/
