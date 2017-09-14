@@ -66,3 +66,6 @@
 
 ## TensorFlow
 - [Home](https://www.tensorflow.org/)
+
+## Other
+- [Attacking Machine Learning with Adversarial Examples](https://blog.openai.com/adversarial-example-research/)
