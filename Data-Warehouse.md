@@ -51,6 +51,9 @@
   - Add secondary indexes for alternate join columns
   - Partitioning is not recommended
 
+### Articles
+- [Handling data encoding issues while loading data to SQL Data Warehouse](https://azure.microsoft.com/en-us/blog/handling-data-encoding-issues-while-loading-data-to-sql-data-warehouse/?wt.mc_id=AID627566_QSG_SCL_183837)
+
 ### Videos
 - [Azure SQL Data Warehouse: First Look](https://app.pluralsight.com/library/courses/azure-sql-data-warehouse-first-look/table-of-contents)
 - [Azure Data Lake and Azure Data Warehouse: Applying Modern Practices to Your App](https://azure.microsoft.com/en-us/resources/videos/build-2016-azure-data-lake-and-azure-data-warehouse-applying-modern-practices-to-your-app/)
