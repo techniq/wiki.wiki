@@ -68,3 +68,4 @@
 ## Azure Data Lake
 - [Data Lake Store](https://azure.microsoft.com/en-us/services/data-lake-store/)
 - [Data Lake Analytics](https://azure.microsoft.com/en-us/services/data-lake-analytics/)
+- [Using Azure Analysis Services with Azure Data Lake Store](https://azure.microsoft.com/en-us/blog/using-azure-analysis-services-with-azure-data-lake-storage/)
