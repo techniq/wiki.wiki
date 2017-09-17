@@ -69,6 +69,10 @@
 - [Getting Started with Hive for Relational Database Developers](https://app.pluralsight.com/library/courses/hive-relational-database-developers-getting-started/table-of-contents)
 
 ## Azure Data Lake
+### Data Lake Store
 - [Data Lake Store](https://azure.microsoft.com/en-us/services/data-lake-store/)
+- [Comparing Azure Data Lake Store and Azure Blob Storage](https://docs.microsoft.com/en-us/azure/data-lake-store/data-lake-store-comparison-with-blob-storage)
+
+### Data Lake Analytics
 - [Data Lake Analytics](https://azure.microsoft.com/en-us/services/data-lake-analytics/)
 - [Using Azure Analysis Services with Azure Data Lake Store](https://azure.microsoft.com/en-us/blog/using-azure-analysis-services-with-azure-data-lake-storage/)
