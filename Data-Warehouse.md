@@ -72,6 +72,7 @@
 ### Data Lake Store
 - [Data Lake Store](https://azure.microsoft.com/en-us/services/data-lake-store/)
 - [Comparing Azure Data Lake Store and Azure Blob Storage](https://docs.microsoft.com/en-us/azure/data-lake-store/data-lake-store-comparison-with-blob-storage)
+- [Azure data lake is a Hadoop File System compatible with HDFS™ that works with the Hadoop ecosystem. What does this mean?](https://www.quora.com/Azure-data-lake-is-a-Hadoop-File-System-compatible-with-HDFS%E2%84%A2-that-works-with-the-Hadoop-ecosystem-What-does-this-mean)
 
 ### Data Lake Analytics
 - [Data Lake Analytics](https://azure.microsoft.com/en-us/services/data-lake-analytics/)
