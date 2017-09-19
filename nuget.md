@@ -1,0 +1,1 @@
+- [Targeting multiple .NET platforms in a single NuGet package with Visual Studio 2017](https://www.bartwolff.com/Blog/2017/03/20/targeting-multiple-net-platforms-in-a-single-nuget-package-w)
