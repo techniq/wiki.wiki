@@ -4,6 +4,7 @@
   - [[Azure]]
   - [[C#|CSharp]]
   - [[MSBuild]]
+  - [[NuGet]]
   - [[Entity Framework]]
   - [[IIS]]
   - [[OData]]
