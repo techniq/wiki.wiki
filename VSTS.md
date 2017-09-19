@@ -14,6 +14,10 @@
   - $40/month
   - [Software installed](https://www.visualstudio.com/en-us/docs/build/concepts/agents/hosted#software)
 
+## Package Management
+- [Overview](https://docs.microsoft.com/en-us/vsts/package/)
+- [Communicate package quality with release views](https://docs.microsoft.com/en-us/vsts/package/feeds/views)
+
 ## Entity Framework Migrations
 - [EF Code First Migrations Deployment to an Azure Cloud Service](https://blogs.msdn.microsoft.com/webdev/2014/04/08/ef-code-first-migrations-deployment-to-an-azure-cloud-service/)
 - [How can I run Entity Framework's migrate.exe from Visual Studio Online?](http://stackoverflow.com/questions/35107531/how-can-i-run-entity-frameworks-migrate-exe-from-visual-studio-online)
