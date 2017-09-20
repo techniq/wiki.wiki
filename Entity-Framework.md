@@ -100,6 +100,12 @@ if (System.Diagnostics.Debugger.IsAttached == false)
 - [Generic Repository and Unit of Work Pattern, Entity Framework, Unit Testing, Autofac IoC Container and ASP.NET MVC [Part 1]](http://techbrij.com/generic-repository-unit-of-work-entity-framework-unit-testing-asp-net-mvc)
 - [N-Layered App with Entity Framework, Autofac, ASP.NET MVC and Unit Testing](http://techbrij.com/service-layer-entity-framework-asp-net-mvc-unit-testing)
 
+## ASP.NET Core
+- [Using EF6 with ASP.NET MVC Core 1.0 (aka MVC 6)](https://blog.tonysneed.com/2016/01/22/ef6-asp-net-core-mvc6/)
+- [Using Entity Framework 6 with ASP.NET Core 2.0](https://github.com/tonysneed/Demo.AspNetCore2.EF6)
+- [Getting started with ASP.NET Core and Entity Framework 6](https://docs.microsoft.com/en-us/aspnet/core/data/entity-framework-6)
+  - [Getting Started with ASP.NET Core and Entity Framework 6](http://jakeydocs.readthedocs.io/en/latest/data/entity-framework-6.html) - older docs?
+
 ## Research items
 - http://www.adaptivelinq.com/
 - [Unique Constraint (i.e. Candidate Key) Support](https://data.uservoice.com/forums/72025-entity-framework-feature-suggestions/suggestions/1050579-unique-constraint-i-e-candidate-key-support)
