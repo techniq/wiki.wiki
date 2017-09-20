@@ -6,6 +6,7 @@
   - [[MSBuild]]
   - [[NuGet]]
   - [[Entity Framework]]
+    - [[Core|Entity Framework Core]
   - [[IIS]]
   - [[OData]]
   - [[OWIN]]
