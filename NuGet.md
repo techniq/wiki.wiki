@@ -1,1 +1,2 @@
 - [Targeting multiple .NET platforms in a single NuGet package with Visual Studio 2017](https://www.bartwolff.com/Blog/2017/03/20/targeting-multiple-net-platforms-in-a-single-nuget-package-w)
+- [NuGet is now fully integrated into MSBuild](https://blog.nuget.org/20170316/NuGet-now-fully-integrated-into-MSBuild.html)
