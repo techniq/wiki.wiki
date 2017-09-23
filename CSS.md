@@ -97,6 +97,25 @@ a[href^="http"]:empty::before {
 - https://developer.mozilla.org/en-US/docs/Web/CSS/-ms-overflow-style
 - https://msdn.microsoft.com/en-us/library/windows/apps/hh441298.aspx
 
+### Remove clear "X" on text inputs
+```css
+::-ms-clear {
+  display: none;
+}
+```
+- https://stackoverflow.com/questions/13481577/how-can-i-disable-the-clear-button-that-ie10-inserts-into-textboxes
+
+## Chrome
+### Remove clear "X" on search inputs
+```css
+::-webkit-search-decoration,
+::-webkit-search-cancel-button,
+::-webkit-search-results-button,
+::-webkit-search-results-decoration { 
+  display: none; 
+}
+```
+
 ## Spinners
 - http://tobiasahlin.com/spinkit/
 - http://codepen.io/collection/HtAne/
