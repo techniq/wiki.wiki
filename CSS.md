@@ -99,7 +99,11 @@ a[href^="http"]:empty::before {
 
 ### Remove clear "X" on text inputs
 ```css
-::-ms-clear {
+input[type=text]::-ms-clear {
+  display: none;
+}
+
+input[type=text]::-ms-reveal {
   display: none;
 }
 ```
