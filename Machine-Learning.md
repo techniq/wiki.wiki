@@ -63,6 +63,7 @@
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/machine-learning/)
 - [Documentation](https://docs.microsoft.com/en-us/azure/machine-learning/)
 - [Azure ML cheat sheet mini site](http://azuremlsimpleds.azurewebsites.net/simpleds/)
+- [Diving deep into what’s new with Azure Machine Learning](https://azure.microsoft.com/en-us/blog/diving-deep-into-what-s-new-with-azure-machine-learning/)
 
 ## TensorFlow
 - [Home](https://www.tensorflow.org/)
