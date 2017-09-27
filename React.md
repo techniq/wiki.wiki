@@ -38,6 +38,7 @@ Videos
 - [Recompose: Override Styles & Elements Types in React](https://egghead.io/lessons/react-recompose-override-styles-elements-types-in-react?utm_content=buffer981ef&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 - [Build Your First React.js App](https://egghead.io/courses/build-your-first-react-js-application?utm_content=bufferb4bda&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 - [React "Aha" Moments](https://tylermcginnis.com/react-aha-moments/)
+- [Leverage New Features of React 16](https://egghead.io/courses/leverage-new-features-of-react-16)
 
 ## Reference
 - http://reactcheatsheet.com/
