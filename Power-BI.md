@@ -15,6 +15,11 @@
 ## OData
 - [Connect to OData feeds in Power BI Desktop](https://powerbi.microsoft.com/en-us/integrations/odata/)
 
+## Custom Visuals
+- [Extend Power BI with custom visuals](https://powerbi.microsoft.com/en-us/custom-visuals/)
+- [Documentation for creating visuals for Power BI](https://github.com/Microsoft/PowerBI-Visuals)
+- [AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals&page=1&src=office)
+  - [Visio visual](https://appsource.microsoft.com/en-us/product/power-bi-visuals/WA104381132?src=office&tab=Overview)
 ## Videos
 - [Getting Started with Power BI](https://www.pluralsight.com/courses/getting-started-power-bi)
 - [Microsoft Power BI - Youtube](https://www.youtube.com/channel/UCy--PYvwBwAeuYaR8JLmrfg)
