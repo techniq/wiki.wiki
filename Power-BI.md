@@ -23,7 +23,7 @@
   - [Visio visual](https://appsource.microsoft.com/en-us/product/power-bi-visuals/WA104381132?src=office&tab=Overview)
 
 ## Embedding
-- https://github.com/Microsoft/PowerBI-React - Power BI for React JS will allow developers to easily embed Power BI components into their own applications.
+- [Microsoft/PowerBI-React](https://github.com/Microsoft/PowerBI-React) - Power BI for React JS will allow developers to easily embed Power BI components into their own applications.
 
 ## Videos
 - [Getting Started with Power BI](https://www.pluralsight.com/courses/getting-started-power-bi)
