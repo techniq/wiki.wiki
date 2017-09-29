@@ -225,6 +225,27 @@ function getParameterByName(name, url) {
 copy(unescape(window.location.href))
 ```
 
+### Tiny URL parser using the DOM:
+```js
+const parser = document.createElement('a');
+
+const url = {
+	parse(url) {
+  	parser.href = url;
+    let out = {};
+    let props = 'username password host hostname port protocol origin pathname search hash'.split(' ');
+    for (let i=props.length; i--; ) out[props[i]] = parser[props[i]];
+    return out;
+  },
+  stringify(obj) {
+  	parser.href = '';
+  	for (let i in obj) parser[i] = obj;
+    return parser.href;
+  }
+};
+```
+- See: https://jsfiddle.net/developit/5uajz1hw/
+
 ## Easing functions
 - http://codepen.io/techniq/pen/ZGBNqB
 
