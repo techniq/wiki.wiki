@@ -267,6 +267,12 @@ function uuid() {
 console.log(uuid());
 ```
 
+## Memoizing
+- https://planttheidea.github.io/moize/index.html
+
+## Debouncing
+- https://lodash.com/docs/4.17.4#debounce
+
 
 ## See also
 - https://github.com/you-dont-need/You-Dont-Need-Lodash-Underscore
