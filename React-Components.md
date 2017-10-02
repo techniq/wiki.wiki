@@ -71,6 +71,7 @@
 - https://github.com/yahoo/react-stickynode
 - https://github.com/KyleAMathews/react-headroom
 - https://github.com/fisshy/react-scroll
+- https://github.com/researchgate/react-intersection-observer
 
 ## Input
 - https://github.com/prometheusresearch/react-forms
