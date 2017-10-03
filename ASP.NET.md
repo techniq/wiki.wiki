@@ -17,6 +17,7 @@
 ### Identity Server
 - http://identityserver.io/
 - http://identityserver4.readthedocs.io/
+- [Getting Started with IdentityServer 4](https://www.scottbrady91.com/Identity-Server/Getting-Started-with-IdentityServer-4)
 - [Extending IdentityServer4 with WS-Federation Support](https://leastprivilege.com/2017/03/03/extending-identityserver4-with-ws-federation-support/)
 - [Why does my Authorize Attribute not work?](https://leastprivilege.com/2016/08/21/why-does-my-authorize-attribute-not-work/)
 - [2.0 breaking changes list](https://github.com/IdentityServer/IdentityServer4/issues/1057)
