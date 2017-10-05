@@ -138,6 +138,53 @@ arr.reduce((result, item, index) => {
 - See: https://stackoverflow.com/questions/8495687/split-array-into-chunks
 - See: [Lodash#chunk](https://lodash.com/docs/4.17.4#chunk)
 
+## Unflatten
+```js
+export default function unflatten(
+  arr,
+  {
+    idProp = 'name',
+    parentProp = 'parent',
+    childrenProp = 'children',
+    removeParent = true,
+    maxDepth = -1
+  } = {}
+) {
+  let root = null;
+  const childrenByParent = arr.reduce((result, item) => {
+    if (parentProp in item && item[parentProp]) {
+      if (!(item[parentProp] in result)) {
+        result[item[parentProp]] = [];
+      }
+      result[item[parentProp]].push(item);
+    } else {
+      // TODO: Handle more than 1 root (null parent)?
+      root = item;
+    }
+
+    return result;
+  }, {});
+
+  function processNode(node, depth = 0) {
+    const id = node[idProp];
+    node[childrenProp] = childrenByParent[id];
+
+    if (node[childrenProp] && (maxDepth < 0 || depth + 1 < maxDepth)) {
+      node[childrenProp].map(c => processNode(c, depth + 1));
+    }
+
+    if (removeParent) {
+      delete node[parentProp];
+    }
+
+    return node;
+  }
+  processNode(root);
+
+  return root;
+}
+```
+
 ## Boolean
 ### Convert JSON boolean strings ("true"/"false") to boolean values
 
