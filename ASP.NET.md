@@ -30,7 +30,7 @@
 - https://github.com/openiddict/openiddict-core
 
 ### Tools
-- - [OpenID Connect Playground](https://openidconnect.net/)
+- [OpenID Connect Playground](https://openidconnect.net/)
 
 ## Authorization
 ### General
