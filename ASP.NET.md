@@ -43,6 +43,7 @@
 ## Configuration
 - [Configuration in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration?tabs=basicconfiguration)
 - [Safe storage of app secrets during development in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets?tabs=visual-studio)
+- [Keeping Secrets in ASP.NET Core](http://www.blinkingcaret.com/2017/06/21/keeping-secrets-in-asp-net-core/)
 
 ## Deprecated
 ### dnvm
