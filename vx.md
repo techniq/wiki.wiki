@@ -56,6 +56,36 @@
 
 ### Time 
 - https://github.com/flrs/visavail
+- https://vega.github.io/vega/examples/timelines/
 
 ### Annotation
 - [d3-annotation: Encircling Example](https://bl.ocks.org/susielu/24ad9f80b9b681ce967f6005a03384f3)
+
+### Matrix
+- https://vega.github.io/vega/examples/reorderable-matrix/
+
+### Word cloud
+- https://vega.github.io/vega/examples/word-cloud/
+
+### Beeswarm
+- https://vega.github.io/vega/examples/beeswarm-plot/
+
+### Heatmap
+- https://vega.github.io/vega/examples/heatmap/
+- https://vega.github.io/vega/examples/annual-temperature/
+
+### Brush
+- https://vega.github.io/vega/examples/overview-plus-detail/
+- https://vega.github.io/vega/examples/brushing-scatter-plots/
+
+### Crossfilter
+- https://vega.github.io/vega/examples/crossfilter-flights/
+
+### Zoom
+- https://vega.github.io/vega/examples/zoomable-scatter-plot/
+
+### Interactive Legend
+- https://vega.github.io/vega/examples/interactive-legend/
+
+### Transitions
+- https://mbostock.github.io/d3/talk/20111116/#11
