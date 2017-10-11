@@ -27,6 +27,7 @@
 - Need to create a `<Partition />` for d3-hierarchy [partition](https://github.com/d3/d3-hierarchy#partition)
 - [Sunburst Partition](https://bl.ocks.org/mbostock/4063423)
   - [Zoomable Sunburst](https://bl.ocks.org/mbostock/4348373)
+    - https://bl.ocks.org/maybelinot/5552606564ef37b5de7e47ed2b7dc099
     - https://www.jasondavies.com/coffee-wheel/
   - https://bl.ocks.org/kerryrodden/7090426
 - http://vizuly.io/product/sunburst/
