@@ -32,6 +32,7 @@
 - http://vizuly.io/product/sunburst/
 - http://mbostock.github.io/d3/talk/20111018/partition.html
 - https://github.com/nicgirault/circosJS
+- https://bl.ocks.org/mbostock/1005873
 
 ### Treemap (Enclosure diagram)
 - Need to create a `<Treemap />` for d3-hierarchy [treemap](https://github.com/d3/d3-hierarchy#treemap)
