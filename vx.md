@@ -29,6 +29,7 @@
 - https://bl.ocks.org/mbostock/4063530
 - http://mbostock.github.io/d3/talk/20111116/pack-hierarchy.html
 - https://www.visualcinnamon.com/occupations
+- [Rainbow pack](https://bl.ocks.org/mbostock/b07f8ae91c5e9e45719c)
 
 ### Sankey
 - https://github.com/d3/d3-sankey
