@@ -25,6 +25,7 @@
   - https://bl.ocks.org/tlfrd/3dedf0369f7d67843be17961550218d9
 - https://bl.ocks.org/mbostock/1093025
 - [Dendrogram + Grouped Horizontal Bar Chart](https://bl.ocks.org/dahis39/f28369f0b17b456ac2f1fa9b937c5002)
+- [D3.js Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing.](http://bl.ocks.org/robschmuecker/7880033O)
 
 ### Partition (Adjacency diagram)
 - Need to create a `<Partition />` for d3-hierarchy [partition](https://github.com/d3/d3-hierarchy#partition)
@@ -68,6 +69,7 @@
 - http://vizuly.io/product/stream-diagram/
 
 ### Time 
+- gantt, swimlane, ...
 - https://github.com/jiahuang/d3-timeline
 - https://github.com/flrs/visavail
 - https://vega.github.io/vega/examples/timelines/
@@ -75,12 +77,14 @@
 - https://developers.google.com/chart/interactive/docs/gallery/ganttchart
 - http://madscript.com/react-timesheet/
 - https://github.com/d-band/gantt
+- http://www.orbifold.net/DataViz/d3/best/Timeline%20III.html
 
 ### Annotation
 - [d3-annotation: Encircling Example](https://bl.ocks.org/susielu/24ad9f80b9b681ce967f6005a03384f3)
 
 ### Matrix
 - https://vega.github.io/vega/examples/reorderable-matrix/
+- https://bost.ocks.org/mike/miserables/
 
 ### Word cloud
 - https://vega.github.io/vega/examples/word-cloud/
@@ -92,6 +96,7 @@
 - https://vega.github.io/vega/examples/heatmap/
 - https://vega.github.io/vega/examples/annual-temperature/
 - http://bl.ocks.org/oyyd/859fafc8122977a3afd6
+- https://github.com/WZBSocialScienceCenter/d3-balloon
 
 ### Brush
 - https://vega.github.io/vega/examples/overview-plus-detail/
@@ -111,3 +116,20 @@
 
 ### Waterfall
 - http://andreaferretti.github.io/paths-js-react-demo/
+
+### Gauge / Progress
+- https://codepen.io/dabrorius/pen/dWmOgB
+- http://bl.ocks.org/msqr/3202712
+- http://bl.ocks.org/ameyms/9184728
+
+### Box plot
+- https://bl.ocks.org/mbostock/4061502
+
+### Bullet charts
+- https://bl.ocks.org/mbostock/4061961
+
+### Maps
+- http://mbostock.github.io/d3/talk/20111116/airports.html
+
+### Voronoi
+- http://bl.ocks.org/njvack/1405439
