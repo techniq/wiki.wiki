@@ -25,7 +25,7 @@
   - https://bl.ocks.org/tlfrd/3dedf0369f7d67843be17961550218d9
 - https://bl.ocks.org/mbostock/1093025
 - [Dendrogram + Grouped Horizontal Bar Chart](https://bl.ocks.org/dahis39/f28369f0b17b456ac2f1fa9b937c5002)
-- [D3.js Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing.](http://bl.ocks.org/robschmuecker/7880033O)
+- [D3.js Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing.](http://bl.ocks.org/robschmuecker/7880033)
 
 ### Partition (Adjacency diagram)
 - Need to create a `<Partition />` for d3-hierarchy [partition](https://github.com/d3/d3-hierarchy#partition)
