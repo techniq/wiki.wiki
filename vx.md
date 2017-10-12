@@ -66,9 +66,13 @@
 - http://vizuly.io/product/stream-diagram/
 
 ### Time 
+- https://github.com/jiahuang/d3-timeline
 - https://github.com/flrs/visavail
 - https://vega.github.io/vega/examples/timelines/
 - https://github.com/commodityvectors/d3-timeline
+- https://developers.google.com/chart/interactive/docs/gallery/ganttchart
+- http://madscript.com/react-timesheet/
+- https://github.com/d-band/gantt
 
 ### Annotation
 - [d3-annotation: Encircling Example](https://bl.ocks.org/susielu/24ad9f80b9b681ce967f6005a03384f3)
@@ -102,3 +106,6 @@
 
 ### Transitions
 - https://mbostock.github.io/d3/talk/20111116/#11
+
+### Waterfall
+- http://andreaferretti.github.io/paths-js-react-demo/
