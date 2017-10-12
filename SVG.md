@@ -35,6 +35,7 @@ Videos
 - [Cubic Bézier Curve](http://blogs.sitepointstatic.com/examples/tech/svg-curves/cubic-curve.html)
 - [SVG Path Builder](http://codepen.io/anthonydugois/full/mewdyZ)
 - [SVG Path Mini-Language](https://www.dashingd3js.com/svg-paths-and-d3js#svg-mini-language-div)
+- [SVG Path Lines](https://roadtolarissa.com/blog/2015/02/22/svg-path-strings/)
 
 ### Filters
 #### Dropshadow
