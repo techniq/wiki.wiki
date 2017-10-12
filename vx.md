@@ -56,6 +56,12 @@
 - https://bost.ocks.org/mike/sankey/
 - http://bl.ocks.org/NPashaP/cd80ab54c52f80c4d84cad0ba9da72c2
 
+### Chord
+- https://github.com/d3/d3-chord
+- https://bl.ocks.org/mbostock/4062006
+- https://bl.ocks.org/mbostock/1046712
+- https://www.visualcinnamon.com/2014/12/using-data-storytelling-with-chord.html
+
 ### Stream Diagram
 - http://vizuly.io/product/stream-diagram/
 
@@ -78,6 +84,7 @@
 ### Heatmap
 - https://vega.github.io/vega/examples/heatmap/
 - https://vega.github.io/vega/examples/annual-temperature/
+- http://bl.ocks.org/oyyd/859fafc8122977a3afd6
 
 ### Brush
 - https://vega.github.io/vega/examples/overview-plus-detail/
