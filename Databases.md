@@ -600,3 +600,4 @@ select extract(year from some_column) from some_table
 - [Generating a histogram from column values in a database](https://stackoverflow.com/questions/485409/generating-a-histogram-from-column-values-in-a-database)
 - [Creating a Histogram in SQL](http://www.wagonhq.com/sql-tutorial/creating-a-histogram-sql)
 - [Binning SQL Server Data to Reduce Column Cardinality](https://www.mssqltips.com/sqlservertip/4161/binning-sql-server-data-to-reduce-column-cardinality/)
+- [Getting data for histogram plot](https://stackoverflow.com/questions/1764881/getting-data-for-histogram-plot)
