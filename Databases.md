@@ -592,3 +592,10 @@ order by column_name asc
 ```sql
 select extract(year from some_column) from some_table
 ```
+
+## Examples
+### Histograms
+- [How to build a histogram in T-SQL](https://sqlsunday.com/2014/09/14/histogram-in-t-sql/)
+- [High-Performance Statistical Queries in SQL: Part 1 – Calculating Frequencies and Histograms](https://academy.vertabelo.com/blog/high-performance-statistical-queries-sql-part-1-calculating-frequencies-histograms/)
+- [Generating a histogram from column values in a database](https://stackoverflow.com/questions/485409/generating-a-histogram-from-column-values-in-a-database)
+- [Creating a Histogram in SQL](http://www.wagonhq.com/sql-tutorial/creating-a-histogram-sql)
