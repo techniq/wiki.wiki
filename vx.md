@@ -68,6 +68,7 @@
 ### Time 
 - https://github.com/flrs/visavail
 - https://vega.github.io/vega/examples/timelines/
+- https://github.com/commodityvectors/d3-timeline
 
 ### Annotation
 - [d3-annotation: Encircling Example](https://bl.ocks.org/susielu/24ad9f80b9b681ce967f6005a03384f3)
