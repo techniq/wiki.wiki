@@ -599,3 +599,4 @@ select extract(year from some_column) from some_table
 - [High-Performance Statistical Queries in SQL: Part 1 – Calculating Frequencies and Histograms](https://academy.vertabelo.com/blog/high-performance-statistical-queries-sql-part-1-calculating-frequencies-histograms/)
 - [Generating a histogram from column values in a database](https://stackoverflow.com/questions/485409/generating-a-histogram-from-column-values-in-a-database)
 - [Creating a Histogram in SQL](http://www.wagonhq.com/sql-tutorial/creating-a-histogram-sql)
+- [Binning SQL Server Data to Reduce Column Cardinality](https://www.mssqltips.com/sqlservertip/4161/binning-sql-server-data-to-reduce-column-cardinality/)
