@@ -121,6 +121,7 @@
 - https://codepen.io/dabrorius/pen/dWmOgB
 - http://bl.ocks.org/msqr/3202712
 - http://bl.ocks.org/ameyms/9184728
+- https://codepen.io/shellbryson/pen/KzaKLe
 
 ### Box plot
 - https://bl.ocks.org/mbostock/4061502
