@@ -8,24 +8,24 @@
 - https://swimlane.github.io/ngx-charts/#/ngx-charts/
 
 ### Tree (Node-link diagram)
-- [Search Collapsible Tree](https://bl.ocks.org/jjzieve/a743242f46321491a950)
-- http://vizuly.io/product/weighted-tree/?demo=d3js
-- https://vega.github.io/vega/examples/radial-tree-layout/
-  - Support orthogonal and curve links
-    - https://stackoverflow.com/questions/10247800/tree-dendrogram-with-elbow-connectors-in-d3
-    - http://bl.ocks.org/emmasaunders/5a3ec2a4dd08e12d87b4d3959df7d897
-    - https://bl.ocks.org/mbostock/4600693
-    - http://bl.ocks.org/goodmami/fd03b250588e1e1143bd
-  - Interactive example with extent, radius, etc
-- Bracket
-  - http://bl.ocks.org/jdarling/2503502
-  - https://bl.ocks.org/aparedes/2c2f0dac6100b2b668e9886f39c14725
-  - http://bl.ocks.org/jdarling/2503502
+- [ ] [Search Collapsible Tree](https://bl.ocks.org/jjzieve/a743242f46321491a950)
+- [ ] http://vizuly.io/product/weighted-tree/?demo=d3js
+- [ ] https://vega.github.io/vega/examples/radial-tree-layout/
+  - [ ] Support orthogonal and curve links
+    - [ ] https://stackoverflow.com/questions/10247800/tree-dendrogram-with-elbow-connectors-in-d3
+    - [ ] http://bl.ocks.org/emmasaunders/5a3ec2a4dd08e12d87b4d3959df7d897
+    - [ ] https://bl.ocks.org/mbostock/4600693
+    - [ ] http://bl.ocks.org/goodmami/fd03b250588e1e1143bd
+  - [ ] Interactive example with extent, radius, etc
+- [ ] Bracket
+  - [ ] http://bl.ocks.org/jdarling/2503502
+  - [ ] https://bl.ocks.org/aparedes/2c2f0dac6100b2b668e9886f39c14725
+  - [ ] http://bl.ocks.org/jdarling/2503502
 - Elbows
-  - https://bl.ocks.org/tlfrd/3dedf0369f7d67843be17961550218d9
-- https://bl.ocks.org/mbostock/1093025
-- [Dendrogram + Grouped Horizontal Bar Chart](https://bl.ocks.org/dahis39/f28369f0b17b456ac2f1fa9b937c5002)
-- [D3.js Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing.](http://bl.ocks.org/robschmuecker/7880033)
+  - [ ] https://bl.ocks.org/tlfrd/3dedf0369f7d67843be17961550218d9
+- [ ] https://bl.ocks.org/mbostock/1093025
+- [ ] [Dendrogram + Grouped Horizontal Bar Chart](https://bl.ocks.org/dahis39/f28369f0b17b456ac2f1fa9b937c5002)
+- [ ] [D3.js Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing.](http://bl.ocks.org/robschmuecker/7880033)
 
 ### Partition (Adjacency diagram)
 - Need to create a `<Partition />` for d3-hierarchy [partition](https://github.com/d3/d3-hierarchy#partition)
