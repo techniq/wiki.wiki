@@ -21,6 +21,7 @@
 - [Extending IdentityServer4 with WS-Federation Support](https://leastprivilege.com/2017/03/03/extending-identityserver4-with-ws-federation-support/)
 - [Why does my Authorize Attribute not work?](https://leastprivilege.com/2016/08/21/why-does-my-authorize-attribute-not-work/)
 - [2.0 breaking changes list](https://github.com/IdentityServer/IdentityServer4/issues/1057)
+- https://github.com/openid/AppAuth-JS
 
 #### Videos
 - [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
