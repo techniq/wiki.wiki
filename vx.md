@@ -113,6 +113,7 @@
 
 ### Transitions
 - https://mbostock.github.io/d3/talk/20111116/#11
+- [Scatter Plot with Menus](http://bl.ocks.org/curran/8c131a74b85d0bb0246233de2cff3f52)
 
 ### Waterfall
 - http://andreaferretti.github.io/paths-js-react-demo/
