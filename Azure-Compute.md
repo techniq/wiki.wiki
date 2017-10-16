@@ -1,4 +1,5 @@
 ## Virtual Machines
+- [Sizes for Windows virtual machines in Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sizes)
 - [Sizing & Pricing Virtual Machines in Azure](https://vincentlauzon.com/2017/03/29/sizing-pricing-virtual-machines-in-azure/)
 - http://azureprice.net/
 
