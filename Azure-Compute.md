@@ -1,3 +1,6 @@
+## Virtual Machines
+- [Sizing & Pricing Virtual Machines in Azure](https://vincentlauzon.com/2017/03/29/sizing-pricing-virtual-machines-in-azure/)
+
 ## App Service
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/app-service/)
 - [Sandbox](https://github.com/projectkudu/kudu/wiki/Azure-Web-App-sandbox)
