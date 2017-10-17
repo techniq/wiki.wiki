@@ -118,9 +118,11 @@
 - [Scatter Plot with Menus](http://bl.ocks.org/curran/8c131a74b85d0bb0246233de2cff3f52)
 - [D3 Scatterplot (Animations)](http://bl.ocks.org/WilliamQLiu/bd12f73d0b79d70bfbae)
 - [Hierarchical Bar Chart](https://bl.ocks.org/mbostock/1283663)
+- [Text Transition I](https://bl.ocks.org/mbostock/7004f92cac972edef365)
 
 ### Waterfall
 - http://andreaferretti.github.io/paths-js-react-demo/
+- [Waterfall](https://bl.ocks.org/mbostock/c957dc9c1f8a0bae58d5)
 
 ### Gauge / Progress
 - https://codepen.io/dabrorius/pen/dWmOgB
@@ -151,3 +153,5 @@
 - https://bocoup.com/blog/smoothly-animate-thousands-of-points-with-html5-canvas-and-d3
 - https://codepen.io/clindsey/post/animating-svg-charts-built-with-react-and-d3
 - http://blockbuilder.org/denjn5/00a57e89c67906897b6eede56219170e
+- [Polar Clock II](https://bl.ocks.org/mbostock/b89c89ec6b58435956a1)
+- [Polar Clock III](https://bl.ocks.org/mbostock/c150b717e18d387e1b98)
