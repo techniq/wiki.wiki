@@ -101,12 +101,14 @@
 ### Brush
 - https://vega.github.io/vega/examples/overview-plus-detail/
 - https://vega.github.io/vega/examples/brushing-scatter-plots/
+- [Brush & Zoom II](https://bl.ocks.org/mbostock/f48fcdb929a620ed97877e4678ab15e6)
 
 ### Crossfilter
 - https://vega.github.io/vega/examples/crossfilter-flights/
 
 ### Zoom
 - https://vega.github.io/vega/examples/zoomable-scatter-plot/
+- [Zoom Transitions](https://bl.ocks.org/mbostock/b783fbb2e673561d214e09c7fb5cedee)
 
 ### Interactive Legend
 - https://vega.github.io/vega/examples/interactive-legend/
