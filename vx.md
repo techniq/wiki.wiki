@@ -156,6 +156,7 @@
 - [Animated textPath](https://bl.ocks.org/mbostock/3151228)
 
 ### react-move
+- https://sghall.github.io/resonance/#/redux-examples/states-by-age
 - https://bl.ocks.org/herrstucki/27dc76b6f8411b4725bb
 - https://bocoup.com/blog/smoothly-animate-thousands-of-points-with-html5-canvas-and-d3
 - https://codepen.io/clindsey/post/animating-svg-charts-built-with-react-and-d3
