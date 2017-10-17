@@ -114,6 +114,7 @@
 ### Transitions
 - https://mbostock.github.io/d3/talk/20111116/#11
 - [Scatter Plot with Menus](http://bl.ocks.org/curran/8c131a74b85d0bb0246233de2cff3f52)
+- [D3 Scatterplot (Animations)](http://bl.ocks.org/WilliamQLiu/bd12f73d0b79d70bfbae)
 - [Hierarchical Bar Chart](https://bl.ocks.org/mbostock/1283663)
 
 ### Waterfall
@@ -142,3 +143,6 @@
 
 ### react-move
 - https://bl.ocks.org/herrstucki/27dc76b6f8411b4725bb
+- https://bocoup.com/blog/smoothly-animate-thousands-of-points-with-html5-canvas-and-d3
+- https://codepen.io/clindsey/post/animating-svg-charts-built-with-react-and-d3
+- http://blockbuilder.org/denjn5/00a57e89c67906897b6eede56219170e
