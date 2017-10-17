@@ -21,6 +21,8 @@
   - [ ] http://bl.ocks.org/jdarling/2503502
   - [ ] https://bl.ocks.org/aparedes/2c2f0dac6100b2b668e9886f39c14725
   - [ ] http://bl.ocks.org/jdarling/2503502
+  - [ ] https://bl.ocks.org/mbostock/2966094
+  - [ ] (https://bl.ocks.org/mbostock/2429963
 - Elbows
   - [ ] https://bl.ocks.org/tlfrd/3dedf0369f7d67843be17961550218d9
 - [ ] https://bl.ocks.org/mbostock/1093025
@@ -119,6 +121,7 @@
 - [D3 Scatterplot (Animations)](http://bl.ocks.org/WilliamQLiu/bd12f73d0b79d70bfbae)
 - [Hierarchical Bar Chart](https://bl.ocks.org/mbostock/1283663)
 - [Text Transition I](https://bl.ocks.org/mbostock/7004f92cac972edef365)
+- [Donut Transitions](https://bl.ocks.org/mbostock/4341417)
 
 ### Waterfall
 - http://andreaferretti.github.io/paths-js-react-demo/
@@ -148,6 +151,10 @@
 ### Radial Stack Bar
 - [Radial Stacked Bar](https://bl.ocks.org/mbostock/6fead6d1378d6df5ae77bb6a719afcb2)
 
+### Text
+- [Text Along a Path](https://bl.ocks.org/mbostock/2565344)
+- [Animated textPath](https://bl.ocks.org/mbostock/3151228)
+
 ### react-move
 - https://bl.ocks.org/herrstucki/27dc76b6f8411b4725bb
 - https://bocoup.com/blog/smoothly-animate-thousands-of-points-with-html5-canvas-and-d3
@@ -155,3 +162,6 @@
 - http://blockbuilder.org/denjn5/00a57e89c67906897b6eede56219170e
 - [Polar Clock II](https://bl.ocks.org/mbostock/b89c89ec6b58435956a1)
 - [Polar Clock III](https://bl.ocks.org/mbostock/c150b717e18d387e1b98)
+- [The Amazing Pie](https://bl.ocks.org/mbostock/4341574)
+- [Manual Axis Interpolation](https://bl.ocks.org/mbostock/2983699)
+- https://bl.ocks.org/mbostock/999346
