@@ -62,6 +62,7 @@
 
 ### Chord
 - https://github.com/d3/d3-chord
+https://github.com/nbremer/d3-loom
 - https://bl.ocks.org/mbostock/4062006
 - https://bl.ocks.org/mbostock/1046712
 - https://www.visualcinnamon.com/2014/12/using-data-storytelling-with-chord.html
