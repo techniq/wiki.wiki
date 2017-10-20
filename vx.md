@@ -66,6 +66,7 @@ https://github.com/nbremer/d3-loom
 - https://bl.ocks.org/mbostock/4062006
 - https://bl.ocks.org/mbostock/1046712
 - https://www.visualcinnamon.com/2014/12/using-data-storytelling-with-chord.html
+- https://www.visualcinnamon.com/2016/06/orientation-gradient-d3-chord-diagram.html
 
 ### Stream Diagram
 - http://vizuly.io/product/stream-diagram/
