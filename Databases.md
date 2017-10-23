@@ -533,7 +533,7 @@ SHOW CREATE TABLE "table_name"
 - http://www.c-sharpcorner.com/article/50-important-queries-in-sql-server/
 ### Delete duplicates
 ```sql
-DLETE from someTable
+DELETE from someTable
 where id in (
   select id from (
     select
