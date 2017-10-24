@@ -22,6 +22,10 @@
 - [AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals&page=1&src=office)
   - [Visio visual](https://appsource.microsoft.com/en-us/product/power-bi-visuals/WA104381132?src=office&tab=Overview)
 
+## Data Gateway
+- [Connecting to on-premises data sources with Azure On-premises Data Gateway](https://docs.microsoft.com/en-us/azure/analysis-services/analysis-services-gateway)
+- [On-premises data gateway support for Azure Analysis Services](https://azure.microsoft.com/en-us/blog/on-premises-data-gateway-support-for-azure-analysis-services/)
+
 ## Embedding
 - [Microsoft/PowerBI-React](https://github.com/Microsoft/PowerBI-React) - Power BI for React JS will allow developers to easily embed Power BI components into their own applications.
 
