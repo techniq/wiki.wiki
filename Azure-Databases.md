@@ -4,6 +4,7 @@
 - [The ongoing scourge that is SQL injection and Azure’s new SQL Database Threat Detection](https://www.troyhunt.com/the-ongoing-scourge-that-is-sql/)
 - [Elastic queries](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-elastic-query-overview)
 - [Sync data](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-get-started-sql-data-sync)
+- [SQL Server Business Intelligence in Azure Virtual Machines](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/sqlclassic/virtual-machines-windows-classic-ps-sql-bi)
 
 ## MySQL
 ### Options 
