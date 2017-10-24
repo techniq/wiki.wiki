@@ -1,2 +1,5 @@
+## General
+- [Little UI Details](https://twitter.com/i/moments/880688233641848832)
+
 ## Fonts
 - [Canva’s Ultimate Guide to Font Pairing](https://designschool.canva.com/blog/the-ultimate-guide-to-font-pairing/)
