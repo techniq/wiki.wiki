@@ -93,6 +93,25 @@ function groupBy(arr, propName) {
 }
 ```
 
+### Group by multiple properties
+```js
+var list = [
+  { user_id: 301, alert_id: 199, deal_id: 32243 },
+  { user_id: 301, alert_id: 200, deal_id: 32243 },
+  { user_id: 301, alert_id: 200, deal_id: 107293 },
+  { user_id: 301, alert_id: 200, deal_id: 277470 }
+];
+
+var groups = _.groupBy(list, value => `${value.user_id}#${value.alert_id}`);
+
+var data = Object.keys(groups).map(key => ({
+  user_id: groups[key][0].user_id,
+  alert_id: groups[key][0].alert_id,
+  deals: groups[key].map(g => g.deal_id)
+}));
+```
+- https://stackoverflow.com/questions/25550624/group-by-multiple-values-underscore-js-but-keep-the-keys-and-values
+
 ### Sort array of objects by property
 ```js
 arr.sort((a,b) => (a.prop > b.prop) ? 1 : (a.prop < b.prop ) ? -1 : 0); 
