@@ -525,6 +525,10 @@ timeouts - http://dba.stackexchange.com/questions/1558/how-long-is-too-long-for-
 SHOW CREATE TABLE "table_name"
 ```
 
+### Pivot table
+- [Pivot Tables in MySQL](http://codingsight.com/pivot-tables-in-mysql/)
+- [how to rotate rows into columns in MySQL](http://onlybluefeet.com/2015/01/18/how-to-rotate-rows-into-columns-in-mysql/)
+
 ### Reference
 - https://en.wikibooks.org/wiki/MySQL/CheatSheet
 - http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
