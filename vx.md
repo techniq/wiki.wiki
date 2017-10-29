@@ -173,3 +173,6 @@ https://github.com/nbremer/d3-loom
 - [Manual Axis Interpolation](https://bl.ocks.org/mbostock/2983699)
 - https://bl.ocks.org/mbostock/999346
 - http://bl.ocks.org/bycoffe/c3849a0b15234d7e32fc
+
+### vx-mock-data
+- https://raw.githubusercontent.com/vega/ipyvega/master/notebooks/cars.json
