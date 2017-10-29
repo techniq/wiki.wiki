@@ -144,6 +144,7 @@ https://github.com/nbremer/d3-loom
 
 ### Maps
 - http://mbostock.github.io/d3/talk/20111116/airports.html
+- https://bl.ocks.org/mbostock/5731578
 
 ### Voronoi
 - http://bl.ocks.org/njvack/1405439
@@ -171,3 +172,4 @@ https://github.com/nbremer/d3-loom
 - [The Amazing Pie](https://bl.ocks.org/mbostock/4341574)
 - [Manual Axis Interpolation](https://bl.ocks.org/mbostock/2983699)
 - https://bl.ocks.org/mbostock/999346
+- http://bl.ocks.org/bycoffe/c3849a0b15234d7e32fc
