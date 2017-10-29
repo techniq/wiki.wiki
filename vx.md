@@ -151,15 +151,14 @@ https://github.com/nbremer/d3-loom
 ### Pie
 - https://bl.ocks.org/mbostock/1346410
 
-### Radial Stack Bar
+### Radial
+- [Radial Plot](https://bl.ocks.org/mbostock/4583749)
 - [Radial Stacked Bar](https://bl.ocks.org/mbostock/6fead6d1378d6df5ae77bb6a719afcb2)
+- https://github.com/vasturiano/d3-radial-axis
 
 ### Text
 - [Text Along a Path](https://bl.ocks.org/mbostock/2565344)
 - [Animated textPath](https://bl.ocks.org/mbostock/3151228)
-
-### radial axis
-- https://github.com/vasturiano/d3-radial-axis
 
 ### react-move
 - https://sghall.github.io/resonance/#/redux-examples/states-by-age
