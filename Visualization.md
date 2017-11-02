@@ -5,3 +5,6 @@
 - [Data Visualization 101](https://medium.com/@simranj3/data-visualization-101-5be767ad92b0)
 - [Data Visualization 101: How to Choose the Right Chart or Graph for Your Data](https://blog.hubspot.com/marketing/data-visualization-choosing-chart)
 - [Why you shouldn’t use pie charts - Tips for better data visualization](https://blog.funnel.io/why-we-dont-use-pie-charts-and-some-tips-on-better-data-visualizations)
+
+## Articles
+- http://flowingdata.com/
