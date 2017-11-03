@@ -30,5 +30,6 @@
 - [Microsoft/PowerBI-React](https://github.com/Microsoft/PowerBI-React) - Power BI for React JS will allow developers to easily embed Power BI components into their own applications.
 
 ## Videos
+- [Guided Learning](https://powerbi.microsoft.com/en-us/guided-learning/)
 - [Getting Started with Power BI](https://www.pluralsight.com/courses/getting-started-power-bi)
 - [Microsoft Power BI - Youtube](https://www.youtube.com/channel/UCy--PYvwBwAeuYaR8JLmrfg)
