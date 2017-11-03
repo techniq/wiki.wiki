@@ -41,6 +41,8 @@
 - https://datausa.io/
 - https://www.census.gov/data.html
 - http://flowingdata.com/category/statistics/data-sources/
+- https://factfinder.census.gov/faces/nav/jsf/pages/index.xhtml
+- https://github.com/censusreporter/census-api
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
@@ -49,6 +51,7 @@
 - [Learning R Versus d3.js for Visualization](http://flowingdata.com/2016/10/07/learning-r-versus-d3-js-for-visualization/)
 - [Resources for Getting Started with R](http://flowingdata.com/2012/06/04/resources-for-getting-started-with-r/)
 - [Breakout detection in the wild](https://blog.twitter.com/engineering/en_us/a/2014/breakout-detection-in-the-wild.html)
+- http://beakernotebook.com/
 
 ### Other
 - [The Boom of Big Infographics](http://flowingdata.com/2010/05/06/the-boom-of-big-infographics/)
