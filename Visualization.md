@@ -11,6 +11,8 @@
 
 ### Color
 - [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
+- https://carto.com/carto-colors/
+- [i want hue](http://tools.medialab.sciences-po.fr/iwanthue/)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
