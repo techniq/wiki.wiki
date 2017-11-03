@@ -17,14 +17,29 @@
 - [Summary Statistics Tell You Little About the Big Picture](http://flowingdata.com/2017/07/07/small-summary-stats/)
 - [How to Spot Visualization Lies](https://flowingdata.com/2017/02/09/how-to-spot-visualization-lies/)
 - [Getting started with visualization after getting started with visualization](http://flowingdata.com/2013/07/12/getting-started-with-visualization-after-getting-started-with-visualization/)
+- [The Don’ts of Infographic Design](http://flowingdata.com/2011/10/19/the-donts-of-infographic-design/)
+- [5 misconceptions about visualization](http://flowingdata.com/2011/09/23/5-misconceptions-about-visualization/)
+- [7 Basic Rules for Making Charts and Graphs](http://flowingdata.com/2010/07/22/7-basic-rules-for-making-charts-and-graphs/)
+- [Graph Design Rule #1: Check the data](http://flowingdata.com/2010/08/17/rule-1-check-the-data/)
+- [Graph Design Rule #2: Explain your encodings](http://flowingdata.com/2010/08/26/rule-2-explain-your-encodings/)
 
 ### Chart types
 - [How Histograms Work](http://flowingdata.com/2017/06/07/how-histograms-work/)
 - [How to Visualize and Compare Distributions](https://flowingdata.com/2012/05/15/how-to-visualize-and-compare-distributions/)
 - [One Dataset, Visualized 25 Ways](http://flowingdata.com/2017/01/24/one-dataset-visualized-25-ways/)
+- [11 Ways to Visualize Changes Over Time – A Guide](http://flowingdata.com/2010/01/07/11-ways-to-visualize-changes-over-time-a-guide/)
+- [9 Ways to Visualize Proportions – A Guide](http://flowingdata.com/2009/11/25/9-ways-to-visualize-proportions-a-guide/)
+- [How to Read and Use a Box-and-Whisker Plot](http://flowingdata.com/2008/02/15/how-to-read-and-use-a-box-and-whisker-plot/)
 
 ### Data
 - [Resources to Find the Data You Need, 2016 Edition](http://flowingdata.com/2016/11/10/find-the-data-you-need-2016-edition/)
 
 ### R
 - [Learning R Versus d3.js for Visualization](http://flowingdata.com/2016/10/07/learning-r-versus-d3-js-for-visualization/)
+- [Resources for Getting Started with R](http://flowingdata.com/2012/06/04/resources-for-getting-started-with-r/)
+
+### Other
+- [The Boom of Big Infographics](http://flowingdata.com/2010/05/06/the-boom-of-big-infographics/)
+
+## Examples
+- [Jobs Charted by State and Salary](http://flowingdata.com/2014/07/02/jobs-charted-by-state-and-salary/)
