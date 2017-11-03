@@ -37,6 +37,8 @@
 
 ### Data
 - [Resources to Find the Data You Need, 2016 Edition](http://flowingdata.com/2016/11/10/find-the-data-you-need-2016-edition/)
+- http://www.terrapattern.com/
+- https://datausa.io/
 
 ### R
 - [Learning R Versus d3.js for Visualization](http://flowingdata.com/2016/10/07/learning-r-versus-d3-js-for-visualization/)
