@@ -14,6 +14,8 @@
 - https://carto.com/carto-colors/
 - [i want hue](http://tools.medialab.sciences-po.fr/iwanthue/)
 
+- [Textures.js](http://riccardoscalco.github.io/textures/)
+
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
 - [Summary Statistics Tell You Little About the Big Picture](http://flowingdata.com/2017/07/07/small-summary-stats/)
