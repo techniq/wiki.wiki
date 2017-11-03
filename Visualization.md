@@ -25,6 +25,7 @@
 - [7 Basic Rules for Making Charts and Graphs](http://flowingdata.com/2010/07/22/7-basic-rules-for-making-charts-and-graphs/)
 - [Graph Design Rule #1: Check the data](http://flowingdata.com/2010/08/17/rule-1-check-the-data/)
 - [Graph Design Rule #2: Explain your encodings](http://flowingdata.com/2010/08/26/rule-2-explain-your-encodings/)
+- [The Architecture of a Data Visualization](https://medium.com/accurat-studio/the-architecture-of-a-data-visualization-470b807799b4)
 
 ### Chart types
 - [How Histograms Work](http://flowingdata.com/2017/06/07/how-histograms-work/)
