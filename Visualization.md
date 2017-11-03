@@ -43,6 +43,7 @@
 - http://flowingdata.com/category/statistics/data-sources/
 - https://factfinder.census.gov/faces/nav/jsf/pages/index.xhtml
 - https://github.com/censusreporter/census-api
+- https://www.census.gov/data/datasets/2016/demo/popest/counties-detail.html
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
