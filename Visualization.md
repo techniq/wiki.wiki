@@ -51,7 +51,10 @@
 - [Learning R Versus d3.js for Visualization](http://flowingdata.com/2016/10/07/learning-r-versus-d3-js-for-visualization/)
 - [Resources for Getting Started with R](http://flowingdata.com/2012/06/04/resources-for-getting-started-with-r/)
 - [Breakout detection in the wild](https://blog.twitter.com/engineering/en_us/a/2014/breakout-detection-in-the-wild.html)
+
+### Exploration
 - http://beakernotebook.com/
+- https://fathom.info/mirador/
 
 ### Other
 - [The Boom of Big Infographics](http://flowingdata.com/2010/05/06/the-boom-of-big-infographics/)
