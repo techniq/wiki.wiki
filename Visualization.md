@@ -1,13 +1,7 @@
-- http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
-- [Data Visualization – How to Pick the Right Chart Type?](https://eazybi.com/blog/data_visualization_and_chart_types/)
-- [Selecting the right chart type for your data](http://www.fusioncharts.com/charting-best-practices/selecting-the-right-chart/)
-- [Choosing the Right Chart for Your Data](https://www.jetreports.com/2016/12/01/choosing-right-chart-data/)
-- [Data Visualization 101](https://medium.com/@simranj3/data-visualization-101-5be767ad92b0)
-- [Data Visualization 101: How to Choose the Right Chart or Graph for Your Data](https://blog.hubspot.com/marketing/data-visualization-choosing-chart)
-- [Why you shouldn’t use pie charts - Tips for better data visualization](https://blog.funnel.io/why-we-dont-use-pie-charts-and-some-tips-on-better-data-visualizations)
-
 ## Articles
 - http://flowingdata.com/
+- [Data Visualization 101](https://medium.com/@simranj3/data-visualization-101-5be767ad92b0)
+- [Data Visualization 101: How to Choose the Right Chart or Graph for Your Data](https://blog.hubspot.com/marketing/data-visualization-choosing-chart)
 
 ### Color
 - [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
@@ -28,12 +22,17 @@
 - [The Architecture of a Data Visualization](https://medium.com/accurat-studio/the-architecture-of-a-data-visualization-470b807799b4)
 
 ### Chart types
+- http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
+- [Data Visualization – How to Pick the Right Chart Type?](https://eazybi.com/blog/data_visualization_and_chart_types/)
+- [Selecting the right chart type for your data](http://www.fusioncharts.com/charting-best-practices/selecting-the-right-chart/)
+- [Choosing the Right Chart for Your Data](https://www.jetreports.com/2016/12/01/choosing-right-chart-data/)
 - [How Histograms Work](http://flowingdata.com/2017/06/07/how-histograms-work/)
 - [How to Visualize and Compare Distributions](https://flowingdata.com/2012/05/15/how-to-visualize-and-compare-distributions/)
 - [One Dataset, Visualized 25 Ways](http://flowingdata.com/2017/01/24/one-dataset-visualized-25-ways/)
 - [11 Ways to Visualize Changes Over Time – A Guide](http://flowingdata.com/2010/01/07/11-ways-to-visualize-changes-over-time-a-guide/)
 - [9 Ways to Visualize Proportions – A Guide](http://flowingdata.com/2009/11/25/9-ways-to-visualize-proportions-a-guide/)
 - [How to Read and Use a Box-and-Whisker Plot](http://flowingdata.com/2008/02/15/how-to-read-and-use-a-box-and-whisker-plot/)
+- [Why you shouldn’t use pie charts - Tips for better data visualization](https://blog.funnel.io/why-we-dont-use-pie-charts-and-some-tips-on-better-data-visualizations)
 
 ### Data
 - [Resources to Find the Data You Need, 2016 Edition](http://flowingdata.com/2016/11/10/find-the-data-you-need-2016-edition/)
