@@ -3,6 +3,7 @@
 - [SVG Basics—Creating Paths With Curve Commands](http://vanseodesign.com/web-design/svg-paths-curve-commands/)
 - [How to create a radial progress bar with SVG](http://bytes.babbel.com/en/articles/2015-03-19-radial-svg-progressbar.html)
 - [An SVG Primer for Today's Browsers](https://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html)
+- [SVGs beyond mere shapes](https://www.visualcinnamon.com/2016/04/svg-beyond-mere-shapes.html)
 
 Videos
 - [Chris Coyier - The Wonderful World of SVG](https://www.youtube.com/watch?v=tsGa-gcckwY&index=104&list=LL8LsnaSFWksRxzKE_BhIxrw)
