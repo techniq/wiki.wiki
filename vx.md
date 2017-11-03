@@ -182,3 +182,6 @@ https://github.com/nbremer/d3-loom
 
 ### vx-mock-data
 - https://raw.githubusercontent.com/vega/ipyvega/master/notebooks/cars.json
+
+### textures
+- http://riccardoscalco.github.io/textures/
