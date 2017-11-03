@@ -8,3 +8,23 @@
 
 ## Articles
 - http://flowingdata.com/
+
+### Color
+- [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
+
+### Tips
+- [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
+- [Summary Statistics Tell You Little About the Big Picture](http://flowingdata.com/2017/07/07/small-summary-stats/)
+- [How to Spot Visualization Lies](https://flowingdata.com/2017/02/09/how-to-spot-visualization-lies/)
+- [Getting started with visualization after getting started with visualization](http://flowingdata.com/2013/07/12/getting-started-with-visualization-after-getting-started-with-visualization/)
+
+### Chart types
+- [How Histograms Work](http://flowingdata.com/2017/06/07/how-histograms-work/)
+- [How to Visualize and Compare Distributions](https://flowingdata.com/2012/05/15/how-to-visualize-and-compare-distributions/)
+- [One Dataset, Visualized 25 Ways](http://flowingdata.com/2017/01/24/one-dataset-visualized-25-ways/)
+
+### Data
+- [Resources to Find the Data You Need, 2016 Edition](http://flowingdata.com/2016/11/10/find-the-data-you-need-2016-edition/)
+
+### R
+- [Learning R Versus d3.js for Visualization](http://flowingdata.com/2016/10/07/learning-r-versus-d3-js-for-visualization/)
