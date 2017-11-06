@@ -56,7 +56,7 @@
 - https://www.visualcinnamon.com/occupations
 - [Rainbow pack](https://bl.ocks.org/mbostock/b07f8ae91c5e9e45719c)
 
-### Histogram
+### Histogram ([issue](https://github.com/hshoff/vx/issues/187))
 - https://github.com/d3/d3-array/blob/master/README.md#histograms
 - https://bl.ocks.org/mbostock/3048450
 - https://bl.ocks.org/d3noob/96b74d0bd6d11427dd797892551a103c
