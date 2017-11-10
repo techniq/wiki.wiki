@@ -109,6 +109,10 @@ https://github.com/nbremer/d3-loom
 - http://bl.ocks.org/oyyd/859fafc8122977a3afd6
 - https://github.com/WZBSocialScienceCenter/d3-balloon
 
+## Threshold Encoding
+- https://bl.ocks.org/mbostock/3970883
+- https://codepen.io/beacrea/pen/reywxz?editors=0010
+
 ### Brush
 - https://vega.github.io/vega/examples/overview-plus-detail/
 - https://vega.github.io/vega/examples/brushing-scatter-plots/
