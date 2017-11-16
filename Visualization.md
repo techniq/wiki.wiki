@@ -21,6 +21,7 @@
 - [Graph Design Rule #1: Check the data](http://flowingdata.com/2010/08/17/rule-1-check-the-data/)
 - [Graph Design Rule #2: Explain your encodings](http://flowingdata.com/2010/08/26/rule-2-explain-your-encodings/)
 - [The Architecture of a Data Visualization](https://medium.com/accurat-studio/the-architecture-of-a-data-visualization-470b807799b4)
+- [Linear vs. Quadratic Change](https://eagereyes.org/blog/2008/linear-vs-quadratic-change)
 
 ### Chart types
 - http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
