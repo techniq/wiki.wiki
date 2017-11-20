@@ -58,6 +58,7 @@
   - Question 4: How is this organized? uses clustering algorithms
   - Question 5: What should I do now? uses reinforcement learning algorithms
 - [Microsoft Developers Network - Machine Learning](https://www.youtube.com/watch?v=yImW_pN6Vhk)
+- [AI School](https://aischool.microsoft.com/learning-paths?wt.mc_id=AID642788_EML_5311968)
 
 ## Azure Machine Learning
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/machine-learning/)
