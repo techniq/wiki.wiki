@@ -4,6 +4,7 @@
   - [iOS](https://developer.apple.com/library/content/qa/qa1686/_index.html)
   - [Android](https://material.io/guidelines/style/icons.html)
   - [cordova-icon](https://github.com/AlexDisler/cordova-icon) - Automatic icon resizing for Cordova
+- [Customize Splashscreen](https://cordova.apache.org/docs/en/latest/reference/cordova-plugin-splashscreen/)
 
 ## Articles
 - [Create a hosted web app using Apache Cordova](http://taco.visualstudio.com/en-us/docs/create-a-hosted-app/)
