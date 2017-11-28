@@ -28,6 +28,15 @@ cordova run ios
 Set `"homepage": "."` in `package.json`
 - See: https://github.com/facebookincubator/create-react-app/issues/104)
 
+#### Deploy `build` to `www` directory
+Change `build` script:
+```json
+"scripts": {
+  "build": "react-scripts build && cp -r ./build/* ./www",
+}
+```
+- See: https://github.com/facebookincubator/create-react-app/issues/786#issuecomment-249990862
+
 ## Plugins
 ### Open URLs / Apps
 - [cordova-plugin-customurlscheme](https://github.com/EddyVerbruggen/Custom-URL-scheme)
