@@ -1,5 +1,9 @@
 ## Docs
 - [config.xml](https://cordova.apache.org/docs/en/latest/config_ref/)
+- [Customize Icons](https://cordova.apache.org/docs/en/latest/config_ref/images.html)
+  - [iOS](https://developer.apple.com/library/content/qa/qa1686/_index.html)
+  - [Android](https://material.io/guidelines/style/icons.html)
+  - [cordova-icon](https://github.com/AlexDisler/cordova-icon) - Automatic icon resizing for Cordova
 
 ## Articles
 - [Create a hosted web app using Apache Cordova](http://taco.visualstudio.com/en-us/docs/create-a-hosted-app/)
@@ -45,6 +49,10 @@ Change `build` script:
 - https://stackoverflow.com/questions/36318185/how-can-i-allow-a-cordova-6-1-app-to-embed-an-iframe-in-ios-from-a-website
 - https://github.com/jessemonroy650/top-phonegap-mistakes/blob/master/the-whitelist-system.md
 - http://docs.telerik.com/platform/knowledge-base/troubleshooting/troubleshooting-ios-cannot-load-iframe
+
+### iPad Pro
+- http://www.cordovacircus.com/articles/ipad-pro-and-cordova
+- https://stackoverflow.com/questions/35607620/ipad-pro-cordova-app-scaling
 
 ## Plugins
 ### Open URLs / Apps
