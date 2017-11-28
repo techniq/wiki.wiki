@@ -18,6 +18,7 @@ cordova emulate
 cordova emulate ios --target "iPad-Pro--12-9-inch---2nd-generation-, 11.1"
 ```
 
+### Run on device
 ```bash
 cordova run ios
 ```
