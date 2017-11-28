@@ -6,8 +6,12 @@
   - https://github.com/Mikejo5000/CdvaHWA-starter
 
 ## Plugins
+### Open URLs / Apps
 - [cordova-plugin-customurlscheme](https://github.com/EddyVerbruggen/Custom-URL-scheme)
   - Launch your Cordova/PhoneGap app by a Custom URL scheme like mycoolapp://
 - [cordova-plugin-inappbrowser](http://cordova.apache.org/docs/en/7.x/reference/cordova-plugin-inappbrowser/index.html)
 - [cordova-universal-links-plugin](https://github.com/nordnet/cordova-universal-links-plugin)
 - [com.lampa.startapp](https://github.com/lampaa/com.lampa.startapp)
+
+### Push Notifications
+- [phonegap-plugin-push](https://github.com/phonegap/phonegap-plugin-push)
