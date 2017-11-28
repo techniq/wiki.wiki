@@ -16,6 +16,19 @@
 ### Push Notifications
 - [phonegap-plugin-push](https://github.com/phonegap/phonegap-plugin-push)
 
+### Authentication
+- https://github.com/IdentityModel/oidc-client-js
+  - [Cordova / Ionic demo](https://github.com/markphillips100/oidc-cordova-demo)
+
+### iOS
+- [cordova-plugin-wkwebview-engine](https://github.com/apache/cordova-plugin-wkwebview-engine)
+  - Use the WKWebView instead of the default UIWebView, requires iOS 9.0+
+  - See also: [cordova-plugin-ionic-webview](https://github.com/ionic-team/cordova-plugin-ionic-webview)
+    - https://ionicframework.com/docs/wkwebview/
+
+### Bluetooth
+- [cordova-plugin-bluetooth-serial](https://github.com/don/BluetoothSerial)
+
 ### Other
 - [current-device](https://github.com/matthewhudson/current-device)
   - Makes it easy to write conditional CSS and/or JavaScript based on device operating system
