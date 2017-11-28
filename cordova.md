@@ -15,3 +15,7 @@
 
 ### Push Notifications
 - [phonegap-plugin-push](https://github.com/phonegap/phonegap-plugin-push)
+
+### Other
+- [current-device](https://github.com/matthewhudson/current-device)
+  - Makes it easy to write conditional CSS and/or JavaScript based on device operating system
