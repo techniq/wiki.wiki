@@ -5,6 +5,28 @@
 - [Create a hosted web app using Apache Cordova](http://taco.visualstudio.com/en-us/docs/create-a-hosted-app/)
   - https://github.com/Mikejo5000/CdvaHWA-starter
 
+## Tips
+
+### Emulate
+``` bash
+cordova run --emulate
+# or using alias
+cordova emulate
+```
+#### Specific target
+```bash
+cordova emulate ios --target "iPad-Pro--12-9-inch---2nd-generation-, 11.1"
+```
+
+```bash
+cordova run ios
+```
+
+### React
+#### create-react-app support
+Set `"homepage": "."` in `package.json`
+- See: https://github.com/facebookincubator/create-react-app/issues/104)
+
 ## Plugins
 ### Open URLs / Apps
 - [cordova-plugin-customurlscheme](https://github.com/EddyVerbruggen/Custom-URL-scheme)
