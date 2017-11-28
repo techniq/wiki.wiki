@@ -37,6 +37,15 @@ Change `build` script:
 ```
 - See: https://github.com/facebookincubator/create-react-app/issues/786#issuecomment-249990862
 
+#### Other tips
+- https://stackoverflow.com/questions/43336924/cordova-with-create-react-app
+- http://harrymoreno.com/2015/07/14/Deploying-a-React-App-to-Cordova.html
+
+### Whitelist
+- https://stackoverflow.com/questions/36318185/how-can-i-allow-a-cordova-6-1-app-to-embed-an-iframe-in-ios-from-a-website
+- https://github.com/jessemonroy650/top-phonegap-mistakes/blob/master/the-whitelist-system.md
+- http://docs.telerik.com/platform/knowledge-base/troubleshooting/troubleshooting-ios-cannot-load-iframe
+
 ## Plugins
 ### Open URLs / Apps
 - [cordova-plugin-customurlscheme](https://github.com/EddyVerbruggen/Custom-URL-scheme)
