@@ -91,5 +91,6 @@ or
 - [cordova-plugin-bluetooth-serial](https://github.com/don/BluetoothSerial)
 
 ### Other
+- [cordova-plugin-dialogs](https://github.com/apache/cordova-plugin-dialogs)
 - [current-device](https://github.com/matthewhudson/current-device)
   - Makes it easy to write conditional CSS and/or JavaScript based on device operating system
