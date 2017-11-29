@@ -78,6 +78,8 @@ Subproject Path: CordovaLib
 Error: spawn EACCES
 ```
 - `chmod +x platforms/android/gradlew`
+or
+- `chmod +x /Applications/Android\ Studio.app/Contents/gradle/gradle-4.1/bin/gradle`
 
 ### iOS
 - [cordova-plugin-wkwebview-engine](https://github.com/apache/cordova-plugin-wkwebview-engine)
