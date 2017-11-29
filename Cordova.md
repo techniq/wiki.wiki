@@ -70,6 +70,15 @@ Change `build` script:
 - https://github.com/IdentityModel/oidc-client-js
   - [Cordova / Ionic demo](https://github.com/markphillips100/oidc-cordova-demo)
 
+### Android
+#### Errors
+How to fix
+```sh
+Subproject Path: CordovaLib
+Error: spawn EACCES
+```
+- `chmod +x platforms/android/gradlew`
+
 ### iOS
 - [cordova-plugin-wkwebview-engine](https://github.com/apache/cordova-plugin-wkwebview-engine)
   - Use the WKWebView instead of the default UIWebView, requires iOS 9.0+
