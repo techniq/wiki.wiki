@@ -23,6 +23,9 @@ cordova emulate
 cordova emulate ios --target "iPad-Pro--12-9-inch---2nd-generation-, 11.1"
 ```
 
+### Simulate in the browser
+- [cordova-simulate](https://github.com/Microsoft/cordova-simulate)
+
 ### Run on device
 ```bash
 cordova run ios
@@ -92,10 +95,23 @@ or
   - https://github.com/mahoo66/ManifoldCordova/tree/v0.3.2-development
   - https://github.com/danzel/ManifoldCordova
 
-### Bluetooth
+### Network
+- [cordova-plugin-httpd](https://github.com/floatinghotpot/cordova-httpd)
+- [cordova-plugin-websocket-server](https://github.com/becvert/cordova-plugin-websocket-server)
 - [cordova-plugin-bluetooth-serial](https://github.com/don/BluetoothSerial)
 
 ### Other
+- [cordova-plugin-statusbar](https://github.com/apache/cordova-plugin-statusbar)
+- [cordova-plugin-splashscreen](https://github.com/apache/cordova-plugin-splashscreen)
 - [cordova-plugin-dialogs](https://github.com/apache/cordova-plugin-dialogs)
 - [current-device](https://github.com/matthewhudson/current-device)
   - Makes it easy to write conditional CSS and/or JavaScript based on device operating system
+- [cordova-plugin-native-keyboard](https://github.com/EddyVerbruggen/cordova-plugin-native-keyboard)
+- [cordova-plugin-x-toast](https://github.com/EddyVerbruggen/Toast-PhoneGap-Plugin)
+- [cordova-plugin-actionsheet](https://github.com/EddyVerbruggen/cordova-plugin-actionsheet)
+- [cordova-plugin-3dtouch](https://github.com/EddyVerbruggen/cordova-plugin-3dtouch)
+- [nl.x-services.plugins.backgroundaudio](https://github.com/EddyVerbruggen/cordova-plugin-backgroundaudio)
+- [cordova-plugin-local-notification](https://github.com/katzer/cordova-plugin-local-notifications)
+- [cordova-plugin-screen-orientation](https://github.com/apache/cordova-plugin-screen-orientation)
+- [cordova-androidwear](https://github.com/tgardner/cordova-androidwear)
+- [cordova-plugin-geofence](https://github.com/EddyVerbruggen/cordova-plugin-geofence)
