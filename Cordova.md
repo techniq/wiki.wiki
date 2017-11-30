@@ -79,7 +79,7 @@ How to fix
 ```sh
 Subproject Path: CordovaLib
 Error: spawn EACCES
-```
+```sh
 - `chmod +x platforms/android/gradlew`
 or
 - `chmod +x /Applications/Android\ Studio.app/Contents/gradle/gradle-4.1/bin/gradle`
@@ -87,7 +87,7 @@ or
 ### iOS
 #### Add space to app name
 `config.xml`
-```
+```xml
 <config-file parent="CFBundleDisplayName" platform="ios" target="*-Info.plist">
     <string>My App</string>
 </config-file>
