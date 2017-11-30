@@ -87,6 +87,11 @@ or
   - See also: [cordova-plugin-ionic-webview](https://github.com/ionic-team/cordova-plugin-ionic-webview)
     - https://ionicframework.com/docs/wkwebview/
 
+### Hosted Web App
+- [cordova-plugin-hostedwebapp](https://github.com/pwa-builder/ManifoldCordova)
+  - https://github.com/mahoo66/ManifoldCordova/tree/v0.3.2-development
+  - https://github.com/danzel/ManifoldCordova
+
 ### Bluetooth
 - [cordova-plugin-bluetooth-serial](https://github.com/don/BluetoothSerial)
 
