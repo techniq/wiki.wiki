@@ -85,8 +85,18 @@ or
 - `chmod +x /Applications/Android\ Studio.app/Contents/gradle/gradle-4.1/bin/gradle`
 
 ### iOS
+#### Add space to app name
+`config.xml`
+```
+<config-file parent="CFBundleDisplayName" platform="ios" target="*-Info.plist">
+    <string>My App</string>
+</config-file>
+```
+
+#### Use WKWebView instead of UIWebView
 - [cordova-plugin-wkwebview-engine](https://github.com/apache/cordova-plugin-wkwebview-engine)
   - Use the WKWebView instead of the default UIWebView, requires iOS 9.0+
+  - Fixes 300ms click delay
   - See also: [cordova-plugin-ionic-webview](https://github.com/ionic-team/cordova-plugin-ionic-webview)
     - https://ionicframework.com/docs/wkwebview/
 
