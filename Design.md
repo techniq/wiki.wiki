@@ -11,6 +11,10 @@
 - http://www.heropatterns.com/
 
 ## Icons
+### Guidelines
+- [Material Design](https://material.io/guidelines/style/icons.html#)
+
+### Templates
 - [iOS app icon template for Affinity Designer](https://stevenwestmoreland.com/2017/07/ios-app-icon-template-for-affinity-designer.html)
 - [Bjango App Icon Templates](https://github.com/bjango/Bjango-Templates) - Design templates for Android, iOS, macOS, Apple TV (tvOS), Apple Watch (watchOS), Windows, Windows Phone and web favicons
 - [Affinity Designer- How to Create an App Icon Template](https://www.youtube.com/watch?v=fQy6VCQZnqc)
