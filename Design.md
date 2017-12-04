@@ -10,9 +10,15 @@
 - https://www.toptal.com/designers/subtlepatterns/
 - http://www.heropatterns.com/
 
+## Color
+- [Material Design - Color](https://material.io/guidelines/style/color.html)
+
 ## Icons
 ### Guidelines
-- [Material Design](https://material.io/guidelines/style/icons.html#)
+- [Material Design - Icons guidelines](https://material.io/guidelines/style/icons.html)
+
+### Catalog
+- [Material Design - Icons](https://material.io/icons/)
 
 ### Templates
 - [iOS app icon template for Affinity Designer](https://stevenwestmoreland.com/2017/07/ios-app-icon-template-for-affinity-designer.html)
