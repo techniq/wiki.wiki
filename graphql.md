@@ -1,0 +1,12 @@
+- Aggregates
+  - https://github.com/blueflag/graphql-aggregate
+  - https://scaphold.io/community/blog/aggregations-in-graphql/
+  - https://github.com/thepont/graphql-aggregate-sample
+  - https://docs.scaphold.io/aggregations/advanced/
+  - https://docs.scaphold.io/tutorials/aggregations-in-graphql/
+  - https://github.com/graphcool/framework/issues/1312
+
+- Libraries
+  - .NET
+    - https://github.com/graphql-dotnet/graphql-dotnet
+    - https://github.com/ckimes89/graphql-net - Convert GraphQL to IQueryable
