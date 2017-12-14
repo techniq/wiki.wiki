@@ -9,6 +9,7 @@
 - [Visualizing Garbage Collection Algorithms](https://spin.atomicobject.com/2014/09/03/visualizing-garbage-collection-algorithms/)
 - https://github.com/d4rkr00t/data-structures-and-algorithms
 - http://jamie-wong.com/2014/08/19/metaballs-and-marching-squares/
+- https://bost.ocks.org/mike/algorithms/
 
 ## Videos
 - [James Kyle - From Zero to Binary Search Tree](https://www.youtube.com/watch?v=rG9jQ5yQvKQ&index=29&list=WL)
