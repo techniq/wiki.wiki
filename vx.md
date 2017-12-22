@@ -1,3 +1,14 @@
+### Development
+- git
+  - Checkout `master`
+  - Merge `upstream/master`
+  - Push `master`
+  - Create new branch off master (ex. `issue-218`)
+- `lerna bootstrap` from the top level
+- `cd packages/vx-demo`
+- `npm run dev`
+- Run `npm run build` anytime you make a change to another project (ex. `packages/vx-text`)
+
 ## Examples to port
 - https://github.com/d3/d3/wiki/gallery
 - https://bl.ocks.org/mbostock
@@ -189,3 +200,4 @@ https://github.com/nbremer/d3-loom
 
 ### textures
 - http://riccardoscalco.github.io/textures/
+
