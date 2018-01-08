@@ -3,6 +3,7 @@
   - [[ASP.NET]]
   - [[Azure]]
   - [[C#|CSharp]]
+  - [[Core|.NET Core]]
   - [[MSBuild]]
   - [[NuGet]]
   - [[Entity Framework]]
