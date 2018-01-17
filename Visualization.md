@@ -23,6 +23,7 @@
 - [The Architecture of a Data Visualization](https://medium.com/accurat-studio/the-architecture-of-a-data-visualization-470b807799b4)
 - [Linear vs. Quadratic Change](https://eagereyes.org/blog/2008/linear-vs-quadratic-change)
 - [Perceptual Scaling of Map Symbols](https://makingmaps.net/2007/08/28/perceptual-scaling-of-map-symbols/)
+- https://towardsdatascience.com/a-case-study-of-the-p-value-f0d708861334
 
 ### Chart types
 - http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
