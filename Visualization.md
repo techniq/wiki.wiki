@@ -60,6 +60,9 @@
 - http://beakernotebook.com/
 - https://fathom.info/mirador/
 
+### Tools
+- http://dataviz.tools/
+
 ### Other
 - [The Boom of Big Infographics](http://flowingdata.com/2010/05/06/the-boom-of-big-infographics/)
 
