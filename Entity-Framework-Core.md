@@ -9,5 +9,17 @@
 ## Migrations
 - [Migrations - EF Core with ASP.NET Core MVC tutorial (4 of 10)](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/migrations)
 
+## Configuration
+### Disable client evaluation
+```cs
+protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+{
+    optionsBuilder
+        .UseSqlServer(@"...")
+        .ConfigureWarnings(warnings => warnings.Throw(RelationalEventId.QueryClientEvaluationWarning));
+}
+```
+- https://docs.microsoft.com/en-us/ef/core/querying/client-eval
+
 ## See also
 - [[Entity Framework]]
