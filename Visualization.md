@@ -38,6 +38,9 @@
 - [How to Read and Use a Box-and-Whisker Plot](http://flowingdata.com/2008/02/15/how-to-read-and-use-a-box-and-whisker-plot/)
 - [Why you shouldn’t use pie charts - Tips for better data visualization](https://blog.funnel.io/why-we-dont-use-pie-charts-and-some-tips-on-better-data-visualizations)
 
+#### Sankey
+- [Alluvial Charts and Their Discontents](https://medium.com/@Elijah_Meeks/alluvial-charts-and-their-discontents-10a77d55216b)
+
 ### Data
 - [Resources to Find the Data You Need, 2016 Edition](http://flowingdata.com/2016/11/10/find-the-data-you-need-2016-edition/)
 - http://www.terrapattern.com/
