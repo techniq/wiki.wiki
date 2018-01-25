@@ -76,6 +76,10 @@ using System.Web.OData.Query;
 - [Actions and Functions in OData v4 Using ASP.NET Web API 2.2](http://www.asp.net/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/odata-actions-and-functions)
 - http://stackoverflow.com/questions/34455425/odata-filter-on-array-element/34599317#34599317
 
+### Security
+- [Protect your Queryable API with the validation feature in ASP.NET Web API OData](https://blogs.msdn.microsoft.com/webdev/2013/02/06/protect-your-queryable-api-with-the-validation-feature-in-asp-net-web-api-odata/)
+- [Exclude property from WebApi OData (EF) response in c#](https://stackoverflow.com/questions/27781607/exclude-property-from-webapi-odata-ef-response-in-c-sharp/27783177#27783177)
+
 ### Batching
 - https://damienbod.com/2014/08/14/web-api-odata-v4-batching-part-10/
 - http://stackoverflow.com/questions/23486789/post-ienumerable-1000s-of-records
