@@ -24,6 +24,7 @@
 - https://github.com/openid/AppAuth-JS
 - [OWIN Middleware to validate access tokens from IdentityServer3 (and 4)](https://github.com/IdentityServer/IdentityServer3.AccessTokenValidation)
 - Endpoint - `/.well-known/openid-configuration`
+- [Debugging JWT validation problems between an OWIN app and IdentityServer4](https://andrewlock.net/debugging-jwt-validation-problems-between-an-owin-app-and-identityserver4-2/)
 
 #### Videos
 - [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
