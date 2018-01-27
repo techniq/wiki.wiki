@@ -27,6 +27,7 @@
 - [Debugging JWT validation problems between an OWIN app and IdentityServer4](https://andrewlock.net/debugging-jwt-validation-problems-between-an-owin-app-and-identityserver4-2/)
 
 ### Javascript
+- [Quickstarts > Adding a JavaScript client](http://docs.identityserver.io/en/release/quickstarts/7_javascript_client.html)
 - [OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications](https://github.com/IdentityModel/oidc-client-js)
 - [OpenID Connect and JS applications with `oidc-client-js`](https://mderriey.com/2016/08/21/openid-connect-and-js-applications-with-oidc-client-js/)
 - [IdentityServer4.Samples](https://github.com/IdentityServer/IdentityServer4.Samples/blob/release/Clients/src/JsOidc/wwwroot/app.js)
