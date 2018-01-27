@@ -25,7 +25,11 @@
 - [OWIN Middleware to validate access tokens from IdentityServer3 (and 4)](https://github.com/IdentityServer/IdentityServer3.AccessTokenValidation)
 - Endpoint - `/.well-known/openid-configuration`
 - [Debugging JWT validation problems between an OWIN app and IdentityServer4](https://andrewlock.net/debugging-jwt-validation-problems-between-an-owin-app-and-identityserver4-2/)
+
+### Javascript
 - [OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications](https://github.com/IdentityModel/oidc-client-js)
+- [OpenID Connect and JS applications with `oidc-client-js`](https://mderriey.com/2016/08/21/openid-connect-and-js-applications-with-oidc-client-js/)
+- [IdentityServer4.Samples](https://github.com/IdentityServer/IdentityServer4.Samples/blob/release/Clients/src/JsOidc/wwwroot/app.js)
 
 #### Videos
 - [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
