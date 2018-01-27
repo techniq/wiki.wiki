@@ -14,30 +14,9 @@
 - [Which OpenID Connect/OAuth 2.0 Flow is the right One?](https://leastprivilege.com/2016/01/17/which-openid-connectoauth-2-o-flow-is-the-right-one/)
 - [Identity vs Permissions](https://leastprivilege.com/2016/12/16/identity-vs-permissions/)
 
-### Identity Server
-- http://identityserver.io/
-- http://identityserver4.readthedocs.io/
-- [Getting Started with IdentityServer 4](https://www.scottbrady91.com/Identity-Server/Getting-Started-with-IdentityServer-4)
-- [Extending IdentityServer4 with WS-Federation Support](https://leastprivilege.com/2017/03/03/extending-identityserver4-with-ws-federation-support/)
-- [Why does my Authorize Attribute not work?](https://leastprivilege.com/2016/08/21/why-does-my-authorize-attribute-not-work/)
-- [2.0 breaking changes list](https://github.com/IdentityServer/IdentityServer4/issues/1057)
-- https://github.com/openid/AppAuth-JS
-- [OWIN Middleware to validate access tokens from IdentityServer3 (and 4)](https://github.com/IdentityServer/IdentityServer3.AccessTokenValidation)
-- Endpoint - `/.well-known/openid-configuration`
-- [Debugging JWT validation problems between an OWIN app and IdentityServer4](https://andrewlock.net/debugging-jwt-validation-problems-between-an-owin-app-and-identityserver4-2/)
-
-### Javascript
-- [Quickstarts > Adding a JavaScript client](http://docs.identityserver.io/en/release/quickstarts/7_javascript_client.html)
-- [OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications](https://github.com/IdentityModel/oidc-client-js)
-- [OpenID Connect and JS applications with `oidc-client-js`](https://mderriey.com/2016/08/21/openid-connect-and-js-applications-with-oidc-client-js/)
-- [IdentityServer4.Samples](https://github.com/IdentityServer/IdentityServer4.Samples/blob/release/Clients/src/JsOidc/wwwroot/app.js)
-
-#### Videos
-- [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
-- [How to secure an API site using Identity Server 4](https://www.youtube.com/watch?v=LKLbBQjpUTk)
-
-### OpenIddict
-- https://github.com/openiddict/openiddict-core
+### Third party
+- [[IdentityServer]]
+- [OpenIddict](https://github.com/openiddict/openiddict-core)
 
 ### Tools
 - [OpenID Connect Playground](https://openidconnect.net/)
