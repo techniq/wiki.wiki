@@ -1,0 +1,25 @@
+## General
+- http://identityserver.io/
+- http://identityserver4.readthedocs.io/
+- [2.0 breaking changes list](https://github.com/IdentityServer/IdentityServer4/issues/1057)
+- Endpoint - `/.well-known/openid-configuration`
+
+## Articles
+- [Getting Started with IdentityServer 4](https://www.scottbrady91.com/Identity-Server/Getting-Started-with-IdentityServer-4)
+- [Debugging JWT validation problems between an OWIN app and IdentityServer4](https://andrewlock.net/debugging-jwt-validation-problems-between-an-owin-app-and-identityserver4-2/)
+- [Why does my Authorize Attribute not work?](https://leastprivilege.com/2016/08/21/why-does-my-authorize-attribute-not-work/)
+- [Extending IdentityServer4 with WS-Federation Support](https://leastprivilege.com/2017/03/03/extending-identityserver4-with-ws-federation-support/)
+
+## OWIN
+- [OWIN Middleware to validate access tokens from IdentityServer3 (and 4)](https://github.com/IdentityServer/IdentityServer3.AccessTokenValidation)
+
+## Javascript
+- [Quickstarts > Adding a JavaScript client](http://docs.identityserver.io/en/release/quickstarts/7_javascript_client.html)
+- [OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications](https://github.com/IdentityModel/oidc-client-js)
+- [OpenID Connect and JS applications with `oidc-client-js`](https://mderriey.com/2016/08/21/openid-connect-and-js-applications-with-oidc-client-js/)
+- [IdentityServer4.Samples](https://github.com/IdentityServer/IdentityServer4.Samples/blob/release/Clients/src/JsOidc/wwwroot/app.js)
+- https://github.com/openid/AppAuth-JS
+
+## Videos
+- [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
+- [How to secure an API site using Identity Server 4](https://www.youtube.com/watch?v=LKLbBQjpUTk)
