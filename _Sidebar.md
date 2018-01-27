@@ -4,6 +4,7 @@
   - [[Azure]]
   - [[C#|CSharp]]
   - [[Core|.NET Core]]
+  - [[IdentityServer]]
   - [[MSBuild]]
   - [[NuGet]]
   - [[Entity Framework]]
