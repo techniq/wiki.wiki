@@ -21,6 +21,7 @@
 - https://github.com/openid/AppAuth-JS
 
 ## Videos
+- [Identity Server 4 with Angular and ASP.NET Core - Ben Cull](https://www.youtube.com/watch?v=3rtq8M1s95c&t=3251s)
+- [Identity Server 4 with Angular 2 and ASP.NET Core | Ben Cull at DDD Brisbane](https://www.youtube.com/watch?v=5OUQZAvxZuA)
 - [Identity Server 4 Tutorial - How to Setup Identity Server](https://www.youtube.com/watch?v=wQaOWc_bwpM)
 - [How to secure an API site using Identity Server 4](https://www.youtube.com/watch?v=LKLbBQjpUTk)
-- [Identity Server 4 with Angular 2 and ASP.NET Core | Ben Cull at DDD Brisbane](https://www.youtube.com/watch?v=5OUQZAvxZuA)
