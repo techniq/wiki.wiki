@@ -13,6 +13,7 @@
 - [Why does my Authorize Attribute not work?](https://leastprivilege.com/2016/08/21/why-does-my-authorize-attribute-not-work/)
 - [Extending IdentityServer4 with WS-Federation Support](https://leastprivilege.com/2017/03/03/extending-identityserver4-with-ws-federation-support/)
 - [Creating a Self-Signed Certificate for Identity Server and Azure](https://benjii.me/2017/06/creating-self-signed-certificate-identity-server-azure/)
+- [IdentityServer4, Web API and Angular in a single ASP.NET Core project](https://damienbod.com/2016/10/01/identityserver4-webapi-and-angular2-in-a-single-asp-net-core-project/)
 
 ## OWIN
 - [OWIN Middleware to validate access tokens from IdentityServer3 (and 4)](https://github.com/IdentityServer/IdentityServer3.AccessTokenValidation)
