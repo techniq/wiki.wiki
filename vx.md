@@ -18,6 +18,8 @@
 - https://react-move.js.org/#/examples/pie-charts
 - http://mbtaviz.github.io/
 - https://swimlane.github.io/ngx-charts/#/ngx-charts/
+- https://www.pinterest.com/nadiehbremer/
+- https://www.pinterest.com/pin/474074298257577626/?lp=true
 
 ### Tree (Node-link diagram)
 - [ ] [Search Collapsible Tree](https://bl.ocks.org/jjzieve/a743242f46321491a950)
@@ -73,8 +75,9 @@
 - https://bl.ocks.org/d3noob/96b74d0bd6d11427dd797892551a103c
 - http://bl.ocks.org/nnattawat/8916402
 
-### Sankey
+### Sankey / bipartite
 - https://github.com/d3/d3-sankey
+- https://github.com/ilyabo/d3-bipartite
 - https://bost.ocks.org/mike/sankey/
 - http://bl.ocks.org/NPashaP/cd80ab54c52f80c4d84cad0ba9da72c2
 
