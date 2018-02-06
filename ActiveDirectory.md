@@ -13,7 +13,7 @@ You can also download and install RSAT for Windows 10 [here](https://www.microso
 ### get-aduser
 #### Get all properties for a specific user
 ```
-get-aduser [username] -properties * | select *
+get-aduser [username] -properties *
 ```
 
 #### Get specific properties for only enabled users
