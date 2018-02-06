@@ -21,4 +21,4 @@ get-aduser [username] -properties * | select *
 get-aduser -filter {enabled -eq $true} -properties givenname,surname,employeeid,sid,objectsid,objectguid
 ```
 
-[Docs](https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-aduser?view=win10-ps)
+- [Docs](https://docs.microsoft.com/en-us/powershell/module/addsadministration/get-aduser?view=win10-ps)
