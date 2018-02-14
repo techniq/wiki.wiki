@@ -280,10 +280,10 @@ https://blog.logrocket.com/creating-canvas-graphics-in-react-cad70cd5b210
 - https://github.com/jameslnewell/styled-components-grid
 
 ### Component dimensions
+- https://github.com/souporserious/react-measure
 - https://github.com/digidem/react-dimensions
 - https://github.com/maslianok/react-resize-detector
   - https://github.com/recharts/recharts/blob/master/src/component/ResponsiveContainer.js
-- https://github.com/souporserious/react-measure
 - https://github.com/nkbt/react-height
 - https://github.com/ctrlplusb/react-sizeme
 - https://github.com/ctrlplusb/react-component-queries
