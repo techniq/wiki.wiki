@@ -67,6 +67,7 @@ See: [example](http://xn--dahlstrm-t4a.net/svg/filters/arrow-with-dropshadow-lig
 - https://github.com/maxwellito/vivus - JavaScript library to make drawing animation on SVG
   - https://maxwellito.github.io/vivus-instant/
 - https://github.com/maxwellito/triangulart - Dummy graphic editor to make isometric illustrations
+- https://github.com/fontello/svgpath - Low level toolkit for SVG paths transformations. Sometimes you can't use transform attributes and have to apply changes to svg paths directly.
 
 ## Tools
 - http://nytimes.github.io/svg-crowbar/
