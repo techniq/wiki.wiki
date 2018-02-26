@@ -2,6 +2,9 @@
 
 ## Documentation
 - [Variables](https://www.visualstudio.com/en-us/docs/build/concepts/definitions/release/variables#default-variables)
+  - [Define and modify your variables in a script](https://docs.microsoft.com/en-us/vsts/build-release/concepts/definitions/release/variables?tabs=batch#set-in-script)
+    - Set `PackageVersion` variable from `package.json` version
+      - Write-Host "##vso[task.setvariable variable=PackageVersion]$((Get-Content -Raw -Path package.json | ConvertFrom-Json).version)"
 
 ## Pipelines
 - [Private](https://marketplace.visualstudio.com/items?itemName=ms.build-release-private-pipelines)
