@@ -4,6 +4,7 @@
 - [[Storage|Azure-Storage]] - Blobs, Disks, Files, Queues, Tables
 - [[Databases|Azure-Databases]] - SQL Server, MySQL, Postgres, CosmosDB, MongoDB, Redis
 - [[Messaging & Queues|Azure-Messaging-&-Queues]] - Storage Queues, Service Bus, Notification Hub, IoT Hub
+- [[Network|Azure-Network]]
 
 ## Azure Active Directory
 - [Github organization](https://github.com/azuread)
