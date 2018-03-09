@@ -13,6 +13,7 @@
 - [Docs](https://docs.microsoft.com/en-us/aspnet/core/security/authentication/)
 - [Which OpenID Connect/OAuth 2.0 Flow is the right One?](https://leastprivilege.com/2016/01/17/which-openid-connectoauth-2-o-flow-is-the-right-one/)
 - [Identity vs Permissions](https://leastprivilege.com/2016/12/16/identity-vs-permissions/)
+- [ASP.NET Core 2.0 Authentication and Authorization System Demystified](https://digitalmccullough.com/posts/aspnetcore-auth-system-demystified.html)
 
 ### Azure Active Directory
 - [Azure Active Directory v2.0 and the OpenID Connect protocol](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-protocols-oidc)
