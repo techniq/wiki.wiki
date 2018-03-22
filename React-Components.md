@@ -51,11 +51,13 @@
 - https://github.com/turnerniles/react-virtualized-pivot
 
 ## Drag and drop
-- https://github.com/gaearon/react-dnd
 - https://github.com/atlassian/react-beautiful-dnd
+- https://github.com/gaearon/react-dnd
+- https://github.com/chrisjpatty/react-dragtastic
 - https://github.com/StreakYC/react-draggable-list
 - https://github.com/okonet/react-dropzone
 - https://github.com/mzabriskie/react-draggable
+
 
 ## Progress bar
 - https://github.com/kimmobrunfeldt/react-progressbar.js
@@ -75,6 +77,8 @@
 - https://github.com/researchgate/react-intersection-observer
 
 ## Input
+- https://github.com/jaredpalmer/formik
+- https://github.com/final-form/react-final-form
 - https://github.com/prometheusresearch/react-forms
 - https://github.com/christianalfoni/formsy-react
   - https://github.com/mbrookes/formsy-material-ui
@@ -90,6 +94,17 @@
 - https://github.com/airbnb/rheostat - A mobile, tablet, desktop, and accessible slider for the web.
 - http://casesandberg.github.io/react-color/
 - https://github.com/amarofashion/react-credit-cards
+- https://github.com/sghall/react-compound-slider
+
+## State
+- https://github.com/kentcdodds/react-toggled
+- https://github.com/jamesplease/react-composer
+- https://github.com/JedWatson/react-value
+- https://github.com/renatorib/react-powerplug
+- https://github.com/jamiebuilds/unstated
+- https://github.com/KadoBOT/react-gizmo
+- https://github.com/americanexpress/react-albus
+- https://github.com/gnapse/react-treefold
 
 ### Masking
 - https://github.com/msafi/text-mask
@@ -107,6 +122,7 @@
 - https://github.com/erikthedeveloper/react-calendar-components
 - https://github.com/brillout/awesome-react-components#date--time-picker
 - https://github.com/wangzuo/input-moment
+- https://github.com/deseretdigital/dayzed
 
 ## Images
 - https://github.com/jossmac/react-images
@@ -150,6 +166,8 @@
   - https://github.com/souporserious/react-motion-ui-pack
   - https://github.com/stoeffel/react-motion-drawer
   - - https://github.com/nitive/react-motion-pack
+- https://github.com/react-tools/react-move
+- https://github.com/brunnolou/react-morph
 - https://github.com/bloodyowl/react-motion-flip
 - https://github.com/joshwcomeau/react-flip-move
   - https://medium.com/developers-writing/animating-the-unanimatable-1346a5aab3cd
@@ -165,7 +183,6 @@
 - https://github.com/hyperfuse/react-anime
 - https://github.com/berzniz/react-overdrive
 - https://github.com/javierbyte/react-number-easing
-- https://github.com/react-tools/react-move
 
 #### Related
 - https://css-tricks.com/comparison-animation-technologies/
