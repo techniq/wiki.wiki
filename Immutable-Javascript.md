@@ -10,6 +10,9 @@
 - https://github.com/rtfeldman/seamless-immutable
 - [Switching from immutable.js to seamless-immutable](http://tech.noredink.com/post/107617838018/switching-from-immutablejs-to-seamless-immutable)
 
+## Immer
+- https://github.com/mweststrate/immer
+
 ## Mori
 - https://github.com/swannodette/mori
 
