@@ -105,6 +105,7 @@
 - https://github.com/KadoBOT/react-gizmo
 - https://github.com/americanexpress/react-albus
 - https://github.com/gnapse/react-treefold
+- https://github.com/drcmda/react-contextual
 
 ### Masking
 - https://github.com/msafi/text-mask
