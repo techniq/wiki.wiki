@@ -29,6 +29,10 @@
 ### General
 - [Docs](https://docs.microsoft.com/en-us/aspnet/core/security/authorization/)
 - [ASP.NET Core Authorization Lab](https://github.com/blowdart/AspNetAuthorizationWorkshop) - A workshop for moving through the various new pieces in ASP.NET Core Authorization
+- [Policy-based authorization in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/security/authorization/policies)
+  -[How do you create a custom AuthorizeAttribute in ASP.NET Core?
+](https://stackoverflow.com/questions/31464359/how-do-you-create-a-custom-authorizeattribute-in-asp-net-core)
+  - [Cutting Edge - Policy-Based Authorization in ASP.NET Core](https://msdn.microsoft.com/en-us/magazine/mt826337.aspx?f=255&MSPPError=-2147217396)
 
 ### Videos
 - [implementing authorization in web applications and APIs - Dominick Baier & Brock Allen](https://www.youtube.com/watch?v=EJeZ3YNnqz8&t=2325s)
