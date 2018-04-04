@@ -175,6 +175,7 @@ https://github.com/nbremer/d3-loom
 
 ### Pie
 - https://bl.ocks.org/mbostock/1346410
+- [Hierarchical Pie Chart](http://bl.ocks.org/adewes/4710330)
 
 ### Radial
 - [Radial Plot](https://bl.ocks.org/mbostock/4583749)
