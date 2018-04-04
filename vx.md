@@ -20,6 +20,7 @@
 - https://swimlane.github.io/ngx-charts/#/ngx-charts/
 - https://www.pinterest.com/nadiehbremer/
 - https://www.pinterest.com/pin/474074298257577626/?lp=true
+- https://zoomcharts.com/en/chart-types/
 
 ### Tree (Node-link diagram)
 - [ ] [Search Collapsible Tree](https://bl.ocks.org/jjzieve/a743242f46321491a950)
