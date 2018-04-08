@@ -205,6 +205,9 @@ https://github.com/nbremer/d3-loom
 - https://bl.ocks.org/mbostock/999346
 - http://bl.ocks.org/bycoffe/c3849a0b15234d7e32fc
 
+### Animations
+- https://github.com/Swizec/react-d3-enter-exit-transitions
+
 ### vx-mock-data
 - https://raw.githubusercontent.com/vega/ipyvega/master/notebooks/cars.json
 
