@@ -189,6 +189,9 @@ https://github.com/nbremer/d3-loom
 - [Text Along a Path](https://bl.ocks.org/mbostock/2565344)
 - [Animated textPath](https://bl.ocks.org/mbostock/3151228)
 
+### Circular brush
+- https://github.com/emeeks/d3.svg.circularbrush
+
 ### react-move
 - https://sghall.github.io/resonance/#/redux-examples/states-by-age
 - https://bl.ocks.org/herrstucki/27dc76b6f8411b4725bb
