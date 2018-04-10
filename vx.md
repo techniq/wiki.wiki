@@ -170,6 +170,8 @@ https://github.com/nbremer/d3-loom
 ### Maps
 - http://mbostock.github.io/d3/talk/20111116/airports.html
 - https://bl.ocks.org/mbostock/5731578
+- http://bl.ocks.org/bycoffe/5575904
+  - https://github.com/d3/d3-polygon
 
 ### Voronoi
 - http://bl.ocks.org/njvack/1405439
