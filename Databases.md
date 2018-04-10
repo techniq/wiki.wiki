@@ -583,6 +583,11 @@ order by column_name asc
 ### JSON
 - [JSON Support in SQL Server 2016](https://blogs.msdn.microsoft.com/jocapc/2015/05/16/json-support-in-sql-server-2016/)
 
+### Geometry / Spatial
+- [SQL Server Spatial Querying](https://gis.stackexchange.com/questions/158331/sql-server-spatial-querying?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
+- [SQL Server 2008 Spatial: find a point in polygon](https://stackoverflow.com/questions/11054149/sql-server-2008-spatial-find-a-point-in-polygon?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
+- https://docs.microsoft.com/en-us/sql/t-sql/spatial-geometry/filter-geometry-data-type
+
 ## Oracle
 
 ### Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) (32-bit needed for PL/SQL Developer)
