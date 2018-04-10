@@ -5,3 +5,7 @@
 - https://vilimpoc.org/blog/2013/07/11/google-spreadsheet-geocoding-macro/
 - http://www.gpsvisualizer.com/geocoder/
 - https://www.google.com/earth/outreach/learn/mapping-from-a-google-spreadsheet/
+
+## Libraries
+### Node
+- https://github.com/nchaulet/node-geocoder
