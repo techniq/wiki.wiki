@@ -210,6 +210,9 @@ https://github.com/nbremer/d3-loom
 ### Animations
 - https://github.com/Swizec/react-d3-enter-exit-transitions
 
+### Calendar
+- https://ecomfe.github.io/echarts-examples/public/editor.html?c=calendar-effectscatter
+
 ### vx-mock-data
 - https://raw.githubusercontent.com/vega/ipyvega/master/notebooks/cars.json
 
