@@ -58,6 +58,9 @@ html {
 ## Grid
 - http://cssgridgarden.com/
 
+## Float
+- [How browsers position floats](http://float-layout.glitch.me/)
+
 ## Viewport units
 - [The Unexpected Power of Viewport Units in CSS](https://www.lullabot.com/articles/unexpected-power-of-viewport-units-in-css)
 
