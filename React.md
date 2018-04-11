@@ -48,7 +48,9 @@ Videos
 - [React patterns, techniques, tips and tricks](https://github.com/vasanthk/react-bits)
 
 ## Component lifecycle
+![](https://i.imgur.com/bmfcRQmr.jpg)
 - https://twitter.com/dan_abramov/status/981712092611989509
+
 ### Mounting
 - `constructor(props)` (or `getDefaultProps()`, `getInitialState()`)
 - `componentWillMount()`
