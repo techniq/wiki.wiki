@@ -86,5 +86,13 @@
 - [Running Scheduled Executables in Azure Functions](http://anthonychu.ca/post/azure-functions-scheduled-executables/)
 - [Try Azure Functions](https://functions.azure.com/try)
 
+### Other
+- https://github.com/martinpeck/azure-function-with-secrets
+- [Azure Functions v2 Now Uses ASP.NET Core Configuration and No Longer Supports ConfigurationManager](https://blog.jongallant.com/2018/01/azure-function-config/)
+- `FUNCTIONS_EXTENSION_VERSION=beta`
+- https://docs.microsoft.com/en-us/azure/azure-functions/functions-run-localfunc 
+- https://github.com/Microsoft/vs4mac-labs/tree/master/Azure-Functions/Getting-Started
+- https://blogs.msdn.microsoft.com/appserviceteam/2017/09/25/develop-azure-functions-on-any-platform/
+
 ## [Azure Scheduler](https://azure.microsoft.com/en-us/services/scheduler/)
 - [Docs](https://docs.microsoft.com/en-us/azure/scheduler/)
