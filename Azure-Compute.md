@@ -53,6 +53,7 @@
 - [How to use Azure queue storage with the WebJobs SDK](https://docs.microsoft.com/en-us/azure/app-service-web/websites-dotnet-webjobs-sdk-storage-queues-how-to)
 - [Introducing Windows Azure WebJobs](http://www.hanselman.com/blog/IntroducingWindowsAzureWebJobs.aspx)
 - [Azure WebJobs are awesome and you should start using them right now!](https://www.troyhunt.com/azure-webjobs-are-awesome-and-you/)
+- [A simple sample application showing Azure WebJobs SDK running as a dotnet core 2.0 app](https://github.com/christopheranderson/azure-webjobs-dotnet-core-sample)
 
 ## Azure Functions and WebJobs
 - [Choose between Flow, Logic Apps, Functions, and WebJobs](https://docs.microsoft.com/en-us/azure/azure-functions/functions-compare-logic-apps-ms-flow-webjobs)
