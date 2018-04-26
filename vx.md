@@ -215,6 +215,9 @@ https://github.com/nbremer/d3-loom
 ### Calendar
 - https://ecomfe.github.io/echarts-examples/public/editor.html?c=calendar-effectscatter
 
+### tooltip
+- https://codesandbox.io/s/kw02m019mr
+
 ### vx-mock-data
 - https://raw.githubusercontent.com/vega/ipyvega/master/notebooks/cars.json
 
