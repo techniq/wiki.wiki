@@ -99,6 +99,7 @@
 ## State
 - https://github.com/kentcdodds/react-toggled
 - https://github.com/jamesplease/react-composer
+- https://github.com/pedronauck/react-adopt
 - https://github.com/JedWatson/react-value
 - https://github.com/renatorib/react-powerplug
 - https://github.com/jamiebuilds/unstated
