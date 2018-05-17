@@ -15,6 +15,9 @@
 - [Creating a Self-Signed Certificate for Identity Server and Azure](https://benjii.me/2017/06/creating-self-signed-certificate-identity-server-azure/)
 - [IdentityServer4, Web API and Angular in a single ASP.NET Core project](https://damienbod.com/2016/10/01/identityserver4-webapi-and-angular2-in-a-single-asp-net-core-project/)
 
+## OpenId Connect
+- [Azure Active Directory v2.0 and the OpenID Connect protocol](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-protocols-oidc)
+
 ## OWIN
 - [OWIN Middleware to validate access tokens from IdentityServer3 (and 4)](https://github.com/IdentityServer/IdentityServer3.AccessTokenValidation)
 
