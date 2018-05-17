@@ -17,6 +17,7 @@
 
 ## OpenId Connect
 - [Azure Active Directory v2.0 and the OpenID Connect protocol](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-protocols-oidc)
+- [What is the difference between OpenID and SAML?](https://stackoverflow.com/questions/7699200/what-is-the-difference-between-openid-and-saml)
 
 ## OWIN
 - [OWIN Middleware to validate access tokens from IdentityServer3 (and 4)](https://github.com/IdentityServer/IdentityServer3.AccessTokenValidation)
