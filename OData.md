@@ -22,6 +22,7 @@ Options
 - [OData Version 4.0: URL Conventions - System Query Options](http://docs.oasis-open.org/odata/odata/v4.0/errata03/os/complete/part2-url-conventions/odata-v4.0-errata03-os-part2-url-conventions-complete.html#_Toc453752357)
 - [Examples](https://github.com/ODataOrg/tutorials/tree/master/src)
 - [OData query cheat sheet](https://help.nintex.com/en-us/insight/OData/HE_CON_ODATAQueryCheatSheet.htm)
+- [Microsoft Graph - Use query parameters to customize responses](https://developer.microsoft.com/en-us/graph/docs/concepts/query_parameters)
 
 ### Aggregation
 - [OData Extension for Data Aggregation Version 4.0](http://scn.sap.com/people/ralf.handl/blog/2013/08/28/odata-extension-for-data-aggregation-version-40)
