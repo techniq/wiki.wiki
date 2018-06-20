@@ -59,6 +59,10 @@
   - Question 5: What should I do now? uses reinforcement learning algorithms
 - [Microsoft Developers Network - Machine Learning](https://www.youtube.com/watch?v=yImW_pN6Vhk)
 - [AI School](https://aischool.microsoft.com/learning-paths?wt.mc_id=AID642788_EML_5311968)
+- [A friendly introduction to Recurrent Neural Networks](https://www.youtube.com/watch?v=UNmqTiOnRfg)
+- [A friendly introduction to Convolutional Neural Networks and Image Recognition](https://www.youtube.com/watch?v=2-Ol7ZB0MmU)
+- [Machine Learning: Testing and Error Metrics](https://www.youtube.com/watch?v=aDW44NPhNw0)
+- [A friendly introduction to Deep Learning and Neural Networks](https://www.youtube.com/watch?v=BR9h47Jtqyw)
 
 ## Azure Machine Learning
 - [Pricing](https://azure.microsoft.com/en-us/pricing/details/machine-learning/)
@@ -68,6 +72,17 @@
 
 ## TensorFlow
 - [Home](https://www.tensorflow.org/)
+- [tensorflow-js-playground](https://github.com/brysgo/tensorflow-js-playground)
+
+### Videos
+- [6.1: Introduction to TensorFlow.js - Intelligence and Learning](https://www.youtube.com/watch?v=Qt3ZABW5lD0)
+- [6.2: TensorFlow.js: Tensors - Intelligence and Learning](https://www.youtube.com/watch?v=D-XzAeVvMkg)
+- [6.3: TensorFlow.js: Variables & Operations - Intelligence and Learning](https://www.youtube.com/watch?v=KzWF_wzx9PU)
+- [6.4: TensorFlow.js: Memory Management - Intelligence and Learning](https://www.youtube.com/watch?v=FbSlrm2GmC8)
+- [6.5: TensorFlow.js: Layers API Part 1 - Intelligence and Learning](https://www.youtube.com/watch?v=F4WWukTWoXY)
+- [Coding Challenge #104: Linear Regression with TensorFlow.js](https://www.youtube.com/watch?v=dLp10CFIvxI)
+- [Coding Challenge #105: Polynomial Regression with TensorFlow.js](https://www.youtube.com/watch?v=tIXDik5SGsI)
+- [Coding Challenge #106: XOR Problem with TensorFlow.js](https://www.youtube.com/watch?v=N3ZnNa01BPM)
 
 ## Prophet
 - https://facebook.github.io/prophet/
