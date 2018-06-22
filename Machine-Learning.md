@@ -5,6 +5,15 @@
   - Can also be a circle, parabola, curve, ...
 - Example: guess price of house based on sq. footage and prices of other houses
 
+### Least Squares
+- https://en.wikipedia.org/wiki/Least_squares
+- [regression-js](https://github.com/tom-alexander/regression-js)
+- d3 examples
+  - [Interactive Linear Regression](http://bl.ocks.org/easadler/edae96ae440aa0361a4d#leastsquares.js)]
+  - [Plotting a trendline with D3.js](http://bl.ocks.org/benvandyke/8459843)
+    - [Least Squares Fit](http://bl.ocks.org/tommyogden/f416a5c27971908845a9)
+  - [Creates linear regression data for use in d3.js](https://gist.github.com/pmkroeker/6b890305b3a17b3dd70521ec19d90a52)
+
 ### Logistic Regression
 - Example: Acceptance at a University
 - Single slice
