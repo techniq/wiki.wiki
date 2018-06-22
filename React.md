@@ -52,6 +52,7 @@ Videos
 - https://twitter.com/dan_abramov/status/981712092611989509
 - [React.Component](https://reactjs.org/docs/react-component.html)
 - [Update on Async Rendering](https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html)
+- [Lifecycle Simulators](https://reactarmory.com/guides/lifecycle-simulators)
 - [react-lifecycle-cheatsheet](https://gist.github.com/bvaughn/923dffb2cd9504ee440791fade8db5f9) (old)
 
 ### Mounting
