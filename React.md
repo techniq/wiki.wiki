@@ -50,6 +50,7 @@ Videos
 ## Component lifecycle
 ![](https://i.imgur.com/bmfcRQmr.jpg)
 - https://twitter.com/dan_abramov/status/981712092611989509
+- [Update on Async Rendering](https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html)
 
 ### Mounting
 - `constructor(props)` (or `getDefaultProps()`, `getInitialState()`)
