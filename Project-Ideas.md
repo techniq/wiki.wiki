@@ -199,3 +199,16 @@ or
   - https://madgharr.deviantart.com/art/Office-guy-running-animation-16x16-366369927
   - https://madgharr.deviantart.com/art/8bit-Commando-424874219
   
+## pH and chlorine monitor
+- [Arduino pH and ORP/chlorine data logger](https://medium.com/@maxhofer/arduino-ph-orp-data-logger-a9902df127f0)
+- [HydroPI](https://myhydropi.com/overview)
+- [What is ORP?](http://www.ozoneapplications.com/info/orp.htm)
+- http://www.instructables.com/id/Build-Your-Own-Spa-or-Pool-Monitor/
+- https://www.amazon.com/Extech-601500-Standard-pH-Electrode/dp/B004WN5XRG/ref=sr_1_9?ie=UTF8&qid=1531228433&sr=8-9&keywords=BNC+pH+Lab+Electrode%3A
+- https://www.robotshop.com/en/bnc-ph-lab-electrode.html
+- https://www.phidgets.com/?tier=3&catid=11&pcid=9&prodid=412
+- https://www.phidgets.com/?tier=3&catid=11&pcid=9&prodid=414
+- https://www.phin.co/?gclid=CjwKCAjwj4zaBRABEiwA0xwsP5bXyI2VOVc9G_ZWTkNzHaczv7RokSt26XM5LxQqjitZoIA9NTPaaBoCgL0QAvD_BwE
+- pool activity
+- https://www.amazon.com/dp/B01AEQ9X9I/ref=sspa_dk_detail_3?psc=1&pd_rd_i=B01AEQ9X9I&pf_rd_m=ATVPDKIKX0DER&pf_rd_p=1713835751726239774&pf_rd_r=XJZPZJRYB9VQ4TQJ09DM&pd_rd_wg=5GJuh&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&pd_rd_w=KIn0u&pf_rd_i=desktop-dp-sims&pd_rd_r=3bb22e4f-83a7-11e8-906c-89fc5d574e42
+  - https://www.youtube.com/watch?v=T99LlVC9oYs
