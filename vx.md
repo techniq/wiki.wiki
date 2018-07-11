@@ -211,6 +211,8 @@ https://github.com/nbremer/d3-loom
 
 ### Animations
 - https://github.com/Swizec/react-d3-enter-exit-transitions
+- [d3.js sin waves](http://bl.ocks.org/enjalot/1457934)
+- [d3.js: A Sine Graph](http://bl.ocks.org/dsc/3759676)
 
 ### Calendar
 - https://ecomfe.github.io/echarts-examples/public/editor.html?c=calendar-effectscatter
