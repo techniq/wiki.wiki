@@ -226,3 +226,7 @@ https://github.com/nbremer/d3-loom
 ### textures
 - http://riccardoscalco.github.io/textures/
 
+### bump charts
+- [Stacked Bump Charts](https://roadtolarissa.com/stacked-bump/)
+- [Bumps Chart](https://bl.ocks.org/johnwalley/a0734cf335b44365026adae40cce5945)
+- [Bump Chart (Major League Soccer v3)](http://bl.ocks.org/cjhin/b7a5f24a0853524414b06124c559961a)
