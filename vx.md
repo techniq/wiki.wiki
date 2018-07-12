@@ -230,3 +230,9 @@ https://github.com/nbremer/d3-loom
 - [Stacked Bump Charts](https://roadtolarissa.com/stacked-bump/)
 - [Bumps Chart](https://bl.ocks.org/johnwalley/a0734cf335b44365026adae40cce5945)
 - [Bump Chart (Major League Soccer v3)](http://bl.ocks.org/cjhin/b7a5f24a0853524414b06124c559961a)
+
+### flame graph
+- https://github.com/spiermar/d3-flame-graph
+  - https://gist.github.com/spiermar/bdcf1a0f5e641f52c2e455f875b62a31
+- https://github.com/cimi/d3-flame-graphs
+- https://codesandbox.io/s/931okv9oky
