@@ -56,6 +56,9 @@ html {
 - [Flexbox: space-between, Flexbox's Unsung Hero](https://codepen.io/noahblon/post/a-practical-guide-to-flexbox-understanding-space-between-the-unsung-hero)
 
 ## Grid
+
+- [New things CSS grid brings to the </table>](https://medium.com/@js_tut/new-things-css-grid-brings-to-the-table-e465cb5d2841)
+- [CSS Grid – Table layout is back. Be there and be square.](https://developers.google.com/web/updates/2017/01/css-grid)
 - http://cssgridgarden.com/
 
 ## Float
@@ -63,6 +66,15 @@ html {
 
 ## Viewport units
 - [The Unexpected Power of Viewport Units in CSS](https://www.lullabot.com/articles/unexpected-power-of-viewport-units-in-css)
+
+## `position: sticky`
+- https://developer.mozilla.org/en-US/docs/Web/CSS/position#Sticky_positioning
+- [position: sticky is Amazing](https://gedd.ski/post/position-sticky/)
+- [An event for CSS position:sticky](https://developers.google.com/web/updates/2017/09/sticky-headers)
+
+### Examples
+- https://codepen.io/wortmann/pen/BNNZLb
+- https://codepen.io/simevidas/pen/JbdJRZ
 
 ## Comma-Separated Lists
 Make list items look like a real, comma-separated list:
