@@ -75,6 +75,7 @@ html {
 ### Examples
 - https://codepen.io/wortmann/pen/BNNZLb
 - https://codepen.io/simevidas/pen/JbdJRZ
+- http://jsfiddle.net/psflannery/t2n3qkvh/
 
 ## Comma-Separated Lists
 Make list items look like a real, comma-separated list:
