@@ -59,6 +59,7 @@ html {
 
 - [New things CSS grid brings to the </table>](https://medium.com/@js_tut/new-things-css-grid-brings-to-the-table-e465cb5d2841)
 - [CSS Grid – Table layout is back. Be there and be square.](https://developers.google.com/web/updates/2017/01/css-grid)
+- [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 - http://cssgridgarden.com/
 
 ### Examples
