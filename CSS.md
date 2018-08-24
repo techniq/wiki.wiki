@@ -54,6 +54,7 @@ html {
 - http://flexboxzombies.com/p/flexbox-zombies
 - http://vudav.github.io/flexbox-cheatsheet/
 - [Flexbox: space-between, Flexbox's Unsung Hero](https://codepen.io/noahblon/post/a-practical-guide-to-flexbox-understanding-space-between-the-unsung-hero)
+- [The Difference Between Width and Flex Basis](https://gedd.ski/post/the-difference-between-width-and-flex-basis/)
 
 ## Grid
 
