@@ -4,6 +4,42 @@ var value = (string)GetType().GetProperty("SomeProperty").GetValue(this, null);
 ```
 - http://stackoverflow.com/questions/1196991/get-property-value-from-string-using-reflection-in-c-sharp
 
+## Get PropertyInfo
+### via name
+```c#
+PropertyInfo result = typeof(MyObject).GetProperty(nameof(MyObject.MyProperty))
+```
+
+### via lambda
+```c#
+public static class PropertyHelper<T>
+{
+    public static PropertyInfo GetProperty<TValue>(
+        Expression<Func<T, TValue>> selector)
+    {
+        Expression body = selector;
+        if (body is LambdaExpression)
+        {
+            body = ((LambdaExpression)body).Body;
+        }
+        switch (body.NodeType)
+        {
+            case ExpressionType.MemberAccess:
+                return (PropertyInfo)((MemberExpression)body).Member;
+            default:
+                throw new InvalidOperationException();
+        }
+    }
+}
+
+PropertyInfo prop = PropertyHelper<Foo>.GetProperty(x => x.Bar);
+```
+- https://stackoverflow.com/questions/491429/how-to-get-the-propertyinfo-of-a-specific-property
+
+## via Visitor pattern
+- https://github.com/OData/WebApi/blob/master/src/Microsoft.AspNet.OData.Shared/Builder/PropertySelectorVisitor.cs
+
+
 ## Get environment variable
 ```c#
 var value = System.Environment.GetEnvironmentVariable("key");
