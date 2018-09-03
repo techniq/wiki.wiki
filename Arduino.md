@@ -133,6 +133,9 @@
 - [How to Install FTDI Drivers](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
 - [CH340](https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver) - used in Arduino Nano knockoffs and MakeBlock Orion
   - http://www.mblock.cc/posts/run-makeblock-ch340-ch341-on-mac-os-sierra
+  - [How To Use Cheap Chinese Arduinos That Come With With CH340G / CH341G Serial/USB Chip (Windows & Mac OS-X)](https://kig.re/2014/12/31/how-to-use-arduino-nano-mini-pro-with-CH340G-on-mac-osx-yosemite.html)
+  - https://forum.makeblock.com/t/getting-started-with-mbot-and-a-mac/2804/60
+  - https://mac-usb-serial.com/
 - [CP210x](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx) - used in NodeMCU ESP8266
 - [FTDI Friend](https://learn.adafruit.com/ftdi-friend/overview)
 
