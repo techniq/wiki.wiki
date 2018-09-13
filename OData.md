@@ -84,6 +84,7 @@ using System.Web.OData.Query;
 - [Supporting OData Query Options in ASP.NET Web API 2](https://docs.microsoft.com/en-us/aspnet/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options)
 - [Exclude property from WebApi OData (EF) response in c#](https://stackoverflow.com/questions/27781607/exclude-property-from-webapi-odata-ef-response-in-c-sharp/27783177#27783177)
 - https://stackoverflow.com/questions/31928063/webapi-odata-restrict-few-columns-based-on-user-role
+- [Modifying ODataQueryOptions on the fly](https://d-fens.ch/2017/02/26/modifying-odataqueryoptions-on-the-fly/)
 
 ### Batching
 - https://damienbod.com/2014/08/14/web-api-odata-v4-batching-part-10/
