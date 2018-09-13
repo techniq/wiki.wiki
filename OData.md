@@ -81,6 +81,7 @@ using System.Web.OData.Query;
 ### Security
 - [Protect your Queryable API with the validation feature in ASP.NET Web API OData](https://blogs.msdn.microsoft.com/webdev/2013/02/06/protect-your-queryable-api-with-the-validation-feature-in-asp-net-web-api-odata/)
 - [Security Guidance for ASP.NET Web API 2 OData](https://docs.microsoft.com/en-us/aspnet/web-api/overview/odata-support-in-aspnet-web-api/odata-security-guidance)
+- [Supporting OData Query Options in ASP.NET Web API 2](https://docs.microsoft.com/en-us/aspnet/web-api/overview/odata-support-in-aspnet-web-api/supporting-odata-query-options)
 - [Exclude property from WebApi OData (EF) response in c#](https://stackoverflow.com/questions/27781607/exclude-property-from-webapi-odata-ef-response-in-c-sharp/27783177#27783177)
 - https://stackoverflow.com/questions/31928063/webapi-odata-restrict-few-columns-based-on-user-role
 
