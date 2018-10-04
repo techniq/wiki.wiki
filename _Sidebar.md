@@ -2,6 +2,7 @@
 - [[.NET]]
   - [[ASP.NET]]
   - [[Azure]]
+    - [[Application Insights]]
   - [[C#|CSharp]]
   - [[Core|.NET Core]]
   - [[IdentityServer]]
