@@ -14,3 +14,31 @@
 ### Demos
 - [Application Insights Analytics](https://analytics.applicationinsights.io/demo#/discover/home)
 - [Azure Data Explorer Samples](https://kusto.azure.com/clusters/help/databases/Samples)
+
+## Examples
+### Summarize by part of timestamp
+```jsx
+// By hour
+requests 
+ | summarize count() by bin(timestamp, 1h) 
+
+// By day
+requests 
+ | summarize count() by bin(timestamp, 1d) 
+
+// By week
+requests 
+ | summarize count() by bin(startofweek(timestamp), 1) 
+
+// By month
+requests 
+  | summarize count()  by bin(datepart("Month", timestamp), 1) 
+
+// By year
+requests 
+  | summarize count()  by bin(datepart("Year", timestamp), 1) 
+```
+
+See also: `startofday(timestamp)`, `startofweek`, `startofmonth` and `startofyear`
+
+- https://stackoverflow.com/questions/44391378/azure-application-insights-summarize-by-part-of-timestamp
