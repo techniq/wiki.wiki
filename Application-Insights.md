@@ -42,3 +42,6 @@ requests
 See also: `startofday(timestamp)`, `startofweek`, `startofmonth` and `startofyear`
 
 - https://stackoverflow.com/questions/44391378/azure-application-insights-summarize-by-part-of-timestamp
+
+### More
+- https://4pp1n51ght5.com/
