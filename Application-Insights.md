@@ -45,3 +45,4 @@ See also: `startofday(timestamp)`, `startofweek`, `startofmonth` and `startofyea
 
 ### More
 - https://4pp1n51ght5.com/
+- https://github.com/toddkitta/azure-content/blob/master/articles/application-insights/app-analytics-samples.md
