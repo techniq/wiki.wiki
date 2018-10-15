@@ -212,3 +212,8 @@ or
 - pool activity
 - https://www.amazon.com/dp/B01AEQ9X9I/ref=sspa_dk_detail_3?psc=1&pd_rd_i=B01AEQ9X9I&pf_rd_m=ATVPDKIKX0DER&pf_rd_p=1713835751726239774&pf_rd_r=XJZPZJRYB9VQ4TQJ09DM&pd_rd_wg=5GJuh&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&pd_rd_w=KIn0u&pf_rd_i=desktop-dp-sims&pd_rd_r=3bb22e4f-83a7-11e8-906c-89fc5d574e42
   - https://www.youtube.com/watch?v=T99LlVC9oYs
+
+## Bicycle trainer / game
+- [Max Goodman: Bicycle.js - JSConf Iceland 2016](https://www.youtube.com/watch?v=mk6s20Kbbow)
+- [Zwack BLE](https://github.com/paixaop/zwack) - BLE (Bluetooth Low Energy) Sensor to simulate an indoor bike trainer or runner
+- https://github.com/MattW2/CycleOpsPro300PTtoANTPlus
