@@ -60,3 +60,5 @@ Getting Characteristic...
 - https://steele.blue/raspberry-pi-bike/
 - https://steele.blue/web-bluetooth-bike-leds/
 - https://github.com/WebBluetoothCG/demos
+- https://github.com/chadj/gpedal/tree/master/src
+- https://www.gribble.org/cycling/power_v_speed.html
