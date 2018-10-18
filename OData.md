@@ -35,11 +35,11 @@ Options
 - http://wiki.sensenet.com/OData_REST_API
 
 #### Convert OData query string to .NET expression tree
-- https://stackoverflow.com/questions/40089918/how-to-convert-an-odata-query-string-to-net-expression-tree
-- http://www.ben-morris.com/parsing-odata-queries-decoupled-data-entities-webapi/
+- [How to convert an OData query string to .NET expression tree](https://stackoverflow.com/questions/40089918/how-to-convert-an-odata-query-string-to-net-expression-tree)
+- [Parsing OData queries for decoupled data entities in ASP.NET WebApi](http://www.ben-morris.com/parsing-odata-queries-decoupled-data-entities-webapi/)
+- [Parsing $filter and $orderby using the ODataUriParser](https://blogs.msdn.microsoft.com/alexj/2012/12/06/parsing-filter-and-orderby-using-the-odatauriparser/)
 - https://github.com/IharYakimush/comminity-data-odata-linq
-- https://blogs.msdn.microsoft.com/alexj/2012/12/06/parsing-filter-and-orderby-using-the-odatauriparser/
-
+- https://github.com/voronov-maxim/OdataToEntity
 
 ### Using Excel
 - http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
