@@ -34,6 +34,13 @@ Options
 - http://www.odata.org/documentation/odata-version-2-0/uri-conventions/#FilterSystemQueryOption
 - http://wiki.sensenet.com/OData_REST_API
 
+#### Convert OData query string to .NET expression tree
+- https://stackoverflow.com/questions/40089918/how-to-convert-an-odata-query-string-to-net-expression-tree
+- http://www.ben-morris.com/parsing-odata-queries-decoupled-data-entities-webapi/
+- https://github.com/IharYakimush/comminity-data-odata-linq
+- https://blogs.msdn.microsoft.com/alexj/2012/12/06/parsing-filter-and-orderby-using-the-odatauriparser/
+
+
 ### Using Excel
 - http://www.odata.org/blog/microsoft-power-query-for-excel-releases-support-for-odata-v4/
 - [Microsoft Power Query for Excel](https://www.microsoft.com/en-us/download/details.aspx?id=39379)
