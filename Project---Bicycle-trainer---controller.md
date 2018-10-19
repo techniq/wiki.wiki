@@ -62,3 +62,4 @@ Getting Characteristic...
 - https://github.com/WebBluetoothCG/demos
 - https://github.com/chadj/gpedal/tree/master/src
 - https://www.gribble.org/cycling/power_v_speed.html
+- [How to decode a Bluetooth LE Package / Frame / Beacon of a FreeTec PX-1737-919 Bluetooth 4.0 Temperature Sensor?](https://stackoverflow.com/questions/25713995/how-to-decode-a-bluetooth-le-package-frame-beacon-of-a-freetec-px-1737-919-b)
