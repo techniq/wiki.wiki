@@ -70,6 +70,7 @@
 
 ### Tools
 - http://dataviz.tools/
+- https://charticulator.com/
 
 ### Techniques
 - [Centerline labeling](https://beta.observablehq.com/@veltman/centerline-labeling) - An explorable calculator for placing curved labels inside weird shapes.
@@ -81,3 +82,4 @@
 - [Jobs Charted by State and Salary](http://flowingdata.com/2014/07/02/jobs-charted-by-state-and-salary/)
 - [Story Explorer](http://storyexplorer.namwkim.org/vis)
 - https://www.washingtonpost.com/graphics/2017/politics/tax-breaks/?utm_term=.7ba493343f3d
+- [Roger Federer - 20 Years 20 Titles](https://www.srf.ch/static/srf-data/data/2018/federer/#/en)
