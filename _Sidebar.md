@@ -6,6 +6,7 @@
   - [[C#|CSharp]]
   - [[Core|.NET Core]]
   - [[IdentityServer]]
+  - [[LINQ]]
   - [[MSBuild]]
   - [[NuGet]]
   - [[Entity Framework]]
