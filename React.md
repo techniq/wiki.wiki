@@ -89,9 +89,12 @@ Videos
   - Invoked immediately before a component is unmounted from the DOM
   - Perform any necessary cleanup in this method, such as invalidating timers or cleaning up any DOM elements that were created in `componentDidMount`
 
+### Articles
 - https://facebook.github.io/react/docs/component-specs.html
 - http://busypeoples.github.io/post/react-component-lifecycle/
 - http://javascript.tutorialhorizon.com/2014/09/13/execution-sequence-of-a-react-components-lifecycle-methods/
+- [The Rules of React](https://gist.github.com/sebmarkbage/75f0838967cd003cd7f9ab938eb1958f?fbclid=IwAR2rCQxoB7Xy0LvU0Grn_BNKubIKlZRnSOAv7WiKE7bhflw-ovLV9bB8Epc#forbidden)
+  - What Functions Are "Pure"?
 
 ## Refs
 String refs are bad in quite a few ways:
