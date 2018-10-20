@@ -22,6 +22,7 @@
 - https://www.pinterest.com/pin/474074298257577626/?lp=true
 - https://zoomcharts.com/en/chart-types/
 - http://js.cytoscape.org/
+- https://github.com/NPashaP/Viz
 
 ### Tree (Node-link diagram)
 - [ ] [Search Collapsible Tree](https://bl.ocks.org/jjzieve/a743242f46321491a950)
