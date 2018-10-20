@@ -58,6 +58,9 @@
   - If 2 houses are close, they should be served by the same pizza parlor
     - Continue grouping closest houses, join groups, until maximum distance is reached
 
+## Articles
+- [Model Tuning andthe Bias-Variance Tradeoff](http://www.r2d3.us/visual-intro-to-machine-learning-part-2/)
+
 ## Videos
 - [A Friendly Introduction to Machine Learning](https://www.youtube.com/watch?v=IpGxLWOIZy4)
 - [Data Science for Beginners video 1: The 5 questions data science answers](https://docs.microsoft.com/en-us/azure/machine-learning/machine-learning-data-science-for-beginners-the-5-questions-data-science-answers)
