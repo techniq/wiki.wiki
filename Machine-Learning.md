@@ -93,6 +93,9 @@
 - [Coding Challenge #105: Polynomial Regression with TensorFlow.js](https://www.youtube.com/watch?v=tIXDik5SGsI)
 - [Coding Challenge #106: XOR Problem with TensorFlow.js](https://www.youtube.com/watch?v=N3ZnNa01BPM)
 
+### Examples
+- [D3 graph controlled with the camara (TensorFlow.JS with posenet)](https://github.com/aralroca/posenet-d3)
+
 ## Prophet
 - https://facebook.github.io/prophet/
 
