@@ -15,9 +15,10 @@
 - https://scotthelme.co.uk/csrf-is-dead/
 - [What are CSRF tokens and how do they work?](https://github.com/pillarjs/understanding-csrf)
 
-## Authentication
+## Authentication / Authorization
 - [Become an Auth Boss. Learn about different authentication methodologies on the web.](https://github.com/teesloane/Auth-Boss)
 - [Which OpenID Connect/OAuth 2.0 Flow is the right One?](https://leastprivilege.com/2016/01/17/which-openid-connectoauth-2-o-flow-is-the-right-one/)
+- [A look at the many ways APIs can authorize access](https://dev.to/grantwinney/a-look-at-the-many-ways-apis-can-authorize-access-3g81)
 
 ### Kerberos
 - [Kerberos explained in pictures](https://dev.to/danlebrero/kerberos-explained-in-pictures)
