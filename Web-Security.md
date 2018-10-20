@@ -1,4 +1,5 @@
 ## Cheat sheets
+- https://www.hacksplaining.com/lessons
 - [You Wouldn't Base64 a Password! Cryptography Terms and Concepts for Developers](https://dev.to/paragonie/you-wouldnt-base64-a-password-cryptography-terms-and-concepts-for-developers)
 - [A practical security guide for web developers](https://github.com/FallibleInc/security-guide-for-developers)
 - [Web Application Security Testing Cheat Sheet](https://www.owasp.org/index.php/Web_Application_Security_Testing_Cheat_Sheet)
