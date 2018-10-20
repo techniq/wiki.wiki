@@ -95,6 +95,7 @@
 
 ### Examples
 - [D3 graph controlled with the camara (TensorFlow.JS with posenet)](https://github.com/aralroca/posenet-d3)
+- [How to build a Teachable Machine with TensorFlow.js](https://beta.observablehq.com/@nsthorat/how-to-build-a-teachable-machine-with-tensorflow-js)
 
 ## Prophet
 - https://facebook.github.io/prophet/
