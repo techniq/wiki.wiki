@@ -49,6 +49,7 @@
 - http://www.terrapattern.com/
 - https://datausa.io/
 - https://www.census.gov/data.html
+  - [Working with the Census API](https://beta.observablehq.com/@mbostock/working-with-the-census-api)
 - http://flowingdata.com/category/statistics/data-sources/
 - https://factfinder.census.gov/faces/nav/jsf/pages/index.xhtml
 - https://github.com/censusreporter/census-api
