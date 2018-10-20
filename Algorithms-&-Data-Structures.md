@@ -1,7 +1,6 @@
 ## Articles
 - https://illustrated-algorithms-ommzftrylh.now.sh/
   - https://github.com/skidding/illustrated-algorithms
-- https://www.toptal.com/developers/sorting-algorithms/
 - [Write a hash table in C](https://github.com/jamesroutley/write-a-hash-table)
 - [Maze Generation – Depth-First Search](https://plaxdev.wordpress.com/2017/08/17/maze-generation-depth-first-search-part-1/)
 - https://github.com/jiayihu/pretty-algorithms
@@ -10,6 +9,10 @@
 - https://github.com/d4rkr00t/data-structures-and-algorithms
 - http://jamie-wong.com/2014/08/19/metaballs-and-marching-squares/
 - https://bost.ocks.org/mike/algorithms/
+
+### Sorting
+- https://www.toptal.com/developers/sorting-algorithms/
+- https://beta.observablehq.com/@tpreusse/interactive-sort
 
 ## Videos
 - [James Kyle - From Zero to Binary Search Tree](https://www.youtube.com/watch?v=rG9jQ5yQvKQ&index=29&list=WL)
