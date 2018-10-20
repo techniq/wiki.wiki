@@ -7,6 +7,7 @@
 
 ### Least Squares
 - https://en.wikipedia.org/wiki/Least_squares
+- [Where did the least-square come from?](https://towardsdatascience.com/where-did-the-least-square-come-from-3f1abc7f7caf)
 - [regression-js](https://github.com/tom-alexander/regression-js)
 - d3 examples
   - [Interactive Linear Regression](http://bl.ocks.org/easadler/edae96ae440aa0361a4d#leastsquares.js)]
