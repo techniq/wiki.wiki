@@ -5,6 +5,9 @@
 - [XSS (Cross Site Scripting) Prevention Cheat Sheet](https://www.owasp.org/index.php/XSS_(Cross_Site_Scripting)_Prevention_Cheat_Sheet)
 - [Web Storage Security](https://blog.whitehatsec.com/web-storage-security/)
 
+## CORS
+- [Do You Really Know CORS?](http://performantcode.com/web/do-you-really-know-cors)
+
 ## Content Security Policy
 - https://www.youtube.com/watch?v=JbfNWg6JS4U
 
