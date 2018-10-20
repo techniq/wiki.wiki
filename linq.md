@@ -21,3 +21,14 @@ var q = from t1 in table1
         where t2s.Any(t1.KeyField)
         select t1;
 ```
+
+### `LEFT OUTER JOIN`
+```c#
+var query = from person in people
+            join pet in pets on person equals pet.Owner into gj
+            from subpet in gj.DefaultIfEmpty()
+            select new { person.FirstName, PetName = subpet?.Name ?? String.Empty };
+```
+- https://docs.microsoft.com/en-us/dotnet/csharp/linq/perform-left-outer-joins
+- https://stackoverflow.com/questions/19293844/linq-join-iquery-how-to-use-defaultifempty
+- Join vs GroupJoin - https://stackoverflow.com/questions/15595289/linq-to-entities-join-vs-groupjoin/15599143#15599143
