@@ -104,6 +104,10 @@
 ## Prophet
 - https://facebook.github.io/prophet/
 
+## What-If
+- [The What-If Tool: Code-Free Probing of Machine Learning Models](https://ai.googleblog.com/2018/09/the-what-if-tool-code-free-probing-of.html?m=1)
+- https://pair-code.github.io/what-if-tool/
+
 ## Other
 - [Attacking Machine Learning with Adversarial Examples](https://blog.openai.com/adversarial-example-research/)
 - [UCI Machine Learning Repository (Datasets)](https://archive.ics.uci.edu/ml/index.php)
