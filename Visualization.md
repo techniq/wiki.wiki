@@ -67,6 +67,9 @@
 ### Tools
 - http://dataviz.tools/
 
+### Techniques
+- [Centerline labeling](https://beta.observablehq.com/@veltman/centerline-labeling) - An explorable calculator for placing curved labels inside weird shapes.
+
 ### Other
 - [The Boom of Big Infographics](http://flowingdata.com/2010/05/06/the-boom-of-big-infographics/)
 
