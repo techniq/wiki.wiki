@@ -25,6 +25,7 @@
 - [Perceptual Scaling of Map Symbols](https://makingmaps.net/2007/08/28/perceptual-scaling-of-map-symbols/)
 - https://towardsdatascience.com/a-case-study-of-the-p-value-f0d708861334
 - [Why not to use two axes, and what to use instead](https://blog.datawrapper.de/dualaxis/)
+- [Election results in pink & blue](https://blog.datawrapper.de/weekly42-berlin-election-result-map/)
 
 ### Chart types
 - http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
