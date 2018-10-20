@@ -41,6 +41,7 @@
 - [Why you shouldn’t use pie charts - Tips for better data visualization](https://blog.funnel.io/why-we-dont-use-pie-charts-and-some-tips-on-better-data-visualizations)
 - [The Chartmarker Directory](http://chartmaker.visualisingdata.com/)
 - [Xenographics - Weird but (sometimes) useful charts](https://xeno.graphics/)
+- [Too Many Distributions](https://www.data-to-viz.com/caveat/multi_distribution.html)
 
 #### Sankey
 - [Alluvial Charts and Their Discontents](https://medium.com/@Elijah_Meeks/alluvial-charts-and-their-discontents-10a77d55216b)
