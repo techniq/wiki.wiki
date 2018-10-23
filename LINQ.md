@@ -40,3 +40,15 @@ var query = from person in people
             select person
 ```
 - https://stackoverflow.com/questions/835790/how-to-do-sql-like-in-linq
+
+### `DISTINCT`
+```c#
+var query = from p in people
+            group p by new { p.Name } into g
+            select g.FirstOrDefault();
+```
+or 
+var query = (from p in people
+            select p.Name).Distinct()
+```
+- https://stackoverflow.com/questions/489258/linqs-distinct-on-a-particular-property
