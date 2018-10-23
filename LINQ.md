@@ -48,6 +48,7 @@ var query = from p in people
             select g.FirstOrDefault();
 ```
 or 
+```c#
 var query = (from p in people
             select p.Name).Distinct()
 ```
