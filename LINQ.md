@@ -32,3 +32,11 @@ var query = from person in people
 - https://docs.microsoft.com/en-us/dotnet/csharp/linq/perform-left-outer-joins
 - https://stackoverflow.com/questions/19293844/linq-join-iquery-how-to-use-defaultifempty
 - Join vs GroupJoin - https://stackoverflow.com/questions/15595289/linq-to-entities-join-vs-groupjoin/15599143#15599143
+
+### `LIKE`
+```c#
+var query = from person in people
+            where person.LastName.StartsWith("Lynch")
+            select person
+```
+- https://stackoverflow.com/questions/835790/how-to-do-sql-like-in-linq
