@@ -37,6 +37,11 @@ html {
 - `mask-image`
 - `mask-border`
 
+## Table
+- [CSS-Tricks table-layout](https://css-tricks.com/almanac/properties/t/table-layout/)
+- [MDN table-layout](https://developer.mozilla.org/en-US/docs/Web/CSS/table-layout)
+- [Fixed Table Layouts](https://css-tricks.com/fixing-tables-long-strings/)
+
 ## Flexbox
 - https://jakearchibald.com/2014/dont-use-flexbox-for-page-layout/
 - [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/)
