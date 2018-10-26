@@ -59,6 +59,7 @@
 - https://www.census.gov/data/datasets/2016/demo/popest/counties-detail.html
 - https://github.com/vega/vega-datasets
 - [Microsoft Research Open Data](https://msropendata.com/)
+- [NASA's Open Data Portal](https://data.nasa.gov/)
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
