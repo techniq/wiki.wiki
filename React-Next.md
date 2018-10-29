@@ -11,6 +11,8 @@
 
 
 ## `React.lazy()`
+Code-splitting with loading state
+
 ```jsx
 import React from 'react';
 import Chart from './Chart';
@@ -38,13 +40,26 @@ function App() {
   )
 }
 ```
+
+- https://reactjs.org/blog/2018/10/23/react-v-16-6.html#reactlazy-code-splitting-with-suspense
 - `lazy`, `Suspense` available in 16.6
 
 ## `React.memo()`
+Like `PureComponent` or `shouldComponentUpdate` or function component
 
-## 16.6
-- `lazy`, `Suspense`, `memo()`, `static contextType`
-- https://reactjs.org/blog/2018/10/23/react-v-16-6.html
+```jsx
+function MyComponent(props) {
+  /* only rerenders if props change */
+};
+
+export default React.memo(MyComponent)
+```
+- https://reactjs.org/blog/2018/10/23/react-v-16-6.html#reactmemo
+
+## `static contextType`
+
+## React Profiler
+- [Introducing the React Profiler](https://reactjs.org/blog/2018/09/10/introducing-the-react-profiler.html)
 
 ## 16.7
 - React Hooks
