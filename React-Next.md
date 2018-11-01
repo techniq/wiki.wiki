@@ -31,6 +31,9 @@ function App() {
 
 - https://reactjs.org/blog/2018/10/23/react-v-16-6.html#reactlazy-code-splitting-with-suspense
 
+### Videos
+- [Moving To Suspense - Jared Palmer - React Conf 2018](https://www.youtube.com/watch?v=SCQgE4mTnjU)
+
 ## `React.memo()` <sub>16.6</sub>
 Like `PureComponent` or `shouldComponentUpdate` or function component
 
