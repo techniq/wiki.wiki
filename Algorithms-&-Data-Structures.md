@@ -11,6 +11,7 @@
 - https://bost.ocks.org/mike/algorithms/
 - [Algorithms and Data Structures in JavaScript](https://dev.to/trekhleb/algorithms-and-data-structures-in-javascript-49i3)
 - [Build your own (insert technology here)](https://github.com/danistefanovic/build-your-own-x)
+- [10 Data Structure, Algorithms, and Programming Courses to Crack Any Coding Interview](https://hackernoon.com/10-data-structure-algorithms-and-programming-courses-to-crack-any-coding-interview-e1c50b30b927)
 
 ### Sorting
 - https://www.toptal.com/developers/sorting-algorithms/
