@@ -1,0 +1,2 @@
+- [TypeScript Deep Dive](https://github.com/basarat/typescript-book)
+- [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
