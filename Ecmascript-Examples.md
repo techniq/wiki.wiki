@@ -112,6 +112,10 @@ var data = Object.keys(groups).map(key => ({
 ```
 - https://stackoverflow.com/questions/25550624/group-by-multiple-values-underscore-js-but-keep-the-keys-and-values
 
+### Better Group By
+- [Group](https://beta.observablehq.com/@mbostock/group)
+- [Nested Groups](https://beta.observablehq.com/@mbostock/nested-groups)
+
 ### Sort array of objects by property
 ```js
 arr.sort((a,b) => (a.prop > b.prop) ? 1 : (a.prop < b.prop ) ? -1 : 0); 
