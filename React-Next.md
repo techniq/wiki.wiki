@@ -53,6 +53,7 @@ export default React.memo(MyComponent)
 
 ## React Hooks <sub>16.7</sub>
 ### Articles
+- [Introducing Hooks](https://reactjs.org/docs/hooks-intro.html)
 - [Making Sense of React Hooks](https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889)
 - [Getting Started with React Hooks](https://scotch.io/tutorials/getting-started-with-react-hooks)
 - [React hooks: not magic, just arrays](https://medium.com/@ryardley/react-hooks-not-magic-just-arrays-cd4f1857236e)
@@ -70,9 +71,7 @@ export default React.memo(MyComponent)
 ### Videos 
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
 - [90% Cleaner React - Ryan Florence - React Conf 2018](https://www.youtube.com/watch?v=wXLf18DsV-I)
-
-- Coming in 16.7
-
+- [React Hooks and Suspense](https://egghead.io/playlists/react-hooks-and-suspense-650307f2)
 
 ## React Concurrent <sub>16.7</sub>
 
