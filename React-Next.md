@@ -52,10 +52,20 @@ export default React.memo(MyComponent)
 - [Introducing the React Profiler](https://reactjs.org/blog/2018/09/10/introducing-the-react-profiler.html)
 
 ## React Hooks <sub>16.7</sub>
-- [React Suspense with the Fetch API](https://medium.com/@Charles_Stover/react-suspense-with-the-fetch-api-a1b7369b0469)
-  - https://github.com/CharlesStover/fetch-suspense
+### Articles
+- [Making Sense of React Hooks](https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889)
+- [Getting Started with React Hooks](https://scotch.io/tutorials/getting-started-with-react-hooks)
+- [React hooks: not magic, just arrays](https://medium.com/@ryardley/react-hooks-not-magic-just-arrays-cd4f1857236e)
 - [How to convert withRouter to a React Hook](https://medium.com/@Charles_Stover/how-to-convert-withrouter-to-a-react-hook-19bb02a29ed6)
 - [Writing Custom React Hooks for GraphQL](https://medium.com/open-graphql/react-hooks-for-graphql-3fa8ebdd6c62)
+
+### Examples
+- [Hooks.guide](https://www.hooks.guide/) - Collection of React hooks curated by the community
+- [awesome-hooks](https://github.com/glauberfc/awesome-hooks)
+- [React Suspense with the Fetch API](https://medium.com/@Charles_Stover/react-suspense-with-the-fetch-api-a1b7369b0469)
+  - https://github.com/CharlesStover/fetch-suspense
+- [Form input](https://codesandbox.io/embed/9kwyzy0y4?codemirror=1)
+- [react-hooks-and-suspense-egghead-playlist](https://codesandbox.io/embed/github/kentcdodds/react-hooks-and-suspense-egghead-playlist?codemirror=1)
 
 ### Videos 
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
