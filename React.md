@@ -26,6 +26,7 @@ Tutorials
 - http://www.reactenlightenment.com/
 - [Controlled and uncontrolled form inputs in React don't have to be complicated](http://goshakkk.name/controlled-vs-uncontrolled-inputs-react/)
 - https://github.com/timarney/react-faq
+- [React Components, Elements, and Instances](https://reactjs.org/blog/2015/12/18/react-components-elements-and-instances.html)
 
 Videos
 - [Learn React](https://www.youtube.com/watch?v=ZkSV5IUqHMM&list=PLMve8qV_h5E8YuaoKG34145IuLRatslPU)
