@@ -111,3 +111,4 @@
 ## Other
 - [Attacking Machine Learning with Adversarial Examples](https://blog.openai.com/adversarial-example-research/)
 - [UCI Machine Learning Repository (Datasets)](https://archive.ics.uci.edu/ml/index.php)
+- [Machine Learning cheatsheets for Stanford's CS 229](https://github.com/afshinea/stanford-cs-229-machine-learning)
