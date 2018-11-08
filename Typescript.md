@@ -1,5 +1,6 @@
 - [TypeScript Deep Dive](https://github.com/basarat/typescript-book)
 - [TypeScript Evolution](https://blog.mariusschulz.com/series/typescript-evolution)
+- http://typedoc.org/
 
 ## Getting Started
 - [Creating a TypeScript library with a minimal setup](https://michalzalecki.com/creating-typescript-library-with-a-minimal-setup/)
