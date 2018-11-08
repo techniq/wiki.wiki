@@ -14,5 +14,5 @@
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 
 ### Hooks
-- PRs
-  - https://github.com/DefinitelyTyped/DefinitelyTyped/pull/30057
+- [Using React Hooks with TypeScript](https://blog.usejournal.com/using-react-hooks-with-typescript-aae6c7b2a3a9)
+- [Add type definitions for the proposed React Hooks API](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/30057)
