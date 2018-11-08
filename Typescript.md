@@ -13,6 +13,7 @@
 - https://github.com/Microsoft/TypeScript/tree/master/lib
 
 ## React
+- [Create React App - Adding TypeScript](https://facebook.github.io/create-react-app/docs/adding-typescript)
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 
 ### Hooks
