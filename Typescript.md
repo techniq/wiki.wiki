@@ -18,6 +18,7 @@
 - [Hello React and TypeScript](https://charleslbryant.gitbooks.io/hello-react-and-typescript/)
 - [Ultimate React Component Patterns with Typescript 2.8](https://levelup.gitconnected.com/ultimate-react-component-patterns-with-typescript-2-8-82990c516935)
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
+- https://github.com/Lemoncode/react-typescript-samples
 
 ### React Router
 - [Routing with typed parameters and injected properties](https://riptutorial.com/react-router/example/30228/routing-with-typed-parameters-and-injected-properties)
