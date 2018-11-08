@@ -112,9 +112,98 @@ var data = Object.keys(groups).map(key => ({
 ```
 - https://stackoverflow.com/questions/25550624/group-by-multiple-values-underscore-js-but-keep-the-keys-and-values
 
-### Better Group By
-- [Group](https://beta.observablehq.com/@mbostock/group)
+### Nested Groups
+```js
+function nest(values, ...keys) {
+  return (function regroup(values, i) {
+    if (i >= keys.length) return values;
+    const map = group(values, keys[i]);
+    return new Map(Array.from(map, ([k, v]) => [k, regroup(v, i + 1)]));
+  })(values, 0);
+}
+
+nest(data, d => d.name, d => d.date)
+```
+
+```js
+function rollup(values, reduce, ...keys) {
+  return (function regroup(values, i) {
+    if (i >= keys.length) return reduce(values);
+    const map = group(values, keys[i]);
+    return new Map(Array.from(map, ([k, v]) => [k, regroup(v, i + 1)]));
+  })(values, 0);
+}
+
+rollup(data, v => v.length, d => d.name, d => d.date)
+```
 - [Nested Groups](https://beta.observablehq.com/@mbostock/nested-groups)
+
+### Group
+```js
+group = {
+  const reduce = (p, v) => (p.push(v), p);
+  const init = () => [];
+  return function group(values, keyof) {
+    return groupReduce(values, keyof, reduce, init);
+  };
+}
+```
+
+```js
+groupMap = {
+  const reduce = valueof => (p, ...args) => (p.push(valueof(...args)), p);
+  const reduceIdentity = (p, v) => (p.push(v), p);
+  const init = () => [];
+  return function groupMap(values, keyof, valueof) {
+    return groupReduce(
+      values, 
+      keyof, 
+      valueof === undefined ? reduceIdentity : reduce(valueof), 
+      init
+    );
+  };
+}
+```
+
+```js
+function groupReduce(values, keyof = identity, reduce, init = noop) {
+  const map = new Map();
+  let index = -1;
+  for (const value of values) {
+    const key = keyof(value, ++index, values);
+    map.set(key, reduce(map.has(key) ? map.get(key) : init(key), value, index, values));
+  }
+  return map;
+}
+```
+
+```js
+groupSum = {
+  const reduce = valueof => (p, ...args) => p + valueof(...args);
+  const reduceIdentity = (p, v) => p + v;
+  const init = () => 0;
+  return function groupSum(values, keyof, valueof) {
+    return groupReduce(
+      values,
+      keyof,
+      valueof === undefined ? reduceIdentity : reduce(valueof),
+      init
+    );
+  };
+}
+```
+
+```js
+groupCount = {
+  const reduce = p => p + 1;
+  const init = () => 0;
+  return function groupCount(values, keyof) {
+    return groupReduce(values, keyof, reduce, init);
+  };
+}
+```
+- [Group](https://beta.observablehq.com/@mbostock/group)
+
 
 ### Sort array of objects by property
 ```js
