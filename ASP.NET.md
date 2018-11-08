@@ -8,6 +8,9 @@
 - https://github.com/tintoy/msbuild-project-tools-vscode
 - [How to create your own templates for dotnet new](https://blogs.msdn.microsoft.com/dotnet/2017/04/02/how-to-create-your-own-templates-for-dotnet-new/)
 
+### Diagnostics
+- [ASP.NET Core Diagnostic Scenarios](https://github.com/davidfowl/AspNetCoreDiagnosticScenarios)
+
 ## Authentication
 ### General
 - [Docs](https://docs.microsoft.com/en-us/aspnet/core/security/authentication/)
@@ -41,40 +44,3 @@
 - [Configuration in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration?tabs=basicconfiguration)
 - [Safe storage of app secrets during development in ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets?tabs=visual-studio)
 - [Keeping Secrets in ASP.NET Core](http://www.blinkingcaret.com/2017/06/21/keeping-secrets-in-asp-net-core/)
-
-## Deprecated
-### dnvm
-.NET Version Manager
-
-- Previously kvm
-- DNVM can be used to download versions of the .NET Execution Environment and manage which version you are using
-- `dnvm list`
-- `dnvm install ...`
-- `dnvm uninstall ...`
-- `dnvm upgrade`
-- `dnvm use ...`
-- `dnvm run ...`
-- `dnvm exec ...`
-
-### dnx 
-.NET Execution environment 
-
-- https://docs.asp.net/en/latest/dnx/overview.html
-- Previously kre
-- `dnx web`
-- `dnx ef`
-  - See `commands` under `project.json`
-
-### dnu
-.NET Development Utility
-- Previously kpm
-- `dnu build`
-- `dnu install <name>`
-- `dnu list`
-- `dnu restore`
-
-Reference
-- http://weblogs.asp.net/scottgu/introducing-asp-net-5
-- https://msdn.microsoft.com/en-us/magazine/dn879354.aspx
-- http://www.talkingdotnet.com/summary-what-changed-in-aspnet5/
-- https://github.com/aspnet/Announcements/issues/4
