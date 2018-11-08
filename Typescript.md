@@ -20,6 +20,9 @@
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 - https://github.com/Lemoncode/react-typescript-samples
 
+### Render Props
+- [React Render Props with TypeScript](https://rjzaworski.com/2018/08/react-render-props-with-typescript)
+
 ### React Router
 - [Routing with typed parameters and injected properties](https://riptutorial.com/react-router/example/30228/routing-with-typed-parameters-and-injected-properties)
 
