@@ -27,6 +27,7 @@
 - [Why not to use two axes, and what to use instead](https://blog.datawrapper.de/dualaxis/)
 - [Election results in pink & blue](https://blog.datawrapper.de/weekly42-berlin-election-result-map/)
 - [There be dragons: dataviz in the industry](https://medium.com/visualizing-the-field/there-be-dragons-dataviz-in-the-industry-652e712394a0)
+- [Ask the Question, Visualize the Answer](https://flowingdata.com/2018/10/17/ask-the-question-visualize-the-answer/) - A practical example for how asking and answering questions helps guide you towards more focused data graphics.
 
 ### Chart types
 - http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
