@@ -203,6 +203,7 @@ groupCount = {
 }
 ```
 - [Group](https://beta.observablehq.com/@mbostock/group)
+- [Multimap](https://beta.observablehq.com/@mbostock/multimap) (superseded by group)
 
 
 ### Sort array of objects by property
