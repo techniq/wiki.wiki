@@ -16,6 +16,7 @@
 - [Create React App - Adding TypeScript](https://facebook.github.io/create-react-app/docs/adding-typescript)
 - [Best practices for using Typescript with React](https://medium.freecodecamp.org/effective-use-of-typescript-with-react-3a1389b6072a)
 - [Hello React and TypeScript](https://charleslbryant.gitbooks.io/hello-react-and-typescript/)
+- [Ultimate React Component Patterns with Typescript 2.8](https://levelup.gitconnected.com/ultimate-react-component-patterns-with-typescript-2-8-82990c516935)
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 
 ### Hooks
