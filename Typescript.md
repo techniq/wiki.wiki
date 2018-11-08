@@ -4,6 +4,7 @@
 ## Getting Started
 - [Creating a TypeScript library with a minimal setup](https://michalzalecki.com/creating-typescript-library-with-a-minimal-setup/)
 - [TypeScript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
+- [The 30-second guide to publishing a TypeScript package to NPM](https://medium.com/cameron-nokes/the-30-second-guide-to-publishing-a-typescript-package-to-npm-89d93ff7bccd)
 
 ## Built-In Type Declarations
 - [TypeScript 2.0: Built-In Type Declarations](https://blog.mariusschulz.com/2016/11/25/typescript-2-0-built-in-type-declarations)
