@@ -19,6 +19,9 @@
 - [Ultimate React Component Patterns with Typescript 2.8](https://levelup.gitconnected.com/ultimate-react-component-patterns-with-typescript-2-8-82990c516935)
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 
+### React Router
+- [Routing with typed parameters and injected properties](https://riptutorial.com/react-router/example/30228/routing-with-typed-parameters-and-injected-properties)
+
 ### Hooks
 - [Using React Hooks with TypeScript](https://blog.usejournal.com/using-react-hooks-with-typescript-aae6c7b2a3a9)
 - [Add type definitions for the proposed React Hooks API](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/30057)
