@@ -55,6 +55,18 @@
 ## `Proxify<T>`
 - https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
 
+## `Omit<T>`
+Remove properties `K` from `T`.
+```tsx
+export type Omit<T, K extends keyof T> = Pick<T, Exclude<keyof T, K>>;
+// or
+export type Omit<T, K extends keyof any> = T extends any ? Pick<T, Exclude<keyof T, K>> : never;
+```
+- https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-8.html
+- https://github.com/mui-org/material-ui/blob/master/packages/material-ui/src/index.d.ts#L46
+- [Typescript: Omit And Projection Types](http://ideasintosoftware.com/typescript-advanced-tricks/)
+
+
 ## Functions
 - https://www.typescriptlang.org/docs/handbook/functions.html
 
