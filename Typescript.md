@@ -63,3 +63,37 @@
 ### Hooks
 - [Using React Hooks with TypeScript](https://blog.usejournal.com/using-react-hooks-with-typescript-aae6c7b2a3a9)
 - [Add type definitions for the proposed React Hooks API](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/30057)
+
+### Inputs
+
+
+```jsx
+interface Props = {
+}
+
+interface State = {
+  email: string;
+  name: string;
+}
+
+class Form extends React.Component<Props, State> {
+  state: State = {
+    email: '',
+    name: ''
+  }
+
+  handleChange = (e: React.FormEvent<HTMLInputElement>) => {
+    const { name, value }: any = e.target;
+    // const { name, value }: { name: keyof State; value: string } = e.target;
+
+    this.setState({
+      [name]: value
+    });
+  }
+
+  render() {
+    <input name="name" value={name} onChange={this.handleChange} />
+  }
+}
+```
+- https://www.youtube.com/watch?v=OkIDr8QSrLg
