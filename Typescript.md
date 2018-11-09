@@ -13,6 +13,11 @@
 - [lib.d.ts](https://basarat.gitbooks.io/typescript/docs/types/lib.d.ts.html)
 - https://github.com/Microsoft/TypeScript/tree/master/lib
 
+## Type check
+- [Why does 'instanceof' in TypeScript give me the error “'Foo' only refers to a type, but is being used as a value here.”?](https://stackoverflow.com/questions/46703364/why-does-instanceof-in-typescript-give-me-the-error-foo-only-refers-to-a-ty)
+- [Interface type check with Typescript](https://stackoverflow.com/questions/14425568/interface-type-check-with-typescript)
+- [Type Checking in TypesSript](https://aliolicode.com/2016/04/23/type-checking-typescript/)
+
 ## React
 - [Typescript - JSX](https://www.typescriptlang.org/docs/handbook/jsx.html)
 - [Create React App - Adding TypeScript](https://facebook.github.io/create-react-app/docs/adding-typescript)
