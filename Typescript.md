@@ -76,6 +76,10 @@
 - https://www.typescriptlang.org/docs/handbook/jsx.html
 - [typescript and react types](http://appddeevvmeanderings.blogspot.com/2017/10/typescript-and-react-types.html)
 
+```
+React.ComponentType<P> is an alias for React.StatelessComponent<P> | React.ClassComponent<P>
+```
+
 ## One or other prop
 ```tsx
 interface MessageBasics {
