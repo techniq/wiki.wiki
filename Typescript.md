@@ -113,6 +113,7 @@ type Message = MessageWithText | MessageWithAttachment;
 ### children / Render Props
 - [React children composition patterns with TypeScript](https://medium.com/@martin_hotell/react-children-composition-patterns-with-typescript-56dfc8923c64)
 - [React Render Props with TypeScript](https://rjzaworski.com/2018/08/react-render-props-with-typescript)
+- [React Render Props in TypeScript](https://medium.com/@jrwebdev/react-render-props-in-typescript-b561b00bc67c)
 
 ### Higher-Order Components
 - [React Higher-Order Components in TypeScript](https://medium.com/@jrwebdev/react-higher-order-component-patterns-in-typescript-42278f7590fb)
