@@ -61,6 +61,8 @@ Remove properties `K` from `T`.
 export type Omit<T, K extends keyof T> = Pick<T, Exclude<keyof T, K>>;
 // or
 export type Omit<T, K extends keyof any> = T extends any ? Pick<T, Exclude<keyof T, K>> : never;
+// or 
+import { Omit } from '@material-ui/core';
 ```
 - https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-8.html
 - https://github.com/mui-org/material-ui/blob/master/packages/material-ui/src/index.d.ts#L46
