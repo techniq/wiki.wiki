@@ -22,6 +22,10 @@
 - [Type Checking in TypesSript](https://aliolicode.com/2016/04/23/type-checking-typescript/)
 - [Type Queries and typeof in TypeScript](https://blog.mariusschulz.com/2016/05/31/type-queries-and-typeof-in-typescript)
 
+## `keyof`
+- https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
+- [TypeScript 2.1: keyof and Lookup Types](https://blog.mariusschulz.com/2017/01/06/typescript-2-1-keyof-and-lookup-types)
+
 ## Functions
 - https://www.typescriptlang.org/docs/handbook/functions.html
 
