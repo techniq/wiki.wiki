@@ -1,6 +1,5 @@
 - [TypeScript Deep Dive](https://github.com/basarat/typescript-book)
 - [TypeScript Evolution](https://blog.mariusschulz.com/series/typescript-evolution)
-- [TypeScript and Babel 7](https://blogs.msdn.microsoft.com/typescript/2018/08/27/typescript-and-babel-7/)
 - http://typedoc.org/
 
 ## Videos
@@ -11,6 +10,13 @@
 - [TypeScript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
 - [The 30-second guide to publishing a TypeScript package to NPM](https://medium.com/cameron-nokes/the-30-second-guide-to-publishing-a-typescript-package-to-npm-89d93ff7bccd)
 - [Step by step: Building and publishing an NPM Typescript package.](https://itnext.io/step-by-step-building-and-publishing-an-npm-typescript-package-44fe7164964c)
+
+## Babel
+- [TypeScript and Babel 7](https://blogs.msdn.microsoft.com/typescript/2018/08/27/typescript-and-babel-7/)
+- [TypeScript With Babel: A Beautiful Marriage](https://iamturns.com/typescript-babel/)
+- https://github.com/Microsoft/TypeScript-Babel-Starter
+- [How to set up Typescript with Babel and Webpack](https://medium.com/@francesco.agnoletto/how-to-set-up-typescript-with-babel-and-webpack-6fba1b6e72d5)
+- [Babel 7 + TypeScript](http://artsy.github.io/blog/2017/11/27/Babel-7-and-TypeScript/)
 
 ## Built-In Type Declarations
 - [TypeScript 2.0: Built-In Type Declarations](https://blog.mariusschulz.com/2016/11/25/typescript-2-0-built-in-type-declarations)
