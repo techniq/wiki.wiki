@@ -1,5 +1,6 @@
 - [TypeScript Deep Dive](https://github.com/basarat/typescript-book)
 - [TypeScript Evolution](https://blog.mariusschulz.com/series/typescript-evolution)
+- [TypeScript and Babel 7](https://blogs.msdn.microsoft.com/typescript/2018/08/27/typescript-and-babel-7/)
 - http://typedoc.org/
 
 ## Videos
@@ -26,6 +27,27 @@
 - https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
 - [TypeScript 2.1: keyof and Lookup Types](https://blog.mariusschulz.com/2017/01/06/typescript-2-1-keyof-and-lookup-types)
 - [nameof operator](https://schneidenbach.gitbooks.io/typescript-cookbook/nameof-operator.html)
+
+## `Partial<T>`
+- [Getting To Know The Partial Type in TypeScript](https://netbasal.com/getting-to-know-the-partial-type-in-typescript-ecfcfbc87cb6)
+
+## `Readonly<T>`
+- https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
+
+## `Record <T>`
+- https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
+
+## `Readonly<T>`
+- https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
+
+## `Pick<T>`
+- https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
+
+## `Deferred<T>`
+- https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
+
+## `Proxify<T>`
+- https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
 
 ## Functions
 - https://www.typescriptlang.org/docs/handbook/functions.html
