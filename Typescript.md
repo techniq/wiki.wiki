@@ -41,6 +41,7 @@
 - JSX.Element
 - [React (Virtual) DOM Terminology](https://react-cn.github.io/react/docs/glossary.html)
 - https://www.typescriptlang.org/docs/handbook/jsx.html
+- [typescript and react types](http://appddeevvmeanderings.blogspot.com/2017/10/typescript-and-react-types.html)
 
 ### children / Render Props
 - [React children composition patterns with TypeScript](https://medium.com/@martin_hotell/react-children-composition-patterns-with-typescript-56dfc8923c64)
