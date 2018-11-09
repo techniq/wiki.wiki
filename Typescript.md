@@ -76,6 +76,22 @@
 - https://www.typescriptlang.org/docs/handbook/jsx.html
 - [typescript and react types](http://appddeevvmeanderings.blogspot.com/2017/10/typescript-and-react-types.html)
 
+## One or other prop
+```tsx
+interface MessageBasics {
+  timestamp?: number;
+  /* more general properties here */
+}
+interface MessageWithText extends MessageBasics {
+  text: string;
+}
+interface MessageWithAttachment extends MessageBasics {
+  attachment: Attachment;
+}
+type Message = MessageWithText | MessageWithAttachment;
+```
+- https://stackoverflow.com/questions/37688318/typescript-interface-possible-to-make-one-or-the-other-properties-required
+
 ### children / Render Props
 - [React children composition patterns with TypeScript](https://medium.com/@martin_hotell/react-children-composition-patterns-with-typescript-56dfc8923c64)
 - [React Render Props with TypeScript](https://rjzaworski.com/2018/08/react-render-props-with-typescript)
