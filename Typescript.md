@@ -2,6 +2,9 @@
 - [TypeScript Evolution](https://blog.mariusschulz.com/series/typescript-evolution)
 - http://typedoc.org/
 
+## Videos
+- [Advanced Static Types in TypeScript](https://egghead.io/courses/advanced-static-types-in-typescript)
+
 ## Getting Started
 - [Creating a TypeScript library with a minimal setup](https://michalzalecki.com/creating-typescript-library-with-a-minimal-setup/)
 - [TypeScript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
