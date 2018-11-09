@@ -25,6 +25,7 @@
 ## `keyof`
 - https://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-1.html
 - [TypeScript 2.1: keyof and Lookup Types](https://blog.mariusschulz.com/2017/01/06/typescript-2-1-keyof-and-lookup-types)
+- [nameof operator](https://schneidenbach.gitbooks.io/typescript-cookbook/nameof-operator.html)
 
 ## Functions
 - https://www.typescriptlang.org/docs/handbook/functions.html
