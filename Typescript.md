@@ -17,6 +17,7 @@
 - [Why does 'instanceof' in TypeScript give me the error “'Foo' only refers to a type, but is being used as a value here.”?](https://stackoverflow.com/questions/46703364/why-does-instanceof-in-typescript-give-me-the-error-foo-only-refers-to-a-ty)
 - [Interface type check with Typescript](https://stackoverflow.com/questions/14425568/interface-type-check-with-typescript)
 - [Type Checking in TypesSript](https://aliolicode.com/2016/04/23/type-checking-typescript/)
+- [Type Queries and typeof in TypeScript](https://blog.mariusschulz.com/2016/05/31/type-queries-and-typeof-in-typescript)
 
 ## Functions
 - https://www.typescriptlang.org/docs/handbook/functions.html
