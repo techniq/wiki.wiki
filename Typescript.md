@@ -30,6 +30,13 @@
 ### Render Props
 - [React Render Props with TypeScript](https://rjzaworski.com/2018/08/react-render-props-with-typescript)
 
+### Higher-Order Components
+- [React Higher-Order Components in TypeScript](https://medium.com/@jrwebdev/react-higher-order-component-patterns-in-typescript-42278f7590fb)
+- [React Higher-Order Components (HOC) using TypeScript](https://www.triplet.fi/blog/react-higher-order-components-hoc-using-typescript/)
+
+### Refs
+- [React Refs with TypeScript](https://medium.com/@martin_hotell/react-refs-with-typescript-a32d56c4d315)
+
 ### React Router
 - [Routing with typed parameters and injected properties](https://riptutorial.com/react-router/example/30228/routing-with-typed-parameters-and-injected-properties)
 
