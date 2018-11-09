@@ -18,6 +18,9 @@
 - [Interface type check with Typescript](https://stackoverflow.com/questions/14425568/interface-type-check-with-typescript)
 - [Type Checking in TypesSript](https://aliolicode.com/2016/04/23/type-checking-typescript/)
 
+## Functions
+- https://www.typescriptlang.org/docs/handbook/functions.html
+
 ## React
 - [Typescript - JSX](https://www.typescriptlang.org/docs/handbook/jsx.html)
 - [Create React App - Adding TypeScript](https://facebook.github.io/create-react-app/docs/adding-typescript)
