@@ -34,6 +34,14 @@
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 - https://github.com/Lemoncode/react-typescript-samples
 
+### Types
+- ReactElement / ReactElement Factory
+- ReactNode
+- ReactComponent
+- JSX.Element
+- [React (Virtual) DOM Terminology](https://react-cn.github.io/react/docs/glossary.html)
+- https://www.typescriptlang.org/docs/handbook/jsx.html
+
 ### children / Render Props
 - [React children composition patterns with TypeScript](https://medium.com/@martin_hotell/react-children-composition-patterns-with-typescript-56dfc8923c64)
 - [React Render Props with TypeScript](https://rjzaworski.com/2018/08/react-render-props-with-typescript)
