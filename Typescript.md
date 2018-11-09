@@ -34,7 +34,8 @@
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 - https://github.com/Lemoncode/react-typescript-samples
 
-### Render Props
+### children / Render Props
+- [React children composition patterns with TypeScript](https://medium.com/@martin_hotell/react-children-composition-patterns-with-typescript-56dfc8923c64)
 - [React Render Props with TypeScript](https://rjzaworski.com/2018/08/react-render-props-with-typescript)
 
 ### Higher-Order Components
