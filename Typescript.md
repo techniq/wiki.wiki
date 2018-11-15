@@ -1,6 +1,7 @@
 - [TypeScript Deep Dive](https://github.com/basarat/typescript-book)
 - [TypeScript Evolution](https://blog.mariusschulz.com/series/typescript-evolution)
 - http://typedoc.org/
+- https://definitelytyped.org/guides/best-practices.html
 
 ## Videos
 - [Advanced Static Types in TypeScript](https://egghead.io/courses/advanced-static-types-in-typescript)
