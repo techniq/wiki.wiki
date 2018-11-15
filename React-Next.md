@@ -63,10 +63,16 @@ export default React.memo(MyComponent)
 ### Examples
 - [Hooks.guide](https://www.hooks.guide/) - Collection of React hooks curated by the community
 - [awesome-hooks](https://github.com/glauberfc/awesome-hooks)
-- [React Suspense with the Fetch API](https://medium.com/@Charles_Stover/react-suspense-with-the-fetch-api-a1b7369b0469)
-  - https://github.com/CharlesStover/fetch-suspense
+- https://nikgraf.github.io/react-hooks/
 - [Form input](https://codesandbox.io/embed/9kwyzy0y4?codemirror=1)
 - [react-hooks-and-suspense-egghead-playlist](https://codesandbox.io/embed/github/kentcdodds/react-hooks-and-suspense-egghead-playlist?codemirror=1)
+  - https://github.com/kentcdodds/react-hooks-and-suspense-egghead-playlist/tree/master/src/lessons
+
+#### Fetch
+- [React Suspense with the Fetch API](https://medium.com/@Charles_Stover/react-suspense-with-the-fetch-api-a1b7369b0469)
+  - https://github.com/CharlesStover/fetch-suspense
+- https://www.robinwieruch.de/react-hooks-fetch-data/
+- [Warn for bad useEffect return value](https://github.com/facebook/react/pull/14069)
 
 ### Videos 
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
