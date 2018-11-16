@@ -119,6 +119,7 @@ type Message = MessageWithText | MessageWithAttachment;
 ### Higher-Order Components
 - [React Higher-Order Components in TypeScript](https://medium.com/@jrwebdev/react-higher-order-component-patterns-in-typescript-42278f7590fb)
 - [React Higher-Order Components (HOC) using TypeScript](https://www.triplet.fi/blog/react-higher-order-components-hoc-using-typescript/)
+- [Typing HoCs](https://paulgray.net/how-to-type-hocs/) - Writing type signatures for Higher Order Components
 
 ### Refs
 - [React Refs with TypeScript](https://medium.com/@martin_hotell/react-refs-with-typescript-a32d56c4d315)
