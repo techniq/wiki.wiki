@@ -166,3 +166,29 @@ class Form extends React.Component<Props, State> {
 }
 ```
 - https://www.youtube.com/watch?v=OkIDr8QSrLg
+
+### Useful React index.d.ts types
+```jsx
+// Types
+type ReactType<P = any> = string | ComponentType<P>;
+type ComponentType<P = {}> = ComponentClass<P> | StatelessComponent<P>;
+
+// Refs
+interface RefObject<T> {
+  readonly current: T | null;
+}
+type Ref<T> = string | { bivarianceHack(instance: T | null): any }["bivarianceHack"] | RefObject<T>;
+
+// Nodes
+interface ReactElement<P> {
+  type: string | ComponentClass<P> | SFC<P>;
+  props: P;
+  key: Key | null;
+}
+type ReactText = string | number;
+type ReactChild = ReactElement<any> | ReactText;
+
+interface ReactNodeArray extends Array<ReactNode> {}
+type ReactFragment = {} | ReactNodeArray;
+type ReactNode = ReactChild | ReactFragment | ReactPortal | boolean | null | undefined;
+```
