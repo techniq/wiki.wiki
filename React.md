@@ -47,6 +47,7 @@ Videos
 - https://gist.github.com/gaearon/7d0df4b2119af0560eec08ac427f2ea6
 - http://reactpatterns.com/
 - [React patterns, techniques, tips and tricks](https://github.com/vasanthk/react-bits)
+- [Why you need keys for collections in React.](https://paulgray.net/keys-in-react/)
 
 ## Component lifecycle
 ![](https://i.imgur.com/bmfcRQmr.jpg)
