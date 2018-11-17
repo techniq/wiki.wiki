@@ -2,6 +2,7 @@
 - [TypeScript Evolution](https://blog.mariusschulz.com/series/typescript-evolution)
 - http://typedoc.org/
 - https://definitelytyped.org/guides/best-practices.html
+- [Announcing TypeScript 3.0](https://blogs.msdn.microsoft.com/typescript/2018/07/30/announcing-typescript-3-0/)
 
 ## Videos
 - [Advanced Static Types in TypeScript](https://egghead.io/courses/advanced-static-types-in-typescript)
