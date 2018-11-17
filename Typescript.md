@@ -112,6 +112,11 @@ type Message = MessageWithText | MessageWithAttachment;
 ```
 - https://stackoverflow.com/questions/37688318/typescript-interface-possible-to-make-one-or-the-other-properties-required
 
+### defaultProps
+- [Better support for 'defaultProps' in JSX](https://github.com/Microsoft/TypeScript/issues/23812)
+- [[typescript] Fix with* injectors ignoring defaultProps](https://github.com/mui-org/material-ui/pull/12673)
+- [React, TypeScript and defaultProps dilemma](https://medium.com/@martin_hotell/react-typescript-and-defaultprops-dilemma-ca7f81c661c7)
+
 ### children / Render Props
 - [React children composition patterns with TypeScript](https://medium.com/@martin_hotell/react-children-composition-patterns-with-typescript-56dfc8923c64)
 - [React Render Props with TypeScript](https://rjzaworski.com/2018/08/react-render-props-with-typescript)
