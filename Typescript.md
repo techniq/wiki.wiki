@@ -114,6 +114,7 @@ type Message = MessageWithText | MessageWithAttachment;
 
 ### defaultProps
 - [Better support for 'defaultProps' in JSX](https://github.com/Microsoft/TypeScript/issues/23812)
+  - https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-0.html
 - [[typescript] Fix with* injectors ignoring defaultProps](https://github.com/mui-org/material-ui/pull/12673)
 - [React, TypeScript and defaultProps dilemma](https://medium.com/@martin_hotell/react-typescript-and-defaultprops-dilemma-ca7f81c661c7)
 
