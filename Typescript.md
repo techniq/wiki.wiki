@@ -74,6 +74,11 @@ import { Omit } from '@material-ui/core';
 ## Functions
 - https://www.typescriptlang.org/docs/handbook/functions.html
 
+## Generics
+- https://www.typescriptlang.org/docs/handbook/generics.html
+- [Typescript — Generics and overloads](https://medium.com/@wittydeveloper/typescript-generics-and-overloads-999679d121cf)
+- [material-ui's PropsOf](https://github.com/mui-org/material-ui/blob/83adb95e594d7799b5f399a824f0d72f749ba349/packages/material-ui/src/index.d.ts#L5)
+
 ## React
 - [Typescript - JSX](https://www.typescriptlang.org/docs/handbook/jsx.html)
 - [Create React App - Adding TypeScript](https://facebook.github.io/create-react-app/docs/adding-typescript)
