@@ -80,6 +80,7 @@ import { Omit } from '@material-ui/core';
 - [material-ui's PropsOf](https://github.com/mui-org/material-ui/blob/83adb95e594d7799b5f399a824f0d72f749ba349/packages/material-ui/src/index.d.ts#L5)
 - [JSX Typescript support](http://www.typescriptlang.org/docs/handbook/release-notes/typescript-2-9.html)
 - [Typescript Generics for React Components](https://www.mojotech.com/blog/typescript-generic-react-components/)
+- [Generic Type Arguments in JSX Elements](https://www.dylanpaulus.com/react/typescript/2018/06/02/generic-jsx-type-argument/)
 
 ## React
 - [Typescript - JSX](https://www.typescriptlang.org/docs/handbook/jsx.html)
