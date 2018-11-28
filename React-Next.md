@@ -78,6 +78,9 @@ export default React.memo(MyComponent)
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
 - [90% Cleaner React - Ryan Florence - React Conf 2018](https://www.youtube.com/watch?v=wXLf18DsV-I)
 - [React Hooks and Suspense](https://egghead.io/playlists/react-hooks-and-suspense-650307f2)
+- https://github.com/mauricedb/use-abortable-fetch
+- https://github.com/aiven715/promise-hook
+- https://github.com/slorber/react-async-hook
 
 ## React Concurrent <sub>16.7</sub>
 
