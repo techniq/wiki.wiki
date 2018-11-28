@@ -62,7 +62,8 @@ export default React.memo(MyComponent)
 
 ### Examples
 - [Hooks.guide](https://www.hooks.guide/) - Collection of React hooks curated by the community
-- [awesome-hooks](https://github.com/glauberfc/awesome-hooks)
+- https://github.com/glauberfc/awesome-hooks
+- https://github.com/rehooks/awesome-react-hooks
 - https://nikgraf.github.io/react-hooks/
 - [Form input](https://codesandbox.io/embed/9kwyzy0y4?codemirror=1)
 - [react-hooks-and-suspense-egghead-playlist](https://codesandbox.io/embed/github/kentcdodds/react-hooks-and-suspense-egghead-playlist?codemirror=1)
