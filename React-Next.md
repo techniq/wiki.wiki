@@ -77,6 +77,11 @@ export default React.memo(MyComponent)
 - https://www.robinwieruch.de/react-hooks-fetch-data/
 - [Warn for bad useEffect return value](https://github.com/facebook/react/pull/14069)
 
+### Hook as Render Prop component
+```jsx
+const Query = ({ children, ...props }) => children(useQuery(props))
+```
+
 ### Videos 
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
 - [90% Cleaner React - Ryan Florence - React Conf 2018](https://www.youtube.com/watch?v=wXLf18DsV-I)
