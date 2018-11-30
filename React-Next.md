@@ -71,6 +71,8 @@ export default React.memo(MyComponent)
 - [Form input](https://codesandbox.io/embed/9kwyzy0y4?codemirror=1)
 - [react-hooks-and-suspense-egghead-playlist](https://codesandbox.io/embed/github/kentcdodds/react-hooks-and-suspense-egghead-playlist?codemirror=1)
   - https://github.com/kentcdodds/react-hooks-and-suspense-egghead-playlist/tree/master/src/lessons
+- https://github.com/latviancoder/hooks-by-example
+- https://github.com/xxhomey19/use-undo
 
 #### Fetch
 - [React Suspense with the Fetch API](https://medium.com/@Charles_Stover/react-suspense-with-the-fetch-api-a1b7369b0469)
