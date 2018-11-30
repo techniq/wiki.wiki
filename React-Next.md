@@ -76,6 +76,9 @@ export default React.memo(MyComponent)
   - https://github.com/CharlesStover/fetch-suspense
 - https://www.robinwieruch.de/react-hooks-fetch-data/
 - [Warn for bad useEffect return value](https://github.com/facebook/react/pull/14069)
+- https://github.com/mauricedb/use-abortable-fetch
+- https://github.com/aiven715/promise-hook
+- https://github.com/slorber/react-async-hook
 
 ### Hook as Render Prop component
 ```jsx
@@ -86,9 +89,6 @@ const Query = ({ children, ...props }) => children(useQuery(props))
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
 - [90% Cleaner React - Ryan Florence - React Conf 2018](https://www.youtube.com/watch?v=wXLf18DsV-I)
 - [React Hooks and Suspense](https://egghead.io/playlists/react-hooks-and-suspense-650307f2)
-- https://github.com/mauricedb/use-abortable-fetch
-- https://github.com/aiven715/promise-hook
-- https://github.com/slorber/react-async-hook
 
 ## React Concurrent <sub>16.7</sub>
 
