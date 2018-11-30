@@ -169,7 +169,7 @@ class Form extends React.Component<Props, State> {
     name: ''
   }
 
-  handleChange = (e: React.FormEvent<HTMLInputElement>) => {
+  handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value }: any = e.target;
     // const { name, value }: { name: keyof State; value: string } = e.target;
 
@@ -184,6 +184,7 @@ class Form extends React.Component<Props, State> {
 }
 ```
 - https://www.youtube.com/watch?v=OkIDr8QSrLg
+- https://stackoverflow.com/a/49820103/191902
 
 ### Useful React index.d.ts types
 ```jsx
