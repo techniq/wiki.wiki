@@ -91,6 +91,9 @@ import { Omit } from '@material-ui/core';
 - [react-typescript-cheatsheet](https://github.com/sw-yx/react-typescript-cheatsheet)
 - https://github.com/Lemoncode/react-typescript-samples
 
+### Hooks
+- [TypeScript and React: Hooks](https://fettblog.eu/typescript-react/hooks/)
+
 ### Types
 - ReactElement / ReactElement Factory
 - ReactNode
