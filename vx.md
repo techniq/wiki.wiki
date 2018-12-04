@@ -190,6 +190,9 @@ https://github.com/nbremer/d3-loom
 - [Radial Stacked Bar](https://bl.ocks.org/mbostock/6fead6d1378d6df5ae77bb6a719afcb2)
 - https://github.com/vasturiano/d3-radial-axis
 
+## Bar
+- http://bl.ocks.org/dougdowson/9732115
+
 ### Text
 - [Text Along a Path](https://bl.ocks.org/mbostock/2565344)
 - [Animated textPath](https://bl.ocks.org/mbostock/3151228)
