@@ -6,7 +6,7 @@ Code-splitting with loading state
 ```jsx
 import React from 'react';
 import Chart from './Chart';
-
+is 
 function App() {
   return (
     <div>
@@ -90,13 +90,27 @@ const Query = ({ children, ...props }) => children(useQuery(props))
 
 ### Is mounted hook
 ```jsx
-const mountedRef = useRef(false);
-useEffect(() => {
-  mountedRef.current = true;
-  return () => (mountedRef.current = false);
-}, []);
+function useMounted() {
+  const ref = useRef(false);
+  useEffect(() => {
+    ref.current = true;
+    return () => (ref.current = false);
+  }, []);
+  return ref.current;
+}
 ```
 
+### usePrevious hook
+```jsx
+function usePrevious(value) {
+  const ref = useRef();
+  useEffect(() => {
+    ref.current = value
+  });
+  return ref.current;
+}
+```
+- https://egghead.io/lessons/react-track-values-over-the-course-of-renders-with-react-useref-in-a-custom-useprevious-hook
 
 ### Videos 
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
