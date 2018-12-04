@@ -88,6 +88,16 @@ export default React.memo(MyComponent)
 const Query = ({ children, ...props }) => children(useQuery(props))
 ```
 
+### Is mounted hook
+```jsx
+const mountedRef = useRef(false);
+useEffect(() => {
+  mountedRef.current = true;
+  return () => (mountedRef.current = false);
+}, []);
+```
+
+
 ### Videos 
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
 - [90% Cleaner React - Ryan Florence - React Conf 2018](https://www.youtube.com/watch?v=wXLf18DsV-I)
