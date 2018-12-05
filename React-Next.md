@@ -65,6 +65,8 @@ export default React.memo(MyComponent)
 ### Examples
 - [Hooks.guide](https://www.hooks.guide/) - Collection of React hooks curated by the community
 - https://usehooks.com/
+- https://github.com/streamich/react-use
+- https://github.com/kitze/react-hanger
 - https://github.com/glauberfc/awesome-hooks
 - https://github.com/rehooks/awesome-react-hooks
 - https://nikgraf.github.io/react-hooks/
