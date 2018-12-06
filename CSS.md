@@ -67,6 +67,7 @@ html {
 - [CSS Grid – Table layout is back. Be there and be square.](https://developers.google.com/web/updates/2017/01/css-grid)
 - [A Complete Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
 - http://cssgridgarden.com/
+- https://fettblog.eu/grid-concepts/
 
 ### Examples
 - https://codepen.io/bludev/pen/BmpwPP
