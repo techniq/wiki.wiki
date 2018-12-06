@@ -30,6 +30,7 @@
 - [Interface type check with Typescript](https://stackoverflow.com/questions/14425568/interface-type-check-with-typescript)
 - [Type Checking in TypesSript](https://aliolicode.com/2016/04/23/type-checking-typescript/)
 - [Type Queries and typeof in TypeScript](https://blog.mariusschulz.com/2016/05/31/type-queries-and-typeof-in-typescript)
+- https://basarat.gitbooks.io/typescript/docs/types/typeGuard.html
 - [TypeScript: Type predicates](https://fettblog.eu/typescript-type-predicates/)
 
 ## `keyof`
