@@ -4,6 +4,9 @@
 - https://definitelytyped.org/guides/best-practices.html
 - [Announcing TypeScript 3.0](https://blogs.msdn.microsoft.com/typescript/2018/07/30/announcing-typescript-3-0/)
 
+## Guidelines / Best Practices
+- https://github.com/palmerhq/typescript
+
 ## Videos
 - [Advanced Static Types in TypeScript](https://egghead.io/courses/advanced-static-types-in-typescript)
 
