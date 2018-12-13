@@ -220,5 +220,8 @@ type ReactFragment = {} | ReactNodeArray;
 type ReactNode = ReactChild | ReactFragment | ReactPortal | boolean | null | undefined;
 ```
 
+### Material-UI
+- https://material-ui.com/guides/typescript/
+
 ## Node
 - [Debugging Node.js apps in TypeScript with Visual Studio Code](https://fettblog.eu/typescript-node-visual-studio-code/)
