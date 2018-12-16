@@ -29,6 +29,9 @@
 - [There be dragons: dataviz in the industry](https://medium.com/visualizing-the-field/there-be-dragons-dataviz-in-the-industry-652e712394a0)
 - [Ask the Question, Visualize the Answer](https://flowingdata.com/2018/10/17/ask-the-question-visualize-the-answer/) - A practical example for how asking and answering questions helps guide you towards more focused data graphics.
 - [One Chart, Nine Tools – Revisited](https://lisacharlotterost.github.io/datavistools-revisited)
+- [Visual Vocabulary](https://github.com/ft-interactive/chart-doctor/tree/master/visual-vocabulary)
+  - [Tableau version](https://public.tableau.com/views/VisualVocabulary/VisualVocabulary?%3Aembed=y&%3Adisplay_count=yes&publish=yes&%3AshowVizHome=no)
+  - [PowerBI version](https://app.powerbi.com/view?r=eyJrIjoiMDA4YWIwZWEtMDE3ZS00YmFhLWE5YWMtODFlZWEzNTU1ODNiIiwidCI6IjZjMGE1YjljLTA4OWEtNDk0ZS1iMDVlLTcxNjEwOTgyOTA0NyIsImMiOjF9)
 
 ### Chart types
 - http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
