@@ -119,6 +119,23 @@ function usePrevious(value) {
 ```
 - https://egghead.io/lessons/react-track-values-over-the-course-of-renders-with-react-useref-in-a-custom-useprevious-hook
 
+### useEffectAfterMount
+```jsx
+function useEffectAfterMount(cb, dependencies) {
+  const justMounted = useRef(true);
+  useEffect(
+    () => {
+      if (!justMounted.current) {
+        return cb();
+      }
+      justMounted.current.false
+    },
+    dependencies
+  )
+}
+```
+- https://youtu.be/415EfGPuhSo?list=PLV5CVI1eNcJgCrPH_e6d57KRUTiDZgs0u&t=1427
+
 ### Videos 
 - [React Today and Tomorrow and 90% Cleaner React](https://www.youtube.com/watch?v=dpw9EHDh2bM)
 - [90% Cleaner React - Ryan Florence - React Conf 2018](https://www.youtube.com/watch?v=wXLf18DsV-I)
