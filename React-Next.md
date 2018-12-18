@@ -85,6 +85,11 @@ export default React.memo(MyComponent)
 - https://github.com/aiven715/promise-hook
 - https://github.com/slorber/react-async-hook
 
+#### Component size
+- [@rehooks/component-size](https://github.com/rehooks/component-size)
+- [use-resize-observer](https://github.com/ZeeCoder/use-resize-observer)
+- Port @vx/responsive's [ParentSize](https://github.com/hshoff/vx/blob/adbd586bfcb6711bf1350d0469bee5eec96a02ab/packages/vx-responsive/src/components/ParentSize.js)
+
 ### Hook as Render Prop component
 ```jsx
 const Query = ({ children, ...props }) => children(useQuery(props))
