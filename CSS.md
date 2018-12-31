@@ -70,6 +70,9 @@ html {
 - https://fettblog.eu/grid-concepts/
 - https://gridbyexample.com/
 
+### Videos
+- [CSS Grid Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9itC4TxYMzFCfveyutyPOCY)
+
 ### Examples
 - https://codepen.io/bludev/pen/BmpwPP
 
