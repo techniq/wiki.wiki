@@ -1,4 +1,7 @@
-- https://mdxjs.com/
+- https://mdxjs.com
+  - [Next.js](https://mdxjs.com/getting-started/next)
+  - [Create React App](https://mdxjs.com/getting-started/create-react-app)
+  - [Gatsby](https://mdxjs.com/getting-started/gatsby)
 - [mdx-deck](https://www.npmjs.com/package/mdx-deck)
 - [code-surfer](https://github.com/pomber/code-surfer) - React component for scrolling, zooming and highlighting code samples
 - [mdx-code](https://github.com/pranaygp/mdx-code) - A MDX Deck Layout that renders code blocks on a slide as a Runnable RunKit playground.
