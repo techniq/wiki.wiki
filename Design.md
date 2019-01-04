@@ -20,7 +20,8 @@
 - http://paletton.com/
 - [Viz Palette](https://projects.susielu.com/viz-palette)
 - [Chroma.js Color Scale Helper](https://gka.github.io/palettes/)
-- [https://codepen.io/jasesmith/pen/rZmKQG](gradient steps)
+- [Gradient steps](https://codepen.io/jasesmith/pen/rZmKQG)
+- [Random color harmonies](https://codepen.io/meodai/pen/RerqjG)
 
 ## Icons
 ### Guidelines
