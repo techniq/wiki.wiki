@@ -53,3 +53,7 @@ var query = (from p in people
             select p.Name).Distinct()
 ```
 - https://stackoverflow.com/questions/489258/linqs-distinct-on-a-particular-property
+
+### Pivot
+- [aspnet/EntityFrameworkCore - issue #1196 - Add Pivot LINQ extension](https://github.com/aspnet/EntityFrameworkCore/issues/11963)
+- [Querying Entity Model. Part 11 – Pivot](http://andreyzavadskiy.com/2016/04/29/querying-entity-model-part-11-pivot/)
