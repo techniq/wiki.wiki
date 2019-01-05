@@ -69,6 +69,9 @@ html {
 - http://cssgridgarden.com/
 - https://fettblog.eu/grid-concepts/
 - https://gridbyexample.com/
+- [Things I’ve Learned About CSS Grid Layout](https://css-tricks.com/things-ive-learned-css-grid-layout/)
+
+### Level 2 (subgrid)
 - [CSS Grid Level 2: Here Comes Subgrid](https://www.smashingmagazine.com/2018/07/css-grid-2/)
 
 ### Videos
