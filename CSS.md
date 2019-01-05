@@ -85,6 +85,7 @@ html {
 useful with Grid and Flexbox
 - [More accessible markup with display: contents](https://hiddedevries.nl/en/blog/2018-04-21-more-accessible-markup-with-display-contents)
 - [Get Ready for `display: contents`](https://css-tricks.com/get-ready-for-display-contents/)
+- https://caniuse.com/#feat=css-display-contents
 
 ## Float
 - [How browsers position floats](http://float-layout.glitch.me/)
