@@ -69,6 +69,7 @@ html {
 - http://cssgridgarden.com/
 - https://fettblog.eu/grid-concepts/
 - https://gridbyexample.com/
+- [CSS Grid Level 2: Here Comes Subgrid](https://www.smashingmagazine.com/2018/07/css-grid-2/)
 
 ### Videos
 - [CSS Grid Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9itC4TxYMzFCfveyutyPOCY)
