@@ -72,6 +72,7 @@ html {
 
 ### Videos
 - [CSS Grid Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9itC4TxYMzFCfveyutyPOCY)
+- [Basics of CSS Grid: The Big Picture](https://www.youtube.com/watch?v=FEnRpy9Xfes)
 
 ### Examples
 - https://codepen.io/bludev/pen/BmpwPP
