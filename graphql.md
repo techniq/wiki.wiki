@@ -10,3 +10,45 @@
   - .NET
     - https://github.com/graphql-dotnet/graphql-dotnet
     - https://github.com/ckimes89/graphql-net - Convert GraphQL to IQueryable
+
+
+## Introspection
+Schema
+```gql
+query {
+  __schema {
+    queryType {
+      fields {
+        name
+        type {
+          kind
+          ofType {
+            kind
+            name
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+Fields on type
+```gql
+query {
+  __type(name: "Person") {
+    kind
+    name
+    fields {
+      name
+      type {
+        kind
+        name
+        description
+      }
+    }
+  }
+}
+```
+- https://graphql.org/learn/introspection/
+- https://stackoverflow.com/questions/37397886/get-graphql-whole-schema-query
