@@ -3,6 +3,7 @@
 - [Data Visualization 101](https://medium.com/@simranj3/data-visualization-101-5be767ad92b0)
 - [Data Visualization 101: How to Choose the Right Chart or Graph for Your Data](https://blog.hubspot.com/marketing/data-visualization-choosing-chart)
 - [Data Literacy Lessons](https://data-literacy.geckoboard.com/)
+- [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
 
 ### Color
 - [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
