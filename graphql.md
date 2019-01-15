@@ -10,6 +10,8 @@
   - .NET
     - https://github.com/graphql-dotnet/graphql-dotnet
     - https://github.com/ckimes89/graphql-net - Convert GraphQL to IQueryable
+    - https://github.com/ChilliCream/hotchocolate
+    - https://github.com/voronov-maxim/OdataToEntity/wiki/GraphQL
 
 
 ## Introspection
