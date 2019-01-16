@@ -75,6 +75,7 @@ export default React.memo(MyComponent)
   - https://github.com/kentcdodds/react-hooks-and-suspense-egghead-playlist/tree/master/src/lessons
 - https://github.com/latviancoder/hooks-by-example
 - https://github.com/xxhomey19/use-undo
+- https://github.com/dai-shi/react-hooks-render-props
 
 #### Fetch
 - [React Suspense with the Fetch API](https://medium.com/@Charles_Stover/react-suspense-with-the-fetch-api-a1b7369b0469)
