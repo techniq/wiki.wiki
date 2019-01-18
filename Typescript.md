@@ -100,6 +100,25 @@ import { Omit } from '@material-ui/core';
 ### Hooks
 - [TypeScript and React: Hooks](https://fettblog.eu/typescript-react/hooks/)
 
+#### `useState`
+Do not add functions to initial state value:
+```jsx
+const [state, setState] = useState<FooState>({
+  doSomething: () => {
+    // `state` will be stale
+  }
+  // ...
+});
+```
+instead, attach it on every render
+```jsx
+const [state, setState] = useState<FooState>({
+  // ...
+} as FooState);
+state.doSomething = () => { /* ... */ }
+```
+- [Example](https://github.com/techniq/react-fetch-component/blob/master/src/Fetch.js#L42-L43)
+
 ### Types
 - ReactElement / ReactElement Factory
 - ReactNode
