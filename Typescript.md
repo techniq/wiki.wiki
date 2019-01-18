@@ -87,6 +87,13 @@ import { Omit } from '@material-ui/core';
 - [Typescript Generics for React Components](https://www.mojotech.com/blog/typescript-generic-react-components/)
 - [Generic Type Arguments in JSX Elements](https://www.dylanpaulus.com/react/typescript/2018/06/02/generic-jsx-type-argument/)
 
+## Lazy Object Literal Initialization
+```jsx
+let foo = {/* ... */} as Foo;
+foo.bar = 123;
+```
+- [Reference](https://basarat.gitbooks.io/typescript/docs/tips/lazyObjectLiteralInitialization.html)
+
 ## React
 - [Typescript - JSX](https://www.typescriptlang.org/docs/handbook/jsx.html)
 - [Create React App - Adding TypeScript](https://facebook.github.io/create-react-app/docs/adding-typescript)
