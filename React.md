@@ -286,7 +286,11 @@ Comparison
 ## Progressive Web Apps
 - [Progressive Web Apps with React.js: Part I — Introduction](https://medium.com/@addyosmani/progressive-web-apps-with-react-js-part-i-introduction-50679aef2b12#.wkohs4l34)
 
-## Universal / server-side rendering
+## Universal / server-side rendering (SSR)
+### Articles
+- https://vijayt.com/post/challenges-in-server-side-rendering-react-apps-ssr/
+
+### Examples
 - https://github.com/dimaip/server-side-rendering
 - https://github.com/redfin/react-server
 - https://github.com/zen-js-code/react-universal-web-apps
