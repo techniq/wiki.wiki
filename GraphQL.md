@@ -60,6 +60,7 @@ query {
 - https://github.com/voronov-maxim/OdataToEntity/wiki/GraphQL
 
 ### Articles
+- [Building a GraphQL API with ASP.NET Core 2 and Entity Framework Core](https://fullstackmark.com/post/17/building-a-graphql-api-with-aspnet-core-2-and-entity-framework-core)
 - [How to implement Generic Queries by combining EntityFramework Core and GraphQL.NET?](https://hackernoon.com/how-to-implement-generic-queries-by-combining-entityframework-core-and-graphql-net-77ac8faf4a22)
 - [GraphQL with ASP.NET Core (Part- I : Hello World)](http://fiyazhasan.me/graphql-with-asp-net-core/)
 - [GraphQL in .NET Core project](https://medium.com/@mczachurski/graphql-in-net-core-project-fb333241ff0a)
