@@ -6,12 +6,7 @@
   - https://docs.scaphold.io/tutorials/aggregations-in-graphql/
   - https://github.com/graphcool/framework/issues/1312
 
-- Libraries
-  - .NET
-    - https://github.com/graphql-dotnet/graphql-dotnet
-    - https://github.com/ckimes89/graphql-net - Convert GraphQL to IQueryable
-    - https://github.com/ChilliCream/hotchocolate
-    - https://github.com/voronov-maxim/OdataToEntity/wiki/GraphQL
+
 
 
 ## Introspection
@@ -54,3 +49,20 @@ query {
 ```
 - https://graphql.org/learn/introspection/
 - https://stackoverflow.com/questions/37397886/get-graphql-whole-schema-query
+
+
+## .NET
+### Libraries
+- https://github.com/graphql-dotnet/graphql-dotnet
+- https://github.com/ckimes89/graphql-net - Convert GraphQL to IQueryable
+- https://github.com/ChilliCream/hotchocolate
+- https://github.com/voronov-maxim/OdataToEntity/wiki/GraphQL
+
+### Articles
+- [How to implement Generic Queries by combining EntityFramework Core and GraphQL.NET?](https://hackernoon.com/how-to-implement-generic-queries-by-combining-entityframework-core-and-graphql-net-77ac8faf4a22)
+- [GraphQL with ASP.NET Core (Part- I : Hello World)](http://fiyazhasan.me/graphql-with-asp-net-core/)
+
+### Examples
+- https://github.com/JacekKosciesza/StarWars - GraphQL 'Star Wars' example using GraphQL for .NET, ASP.NET Core, Entity Framework Core
+- https://github.com/Dotnet-Boxed/Templates
+  - https://elanderson.net/2018/07/asp-net-core-with-graphql-using-net-boxed/
