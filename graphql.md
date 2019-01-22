@@ -54,6 +54,7 @@ query {
 ## .NET
 ### Libraries
 - https://github.com/graphql-dotnet/graphql-dotnet
+- https://github.com/SimonCropp/GraphQL.EntityFramework - Adds EntityFramework Core IQueryable support to GraphQL
 - https://github.com/ckimes89/graphql-net - Convert GraphQL to IQueryable
 - https://github.com/ChilliCream/hotchocolate
 - https://github.com/voronov-maxim/OdataToEntity/wiki/GraphQL
