@@ -5,6 +5,7 @@
   - https://docs.scaphold.io/aggregations/advanced/
   - https://docs.scaphold.io/tutorials/aggregations-in-graphql/
   - https://github.com/graphcool/framework/issues/1312
+  - https://github.com/prisma/prisma/issues/1312
 
 
 
