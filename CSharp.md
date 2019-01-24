@@ -98,3 +98,10 @@ foreach (var node in doc.DocumentNode.ChildNodes)
 }
 ```
 - https://stackoverflow.com/questions/785715/how-can-i-strip-html-tags-from-a-string-in-asp-net
+
+## Print Dictionary / KeyValuePair
+```c#
+var message = string.join(Environment.NewLine, dictionary.Select(kvp => $"{kvp.Key}:{kvp.Value.ToString()}"))}
+Console.WriteLine(message);
+```
+- https://stackoverflow.com/questions/28552603/c-sharp-print-dictionary
