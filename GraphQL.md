@@ -64,6 +64,7 @@ query {
 - [How to implement Generic Queries by combining EntityFramework Core and GraphQL.NET?](https://hackernoon.com/how-to-implement-generic-queries-by-combining-entityframework-core-and-graphql-net-77ac8faf4a22)
 - [GraphQL with ASP.NET Core (Part- I : Hello World)](http://fiyazhasan.me/graphql-with-asp-net-core/)
 - [GraphQL in .NET Core project](https://medium.com/@mczachurski/graphql-in-net-core-project-fb333241ff0a)
+- [GraphQL — error handling](https://medium.com/@mczachurski/graphql-error-handling-17979dc571da)
 
 ### Examples
 - https://github.com/JacekKosciesza/StarWars - GraphQL 'Star Wars' example using GraphQL for .NET, ASP.NET Core, Entity Framework Core
