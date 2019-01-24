@@ -68,5 +68,6 @@ query {
 
 ### Examples
 - https://github.com/JacekKosciesza/StarWars - GraphQL 'Star Wars' example using GraphQL for .NET, ASP.NET Core, Entity Framework Core
+- https://github.com/graphql-dotnet/examples
 - https://github.com/Dotnet-Boxed/Templates
   - https://elanderson.net/2018/07/asp-net-core-with-graphql-using-net-boxed/
