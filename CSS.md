@@ -70,6 +70,7 @@ html {
 - https://fettblog.eu/grid-concepts/
 - https://gridbyexample.com/
 - [Things I’ve Learned About CSS Grid Layout](https://css-tricks.com/things-ive-learned-css-grid-layout/)
+- [Responsive data tables with CSS Grid](https://medium.com/evodeck/responsive-data-tables-with-css-grid-3c58ecf04723)
 
 ### Level 2 (subgrid)
 - [CSS Grid Level 2: Here Comes Subgrid](https://www.smashingmagazine.com/2018/07/css-grid-2/)
@@ -79,7 +80,8 @@ html {
 - [Basics of CSS Grid: The Big Picture](https://www.youtube.com/watch?v=FEnRpy9Xfes)
 
 ### Examples
-- https://codepen.io/bludev/pen/BmpwPP
+- [Grid with hscroll](https://codepen.io/bludev/pen/BmpwPP)
+- [React Grid + React Measure](https://codesandbox.io/s/xp4nk64qxq)
 
 ## `display: contents`
 useful with Grid and Flexbox
