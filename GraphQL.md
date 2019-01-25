@@ -1,12 +1,13 @@
-- Aggregates
-  - https://github.com/blueflag/graphql-aggregate
-  - https://scaphold.io/community/blog/aggregations-in-graphql/
-  - https://github.com/thepont/graphql-aggregate-sample
-  - https://docs.scaphold.io/aggregations/advanced/
-  - https://docs.scaphold.io/tutorials/aggregations-in-graphql/
-  - https://github.com/prisma/prisma/issues/1312
+## Articles
+- [Explaining GraphQL Connections](https://blog.apollographql.com/explaining-graphql-connections-c48b7c3d6976)
 
-
+### Aggregates
+- https://github.com/blueflag/graphql-aggregate
+- https://scaphold.io/community/blog/aggregations-in-graphql/
+- https://github.com/thepont/graphql-aggregate-sample
+- https://docs.scaphold.io/aggregations/advanced/
+- https://docs.scaphold.io/tutorials/aggregations-in-graphql/
+- https://github.com/prisma/prisma/issues/1312
 
 
 ## Introspection
