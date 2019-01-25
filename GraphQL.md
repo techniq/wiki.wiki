@@ -76,3 +76,6 @@ query {
 
 ## DataSets
 - [GitHub GraphQL API v4](https://developer.github.com/v4/)
+- [Star Wars API](https://graphql.org/swapi-graphql/)
+- [Pokemon API](https://graphql-pokemon.now.sh)
+- http://apis.guru/graphql-apis/
