@@ -1,5 +1,6 @@
 ## Articles
 - [Explaining GraphQL Connections](https://blog.apollographql.com/explaining-graphql-connections-c48b7c3d6976)
+- [GraphQL schema stitching](https://blog.apollographql.com/graphql-schema-stitching-8af23354ac37)
 
 ### Aggregates
 - https://github.com/blueflag/graphql-aggregate
@@ -72,3 +73,6 @@ query {
 - https://github.com/graphql-dotnet/examples
 - https://github.com/Dotnet-Boxed/Templates
   - https://elanderson.net/2018/07/asp-net-core-with-graphql-using-net-boxed/
+
+## DataSets
+- [GitHub GraphQL API v4](https://developer.github.com/v4/)
