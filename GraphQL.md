@@ -5,10 +5,13 @@
 ## Clients
 - https://graphql.org/graphql-js/graphql-clients/
 - [Exploring different GraphQL Clients](https://medium.com/open-graphql/exploring-different-graphql-clients-d1bc69de305f)
-- https://www.apollographql.com/docs/react/
+- [Apollo Client](https://www.apollographql.com/docs/react/)
   - https://github.com/trojanowski/react-apollo-hooks
+  - https://github.com/prisma/http-link-dataloader
+  - [How to disable cache in apollo-link or apollo-client?](https://stackoverflow.com/questions/47879016/how-to-disable-cache-in-apollo-link-or-apollo-client)
 - https://github.com/arackaf/micro-graphql-react
 - https://github.com/FormidableLabs/urql
+- https://github.com/jaydenseric/graphql-react
 
 ### Aggregates
 - https://github.com/blueflag/graphql-aggregate
