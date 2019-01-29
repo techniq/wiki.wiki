@@ -2,6 +2,14 @@
 - [Explaining GraphQL Connections](https://blog.apollographql.com/explaining-graphql-connections-c48b7c3d6976)
 - [GraphQL schema stitching](https://blog.apollographql.com/graphql-schema-stitching-8af23354ac37)
 
+## Clients
+- https://graphql.org/graphql-js/graphql-clients/
+- [Exploring different GraphQL Clients](https://medium.com/open-graphql/exploring-different-graphql-clients-d1bc69de305f)
+- https://www.apollographql.com/docs/react/
+  - https://github.com/trojanowski/react-apollo-hooks
+- https://github.com/arackaf/micro-graphql-react
+- https://github.com/FormidableLabs/urql
+
 ### Aggregates
 - https://github.com/blueflag/graphql-aggregate
 - https://scaphold.io/community/blog/aggregations-in-graphql/
