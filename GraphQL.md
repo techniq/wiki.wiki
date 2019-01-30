@@ -1,4 +1,5 @@
 ## Articles
+- [How to GraphQL](https://www.howtographql.com/)
 - [Explaining GraphQL Connections](https://blog.apollographql.com/explaining-graphql-connections-c48b7c3d6976)
 - [GraphQL schema stitching](https://blog.apollographql.com/graphql-schema-stitching-8af23354ac37)
 
