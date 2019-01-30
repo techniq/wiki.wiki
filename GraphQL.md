@@ -16,6 +16,7 @@
 - https://github.com/FormidableLabs/urql
 - https://github.com/jaydenseric/graphql-react
 - https://github.com/capaj/use-graphql-request
+- https://github.com/grafoojs/grafoo/
 - [How to build a GraphQL App with Fetch](https://www.prisma.io/tutorials/build-react-graphql-app-with-fetch-ct19)
 
 ### gql
