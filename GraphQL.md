@@ -13,7 +13,13 @@
 - https://github.com/FormidableLabs/urql
 - https://github.com/jaydenseric/graphql-react
 
-### Aggregates
+### gql
+- https://github.com/apollographql/graphql-tag - A JavaScript template literal tag that parses GraphQL queries
+- https://github.com/smooth-code/fraql - GraphQL fragments made simple
+- https://github.com/cj/jsgql - Javascript to graphql-tag/gql
+- https://github.com/apollographql/eslint-plugin-graphql - Check your GraphQL query strings against a schema
+
+## Aggregates
 - https://github.com/blueflag/graphql-aggregate
 - https://scaphold.io/community/blog/aggregations-in-graphql/
 - https://github.com/thepont/graphql-aggregate-sample
