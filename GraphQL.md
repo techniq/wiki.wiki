@@ -2,9 +2,11 @@
 - [How to GraphQL](https://www.howtographql.com/)
 - [Explaining GraphQL Connections](https://blog.apollographql.com/explaining-graphql-connections-c48b7c3d6976)
 - [GraphQL schema stitching](https://blog.apollographql.com/graphql-schema-stitching-8af23354ac37)
+- https://www.prisma.io/tutorials/
 
 ## Clients
-- https://graphql.org/graphql-js/graphql-clients/
+- [GraphQL Clients](https://graphql.org/graphql-js/graphql-clients/)
+  - [Serving over HTTP](https://graphql.org/learn/serving-over-http/)
 - [Exploring different GraphQL Clients](https://medium.com/open-graphql/exploring-different-graphql-clients-d1bc69de305f)
 - [Apollo Client](https://www.apollographql.com/docs/react/)
   - https://github.com/trojanowski/react-apollo-hooks
@@ -13,6 +15,7 @@
 - https://github.com/arackaf/micro-graphql-react
 - https://github.com/FormidableLabs/urql
 - https://github.com/jaydenseric/graphql-react
+- [How to build a GraphQL App with Fetch](https://www.prisma.io/tutorials/build-react-graphql-app-with-fetch-ct19)
 
 ### gql
 - https://github.com/apollographql/graphql-tag - A JavaScript template literal tag that parses GraphQL queries
