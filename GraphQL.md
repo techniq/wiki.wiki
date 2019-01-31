@@ -25,6 +25,11 @@
 - https://github.com/cj/jsgql - Javascript to graphql-tag/gql
 - https://github.com/apollographql/eslint-plugin-graphql - Check your GraphQL query strings against a schema
 
+## Tools
+- https://github.com/graphql/graphiql
+- https://github.com/prisma/graphql-playground
+- https://altair.sirmuel.design/
+
 ## Aggregates
 - https://github.com/blueflag/graphql-aggregate
 - https://scaphold.io/community/blog/aggregations-in-graphql/
