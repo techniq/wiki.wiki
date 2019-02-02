@@ -30,6 +30,7 @@
 - https://github.com/prisma/graphql-playground
 - https://altair.sirmuel.design/
 - https://github.com/Mayank1791989/gql
+- https://github.com/prisma/graphql-config
 
 ## Aggregates
 - https://github.com/blueflag/graphql-aggregate
