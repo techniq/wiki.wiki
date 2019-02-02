@@ -29,6 +29,7 @@
 - https://github.com/graphql/graphiql
 - https://github.com/prisma/graphql-playground
 - https://altair.sirmuel.design/
+- https://github.com/Mayank1791989/gql
 
 ## Aggregates
 - https://github.com/blueflag/graphql-aggregate
