@@ -34,6 +34,7 @@
 - https://github.com/prisma/graphql-config
 - https://github.com/APIs-guru/graphql-faker
 - https://github.com/2fd/graphdoc
+- https://apis.guru/graphql-voyager/
 
 ## Aggregates
 - https://github.com/blueflag/graphql-aggregate
