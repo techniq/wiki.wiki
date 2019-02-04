@@ -26,16 +26,22 @@
 - https://github.com/apollographql/eslint-plugin-graphql - Check your GraphQL query strings against a schema
 
 ## Tools
+### 
 - https://github.com/graphql/graphiql
 - https://github.com/prisma/graphql-playground
+- https://github.com/OneGraph/graphiql-explorer
+- https://apis.guru/graphql-voyager/
 - https://altair.sirmuel.design/
-- https://github.com/Mayank1791989/gql
+
+### cli
 - https://github.com/graphql-cli/graphql-cli
 - https://github.com/apollographql/apollo-tooling
 - https://github.com/prisma/graphql-config
+- https://github.com/Mayank1791989/gql
 - https://github.com/APIs-guru/graphql-faker
+
+### documentation
 - https://github.com/2fd/graphdoc
-- https://apis.guru/graphql-voyager/
 
 ## Aggregates
 - https://github.com/blueflag/graphql-aggregate
