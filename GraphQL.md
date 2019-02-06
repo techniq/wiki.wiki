@@ -116,6 +116,7 @@ query {
 
 ## Node.js
 - https://github.com/acarl005/join-monster - A GraphQL to SQL query execution layer for query planning and batch data fetching
+- https://github.com/mwilliamson/node-graphjoiner
 
 ## DataSets
 - [GitHub GraphQL API v4](https://developer.github.com/v4/)
