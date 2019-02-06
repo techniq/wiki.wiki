@@ -45,7 +45,6 @@
 
 ## Aggregates
 - https://github.com/blueflag/graphql-aggregate
-- https://scaphold.io/community/blog/aggregations-in-graphql/
 - https://github.com/thepont/graphql-aggregate-sample
 - https://docs.scaphold.io/aggregations/advanced/
 - https://docs.scaphold.io/tutorials/aggregations-in-graphql/
