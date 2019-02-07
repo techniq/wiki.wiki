@@ -30,8 +30,8 @@
 - https://github.com/graphql/graphiql
 - https://github.com/prisma/graphql-playground
 - https://github.com/OneGraph/graphiql-explorer
-
 - https://altair.sirmuel.design/ - Altair GraphQL Client
+- http://graphqldesigner.com/
 
 ### cli
 - https://github.com/graphql-cli/graphql-cli
@@ -39,11 +39,15 @@
 - https://github.com/prisma/graphql-config
 - https://github.com/Mayank1791989/gql
 - https://github.com/APIs-guru/graphql-faker
+- https://graphql-inspector.com/
 
-### visual / documentation
+### Visual / Documentation
 - http://nathanrandal.com/graphql-visualizer/
 - https://apis.guru/graphql-voyager/
 - https://github.com/2fd/graphdoc
+- https://github.com/sheerun/graphqlviz
+- https://github.com/Macroz/GraphQLviz
+- https://github.com/Brbb/graphql-rover
 
 ## Aggregates
 - https://github.com/blueflag/graphql-aggregate
