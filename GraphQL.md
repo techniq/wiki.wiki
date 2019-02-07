@@ -30,7 +30,7 @@
 - https://github.com/graphql/graphiql
 - https://github.com/prisma/graphql-playground
 - https://github.com/OneGraph/graphiql-explorer
-- https://apis.guru/graphql-voyager/
+
 - https://altair.sirmuel.design/ - Altair GraphQL Client
 
 ### cli
@@ -40,7 +40,9 @@
 - https://github.com/Mayank1791989/gql
 - https://github.com/APIs-guru/graphql-faker
 
-### documentation
+### visual / documentation
+- http://nathanrandal.com/graphql-visualizer/
+- https://apis.guru/graphql-voyager/
 - https://github.com/2fd/graphdoc
 
 ## Aggregates
