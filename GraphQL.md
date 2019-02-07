@@ -123,3 +123,6 @@ query {
 - [Star Wars API](https://graphql.org/swapi-graphql/)
 - [Pokemon API](https://graphql-pokemon.now.sh)
 - http://apis.guru/graphql-apis/
+
+## More
+- https://github.com/chentsulin/awesome-graphql
