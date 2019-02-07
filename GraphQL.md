@@ -31,6 +31,7 @@
 - https://github.com/prisma/graphql-playground
 - https://github.com/OneGraph/graphiql-explorer
 - https://altair.sirmuel.design/ - Altair GraphQL Client
+- https://github.com/hasura/graphqurl
 - http://graphqldesigner.com/
 
 ### cli
