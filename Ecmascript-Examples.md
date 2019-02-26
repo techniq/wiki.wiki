@@ -204,6 +204,7 @@ groupCount = {
 ```
 - [Group](https://beta.observablehq.com/@mbostock/group)
 - [Multimap](https://beta.observablehq.com/@mbostock/multimap) (superseded by group)
+- [d3-array 2.0: Here’s what’s new in d3-array](https://beta.observablehq.com/@d3/d3-array-2-0)
 
 
 ### Sort array of objects by property
