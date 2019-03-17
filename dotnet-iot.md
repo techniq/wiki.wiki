@@ -109,7 +109,7 @@ Description=Dotnet IoT
 After=network.target
 
 [Service]
-ExecStart=Iot.Playground
+ExecStart=/home/pi/Documents/Development/dotnet-iot/playground/Iot.Playground
 WorkingDirectory=/home/pi/Documents/Development/dotnet-iot
 StandardOutput=inherit
 StandardError=inherit
