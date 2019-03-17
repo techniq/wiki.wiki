@@ -120,3 +120,4 @@ User=pi
 WantedBy=multi-user.target
 ```
 - https://www.raspberrypi.org/documentation/linux/usage/systemd.md
+- https://learn.adafruit.com/running-programs-automatically-on-your-tiny-computer/systemd-writing-and-enabling-a-service
