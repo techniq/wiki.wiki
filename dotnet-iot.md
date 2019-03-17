@@ -100,3 +100,23 @@ curl -sSL https://aka.ms/getvsdbgsh | /bin/sh /dev/stdin -v latest -l ~/vsdbg
 ```
 - [Attaching to remote processes](https://github.com/OmniSharp/omnisharp-vscode/wiki/Attaching-to-remote-processes)
 - [Remote debugging with VS Code on Windows to a Raspberry Pi using .NET Core on ARM](https://www.hanselman.com/blog/RemoteDebuggingWithVSCodeOnWindowsToARaspberryPiUsingNETCoreOnARM.aspx)
+
+### Startup
+Create `iot.service` and copy to `/etc/systemd/system/`
+```
+[Unit]
+Description=Dotnet IoT
+After=network.target
+
+[Service]
+ExecStart=Iot.Playground
+WorkingDirectory=/home/pi/Documents/Development/dotnet-iot
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=pi
+
+[Install]
+WantedBy=multi-user.target
+```
+- https://www.raspberrypi.org/documentation/linux/usage/systemd.md
