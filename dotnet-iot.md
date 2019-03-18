@@ -105,12 +105,12 @@ curl -sSL https://aka.ms/getvsdbgsh | /bin/sh /dev/stdin -v latest -l ~/vsdbg
 Create `iot.service` and copy to `/etc/systemd/system/`
 ```
 [Unit]
-Description=Dotnet IoT
+Description=Dotnet IoT Playground
 After=network.target
 
 [Service]
 ExecStart=/home/pi/Documents/Development/dotnet-iot/playground/Iot.Playground
-WorkingDirectory=/home/pi/Documents/Development/dotnet-iot
+WorkingDirectory=/home/pi/Documents/Development/dotnet-iot/playground
 StandardOutput=inherit
 StandardError=inherit
 Restart=always
@@ -119,5 +119,17 @@ User=pi
 [Install]
 WantedBy=multi-user.target
 ```
+Copy and start
+```
+scp iot-playground.service pi@raspberrypi.local:
+sudo cp iot-playground.service /etc/systemd/system
+sudo systemctl start iot-playground
+```
+Check status
+```
+systemctl status iot-playground.service
+```
+
+
 - https://www.raspberrypi.org/documentation/linux/usage/systemd.md
 - https://learn.adafruit.com/running-programs-automatically-on-your-tiny-computer/systemd-writing-and-enabling-a-service
