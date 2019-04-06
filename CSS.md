@@ -101,6 +101,7 @@ useful with Grid and Flexbox
 - [position: sticky is Amazing](https://gedd.ski/post/position-sticky/)
 - [An event for CSS position:sticky](https://developers.google.com/web/updates/2017/09/sticky-headers)
 - [Build Multiple Stacking Sticky Sidebars with Pure CSS and Bootstrap 4](https://scotch.io/tutorials/build-multiple-stacking-sticky-sidebars-with-pure-css-and-bootstrap-4)
+- [Position: stuck; — and a Way to Fix It](https://uxdesign.cc/position-stuck-96c9f55d9526) - The shortcomings of position: sticky; when working with overflow.
 
 ### Examples
 - https://codepen.io/wortmann/pen/BNNZLb
