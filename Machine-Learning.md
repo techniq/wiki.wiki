@@ -9,11 +9,15 @@
 - https://en.wikipedia.org/wiki/Least_squares
 - [Where did the least-square come from?](https://towardsdatascience.com/where-did-the-least-square-come-from-3f1abc7f7caf)
 - [regression-js](https://github.com/tom-alexander/regression-js)
+  - https://bl.ocks.org/daluu/5bb59ef3f3fed3de227535da367649ba
 - d3 examples
   - [Interactive Linear Regression](http://bl.ocks.org/easadler/edae96ae440aa0361a4d#leastsquares.js)
   - [Plotting a trendline with D3.js](http://bl.ocks.org/benvandyke/8459843)
     - [Least Squares Fit](http://bl.ocks.org/tommyogden/f416a5c27971908845a9)
   - [Creates linear regression data for use in d3.js](https://gist.github.com/pmkroeker/6b890305b3a17b3dd70521ec19d90a52)
+- d3-regression
+  - https://github.com/harrystevens/d3-regression
+  - [Introducing d3-regression](https://observablehq.com/@harrystevens/introducing-d3-regression)
 
 ### Logistic Regression
 - Example: Acceptance at a University
