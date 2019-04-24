@@ -321,6 +321,7 @@ FROM
 ORDER BY qs.total_worker_time DESC
 ```
 - [How to identify the most costly SQL Server queries using DMV’s](https://www.johnsansom.com/how-to-identify-the-most-costly-sql-server-queries-using-dmvs/)
+- [SQL High CPU troubleshooting checklist](https://blogs.msdn.microsoft.com/docast/2017/07/30/sql-high-cpu-troubleshooting-checklist/)
 
 #### sqlite
 ```sql
