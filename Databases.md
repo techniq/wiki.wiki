@@ -293,12 +293,34 @@ CREATE INDEX <INDEX NAME> ON <TABLE NAME> USING gin(to_tsvector(<COLUMN NAME>));
 ... WHERE CONTAINS (Product.ProductName, '"4S" ~ "Iphone"')
 ```
 
-
 - https://msdn.microsoft.com/en-us/library/ms187317.aspx?f=255&MSPPError=-2147217396
 - http://blog.sqlauthority.com/2008/09/05/sql-server-creating-full-text-catalog-and-index/
 - http://www.developer.com/db/article.php/3446891
 - https://technet.microsoft.com/en-us/library/cc280900.aspx?f=255&MSPPError=-2147217396
 - http://stackoverflow.com/questions/2739391/get-word-frequencies-from-sql-server-full-text-search
+
+##### Identify costly queries
+```sql
+SELECT TOP 20
+    qs.sql_handle,
+    qs.execution_count,
+    qs.total_worker_time AS Total_CPU,
+    total_CPU_inSeconds = --Converted from microseconds
+    qs.total_worker_time/1000000,
+    average_CPU_inSeconds = --Converted from microseconds
+    (qs.total_worker_time/1000000) / qs.execution_count,
+    qs.total_elapsed_time,
+    total_elapsed_time_inSeconds = --Converted from microseconds
+    qs.total_elapsed_time/1000000,
+    st.text,
+    qp.query_plan
+FROM
+    sys.dm_exec_query_stats AS qs
+        CROSS APPLY sys.dm_exec_sql_text(qs.sql_handle) AS st
+        CROSS apply sys.dm_exec_query_plan (qs.plan_handle) AS qp
+ORDER BY qs.total_worker_time DESC
+```
+- [How to identify the most costly SQL Server queries using DMV’s](https://www.johnsansom.com/how-to-identify-the-most-costly-sql-server-queries-using-dmvs/)
 
 #### sqlite
 ```sql
