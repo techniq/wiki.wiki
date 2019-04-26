@@ -1,0 +1,2 @@
+- [DIVE by MIT](https://www.media.mit.edu/projects/dive/overview/)
+- [Kaggle's dataset analysis](https://www.kaggle.com/ronitf/heart-disease-uci)
