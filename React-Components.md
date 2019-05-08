@@ -31,6 +31,7 @@
 - http://boundless.js.org/
 - https://7-design-system.public.prod.saagie.io/v/latest/
 - https://90poe.github.io/
+- https://smooth-ui.smooth-code.com/
 
 ## User interface
 - https://github.com/FormidableLabs/spectacle
