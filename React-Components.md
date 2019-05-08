@@ -29,6 +29,7 @@
 - https://onsen.io/
 - https://ant.design/docs/react/introduce
 - http://boundless.js.org/
+- https://7-design-system.public.prod.saagie.io/v/latest/
 
 ## User interface
 - https://github.com/FormidableLabs/spectacle
