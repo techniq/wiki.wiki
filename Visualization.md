@@ -50,6 +50,7 @@
 - [The Chartmarker Directory](http://chartmaker.visualisingdata.com/)
 - [Xenographics - Weird but (sometimes) useful charts](https://xeno.graphics/)
 - [Too Many Distributions](https://www.data-to-viz.com/caveat/multi_distribution.html)
+- [Visual Vocabulary - Vega Edition](https://gramener.github.io/visual-vocabulary-vega/)
 
 #### Sankey
 - [Alluvial Charts and Their Discontents](https://medium.com/@Elijah_Meeks/alluvial-charts-and-their-discontents-10a77d55216b)
