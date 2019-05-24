@@ -6,7 +6,7 @@ Code-splitting with loading state
 ```jsx
 import React from 'react';
 import Chart from './Chart';
-is 
+
 function App() {
   return (
     <div>
