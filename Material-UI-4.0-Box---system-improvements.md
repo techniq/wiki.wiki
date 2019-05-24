@@ -1,4 +1,4 @@
-## `flexbox`
+## `flexbox` (auto, etc)
 - `flexBasis`
   - https://github.com/mui-org/material-ui/blob/master/packages/material-ui-system/src/flexbox.js
 
