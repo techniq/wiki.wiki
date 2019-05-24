@@ -75,6 +75,10 @@ import { Omit } from '@material-ui/core';
 - https://github.com/mui-org/material-ui/blob/master/packages/material-ui/src/index.d.ts#L46
 - [Typescript: Omit And Projection Types](http://ideasintosoftware.com/typescript-advanced-tricks/)
 
+## Parameters
+Obtain the parameters of a function type in a tuple
+- https://stackoverflow.com/a/51851844/191902
+- https://github.com/Microsoft/TypeScript/blob/v3.3.1/lib/lib.es5.d.ts#L1471-L1474
 
 ## Functions
 - https://www.typescriptlang.org/docs/handbook/functions.html
