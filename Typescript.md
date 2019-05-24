@@ -164,6 +164,7 @@ type Message = MessageWithText | MessageWithAttachment;
   - https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-0.html
 - [[typescript] Fix with* injectors ignoring defaultProps](https://github.com/mui-org/material-ui/pull/12673)
 - [React, TypeScript and defaultProps dilemma](https://medium.com/@martin_hotell/react-typescript-and-defaultprops-dilemma-ca7f81c661c7)
+- [Stateless components and defaultProps bug](https://github.com/Microsoft/TypeScript/issues/27425#issuecomment-473848082)
 
 ### children / Render Props
 - [React children composition patterns with TypeScript](https://medium.com/@martin_hotell/react-children-composition-patterns-with-typescript-56dfc8923c64)
