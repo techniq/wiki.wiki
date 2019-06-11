@@ -1,0 +1,1 @@
+- [Example Home Assistant Configs](https://github.com/ntalekt/homeassistant)
