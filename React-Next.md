@@ -61,6 +61,7 @@ export default React.memo(MyComponent)
 - [React hooks: not magic, just arrays](https://medium.com/@ryardley/react-hooks-not-magic-just-arrays-cd4f1857236e)
 - [How to convert withRouter to a React Hook](https://medium.com/@Charles_Stover/how-to-convert-withrouter-to-a-react-hook-19bb02a29ed6)
 - [Writing Custom React Hooks for GraphQL](https://medium.com/open-graphql/react-hooks-for-graphql-3fa8ebdd6c62)
+- [When to useMemo and useCallback](https://kentcdodds.com/blog/usememo-and-usecallback)
 
 ### Examples
 - [Hooks.guide](https://www.hooks.guide/) - Collection of React hooks curated by the community
