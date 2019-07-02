@@ -77,6 +77,8 @@ export default React.memo(MyComponent)
 - https://github.com/latviancoder/hooks-by-example
 - https://github.com/xxhomey19/use-undo
 - https://github.com/dai-shi/react-hooks-render-props
+- [Making setInterval Declarative with React Hooks](https://overreacted.io/making-setinterval-declarative-with-react-hooks/)
+  - https://github.com/siddharthkp/use-timeout
 
 #### Fetch
 - [React Suspense with the Fetch API](https://medium.com/@Charles_Stover/react-suspense-with-the-fetch-api-a1b7369b0469)
