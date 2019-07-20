@@ -1,0 +1,2 @@
+- [Simple Button Input with the Raspberry Pi](https://www.youtube.com/watch?v=Bqk6M_XdIC0)
+  - Explains pull-up and pull-down resistors
