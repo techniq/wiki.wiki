@@ -120,6 +120,8 @@ User=pi
 [Install]
 WantedBy=multi-user.target
 ```
+- Can also remove/comment out `User=pi` to run as root (need to set Gpio pins).  See [here](https://serverfault.com/questions/806617/configuring-systemd-service-to-run-with-root-access#)
+
 Copy and start
 ```
 scp iot-playground.service pi@raspberrypi.local:
