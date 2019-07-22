@@ -114,3 +114,7 @@ Console.WriteLine(message);
 
 ## Timers
 - [Docs - Timers](https://docs.microsoft.com/en-us/dotnet/standard/threading/timers)
+
+## Debounce / Throttle
+- https://github.com/NovaShang/DotNetFuncTools
+- [Approaches for throttling asynchronous methods in C#](https://blog.briandrupieski.com/throttling-asynchronous-methods-in-csharp)
