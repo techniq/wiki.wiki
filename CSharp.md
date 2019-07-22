@@ -118,3 +118,4 @@ Console.WriteLine(message);
 ## Debounce / Throttle
 - https://github.com/NovaShang/DotNetFuncTools
 - [Approaches for throttling asynchronous methods in C#](https://blog.briandrupieski.com/throttling-asynchronous-methods-in-csharp)
+- https://github.com/Dasync/AsyncEnumerable
