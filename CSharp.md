@@ -107,6 +107,10 @@ Console.WriteLine(message);
 - https://stackoverflow.com/questions/28552603/c-sharp-print-dictionary
 
 ## Task
+- [Docs - Task](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task)
 - [Task cancellation in C# and things you should know about it](https://binary-studio.com/2015/10/23/task-cancellation-in-c-and-things-you-should-know-about-it/)
 - [Cancel asynchronous operations in C#](https://johnthiriet.com/cancel-asynchronous-operation-in-csharp/#)
 - [Cancellation in Managed Threads](https://docs.microsoft.com/en-us/dotnet/standard/threading/cancellation-in-managed-threads)
+
+## Timers
+- [Docs - Timers](https://docs.microsoft.com/en-us/dotnet/standard/threading/timers)
