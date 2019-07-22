@@ -120,7 +120,7 @@ User=pi
 [Install]
 WantedBy=multi-user.target
 ```
-- Can also remove/comment out `User=pi` to run as root (need to set Gpio pins).  See [here](https://serverfault.com/questions/806617/configuring-systemd-service-to-run-with-root-access#)
+- Can also remove/comment out `User=pi` to run as root (need to set Gpio pins).  See [here](https://serverfault.com/questions/806617/configuring-systemd-service-to-run-with-root-access#) and [here](https://github.com/dotnet/iot/blob/master/Documentation/How-to-start-your-app-automatically-on-boot.md#security-considerations)
 
 Copy and start
 ```
