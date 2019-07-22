@@ -114,6 +114,7 @@ Console.WriteLine(message);
 
 ## Timers
 - [Docs - Timers](https://docs.microsoft.com/en-us/dotnet/standard/threading/timers)
+- [System.Timers.Timer vs System.Threading.Timer](https://stackoverflow.com/questions/1416803/system-timers-timer-vs-system-threading-timer)
 
 ## Debounce / Throttle
 - [C# event debounce](https://stackoverflow.com/a/29491927/191902)
