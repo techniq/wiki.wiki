@@ -14,6 +14,7 @@ netsh interface portproxy add v4tov4 listenport=[local-port] listenaddress=0.0.0
 netsh interface portproxy reset
 ```
 - https://docs.microsoft.com/en-us/windows-server/networking/technologies/netsh/netsh-interface-portproxy
+- http://woshub.com/port-forwarding-in-windows/
 
 ## PowerShell remoting
 ```
