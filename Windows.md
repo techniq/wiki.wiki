@@ -7,6 +7,14 @@ echo Setting DNS server...
 netsh interface ip set dns "Local Area Connection 9" static %DNS_IP%
 ```
 
+## Port forward
+```
+netsh interface portproxy show all
+netsh interface portproxy add v4tov4 listenport=[local-port] listenaddress=0.0.0.0 connectport=[remote-port] connectaddress=[remote-ip]
+netsh interface portproxy reset
+```
+- https://docs.microsoft.com/en-us/windows-server/networking/technologies/netsh/netsh-interface-portproxy
+
 ## PowerShell remoting
 ```
 Enable-PSRemoting
