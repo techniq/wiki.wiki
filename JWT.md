@@ -6,6 +6,11 @@ var payload = JSON.parse(atob(token.split('.')[1]))
 -  [Base64 polyfill](https://github.com/davidchambers/Base64.js) (IE<10) for `window.atob` and `window.btoa`
 - For a better implementation, use [auth0/jwt-decode](https://github.com/auth0/jwt-decode)
 
+## Token expiry
+```js
+new Date(JSON.parse(atob(localStorage.access_token.split('.')[1])).exp * 1000)
+```
+
 ## Curl examples
 Simple login (probably returns JSON with "token" property)
 ```sh
