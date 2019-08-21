@@ -119,6 +119,7 @@ Console.WriteLine(message);
 - [Task cancellation in C# and things you should know about it](https://binary-studio.com/2015/10/23/task-cancellation-in-c-and-things-you-should-know-about-it/)
 - [Cancel asynchronous operations in C#](https://johnthiriet.com/cancel-asynchronous-operation-in-csharp/#)
 - [Cancellation in Managed Threads](https://docs.microsoft.com/en-us/dotnet/standard/threading/cancellation-in-managed-threads)
+- [Need to understand the usage of SemaphoreSlim](https://stackoverflow.com/questions/20056727/need-to-understand-the-usage-of-semaphoreslim)
 
 ### Libraries
 - https://github.com/StephenCleary/AsyncEx
