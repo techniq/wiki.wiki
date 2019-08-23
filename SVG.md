@@ -42,6 +42,9 @@ Videos
 - [SVG Path Lines](https://roadtolarissa.com/blog/2015/02/22/svg-path-strings/)
 - [SVG Paths and D3](https://www.dashingd3js.com/svg-paths-and-d3js)
 
+### Stroke single side
+- [How to set a stroke-width:1 on only certain sides of SVG shapes?](https://stackoverflow.com/questions/8976791/how-to-set-a-stroke-width1-on-only-certain-sides-of-svg-shapes)
+
 ### Filters
 #### Dropshadow
 ```svg
