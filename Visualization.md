@@ -12,6 +12,7 @@
 - [Textures.js](http://riccardoscalco.github.io/textures/)
 - [ColorBox by Lyft Design](https://www.colorbox.io)
   - [Re-approaching Color](https://design.lyft.com/re-approaching-color-9e604ba22c88)
+- [Mathematical Color Fading](https://www.sparkfun.com/news/2844)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
