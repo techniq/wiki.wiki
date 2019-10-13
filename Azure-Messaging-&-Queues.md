@@ -5,6 +5,7 @@
 - [Looking for clarity on Event Hubs vs Topics in Azure Service Bus](https://stackoverflow.com/questions/28183020/looking-for-clarity-on-event-hubs-vs-topics-in-azure-service-bus)
 - [Azure Event Hubs vs Azure Messaging](http://microsoftintegration.guru/2015/03/03/azure-event-hubs-vs-azure-messaging/)
 - [Events, Data Points, and Messages - Choosing the right Azure messaging service for your data](https://azure.microsoft.com/en-us/blog/events-data-points-and-messages-choosing-the-right-azure-messaging-service-for-your-data/)
+- [Azure Functions: Choosing between queues and event hubs](https://hackernoon.com/azure-functions-choosing-between-queues-and-event-hubs-dac4157eee1c)
 
 ## [Azure Storage Queues](https://azure.microsoft.com/en-us/services/storage/queues/)
 - Can store a large amount of data in queues (200TB), but must be consumed within 7 days
