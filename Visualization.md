@@ -16,6 +16,7 @@
 - [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
 - [Marketing Reporting: The Art of Color in Visualization](https://www.tapclicks.com/resources/blog/the-influence-of-color-in-data-visualization/)
 - [Chroma.js Color Palette Helper](https://gka.github.io/palettes)
+- [Mastering Multi-hued Color Scales with Chroma.js](https://www.vis4.net/blog/2013/09/mastering-multi-hued-color-scales/)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
