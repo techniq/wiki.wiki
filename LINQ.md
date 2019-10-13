@@ -1,5 +1,6 @@
 ## Reference
 - https://msdn.microsoft.com/en-us/library/bb310804.aspx
+- [When to use C# LINQ with Query Syntax over Method Syntax](https://michaelscodingspot.com/when-to-use-c-linq-with-query-syntax-over-method-syntax/)
 
 ## Examples
 ### `IN` query
