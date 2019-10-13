@@ -34,6 +34,7 @@
   - [Tableau version](https://public.tableau.com/views/VisualVocabulary/VisualVocabulary?%3Aembed=y&%3Adisplay_count=yes&publish=yes&%3AshowVizHome=no)
   - [PowerBI version](https://app.powerbi.com/view?r=eyJrIjoiMDA4YWIwZWEtMDE3ZS00YmFhLWE5YWMtODFlZWEzNTU1ODNiIiwidCI6IjZjMGE1YjljLTA4OWEtNDk0ZS1iMDVlLTcxNjEwOTgyOTA0NyIsImMiOjF9)
 - [Effective Visualization of Multi-Dimensional Data — A Hands-on Approach](https://medium.com/swlh/effective-visualization-of-multi-dimensional-data-a-hands-on-approach-b48f36a56ee8)
+- [Histogram Design Decisions](https://policyviz.com/2018/11/27/histogram-design-decisions/)
 
 ### Chart types
 - http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
