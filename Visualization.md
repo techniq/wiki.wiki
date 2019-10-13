@@ -13,6 +13,7 @@
 - [ColorBox by Lyft Design](https://www.colorbox.io)
   - [Re-approaching Color](https://design.lyft.com/re-approaching-color-9e604ba22c88)
 - [Mathematical Color Fading](https://www.sparkfun.com/news/2844)
+- [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
