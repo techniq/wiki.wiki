@@ -17,6 +17,7 @@
 - [Marketing Reporting: The Art of Color in Visualization](https://www.tapclicks.com/resources/blog/the-influence-of-color-in-data-visualization/)
 - [Chroma.js Color Palette Helper](https://gka.github.io/palettes)
 - [Mastering Multi-hued Color Scales with Chroma.js](https://www.vis4.net/blog/2013/09/mastering-multi-hued-color-scales/)
+- [Color Advice for Data Visualization with D3.js](https://medium.com/@Elijah_Meeks/color-advice-for-data-visualization-with-d3-js-33b5adc41c90)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
