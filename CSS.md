@@ -83,6 +83,7 @@ html {
 ### Examples
 - [Grid with hscroll](https://codepen.io/bludev/pen/BmpwPP)
 - [React Grid + React Measure](https://codesandbox.io/s/xp4nk64qxq)
+- [Building a Scrapbook Layout with CSS Grid](https://css-irl.info/building-a-scrapbook-layout-with-css-grid/)
 
 ## `display: contents`
 useful with Grid and Flexbox
