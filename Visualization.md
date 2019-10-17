@@ -100,6 +100,9 @@
 ### Tooltips
 - [10 tips for Viz in Tooltips](https://www.dataplusscience.com/TableauTips12.html)
 
+### Mobile
+- [Techniques for Data Visualization on both Mobile & Desktop](https://www.visualcinnamon.com/2019/04/mobile-vs-desktop-dataviz)
+
 ### Other
 - [The Boom of Big Infographics](http://flowingdata.com/2010/05/06/the-boom-of-big-infographics/)
 
