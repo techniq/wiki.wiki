@@ -37,6 +37,7 @@
 - https://httpiago.github.io/ios-theme-toolkit/#/
 - https://atlaskit.atlassian.com/packages
 - https://dfee.github.io/rbx/
+- https://blueprintjs.com/docs/
 
 ## User interface
 - https://github.com/FormidableLabs/spectacle
