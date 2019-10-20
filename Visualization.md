@@ -77,6 +77,7 @@
 - https://github.com/vega/vega-datasets
 - [Microsoft Research Open Data](https://msropendata.com/)
 - [NASA's Open Data Portal](https://data.nasa.gov/)
+- [20 Awesome Sources of Free Data](https://www-searchenginejournal-com.cdn.ampproject.org/v/s/www.searchenginejournal.com/free-data-sources/302601/amp/?amp_js_v=0.1#referrer=https%3A%2F%2Fwww.google.com&amp_tf=From%20%251%24s&ampshare=https%3A%2F%2Fwww.searchenginejournal.com%2Ffree-data-sources%2F302601%2F)
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
