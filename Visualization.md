@@ -112,3 +112,4 @@
 - https://www.washingtonpost.com/graphics/2017/politics/tax-breaks/?utm_term=.7ba493343f3d
 - [Roger Federer - 20 Years 20 Titles](https://www.srf.ch/static/srf-data/data/2018/federer/#/en)
 - [Data Viz Done Right](http://www.datavizdoneright.com)
+- [Nadieh Bremer Pinterist](https://www.pinterest.com/nadiehbremer/)
