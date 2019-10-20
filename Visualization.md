@@ -97,6 +97,9 @@
 ### Techniques
 - [Centerline labeling](https://beta.observablehq.com/@veltman/centerline-labeling) - An explorable calculator for placing curved labels inside weird shapes.
 
+### Analyics
+- [Moving average example](http://bl.ocks.org/jcnesci/7439277)
+
 ### Tooltips
 - [10 tips for Viz in Tooltips](https://www.dataplusscience.com/TableauTips12.html)
 
