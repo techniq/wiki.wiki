@@ -62,6 +62,7 @@ export default React.memo(MyComponent)
 - [How to convert withRouter to a React Hook](https://medium.com/@Charles_Stover/how-to-convert-withrouter-to-a-react-hook-19bb02a29ed6)
 - [Writing Custom React Hooks for GraphQL](https://medium.com/open-graphql/react-hooks-for-graphql-3fa8ebdd6c62)
 - [When to useMemo and useCallback](https://kentcdodds.com/blog/usememo-and-usecallback)
+- [A Closer Look at React Memoize Hooks: useRef, useCallback, and useMemo](https://www.codebeast.dev/react-memoize-hooks-useRef-useCallback-useMemo/)
 
 ### Examples
 - [Hooks.guide](https://www.hooks.guide/) - Collection of React hooks curated by the community
