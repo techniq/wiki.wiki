@@ -3,6 +3,7 @@
 - http://typedoc.org/
 - https://definitelytyped.org/guides/best-practices.html
 - [Announcing TypeScript 3.0](https://blogs.msdn.microsoft.com/typescript/2018/07/30/announcing-typescript-3-0/)
+- [https://github.com/joonhocho/tsdef] - TypeScript common pattern shortcut definitions / utility gist library
 
 ## Guidelines / Best Practices
 - https://github.com/palmerhq/typescript
