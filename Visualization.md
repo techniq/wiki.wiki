@@ -57,6 +57,7 @@
 - [9 Ways to Visualize Proportions – A Guide](http://flowingdata.com/2009/11/25/9-ways-to-visualize-proportions-a-guide/)
 - [How to Read and Use a Box-and-Whisker Plot](http://flowingdata.com/2008/02/15/how-to-read-and-use-a-box-and-whisker-plot/)
 - [Why you shouldn’t use pie charts - Tips for better data visualization](https://blog.funnel.io/why-we-dont-use-pie-charts-and-some-tips-on-better-data-visualizations)
+- [5 unusual alternatives to pie charts](https://www.tableau.com/about/blog/2019/1/5-unusual-alternatives-pie-charts-100071)
 - [The Chartmarker Directory](http://chartmaker.visualisingdata.com/)
 - [Xenographics - Weird but (sometimes) useful charts](https://xeno.graphics/)
 - [Too Many Distributions](https://www.data-to-viz.com/caveat/multi_distribution.html)
