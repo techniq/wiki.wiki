@@ -252,6 +252,16 @@ arr.reduce((result, item, index) => {
 - See: https://stackoverflow.com/questions/8495687/split-array-into-chunks
 - See: [Lodash#chunk](https://lodash.com/docs/4.17.4#chunk)
 
+```js
+function chunkify(arr, chunkSize = 10) {
+  return Array.from({ length: Math.ceil(arr.length / chunkSize) }, (_, i) => {
+    const start = chunkSize * i;
+    return arr.slice(start, start + chunkSize);
+  });
+}
+```
+
+
 ## Unflatten
 ```js
 export default function unflatten(
