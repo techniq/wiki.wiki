@@ -45,6 +45,7 @@
 - [Histogram Design Decisions](https://policyviz.com/2018/11/27/histogram-design-decisions/)
 - [Two Approaches to Data Visualization —Understanding and Persuasion](https://medium.com/bucknell-hci/a-detail-implementation-of-two-approaches-to-data-visualization-design-for-understanding-and-f2ae307b360)
 - [10 Data Visualization Best Practices for the Web](https://www-webdesignerdepot-com.cdn.ampproject.org/v/s/www.webdesignerdepot.com/2018/07/10-data-visualization-best-practices-for-the-web/amp/?amp_js_v=0.1#referrer=https%3A%2F%2Fwww.google.com&amp_tf=From%20%251%24s&ampshare=https%3A%2F%2Fwww.webdesignerdepot.com%2F2018%2F07%2F10-data-visualization-best-practices-for-the-web%2F)
+- [Three Ways to Annotate Your Graphs](https://medium.com/@urban_institute/three-ways-to-annotate-your-graphs-d140e04e48ec)
 
 ### Chart types
 - http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
