@@ -69,6 +69,9 @@
 #### Sankey
 - [Alluvial Charts and Their Discontents](https://medium.com/@Elijah_Meeks/alluvial-charts-and-their-discontents-10a77d55216b)
 
+#### Geo / Maps
+- [visualizing map distortion d3v4](https://bl.ocks.org/Fil/2e885160bf2b4d690e976db0f9de1557)
+
 ### Data
 - [Resources to Find the Data You Need, 2016 Edition](http://flowingdata.com/2016/11/10/find-the-data-you-need-2016-edition/)
 - http://www.terrapattern.com/
