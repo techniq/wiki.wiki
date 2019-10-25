@@ -5,6 +5,21 @@
 - [Swift for JavaScript Developers](https://academy.realm.io/posts/swift-for-javascript-developers/)
 - [Tutorial: A Javascript Developer’s Guide to Swift](https://www.codementor.io/swift/tutorial/tutorial-javascript-developers-guide-swift)
 
+### HTTP
+- [How to Make HTTP Requests in Swift 3](https://www.twilio.com/blog/2017/08/how-to-make-http-requests-in-swift-3.html)
+- GraphQL
+    - [Getting started with GraphQL & Apollo on iOS](https://www.raywenderlich.com/595-getting-started-with-graphql-apollo-on-ios)
+  - [Using GraphQL in iOS with Swift](https://medium.com/better-programming/using-graphql-in-ios-using-swift-d2144ed54e89)
+  - [Lessons Learned Using GraphQL for iOS](https://medium.com/anchorage/lessons-learned-using-graphql-for-ios-235ae4841fa7)
+
+#### Libraries
+- https://github.com/Alamofire/Alamofire
+- https://bustoutsolutions.github.io/siesta/
+- https://github.com/dduan/Just
+- https://github.com/daltoniam/SwiftHTTP
+- GraphQL
+  - https://www.apollographql.com/docs/ios/
+
 
 ## SwiftUI
 
