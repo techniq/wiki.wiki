@@ -11,6 +11,7 @@
     - [Getting started with GraphQL & Apollo on iOS](https://www.raywenderlich.com/595-getting-started-with-graphql-apollo-on-ios)
   - [Using GraphQL in iOS with Swift](https://medium.com/better-programming/using-graphql-in-ios-using-swift-d2144ed54e89)
   - [Lessons Learned Using GraphQL for iOS](https://medium.com/anchorage/lessons-learned-using-graphql-for-ios-235ae4841fa7)
+- [How to create a Core Data fetch request using @FetchRequest](https://www.hackingwithswift.com/quick-start/swiftui/how-to-create-a-core-data-fetch-request-using-fetchrequest)
 
 #### Libraries
 - https://github.com/Alamofire/Alamofire
