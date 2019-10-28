@@ -21,9 +21,14 @@
 - GraphQL
   - https://www.apollographql.com/docs/ios/
   - https://github.com/GraphQLSwift/Graphiti
+  - https://github.com/remind101/AutoGraph
+  - https://github.com/graphql-community/ApolloAlamofire
+  - https://github.com/ZewoGraveyard/GraphQLResponder
+  - https://github.com/lgaches/Kitura-GraphQL
 
 ### Server
 - https://github.com/apple/swift-nio
+- https://www.kitura.io/
 
 ### Logging
 - https://github.com/apple/swift-log
