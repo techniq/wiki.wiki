@@ -20,6 +20,7 @@
 - https://github.com/daltoniam/SwiftHTTP
 - GraphQL
   - https://www.apollographql.com/docs/ios/
+  - https://github.com/GraphQLSwift/Graphiti
 
 ### Server
 - https://github.com/apple/swift-nio
