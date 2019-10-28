@@ -29,6 +29,7 @@
 ### Server
 - https://github.com/apple/swift-nio
 - https://www.kitura.io/
+- https://github.com/vapor/vapor
 
 ### Logging
 - https://github.com/apple/swift-log
