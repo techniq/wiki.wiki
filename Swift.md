@@ -21,6 +21,11 @@
 - GraphQL
   - https://www.apollographql.com/docs/ios/
 
+### Server
+- https://github.com/apple/swift-nio
+
+### Logging
+- https://github.com/apple/swift-log
 
 ## SwiftUI
 
