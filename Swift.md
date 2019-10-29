@@ -6,6 +6,18 @@
 - [Tutorial: A Javascript Developer’s Guide to Swift](https://www.codementor.io/swift/tutorial/tutorial-javascript-developers-guide-swift)
 
 ### HTTP
+
+```swift
+let url = URL(string: "http://www.stackoverflow.com")!
+
+let task = URLSession.shared.dataTask(with: url) {(data, response, error) in
+    guard let data = data else { return }
+    print(String(data: data, encoding: .utf8)!)
+}
+
+task.resume()
+```
+
 - [How to Make HTTP Requests in Swift 3](https://www.twilio.com/blog/2017/08/how-to-make-http-requests-in-swift-3.html)
 - GraphQL
     - [Getting started with GraphQL & Apollo on iOS](https://www.raywenderlich.com/595-getting-started-with-graphql-apollo-on-ios)
