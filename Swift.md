@@ -66,6 +66,9 @@ task.resume()
 - [Apple Developer](https://developer.apple.com/videos/all-videos/?q=swiftui)
 - [SwiftUI Basics for Beginners (2019)](https://www.youtube.com/watch?v=IIDiqgdn2yo)
 
+## Web
+- https://swiftwasm.org/
+
 ## IoT
 - https://github.com/uraimo/SwiftyGPIO
 - https://swift-arm.com/
