@@ -67,6 +67,7 @@ task.resume()
 - [SwiftUI Basics for Beginners (2019)](https://www.youtube.com/watch?v=IIDiqgdn2yo)
 
 ## Web
+- https://www.alwaysrightinstitute.com/swiftwebui/
 - https://swiftwasm.org/
 
 ## IoT
