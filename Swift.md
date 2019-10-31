@@ -5,6 +5,11 @@
 - [Swift for JavaScript Developers](https://academy.realm.io/posts/swift-for-javascript-developers/)
 - [Tutorial: A Javascript Developer’s Guide to Swift](https://www.codementor.io/swift/tutorial/tutorial-javascript-developers-guide-swift)
 
+### Tutorials
+- [SwiftUI First Look: Building a Simple Table View App](https://www.appcoda.com/swiftui-first-look/)
+- [SwiftUI - Create List (TableView)](https://medium.com/swlh/swiftui-create-list-tableview-f3b5499523cf)
+- [Navigation in SwiftUI](https://mecid.github.io/2019/07/17/navigation-in-swiftui/)
+
 ### HTTP
 
 ```swift
