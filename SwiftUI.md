@@ -13,6 +13,9 @@
 ## Data flow
 - [SwiftUI Data Flow](https://troz.net/post/2019/swiftui-data-flow/)
 
+## Integration
+- [MapKit in SwiftUI](https://medium.com/flawless-app-stories/mapkit-in-swiftui-c0cc2b07c28a)
+
 ## Examples
 - [Stretchy header in SwiftUI](https://jetrockets.pro/blog/stretchy-header-in-swiftui)
 - [Stretchable header in SwiftUI ScrollView](https://www.morningswiftui.com/blog/stretchable-header-in-swiftui-scrollview)
