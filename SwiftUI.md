@@ -23,8 +23,5 @@
 - [SwiftUI: fetch, parse, and display in data to the List. Navigation to DetailView](https://medium.com/@liemvo/swiftui-fetch-parse-and-display-in-data-to-the-list-888079911a85)
 - [ScrollView – Pull to Refresh](https://swiftui-lab.com/scrollview-pull-to-refresh/)
 
-## Network
-- [Multipeer Connectivity](https://www.ralfebert.de/ios/tutorials/multipeer-connectivity/)
-
 ## More
 - https://github.com/Juanpe/About-SwiftUI
