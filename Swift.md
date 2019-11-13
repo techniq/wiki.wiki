@@ -48,6 +48,10 @@ task.resume()
 - https://www.kitura.io/
 - https://github.com/vapor/vapor
 
+## MultipeerConnectivity
+- [Docs](https://developer.apple.com/documentation/multipeerconnectivity)
+- [Multipeer Connectivity](https://www.ralfebert.de/ios/tutorials/multipeer-connectivity/)
+
 #### SQL
 - [Server side Swift — Object-relational mapping (ORM)](https://medium.com/@mczachurski/server-side-swift-object-relational-mapping-orm-68879d9a1aa3)
 - https://docs.vapor.codes/3.0/sql/getting-started/
