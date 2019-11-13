@@ -7,3 +7,7 @@
 - [Alignment Guides in SwiftUI](https://swiftui-lab.com/alignment-guides/)
 - [Advanced SwiftUI Transitions](https://swiftui-lab.com/advanced-transitions/)
 - [ScrollView – Pull to Refresh](https://swiftui-lab.com/scrollview-pull-to-refresh/)
+
+## Examples
+- [Stretchy header in SwiftUI](https://jetrockets.pro/blog/stretchy-header-in-swiftui)
+- [Stretchable header in SwiftUI ScrollView](https://www.morningswiftui.com/blog/stretchable-header-in-swiftui-scrollview)
