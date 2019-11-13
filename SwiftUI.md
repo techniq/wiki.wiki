@@ -8,6 +8,10 @@
 - [Advanced SwiftUI Transitions](https://swiftui-lab.com/advanced-transitions/)
 - [ScrollView – Pull to Refresh](https://swiftui-lab.com/scrollview-pull-to-refresh/)
 
+## Data flow
+- [SwiftUI Data Flow](https://troz.net/post/2019/swiftui-data-flow/)
+
 ## Examples
 - [Stretchy header in SwiftUI](https://jetrockets.pro/blog/stretchy-header-in-swiftui)
 - [Stretchable header in SwiftUI ScrollView](https://www.morningswiftui.com/blog/stretchable-header-in-swiftui-scrollview)
+- [SwiftUI: fetch, parse, and display in data to the List. Navigation to DetailView](https://medium.com/@liemvo/swiftui-fetch-parse-and-display-in-data-to-the-list-888079911a85)
