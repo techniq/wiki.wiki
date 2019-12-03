@@ -8,11 +8,14 @@
 - [Alignment Guides in SwiftUI](https://swiftui-lab.com/alignment-guides/)
 - [Advanced SwiftUI Transitions](https://swiftui-lab.com/advanced-transitions/)
 - [ScrollView – Pull to Refresh](https://swiftui-lab.com/scrollview-pull-to-refresh/)
+
+Swift with Majid
 - [Reusing SwiftUI views across Apple platforms](https://swiftwithmajid.com/2019/10/23/reusing-swiftui-views-across-apple-platforms/)
 - [The power of Closures in SwiftUI](https://swiftwithmajid.com/2019/11/06/the-power-of-closures-in-swiftui/)
 - [Gestures in SwiftUI](https://swiftwithmajid.com/2019/07/10/gestures-in-swiftui/)
 - [Navigation in SwiftUI](https://swiftwithmajid.com/2019/07/17/navigation-in-swiftui/)
 - [Alerts, ActionSheets, Modals and Popovers in SwiftUI](https://swiftwithmajid.com/2019/07/24/alerts-actionsheets-modals-and-popovers-in-swiftui/)
+- [Building BarChart with Shape API in SwiftUI](https://swiftwithmajid.com/2019/08/14/building-barchart-with-shape-api-in-swiftui/)
 
 ## Data flow
 - [SwiftUI Data Flow](https://troz.net/post/2019/swiftui-data-flow/)
