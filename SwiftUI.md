@@ -1,15 +1,10 @@
 ## Tutorials
 
-- [SwiftUI by Example](https://www.hackingwithswift.com/quick-start/swiftui)
-- [SwiftUI’s Layout Magic](https://swiftui-lab.com/swiftui-layout-magic/)
-- [GeometryReader to the Rescue](https://swiftui-lab.com/geometryreader-to-the-rescue/)
-- [Inspecting the View Tree – Part 1: PreferenceKey](https://swiftui-lab.com/communicating-with-the-view-tree-part-1/)
-- [Frame Behaviors with SwiftUI](https://swiftui-lab.com/frame-behaviors/)
-- [Alignment Guides in SwiftUI](https://swiftui-lab.com/alignment-guides/)
-- [Advanced SwiftUI Transitions](https://swiftui-lab.com/advanced-transitions/)
-- [ScrollView – Pull to Refresh](https://swiftui-lab.com/scrollview-pull-to-refresh/)
+### Hacking with Swift
+  - [SwiftUI by Example](https://www.hackingwithswift.com/quick-start/swiftui)
+  - [How to use Result in Swift](https://www.hackingwithswift.com/articles/161/how-to-use-result-in-swift)
 
-Swift with Majid
+### Swift with Majid
 - [Reusing SwiftUI views across Apple platforms](https://swiftwithmajid.com/2019/10/23/reusing-swiftui-views-across-apple-platforms/)
 - [The power of Closures in SwiftUI](https://swiftwithmajid.com/2019/11/06/the-power-of-closures-in-swiftui/)
 - [Gestures in SwiftUI](https://swiftwithmajid.com/2019/07/10/gestures-in-swiftui/)
@@ -20,6 +15,15 @@ Swift with Majid
 - [Haptic feedback in iOS apps](https://swiftwithmajid.com/2019/05/09/haptic-feedback-in-ios-apps/)
 - [View composition in SwiftUI](https://swiftwithmajid.com/2019/10/30/view-composition-in-swiftui/)
 - [The power of Closures in SwiftUI](https://swiftwithmajid.com/2019/11/06/the-power-of-closures-in-swiftui/)
+
+### SwiftUI Lab
+  - [SwiftUI’s Layout Magic](https://swiftui-lab.com/swiftui-layout-magic/)
+  - [GeometryReader to the Rescue](https://swiftui-lab.com/geometryreader-to-the-rescue/)
+  - [Inspecting the View Tree – Part 1: PreferenceKey](https://swiftui-lab.com/communicating-with-the-view-tree-part-1/)
+  - [Frame Behaviors with SwiftUI](https://swiftui-lab.com/frame-behaviors/)
+  - [Alignment Guides in SwiftUI](https://swiftui-lab.com/alignment-guides/)
+  - [Advanced SwiftUI Transitions](https://swiftui-lab.com/advanced-transitions/)
+  - [ScrollView – Pull to Refresh](https://swiftui-lab.com/scrollview-pull-to-refresh/)
 
 ## Data flow
 - [SwiftUI Data Flow](https://troz.net/post/2019/swiftui-data-flow/)
