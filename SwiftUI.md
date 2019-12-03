@@ -18,6 +18,9 @@ Swift with Majid
 - [Building BarChart with Shape API in SwiftUI](https://swiftwithmajid.com/2019/08/14/building-barchart-with-shape-api-in-swiftui/)
 - [Storing Codable structs on the disk](https://swiftwithmajid.com/2019/05/22/storing-codable-structs-on-the-disk/)
 - [Haptic feedback in iOS apps](https://swiftwithmajid.com/2019/05/09/haptic-feedback-in-ios-apps/)
+- [View composition in SwiftUI](https://swiftwithmajid.com/2019/10/30/view-composition-in-swiftui/)
+- [The power of Closures in SwiftUI](https://swiftwithmajid.com/2019/11/06/the-power-of-closures-in-swiftui/)
+
 ## Data flow
 - [SwiftUI Data Flow](https://troz.net/post/2019/swiftui-data-flow/)
 
