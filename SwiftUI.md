@@ -16,7 +16,8 @@ Swift with Majid
 - [Navigation in SwiftUI](https://swiftwithmajid.com/2019/07/17/navigation-in-swiftui/)
 - [Alerts, ActionSheets, Modals and Popovers in SwiftUI](https://swiftwithmajid.com/2019/07/24/alerts-actionsheets-modals-and-popovers-in-swiftui/)
 - [Building BarChart with Shape API in SwiftUI](https://swiftwithmajid.com/2019/08/14/building-barchart-with-shape-api-in-swiftui/)
-
+- [Storing Codable structs on the disk](https://swiftwithmajid.com/2019/05/22/storing-codable-structs-on-the-disk/)
+- [Haptic feedback in iOS apps](https://swiftwithmajid.com/2019/05/09/haptic-feedback-in-ios-apps/)
 ## Data flow
 - [SwiftUI Data Flow](https://troz.net/post/2019/swiftui-data-flow/)
 
