@@ -88,6 +88,7 @@
 - [[Neopixels / WS2812|Neopixels---WS2812]]
 - [[Network]]
 - [[Node-RED]]
+- [[OLED]]
 - [[Quadcopter]]
 - [[Radio]]
   - [[NFC]]
