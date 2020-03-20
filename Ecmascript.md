@@ -43,6 +43,19 @@
 ## Status, process, and documents for ECMA262
 - https://github.com/tc39/ecma262
 
+## Iteration
+### [for...in](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
+iterates over the property names
+
+The for...in statement iterates over all enumerable properties of an object that are keyed by strings (ignoring ones keyed by Symbols), including inherited enumerable properties.
+
+### [for...of](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of)
+The for...of statement creates a loop iterating over iterable objects, including: built-in String, Array, array-like objects (e.g., arguments or NodeList), TypedArray, Map, Set, and user-defined iterables. It invokes a custom iteration hook with statements to be executed for the value of each distinct property of the object.
+
+### [for statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for)
+The for statement creates a loop that consists of three optional expressions, enclosed in parentheses and separated by semicolons, followed by a statement (usually a block statement) to be executed in the loop.
+
+
 ## Promises
 - [HTML5 Rocks article](http://www.html5rocks.com/en/tutorials/es6/promises/)
 - [Promise-based functions should not throw exceptions](http://www.2ality.com/2016/03/promise-rejections-vs-exceptions.html)
