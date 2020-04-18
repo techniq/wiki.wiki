@@ -1,3 +1,56 @@
+## data-ui
+```jsx
+<XYChart
+  ariaLabel="Bar chart showing ..."
+  width={width}
+  height={height}
+  margin={{ top, right, bottom, left }}
+  xScale={{ type: 'time' }}
+  yScale={{ type: 'linear' }}
+  renderTooltip={({ event, datum, data, color }) => (
+    <div>
+      <strong style={{ color }}>{datum.label}</strong>
+      <div>
+        <strong>x </strong>
+        {datum.x}
+      </div>
+      <div>
+        <strong>y </strong>
+        {datum.y}
+      </div>
+    </div>
+  )}
+  snapTooltipToDataX
+>
+  <LinearGradient id="my_fancy_gradient" from={startColor} to={endColor} />
+  <XAxis label="X-axis Label" />
+  <YAxis label="Y-axis Label" />
+  <BarSeries data={timeSeriesData} fill="url('#my_fancy_gradient')" />
+  <CrossHair showHorizontalLine={false} fullHeight stroke="pink" />
+</XYChart>
+```
+- https://github.com/williaster/data-ui/tree/master/packages/xy-chart
+
+## react-vis
+```jsx
+<XYPlot
+  width={300}
+  height={300}>
+  <HorizontalGridLines />
+  <LineSeries
+    color="red"
+    data={[
+      {x: 1, y: 10},
+      {x: 2, y: 5},
+      {x: 3, y: 15}
+    ]}/>
+  <XAxis title="X" />
+  <YAxis />
+</XYPlot>
+```
+- https://uber.github.io/react-vis/documentation/api-reference/xy-plot
+- No tooltips? - https://github.com/uber/react-vis/blob/master/docs/hint.md
+
 ## Victory
 ```jsx
 const data2013 = [
