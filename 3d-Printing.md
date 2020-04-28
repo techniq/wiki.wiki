@@ -20,3 +20,13 @@
 - http://www.sketchup.com/
 - http://www.123dapp.com/design
 - https://www.tinkercad.com/
+
+---
+
+## Cura settings
+Improve supports
+- Support Overhang Angle 55
+- Support Density: 15%
+- Support Z Distance: 0.165mm (same for Top)
+- Support X/Y Distance 0.8
+- Minimum Support X/Y Distance: 0.2 mm
