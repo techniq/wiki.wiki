@@ -30,3 +30,6 @@ Improve supports
 - Support Z Distance: 0.165mm (same for Top)
 - Support X/Y Distance 0.8
 - Minimum Support X/Y Distance: 0.2 mm
+
+## Maintenance
+- [Lubrication](https://reprap.org/wiki/Lubrication)
