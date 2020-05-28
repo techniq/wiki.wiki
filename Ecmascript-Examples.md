@@ -261,6 +261,96 @@ function chunkify(arr, chunkSize = 10) {
 }
 ```
 
+### Moving Average
+```typescript
+/**
+ * Moving average.
+ *   @see https://observablehq.com/@d3/moving-average
+ *   @see https://mathworld.wolfram.com/MovingAverage.html
+ */
+export function movingAverage(values: number[], windowSize: number) {
+  let i = 0;
+  let sum = 0;
+  const means = new Float64Array(values.length).fill(NaN);
+
+  // Total the first window size
+  for (let n = Math.min(windowSize - 1, values.length); i < n; ++i) {
+    sum += values[i];
+  }
+
+  for (let n = values.length; i < n; ++i) {
+    sum += values[i];
+    means[i] = sum / windowSize;
+    sum -= values[i - windowSize + 1];
+  }
+  return means;
+}
+
+export function movingAverage(values: number[], windowSize: number) {
+  let i = 0;
+  let sum = 0;
+  const means = new Float64Array(values.length).fill(NaN);
+
+  const windowMax = Math.min(windowSize - 1, values.length);
+
+  // Prime sum up to last item in window
+  while (i < windowMax) {
+    sum += values[i];
+    i++;
+  }
+
+  while (i < values.length) {
+    sum += values[i];
+    means[i] = sum / windowSize;
+    sum -= values[i - windowSize + 1];
+    i++;
+  }
+
+  return means;
+}
+
+// Use a single map (no priming of sum in separate loop)
+export function movingAverage(values: number[], windowSize: number) {
+  let sum = 0;
+
+  const means = values.map((value, i) => {
+    sum += value;
+
+    if (i >= windowSize - 1) {
+      const mean = sum / windowSize;
+      sum -= values[i - windowSize + 1]; // Remove oldest item in window for next iteration
+      return mean;
+    } else {
+      // Not enough values available in window yet
+      return null;
+    }
+  });
+
+  return means;
+}
+
+// Use slicing (less performant but might be easier to read
+export function movingAverage(
+  items: (object | null)[],
+  prop: PropAccessorArg,
+  windowSize: number
+) {
+  const means = items.map((item, i) => {
+    const start = i - windowSize;
+    const end = start + windowSize;
+
+    // Array.slice returns empty array if `start` is negative and `end` is defined, but if check added for safety
+    if (start >= 0 && end < items.length) {
+      return average(items.slice(start, end), prop);
+    } else {
+      return null;
+    }
+  });
+
+  return means;
+}
+```
+
 
 ## Unflatten
 ```js
