@@ -5,21 +5,6 @@
 - [Data Literacy Lessons](https://data-literacy.geckoboard.com/)
 - [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
 
-### Color
-- [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
-- https://carto.com/carto-colors/
-- [i want hue](http://tools.medialab.sciences-po.fr/iwanthue/)
-- [Textures.js](http://riccardoscalco.github.io/textures/)
-- [ColorBox by Lyft Design](https://www.colorbox.io)
-  - [Re-approaching Color](https://design.lyft.com/re-approaching-color-9e604ba22c88)
-- [Mathematical Color Fading](https://www.sparkfun.com/news/2844)
-- [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
-- [Marketing Reporting: The Art of Color in Visualization](https://www.tapclicks.com/resources/blog/the-influence-of-color-in-data-visualization/)
-- [Chroma.js Color Palette Helper](https://gka.github.io/palettes)
-- [Mastering Multi-hued Color Scales with Chroma.js](https://www.vis4.net/blog/2013/09/mastering-multi-hued-color-scales/)
-- [Color Advice for Data Visualization with D3.js](https://medium.com/@Elijah_Meeks/color-advice-for-data-visualization-with-d3-js-33b5adc41c90)
-- [Your Friendly Guide to Colors in Data Visualisation](https://blog.datawrapper.de/colorguide/)
-
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
 - [Summary Statistics Tell You Little About the Big Picture](http://flowingdata.com/2017/07/07/small-summary-stats/)
@@ -49,6 +34,7 @@
 - [Three Ways to Annotate Your Graphs](https://medium.com/@urban_institute/three-ways-to-annotate-your-graphs-d140e04e48ec)
 
 ### Chart types
+- [Data to Viz](https://www.data-to-viz.com/)
 - http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf
 - [Data Visualization – How to Pick the Right Chart Type?](https://eazybi.com/blog/data_visualization_and_chart_types/)
 - [Selecting the right chart type for your data](http://www.fusioncharts.com/charting-best-practices/selecting-the-right-chart/)
@@ -86,6 +72,21 @@
 - [Microsoft Research Open Data](https://msropendata.com/)
 - [NASA's Open Data Portal](https://data.nasa.gov/)
 - [20 Awesome Sources of Free Data](https://www-searchenginejournal-com.cdn.ampproject.org/v/s/www.searchenginejournal.com/free-data-sources/302601/amp/?amp_js_v=0.1#referrer=https%3A%2F%2Fwww.google.com&amp_tf=From%20%251%24s&ampshare=https%3A%2F%2Fwww.searchenginejournal.com%2Ffree-data-sources%2F302601%2F)
+
+### Color
+- [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
+- https://carto.com/carto-colors/
+- [i want hue](http://tools.medialab.sciences-po.fr/iwanthue/)
+- [Textures.js](http://riccardoscalco.github.io/textures/)
+- [ColorBox by Lyft Design](https://www.colorbox.io)
+  - [Re-approaching Color](https://design.lyft.com/re-approaching-color-9e604ba22c88)
+- [Mathematical Color Fading](https://www.sparkfun.com/news/2844)
+- [A Nerd’s Guide to Color on the Web](https://css-tricks.com/nerds-guide-color-web/)
+- [Marketing Reporting: The Art of Color in Visualization](https://www.tapclicks.com/resources/blog/the-influence-of-color-in-data-visualization/)
+- [Chroma.js Color Palette Helper](https://gka.github.io/palettes)
+- [Mastering Multi-hued Color Scales with Chroma.js](https://www.vis4.net/blog/2013/09/mastering-multi-hued-color-scales/)
+- [Color Advice for Data Visualization with D3.js](https://medium.com/@Elijah_Meeks/color-advice-for-data-visualization-with-d3-js-33b5adc41c90)
+- [Your Friendly Guide to Colors in Data Visualisation](https://blog.datawrapper.de/colorguide/)
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
