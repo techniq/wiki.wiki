@@ -20,7 +20,8 @@
   - `svelte/animate`
     - [flip](https://svelte.dev/tutorial/animate)
   - `svelte/motion` (`tweened` / `spring`) (ala react-spring)
-  -  [Stores](https://svelte.dev/examples#writable-stores) (aka rxjs observables / redux)
+  - [Stores](https://svelte.dev/examples#writable-stores) (aka rxjs observables / redux)
+  - [Dimension bindings](https://svelte.dev/examples#dimensions) instead of `react-use-measure` (not all cases though)
 - Sapper (aka `Next.js`)
 - Appears to have prettier support
 
@@ -40,6 +41,12 @@
     - [svelte-fusioncharts](https://fusioncharts.github.io/svelte-fusioncharts)
   - mui-table
     - [svelte-table](https://github.com/dasDaniel/svelte-table)
+  - react-router
+    - https://github.com/EmilTholin/svelte-routing
+    - https://sapper.svelte.dev/
+  - styled-system
+    - [svelte-styled-system](https://github.com/manuschillerdev/svelte-styled-system)
+    - [Codesandbox example](https://codesandbox.io/s/rr80qqxx0o?file=/App.svelte:12-412)
   - https://madewithsvelte.com/
     - https://madewithsvelte.com/ui-library
     - https://madewithsvelte.com/ui-component
