@@ -53,7 +53,9 @@
 - [Logic blocks](https://svelte.dev/examples#if-blocks), [Events](https://svelte.dev/examples#dom-events), and [Bindings](https://svelte.dev/examples#text-inputs) feel a little Angular/Vue-ish, but coming around
   - 2-way binding...
 - Lifecycle methods ([onMount()](https://svelte.dev/examples#onmount), `onDestory()`, `beforeUpdate()`, `afterUpdate()`, `tick()`)
-
+- DevTools
+  - https://chrome.google.com/webstore/search/svelte
+  - Less of a need since compiled away?  Profiler in React is useful
 
 ## Compared to React
 - [Props](https://svelte.dev/examples#declaring-props) are just exported variables
