@@ -1,0 +1,53 @@
+## Videos
+- [Rich Harris - Rethinking reactivity](https://www.youtube.com/watch?v=AdNJ3fydeao)
+- [Svelte 3 Reaction & QuickStart Tutorial](https://www.youtube.com/watch?v=043h4ugAj4c)
+- [Svelte Society Day 2020: Rich Harris: Frequently Asked Questions](https://www.youtube.com/watch?v=luM5uobewhA)
+
+## Pros
+- No runtime dependencies (compiler only)
+- Smaller bundles
+- Performance 
+  - Truly reactive
+    - No virtual DOM uneccessary re-renders (or need for memoization)
+    - Simplified state management (no `useState()` / `useEffect()` hooks, mostly just [reactive assignments](https://svelte.dev/examples#reactive-assignments) or prefix with `$: ...` for [reactive declarations](https://svelte.dev/examples#reactive-declarations)
+- Batteries included
+  - Styling
+    - Scoped styles (ala CSS modules)
+    - Leverages CSS variables ([rfc](https://github.com/sveltejs/rfcs/pull/13))
+      - [svelte-css-vars](https://github.com/kaisermann/svelte-css-vars)
+  - `svelte/transition`
+    - `fade`, `fly`, `slide`, [crossfade](https://svelte.dev/tutorial/animate), [custom](https://svelte.dev/tutorial/custom-js-transitions)
+  - `svelte/animate`
+    - [flip](https://svelte.dev/tutorial/animate)
+  - `svelte/motion` (`tweened` / `spring`) (ala react-spring)
+  -  [Stores](https://svelte.dev/examples#writable-stores) (aka rxjs observables / redux)
+- Sapper (aka `Next.js`)
+- Appears to have prettier support
+
+## Cons
+- Typescript WIP
+- Ecosystem size compared to React
+  - Material-UI
+    - [svelte-mui](https://svelte-mui.ibbf.ru/)
+    - [smelte](https://smeltejs.com/)
+    - [svelte-material-ui](https://sveltematerialui.com/)
+  - vx
+    - [svg chart examples](https://svelte.dev/examples#area-chart)
+    - [pancake](https://pancake-charts.surge.sh/)
+      - [A new technique for making responsive, JavaScript-free charts](https://dev.to/richharris/a-new-technique-for-making-responsive-javascript-free-charts-gmp)
+      - [Stacked Bar Chart](https://svelte.dev/repl/ab2d2c6e43e041bfa35cf4cb649b1ee9?version=3.18.1)
+    - [svelte-frappe-charts](https://github.com/himynameisdave/svelte-frappe-charts)
+    - [svelte-fusioncharts](https://fusioncharts.github.io/svelte-fusioncharts)
+  - mui-table
+    - [svelte-table](https://github.com/dasDaniel/svelte-table)
+  - https://madewithsvelte.com/
+    - https://madewithsvelte.com/ui-library
+    - https://madewithsvelte.com/ui-component
+- [Logic blocks](https://svelte.dev/examples#if-blocks), [Events](https://svelte.dev/examples#dom-events), and [Bindings](https://svelte.dev/examples#text-inputs) feel a little Angular/Vue-ish, but coming around
+  - 2-way binding...
+- Lifecycle methods ([onMount()](https://svelte.dev/examples#onmount), `onDestory()`, `beforeUpdate()`, `afterUpdate()`, `tick()`)
+
+
+## Compared to React
+- [Props](https://svelte.dev/examples#declaring-props) are just exported variables
+- `<slot />` = `{props.children}`
