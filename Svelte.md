@@ -69,3 +69,16 @@
   - Also has [named slots](https://svelte.dev/tutorial/named-slots) and [slot props](https://svelte.dev/tutorial/slot-props)
 - Similar context (no `<Provider>` required, just `setContext()` and available to all children with `getContext()` (with same `key`)
 - Svelte has [component events](https://svelte.dev/tutorial/component-events) via `createEventDispatcher` and [event forwarding](https://svelte.dev/tutorial/event-forwarding)
+- Keys
+  - [Svelte](https://svelte.dev/tutorial/keyed-each-blocks):
+    ```js
+      {#each things as thing (thing.id)}
+	    <Thing current={thing.color}/>
+      {/each}
+    ```
+  - React:
+    ```jsx
+      things.map(thing => (
+        <Thing current={thing.color} key={thing.id} />
+      ))
+    ```
