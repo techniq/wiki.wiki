@@ -3,6 +3,8 @@
 - [Svelte 3: Rethinking reactivity](https://svelte.dev/blog/svelte-3-rethinking-reactivity)
 - [Write less code](https://svelte.dev/blog/write-less-code)
 - [What is Svelte: The trust about Svelte](https://gist.github.com/Rich-Harris/0f910048478c2a6505d1c32185b61934)
+- [What I Like About Writing Styles with Svelte](https://css-tricks.com/what-i-like-about-writing-styles-with-svelte/)
+- [Getting Acquainted With Svelte, the New Framework on the Block](https://css-tricks.com/getting-acquainted-with-svelte-the-new-framework-on-the-block/)
 
 ## Videos
 - [Rich Harris - Rethinking reactivity](https://www.youtube.com/watch?v=AdNJ3fydeao)
