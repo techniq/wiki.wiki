@@ -101,3 +101,10 @@
 - [VirtualList](https://github.com/sveltejs/svelte-virtual-list)
 - [svelte-moveable](https://github.com/daybrush/moveable/tree/master/packages/svelte-moveable)
 - [svelte-routing](https://github.com/EmilTholin/svelte-routing)
+- [svelte-grid](https://svelte-grid.now.sh/)
+- [svelte-sortable-list](https://github.com/brunomolteni/svelte-sortable-list)
+- [svelte-calendar](https://6edesign.github.io/svelte-calendar/)
+- https://github.com/keithj2780/svelte-calendar
+
+## Examples
+- [Draggable](https://svelte.dev/repl/7c9964de18604b2582ddd844cebdf218?version=3.15.0)
