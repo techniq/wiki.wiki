@@ -18,6 +18,7 @@
 - Batteries included
   - Styling
     - Scoped styles (ala CSS modules)
+    - Conditional [class names](https://svelte.dev/docs#class_name)
     - Leverages CSS variables ([rfc](https://github.com/sveltejs/rfcs/pull/13))
       - [svelte-css-vars](https://github.com/kaisermann/svelte-css-vars)
   - `svelte/transition`
@@ -65,3 +66,6 @@
 ## Compared to React
 - [Props](https://svelte.dev/examples#declaring-props) are just exported variables
 - `<slot />` = `{props.children}`
+  - Also has [named slots](https://svelte.dev/tutorial/named-slots) and [slot props](https://svelte.dev/tutorial/slot-props)
+- Similar context (no `<Provider>` required, just `setContext()` and available to all children with `getContext()` (with same `key`)
+- Svelte has [component events](https://svelte.dev/tutorial/component-events) via `createEventDispatcher` and [event forwarding](https://svelte.dev/tutorial/event-forwarding)
