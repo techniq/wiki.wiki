@@ -9,6 +9,7 @@
 - [How to pass a Svelte component to another Svelte component](https://linguinecode.com/post/how-to-pass-a-svelte-component-to-another-svelte-component)
 - [Yes but does it scale?](https://github.com/sveltejs/svelte/issues/2546)
 - [How Does Svelte Actually Work? part 1](https://dev.to/zev/how-does-svelte-actually-work-part-1-j9m)
+- [Lazy Loading Images in Svelte](https://dev.to/collardeau/lazy-loading-images-in-svelte-1mk6)
 
 ## Videos
 - [Rich Harris - Rethinking reactivity](https://www.youtube.com/watch?v=AdNJ3fydeao)
