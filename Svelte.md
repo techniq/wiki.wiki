@@ -6,6 +6,8 @@
 - [What I Like About Writing Styles with Svelte](https://css-tricks.com/what-i-like-about-writing-styles-with-svelte/)
 - [Getting Acquainted With Svelte, the New Framework on the Block](https://css-tricks.com/getting-acquainted-with-svelte-the-new-framework-on-the-block/)
 - [Consuming an API in Svelte](https://dev.to/blazephoenix/consuming-an-api-in-svelte-5181)
+- [How to pass a Svelte component to another Svelte component](https://linguinecode.com/post/how-to-pass-a-svelte-component-to-another-svelte-component)
+- [Yes but does it scale?](https://github.com/sveltejs/svelte/issues/2546)
 
 ## Videos
 - [Rich Harris - Rethinking reactivity](https://www.youtube.com/watch?v=AdNJ3fydeao)
