@@ -11,9 +11,11 @@
 ## Pros
 - No runtime dependencies (compiler only)
 - Smaller bundles
+  - Can be more than 10x smaller than React helped by no runtime and tree shaking
+  - Better initial loading when bundle splitting (no runtime)
 - Performance 
   - Truly reactive
-    - No virtual DOM uneccessary re-renders (or need for memoization)
+    - No virtual DOM unnecessary re-renders (or need for memoization)
     - Simplified state management (no `useState()` / `useEffect()` hooks, mostly just [reactive assignments](https://svelte.dev/examples#reactive-assignments) or prefix with `$: ...` for [reactive declarations](https://svelte.dev/examples#reactive-declarations)
 - Batteries included
   - Styling
