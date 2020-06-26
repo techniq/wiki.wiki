@@ -105,6 +105,11 @@
 - [svelte-sortable-list](https://github.com/brunomolteni/svelte-sortable-list)
 - [svelte-calendar](https://6edesign.github.io/svelte-calendar/)
 - https://github.com/keithj2780/svelte-calendar
+- [svelte-data-grid](https://github.com/bsssshhhhhhh/svelte-data-grid)
+- https://sveltekit.now.sh/
+- http://simple-svelte-autocomplete.surge.sh/
+- https://github.com/trbrc/svelte-inspect
 
 ## Examples
 - [Draggable](https://svelte.dev/repl/7c9964de18604b2582ddd844cebdf218?version=3.15.0)
+- https://svelte-community.netlify.app/showcase/
