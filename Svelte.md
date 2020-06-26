@@ -5,6 +5,7 @@
 - [What is Svelte: The trust about Svelte](https://gist.github.com/Rich-Harris/0f910048478c2a6505d1c32185b61934)
 - [What I Like About Writing Styles with Svelte](https://css-tricks.com/what-i-like-about-writing-styles-with-svelte/)
 - [Getting Acquainted With Svelte, the New Framework on the Block](https://css-tricks.com/getting-acquainted-with-svelte-the-new-framework-on-the-block/)
+- [Consuming an API in Svelte](https://dev.to/blazephoenix/consuming-an-api-in-svelte-5181)
 
 ## Videos
 - [Rich Harris - Rethinking reactivity](https://www.youtube.com/watch?v=AdNJ3fydeao)
@@ -73,6 +74,7 @@
 - `<slot />` = `{props.children}`
   - Also has [named slots](https://svelte.dev/tutorial/named-slots) and [slot props](https://svelte.dev/tutorial/slot-props)
 - Similar context (no `<Provider>` required, just `setContext()` and available to all children with `getContext()` (with same `key`)
+- No hooks, but can leverage [slot props](https://svelte.dev/tutorial/slot-props) (similar to render props)
 - Svelte has [component events](https://svelte.dev/tutorial/component-events) via `createEventDispatcher` and [event forwarding](https://svelte.dev/tutorial/event-forwarding)
 - Keys
   - [Svelte](https://svelte.dev/tutorial/keyed-each-blocks):
@@ -87,3 +89,11 @@
         <Thing current={thing.color} key={thing.id} />
       ))
     ```
+- [svelte-adapter](https://github.com/pngwn/svelte-adapter)
+
+## Components
+- [IntersectionObserver](https://github.com/sveltejs/svelte/blob/master/site/src/components/IntersectionObserver.svelte) ([also](https://css-tricks.com/getting-acquainted-with-svelte-the-new-framework-on-the-block/))
+- [Scoller](https://github.com/sveltejs/svelte-scroller)
+- [VirtualList](https://github.com/sveltejs/svelte-virtual-list)
+- [svelte-moveable](https://github.com/daybrush/moveable/tree/master/packages/svelte-moveable)
+- [svelte-routing](https://github.com/EmilTholin/svelte-routing)
