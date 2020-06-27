@@ -77,6 +77,9 @@
 - [Logic blocks](https://svelte.dev/examples#if-blocks), [Events](https://svelte.dev/examples#dom-events), and [Bindings](https://svelte.dev/examples#text-inputs) feel a little Angular/Vue-ish, but coming around
   - 2-way binding...
 - Lifecycle methods ([onMount()](https://svelte.dev/examples#onmount), `onDestory()`, `beforeUpdate()`, `afterUpdate()`, `tick()`)
+- No Error Boundaries (React: `componentDidCatch(error, info)`).
+  - https://github.com/sveltejs/svelte/issues/1096
+  - https://github.com/sveltejs/rfcs/pull/11
 - DevTools
   - https://chrome.google.com/webstore/search/svelte
   - Less of a need since compiled away?  Profiler in React is useful
