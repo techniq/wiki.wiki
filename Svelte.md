@@ -39,8 +39,8 @@
   - `svelte/motion` (`tweened` / `spring`) (ala react-spring)
   - [Stores](https://svelte.dev/examples#writable-stores) (aka rxjs observables / redux)
   - [Dimension bindings](https://svelte.dev/examples#dimensions) instead of `react-use-measure` (not all cases though)
-- Sapper (aka `Next.js`)
-- Appears to have prettier support
+- [Sapper](https://sapper.svelte.dev/) and [Routify](https://routify.dev/) (aka `Next.js`)
+- [Prettier support](https://github.com/sveltejs/prettier-plugin-svelte)
 - Faster / smaller initial projects
   - Svelte:
     - `npx degit sveltejs/template my-svelte-project` / `npm install`
