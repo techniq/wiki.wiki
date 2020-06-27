@@ -107,6 +107,10 @@
         <Thing current={thing.color} key={thing.id} />
       ))
     ```
+- DOM props are not camelCased like [React](https://reactjs.org/docs/dom-elements.html)
+  - ex. `<path stroke-width={10} />` instead of `<path strokeWidth={10} />`
+- Events are bound with `on:eventname` instead of `onEventName`
+  - ex. `<button on:click={e => ...} />` instead of `<button onClick={e => ...} />`
 - [svelte-adapter](https://github.com/pngwn/svelte-adapter)
 
 ## Components
