@@ -28,7 +28,7 @@
 - Batteries included
   - Styling
     - Scoped styles (ala CSS modules)
-    - Conditional [class names](https://svelte.dev/docs#class_name)
+    - Conditional [class names](https://svelte.dev/docs#class_name) (ala [clsx](https://www.npmjs.com/package/clsx))
     - Leverages CSS variables ([rfc](https://github.com/sveltejs/rfcs/pull/13))
       - [svelte-css-vars](https://github.com/kaisermann/svelte-css-vars)
   - `svelte/transition`
