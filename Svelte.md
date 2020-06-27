@@ -78,7 +78,9 @@
 - `<slot />` = `{props.children}`
   - Also has [named slots](https://svelte.dev/tutorial/named-slots) and [slot props](https://svelte.dev/tutorial/slot-props)
 - Similar context (no `<Provider>` required, just `setContext()` and available to all children with `getContext()` (with same `key`)
-- No hooks, but can leverage [slot props](https://svelte.dev/tutorial/slot-props) (similar to render props)
+- No hooks, but can leverage:
+  - [slot props](https://svelte.dev/tutorial/slot-props) (similar to render props)
+  - [actions](https://svelte.dev/examples#actions)
 - Svelte has [component events](https://svelte.dev/tutorial/component-events) via `createEventDispatcher` and [event forwarding](https://svelte.dev/tutorial/event-forwarding)
 - Keys
   - [Svelte](https://svelte.dev/tutorial/keyed-each-blocks):
