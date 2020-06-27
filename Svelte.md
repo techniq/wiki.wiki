@@ -40,7 +40,14 @@
   - [Dimension bindings](https://svelte.dev/examples#dimensions) instead of `react-use-measure` (not all cases though)
 - Sapper (aka `Next.js`)
 - Appears to have prettier support
-
+- Faster / smaller initial projects
+  - Svelte:
+    - `npx degit sveltejs/template my-svelte-project` / `npm install`
+    - > added 87 packages from 128 contributors and audited 87 packages in 2.752s
+  - React
+    - `npx create-react-app my-app`
+    - > added 1631 packages from 799 contributors and audited 1631 packages in 50.673s
+    - Includes jest/testing, typescript,  so not exactly the same
 ## Cons
 - Typescript WIP
 - Ecosystem size compared to React
