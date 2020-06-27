@@ -10,6 +10,7 @@
 - [Yes but does it scale?](https://github.com/sveltejs/svelte/issues/2546)
 - [How Does Svelte Actually Work? part 1](https://dev.to/zev/how-does-svelte-actually-work-part-1-j9m)
 - [Lazy Loading Images in Svelte](https://dev.to/collardeau/lazy-loading-images-in-svelte-1mk6)
+- [Tips for writing great Svelte tests](https://dev.to/d_ir/tips-for-writing-great-svelte-tests-447h)
 
 ## Videos
 - [Rich Harris - Rethinking reactivity](https://www.youtube.com/watch?v=AdNJ3fydeao)
