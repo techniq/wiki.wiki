@@ -59,6 +59,7 @@
     - [svelte-table](https://github.com/dasDaniel/svelte-table)
   - react-router
     - https://github.com/EmilTholin/svelte-routing
+    - https://github.com/sveltech/routify
     - https://sapper.svelte.dev/
   - styled-system
     - [svelte-styled-system](https://github.com/manuschillerdev/svelte-styled-system)
