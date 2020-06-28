@@ -54,6 +54,9 @@
   - https://github.com/sveltejs/language-tools/blob/master/packages/svelte-vscode/docs/preprocessors/typescript.md)
   - No `svelte.d.ts` (like [react.d.ts](https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/react/index.d.ts))
     - Handle template syntax (ex. `{#each items as item, i }`)
+  - Official template ([wip](https://github.com/dummdidumm/template))
+    - https://github.com/sveltejs/svelte/issues/5016
+    - https://github.com/orta/svelte-ts-template-example/blob/master/scripts/setupTypeScript.js
 - Ecosystem size compared to React
   - Material-UI
     - [svelte-mui](https://svelte-mui.ibbf.ru/)
