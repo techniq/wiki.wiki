@@ -62,7 +62,6 @@
     - [svelte-mui](https://svelte-mui.ibbf.ru/)
     - [smelte](https://smeltejs.com/)
     - [svelte-material-ui](https://sveltematerialui.com/)
-    - https://weightless.dev/ - Web Components, but looks abandoned
   - vx
     - [svg chart examples](https://svelte.dev/examples#area-chart)
     - [pancake](https://pancake-charts.surge.sh/)
@@ -139,6 +138,15 @@
 - https://sveltekit.now.sh/
 - http://simple-svelte-autocomplete.surge.sh/
 - https://github.com/trbrc/svelte-inspect
+
+- Other
+  - Web Components
+    - https://weightless.dev/ - Looks abandoned
+  - CSS only
+    - https://tailwindcss.com/
+    - https://www.bonsaicss.com/
+    - https://native-elements.dev/
+    - https://andybrewer.github.io/mvp/
 
 ## Examples
 - [Draggable](https://svelte.dev/repl/7c9964de18604b2582ddd844cebdf218?version=3.15.0)
