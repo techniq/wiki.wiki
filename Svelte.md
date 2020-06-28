@@ -84,6 +84,8 @@
 - DevTools
   - https://chrome.google.com/webstore/search/svelte
   - Less of a need since compiled away?  Profiler in React is useful
+- Only [HTML comments](https://svelte.dev/docs#Comments) inside components (javascript / css comments allowed though)
+  - Difficult to comment out or explain an attribute
 
 ## Compared to React
 - [Props](https://svelte.dev/examples#declaring-props) are just exported variables
