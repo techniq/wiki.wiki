@@ -92,6 +92,8 @@
   - Less of a need since compiled away?  Profiler in React is useful
 - Only [HTML comments](https://svelte.dev/docs#Comments) inside components (javascript / css comments allowed though)
   - Difficult to comment out or explain an attribute
+- No Suspense / [Concurrent Mode](https://reactjs.org/docs/concurrent-mode-intro.html) like React has coming
+  - May not be [needed](https://youtu.be/AdNJ3fydeao?t=1083)
 
 ## Compared to React
 - [Props](https://svelte.dev/examples#declaring-props) are just exported variables
