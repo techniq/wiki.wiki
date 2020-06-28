@@ -104,6 +104,7 @@
 - No hooks, but can leverage:
   - [slot props](https://svelte.dev/tutorial/slot-props) (similar to render props)
   - [actions](https://svelte.dev/examples#actions)
+  - [stores](https://svelte.dev/tutorial/writable-stores)
 - Svelte has [component events](https://svelte.dev/tutorial/component-events) via `createEventDispatcher` and [event forwarding](https://svelte.dev/tutorial/event-forwarding)
 - Keys
   - [Svelte](https://svelte.dev/tutorial/keyed-each-blocks):
