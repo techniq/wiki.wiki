@@ -132,4 +132,5 @@
 
 ## Examples
 - [Draggable](https://svelte.dev/repl/7c9964de18604b2582ddd844cebdf218?version=3.15.0)
+- [Pannable](https://svelte.dev/examples#actions)
 - https://svelte-community.netlify.app/showcase/
