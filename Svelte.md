@@ -62,6 +62,7 @@
     - [svelte-mui](https://svelte-mui.ibbf.ru/)
     - [smelte](https://smeltejs.com/)
     - [svelte-material-ui](https://sveltematerialui.com/)
+    - https://weightless.dev/ - Web Components, but looks abandoned
   - vx
     - [svg chart examples](https://svelte.dev/examples#area-chart)
     - [pancake](https://pancake-charts.surge.sh/)
