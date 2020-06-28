@@ -50,7 +50,8 @@
     - > added 1631 packages from 799 contributors and audited 1631 packages in 50.673s
     - Includes jest/testing, typescript,  so not exactly the same
 ## Cons
-- Typescript WIP (but getting [close](https://github.com/sveltejs/language-tools/blob/master/packages/svelte-vscode/docs/preprocessors/typescript.md))
+- Typescript WIP (but getting [close](https://github.com/sveltejs/svelte/issues/4518#issuecomment-650635007))
+  - https://github.com/sveltejs/language-tools/blob/master/packages/svelte-vscode/docs/preprocessors/typescript.md)
 - Ecosystem size compared to React
   - Material-UI
     - [svelte-mui](https://svelte-mui.ibbf.ru/)
