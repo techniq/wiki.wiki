@@ -147,6 +147,12 @@
     - https://weightless.dev/ - Looks abandoned
   - CSS only
     - https://tailwindcss.com/
+      - Setup:
+        - https://github.com/tailwindcss/setup-examples/tree/master/examples/svelte
+        - https://dev.to/sarioglu/using-svelte-with-tailwindcss-a-better-approach-47ph
+        - https://dev.to/inalbant/a-simpler-way-to-add-tailwindcss-to-your-svelte-project-11ja
+        - https://github.com/sarioglu/svelte-tailwindcss-template
+      - https://tailwindcomponents.com/
     - https://www.bonsaicss.com/
     - https://native-elements.dev/
     - https://andybrewer.github.io/mvp/
