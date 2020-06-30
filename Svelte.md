@@ -124,7 +124,7 @@
 - Standard HTML properties
   - DOM props are not camelCased like [React](https://reactjs.org/docs/dom-elements.html)
     - ex. `<path stroke-width={10} />` instead of `<path strokeWidth={10} />`
-  - `style` is string (just HTML) and not an object (with quoted values)
+  - `style` is string (just HTML) and not an object with camelCases names and quoted values
   - `class` instead of `className` just HTML
 - Events are bound with `on:eventname` instead of `onEventName`
   - ex. `<button on:click={e => ...} />` instead of `<button onClick={e => ...} />`
