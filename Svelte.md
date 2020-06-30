@@ -39,8 +39,6 @@
   - `svelte/motion` (`tweened` / `spring`) (ala react-spring)
   - [Stores](https://svelte.dev/examples#writable-stores) (aka rxjs observables / redux)
   - [Dimension bindings](https://svelte.dev/examples#dimensions) instead of `react-use-measure` (not all cases though)
-- [Sapper](https://sapper.svelte.dev/) and [Routify](https://routify.dev/) (aka `Next.js`)
-- [Prettier support](https://github.com/sveltejs/prettier-plugin-svelte)
 - Faster / smaller initial projects
   - Svelte:
     - `npx degit sveltejs/template my-svelte-project` / `npm install`
@@ -49,7 +47,11 @@
     - `npx create-react-app my-app`
     - > added 1631 packages from 799 contributors and audited 1631 packages in 50.673s
     - Includes jest/testing, typescript,  so not exactly the same
-- Supports [Server-Side Rendering](https://svelte.dev/docs#Server-side_component_API) (SSR) and being compiled as a [Web Component](https://svelte.dev/docs#Custom_element_API)
+- Supports [Server-Side Rendering](https://svelte.dev/docs#Server-side_component_API) (SSR)
+  - [Sapper](https://sapper.svelte.dev/) and [Routify](https://routify.dev/) (aka `Next.js`)
+- Support being compiled as a [Web Component](https://svelte.dev/docs#Custom_element_API)
+- [Prettier support](https://github.com/sveltejs/prettier-plugin-svelte)
+- [MDX](https://mdsvex.com/) support
 
 ## Cons
 - Typescript WIP (but getting [close](https://github.com/sveltejs/svelte/issues/4518#issuecomment-650635007))
