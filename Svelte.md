@@ -150,6 +150,8 @@
 - https://sveltekit.now.sh/
 - http://simple-svelte-autocomplete.surge.sh/
 - https://github.com/trbrc/svelte-inspect
+- [svelte-waypoint](https://github.com/matyunya/svelte-waypoint)
+- [svelte-image](https://github.com/matyunya/svelte-image)
 
 - Other
   - Web Components
