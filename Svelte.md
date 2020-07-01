@@ -52,6 +52,7 @@
 - Support being compiled as a [Web Component](https://svelte.dev/docs#Custom_element_API)
 - [Prettier support](https://github.com/sveltejs/prettier-plugin-svelte)
 - [MDX](https://mdsvex.com/) support
+- Not Facebook backed (also a Con)
 
 ## Cons
 - Typescript WIP (but getting [close](https://github.com/sveltejs/svelte/issues/4518#issuecomment-650635007))
