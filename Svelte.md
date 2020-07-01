@@ -79,6 +79,9 @@
     - https://github.com/EmilTholin/svelte-routing
     - https://github.com/sveltech/routify
     - https://sapper.svelte.dev/
+    - https://github.com/lyohaplotinka/svelte-easyroute
+    - https://svelte-router.now.sh/
+    - https://github.com/jorgegorka/svelte-router
   - styled-system
     - [svelte-styled-system](https://github.com/manuschillerdev/svelte-styled-system)
     - [Codesandbox example](https://codesandbox.io/s/rr80qqxx0o?file=/App.svelte:12-412)
