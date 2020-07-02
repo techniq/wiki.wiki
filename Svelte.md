@@ -17,6 +17,7 @@
 - [Svelte 3 Reaction & QuickStart Tutorial](https://www.youtube.com/watch?v=043h4ugAj4c)
 - [Svelte Society Day 2020: Rich Harris: Frequently Asked Questions](https://www.youtube.com/watch?v=luM5uobewhA)
 - [Svelte Society Day 2020 - Shawn 'swyx' Wang: Data Fetching For Developers Who Are New to Svelte...](https://www.youtube.com/watch?v=_K7LRy6IP_4)
+- [Svelte and D3 - Matthias Stahl @ Svelte Society Stockholm](https://www.youtube.com/watch?v=bnd64ZrHC0U)
 
 ## Pros
 - No runtime dependencies (compiler only)
