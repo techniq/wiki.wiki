@@ -85,6 +85,7 @@
     - https://github.com/lyohaplotinka/svelte-easyroute
     - https://svelte-router.now.sh/
     - https://github.com/jorgegorka/svelte-router
+    - https://github.com/AlexxNB/tinro
   - styled-system
     - [svelte-styled-system](https://github.com/manuschillerdev/svelte-styled-system)
     - [Codesandbox example](https://codesandbox.io/s/rr80qqxx0o?file=/App.svelte:12-412)
