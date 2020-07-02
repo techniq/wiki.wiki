@@ -110,6 +110,7 @@
 - [Props](https://svelte.dev/examples#declaring-props) are just exported variables
 - `{props.children}` = `<slot />`
   - Also has [named slots](https://svelte.dev/tutorial/named-slots) and [slot props](https://svelte.dev/tutorial/slot-props)
+- Render a component dynamically using [<svelte:component this={currentSelection.component} />](https://svelte.dev/docs#svelte_component)
 - Function `props` = [$$props](https://svelte.dev/docs#Attributes_and_props)
   - See also `$$restProps`
 - Similar context (no `<Provider>` required, just `setContext()` and available to all children with `getContext()` (with same `key`)
