@@ -106,10 +106,12 @@
 - No Suspense / [Concurrent Mode](https://reactjs.org/docs/concurrent-mode-intro.html) like React has coming
   - May not be [needed](https://youtu.be/AdNJ3fydeao?t=1083)
 
-## Compared to React
+## React Comparison
 - [Props](https://svelte.dev/examples#declaring-props) are just exported variables
 - `{props.children}` = `<slot />`
   - Also has [named slots](https://svelte.dev/tutorial/named-slots) and [slot props](https://svelte.dev/tutorial/slot-props)
+- Function `props` = [$$props](https://svelte.dev/docs#Attributes_and_props)
+  - See also `$$restProps`
 - Similar context (no `<Provider>` required, just `setContext()` and available to all children with `getContext()` (with same `key`)
 - No hooks, but can leverage:
   - [slot props](https://svelte.dev/tutorial/slot-props) (similar to render props)
