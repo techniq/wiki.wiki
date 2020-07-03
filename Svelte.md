@@ -173,6 +173,7 @@
     - https://www.bonsaicss.com/
     - https://native-elements.dev/
     - https://andybrewer.github.io/mvp/
+    - https://materializecss.com/
 
 ## Examples
 - [Draggable](https://svelte.dev/repl/7c9964de18604b2582ddd844cebdf218?version=3.15.0)
