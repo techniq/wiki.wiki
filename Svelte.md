@@ -141,6 +141,7 @@
 - Events are bound with `on:eventname` instead of `onEventName`
   - ex. `<button on:click={e => ...} />` instead of `<button onClick={e => ...} />`
 - Svelte can only have a single component per file (but can have named exports)
+  - Filename = ComponentName
 - [svelte-adapter](https://github.com/pngwn/svelte-adapter)
 
 ## Components
