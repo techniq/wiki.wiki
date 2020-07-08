@@ -160,6 +160,7 @@
 - https://github.com/trbrc/svelte-inspect
 - [svelte-waypoint](https://github.com/matyunya/svelte-waypoint)
 - [svelte-image](https://github.com/matyunya/svelte-image)
+- https://github.com/ANovokmet/svelte-gantt
 - https://svelte-atoms.web.app/
 - Other
   - Web Components
