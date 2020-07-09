@@ -143,6 +143,7 @@
   - ex. `<button on:click={e => ...} />` instead of `<button onClick={e => ...} />`
 - Svelte can only have a single component per file (but can have named exports)
   - Filename = ComponentName
+- [Twitter thread with examples](https://twitter.com/lihautan/status/1280887815144738816)
 - [svelte-adapter](https://github.com/pngwn/svelte-adapter)
 
 ## Components
