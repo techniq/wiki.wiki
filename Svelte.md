@@ -69,6 +69,7 @@
     - [svelte-mui](https://svelte-mui.ibbf.ru/)
     - [smelte](https://smeltejs.com/)
     - [svelte-material-ui](https://sveltematerialui.com/)
+    - [svelte-toolbox](https://github.com/svelte-toolbox/svelte-toolbox)
   - vx
     - [svg chart examples](https://svelte.dev/examples#area-chart)
     - [pancake](https://pancake-charts.surge.sh/)
