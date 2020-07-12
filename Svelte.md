@@ -72,6 +72,7 @@
     - [svelte-toolbox](https://github.com/svelte-toolbox/svelte-toolbox)
   - vx
     - [svg chart examples](https://svelte.dev/examples#area-chart)
+    - [LayerCake](https://layercake.graphics/)
     - [pancake](https://pancake-charts.surge.sh/)
       - [A new technique for making responsive, JavaScript-free charts](https://dev.to/richharris/a-new-technique-for-making-responsive-javascript-free-charts-gmp)
       - [Stacked Bar Chart](https://svelte.dev/repl/ab2d2c6e43e041bfa35cf4cb649b1ee9?version=3.18.1)
