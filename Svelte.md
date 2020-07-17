@@ -28,6 +28,11 @@
   - Truly reactive
     - No virtual DOM unnecessary re-renders (or need for memoization)
     - Simplified state management (no `useState()` / `useEffect()` hooks, mostly just [reactive assignments](https://svelte.dev/examples#reactive-assignments) or prefix with `$: ...` for [reactive declarations](https://svelte.dev/examples#reactive-declarations)
+    - Typically in React you have to bypass rendering to do things performantly
+      - https://www.react-spring.io/docs/props/performance
+      - https://www.framer.com/api/motion/#motionvalue
+      - https://recoiljs.org/
+      - https://github.com/react-spring/zustand
 - Batteries included
   - Styling
     - Scoped styles (ala CSS modules)
