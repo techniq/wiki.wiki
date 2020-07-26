@@ -120,6 +120,9 @@
 - Render a component dynamically using [<svelte:component this={currentSelection.component} />](https://svelte.dev/docs#svelte_component)
 - Function `props` = [$$props](https://svelte.dev/docs#Attributes_and_props)
   - See also `$$restProps`
+- Prop strings can contain expressions
+  - Svelte: ```<div style="background: {color}" />```
+  - React: ```<div style={`background: ${color}`} />``` 
 - Similar context (no `<Provider>` required, just `setContext()` and available to all children with `getContext()` (with same `key`)
 - No hooks, but can leverage:
   - [slot props](https://svelte.dev/tutorial/slot-props) (similar to render props)
