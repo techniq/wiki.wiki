@@ -196,6 +196,11 @@
 - [Draggable](https://svelte.dev/repl/7c9964de18604b2582ddd844cebdf218?version=3.15.0)
 - [Click Outside](https://svelte.dev/repl/21cee4495d0b49f69e8b13b7af0c9a4c?version=3.24.1)
 - [IntersectionObservable](https://svelte.dev/repl/ffa8bc7706c444d0b33275d3227aa94d?version=3.24.1)
+- [selectTextOnFocus and blurOnEscape](https://svelte.dev/repl/b4db6313dfeb4b50871a9b43398a6952?version=3.16.7)
+- [validate input](https://svelte.dev/repl/201c420c3406424e87388a948efaa5eb?version=3.23.2)
+- [fetch / form submit](https://svelte.dev/repl/167e7c7a05844e3dab686b4257641d73?version=3.23.2)
+- [autoresize textarea](https://svelte.dev/repl/ead0f1fcd2d4402bbbd64eca1d665341?version=3.23.2)
+- [RFC for adding built-in actions](https://github.com/sveltejs/rfcs/pull/24)
 
 ## Examples
 
