@@ -160,6 +160,7 @@
 - [Scoller](https://github.com/sveltejs/svelte-scroller)
 - [VirtualList](https://github.com/sveltejs/svelte-virtual-list)
 - [svelte-moveable](https://github.com/daybrush/moveable/tree/master/packages/svelte-moveable)
+- [svelte-selecto](https://github.com/daybrush/selecto/tree/master/packages/svelte-selecto)
 - [svelte-routing](https://github.com/EmilTholin/svelte-routing)
 - [svelte-grid](https://svelte-grid.now.sh/)
 - [svelte-sortable-list](https://github.com/brunomolteni/svelte-sortable-list)
