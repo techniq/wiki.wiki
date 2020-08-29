@@ -34,3 +34,5 @@
   $: result = query({ query: TestQuery, variables });
 </script>
 ```
+
+- https://github.com/FormidableLabs/urql/pull/862
