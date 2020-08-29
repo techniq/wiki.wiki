@@ -19,7 +19,6 @@
 
   // Subscribable Usage which preserves state over time:
   const testQuery = query({ query: TestQuery });
-
   // - this preserves the state even when the variables change!
   $: result = testQuery({ variables });
 
