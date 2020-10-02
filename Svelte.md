@@ -76,6 +76,7 @@
     - [smelte](https://smeltejs.com/)
     - [svelte-material-ui](https://sveltematerialui.com/)
     - [svelte-toolbox](https://github.com/svelte-toolbox/svelte-toolbox)
+    - [svelte-materialify](https://svelte-materialify.vercel.app/)
   - vx
     - [svg chart examples](https://svelte.dev/examples#area-chart)
     - [LayerCake](https://layercake.graphics/)
