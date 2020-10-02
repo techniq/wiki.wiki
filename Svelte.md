@@ -209,3 +209,9 @@
 
 - https://svelte-community.netlify.app/showcase/
 - [Expansion Panels using bind:group](https://svelte.dev/repl/d8971c5165804294972fd7356f6e39ce?version=3.15.0)
+- Fetching Data
+  - https://svelte.dev/tutorial/await-blocks
+  - https://svelte-recipes.netlify.app/components/
+  - https://svelte.dev/repl/16e48fadc6ac4f21aa9a6befc3bde66d?version=3.3.0
+  - https://svelte.dev/repl/a8d0c3c32afc4dc8b839ac85957da709?version=3.3.0
+  - https://github.com/sw-yx/svelte-data-fetching
