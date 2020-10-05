@@ -194,6 +194,9 @@
     - https://materializecss.com/
     - https://github.com/finnhvman/matter
 
+## Stores
+- [Undo/redo](https://svelte.dev/repl/e8f557a785da42d686722620cd2750b8?version=3.12.1)
+
 ## Actions
 - [Pannable](https://svelte.dev/examples#actions)
 - https://github.com/isaacHagoel/svelte-dnd-action
