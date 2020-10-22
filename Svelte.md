@@ -73,7 +73,7 @@
 - Ecosystem size compared to React
   - Material-UI
     - [svelte-mui](https://svelte-mui.ibbf.ru/)
-    - [smelte](https://smeltejs.com/)
+    - [smelte](https://smeltejs.com/) - Based on Tailwind CSS
     - [svelte-material-ui](https://sveltematerialui.com/)
     - [svelte-toolbox](https://github.com/svelte-toolbox/svelte-toolbox)
     - [svelte-materialify](https://svelte-materialify.vercel.app/)
