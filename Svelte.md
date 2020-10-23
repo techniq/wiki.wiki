@@ -157,6 +157,7 @@
   - Filename = ComponentName
 - [Twitter thread with examples](https://twitter.com/lihautan/status/1280887815144738816)
 - [svelte-adapter](https://github.com/pngwn/svelte-adapter)
+- [Tailwind UI dropdown menu - React vs Svelte](https://codechips.me/tailwind-ui-react-vs-svelte/)
 
 ## Components
 - [IntersectionObserver](https://github.com/sveltejs/svelte/blob/master/site/src/components/IntersectionObserver.svelte) ([also](https://css-tricks.com/getting-acquainted-with-svelte-the-new-framework-on-the-block/))
