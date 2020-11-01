@@ -210,6 +210,7 @@
 - [validate input](https://svelte.dev/repl/201c420c3406424e87388a948efaa5eb?version=3.23.2)
 - [fetch / form submit](https://svelte.dev/repl/167e7c7a05844e3dab686b4257641d73?version=3.23.2)
 - [autoresize textarea](https://svelte.dev/repl/ead0f1fcd2d4402bbbd64eca1d665341?version=3.23.2)
+- [tilt](https://svelte.dev/repl/7b23ad9d2693424482cd411b0378b55b?version=3.24.1)
 - [RFC for adding built-in actions](https://github.com/sveltejs/rfcs/pull/24)
 
 ## Examples
