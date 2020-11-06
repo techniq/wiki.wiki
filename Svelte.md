@@ -211,6 +211,7 @@
 - [fetch / form submit](https://svelte.dev/repl/167e7c7a05844e3dab686b4257641d73?version=3.23.2)
 - [autoresize textarea](https://svelte.dev/repl/ead0f1fcd2d4402bbbd64eca1d665341?version=3.23.2)
 - [tilt](https://svelte.dev/repl/7b23ad9d2693424482cd411b0378b55b?version=3.24.1)
+- [nudgeable](https://gist.github.com/rikschennink/7b953848db8e7cb2951fde534812c677)
 - [RFC for adding built-in actions](https://github.com/sveltejs/rfcs/pull/24)
 
 ## Examples
