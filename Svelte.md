@@ -199,6 +199,7 @@
 
 ## Stores
 - [Undo/redo](https://svelte.dev/repl/e8f557a785da42d686722620cd2750b8?version=3.12.1)
+- [Svelte custom stores: get the most for your $](https://monad.fi/en/svelte-custom-stores/)
 
 ## Actions
 - [Pannable](https://svelte.dev/examples#actions)
