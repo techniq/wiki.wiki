@@ -130,6 +130,7 @@
   - [slot props](https://svelte.dev/tutorial/slot-props) (similar to render props)
   - [actions](https://svelte.dev/examples#actions)
   - [stores](https://svelte.dev/tutorial/writable-stores)
+  - https://github.com/joshnuss/react-hooks-in-svelte
 - `ref={ref}` = [bind:this](https://svelte.dev/docs#bind_element)
 - Svelte has [component events](https://svelte.dev/tutorial/component-events) via `createEventDispatcher` and [event forwarding](https://svelte.dev/tutorial/event-forwarding)
 - Keys
