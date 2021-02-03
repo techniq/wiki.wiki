@@ -216,3 +216,8 @@ or
 
 ## Bicycle trainer / game
 - https://github.com/techniq/wiki/wiki/Project---Bicycle-trainer---controller
+
+## Github Actions monitor
+- https://docs.github.com/en/rest/reference/actions
+- https://tabris.com/observing-workflow-run-status-on-github/
+- https://meercode.io/
