@@ -229,3 +229,4 @@
   - https://svelte.dev/repl/16e48fadc6ac4f21aa9a6befc3bde66d?version=3.3.0
   - https://svelte.dev/repl/a8d0c3c32afc4dc8b839ac85957da709?version=3.3.0
   - https://github.com/sw-yx/svelte-data-fetching
+- [Stopwatch](https://svelte.dev/repl/591aff801e1d47498afdc2738fea4485?version=3.32.2)
