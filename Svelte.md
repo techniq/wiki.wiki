@@ -48,6 +48,7 @@
   - [Dimension bindings](https://svelte.dev/examples#dimensions) instead of `react-use-measure` (not all cases though)
 - Less abstraction
   - Event support without [SyntheticEvent](https://reactjs.org/docs/events.html) and direct support for custom events (React typically [recommends](https://stackoverflow.com/questions/21951734/react-js-custom-events-for-communicating-with-parent-nodes) using a callback or have to use DOM ref / addEventListener)
+  - Support multiple "children" in components, slots, etc (no need for `React.Fragment` / `<></>` wrappers)
 - Faster / smaller initial projects
   - Svelte:
     - `npx degit sveltejs/template my-svelte-project` / `npm install`
