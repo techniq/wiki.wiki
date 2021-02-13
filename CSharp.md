@@ -1,3 +1,33 @@
+## Iterate properties of object
+```c#
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+public class Program
+{
+  public static void Main()
+  {
+    var person = new Person { FirstName = "Sean", LastName = "Lynch", Age = 38 };
+
+    foreach (var prop in person.GetType().GetProperties())
+    {
+      var type = Nullable.GetUnderlyingType(prop.PropertyType) ?? prop.PropertyType;
+      var value = prop.GetValue(person, null);
+
+      Console.WriteLine($"Name: {prop.Name}, Value: {value}, Type: {type}");
+    }
+  }
+}
+
+public class Person
+{
+  public string FirstName { get; set; }
+  public string LastName { get; set; }
+  public int? Age { get; set; }
+}
+```
+
 ## Get property value by name
 ```c#
 var value = (string)GetType().GetProperty("SomeProperty").GetValue(this, null);
