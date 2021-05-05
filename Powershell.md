@@ -84,6 +84,11 @@ Get-ADUser -filter * -properties  * | Where { $_.EmployeeId -ne $null }
 Connect-AzureAD 
 ```
 
+### Get all users
+```powershell
+Get-AzureAdUser -all $true
+```
+
 ### Filter by last name
 ```powershell
 Get-AzureAdUser -filter "SurName eq 'Lynch'" |  select DisplayName, ObjectId, @{N="EmployeeId";E={$_.ExtensionProperty["employeeId"]}}, OnPremisesSecurityIdentifier, UserPrincipalName, GivenName, SurName, Mail, JobTitle
