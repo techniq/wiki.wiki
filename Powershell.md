@@ -114,6 +114,12 @@ $JoinParams = @{
 Join-Object @JoinParams | Export-Csv AdUserMapping.csv -NoTypeInformation 
 ```
 
+## Joins
+- [Join-Object](https://github.com/ili101/Join-Object)
+  - https://www.powershellgallery.com/packages/Join-Object
+  - https://nocolumnname.blog/2018/03/22/wait-there-are-joins-in-powershell/
+  - Derived from https://github.com/RamblingCookieMonster/PowerShell/blob/master/Join-Object.ps1
+
 ## Remote Control
 - [PowerShell Microsoft docs](https://docs.microsoft.com/en-us/powershell/scripting/powershell-scripting?view=powershell-6)
 
