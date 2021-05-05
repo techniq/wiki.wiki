@@ -1,7 +1,7 @@
 ## Articles
 - [PowerShell Microsoft docs](https://docs.microsoft.com/en-us/powershell/scripting/powershell-scripting?view=powershell-6)
 
-```
+```powershell
 Enable-PSRemoting
 $creds = Get-Credential
 Enter-PSSession -ComputerName [NAME] -Credentials $creds
@@ -14,3 +14,87 @@ Invoke-Command -ComputerName [NAME] -Credentials $creds { get-UICulture }
 - http://technet.microsoft.com/en-us/library/dd819505.aspx
 - http://msdn.microsoft.com/en-us/library/windows/desktop/ee706585(v=vs.85).aspx
 - http://technet.microsoft.com/en-us/magazine/ff700227.aspx
+
+## Convert to CSV
+```powershell
+$result | ConvertTo-Csv -NoTypeInformation
+```
+## Format as Table
+```powershell
+$result | Format-Table
+```
+
+## Extract all .zip files
+```powershell
+Get-ChildItem './' -Filter *.zip | Expand-Archive -DestinationPath './' -Force 
+```
+
+## Active Directory
+
+```powershell
+ Import-Module ActiveDirectory 
+```
+
+### All users
+```powershell
+Get-ADUser -filter *
+```
+
+### Enabled-Only
+```powershell
+Get-ADUser -filter 'enabled -eq $true'
+```
+
+### All properties
+```powershell
+Get-ADUser -filter * -properties *
+```
+
+### Common properties
+```powershell
+Get-ADUser -filter * -properties Name, GivenName, SurName, ObjectGUID, SID, UserPrincipalName, EmployeeNumber, Mail, Title, Enabled
+```
+
+### Filter by Employee Id
+```powershell
+Get-ADUser -filter { EmployeeID -eq 1234 } -properties * 
+```
+
+### Or clause
+```powershell
+Get-ADUser -filter { EmployeeID -eq 1234 -or EmployeeID -eq 5678 } -properties * 
+```
+
+### Has value (not null)
+Server side
+```powershell
+Get-ADUser -filter { EmployeeID -like "*" -and EmailAddress -like "*"  } 
+```
+
+Client side
+```powershell
+Get-ADUser -filter * -properties  * | Where { $_.EmployeeId -ne $null } 
+```
+
+### Alias properties
+```powershell
+ Get-ADUser -filter { EmployeeID -eq 1234 } -properties * |
+  Select `
+    @{name='FirstName'; expression={$_.GivenName}},
+    @{name='MiddleName'; expression={$_.Initials}},
+    @{name='LastName'; expression={$_.SurName}},
+    @{name='DateOfBirth'; expression={null}},
+    @{name='Username'; expression={$_.UserPrincipalName}}
+```
+
+## Azure Active Directory
+
+### Connect / Login
+```powershell
+Connect-AzureAD 
+```
+
+### Filter by last name
+```powershell
+Get-AzureAdUser -filter "SurName eq 'Lynch'" |  select DisplayName, ObjectId, @{N="EmployeeId";E={$_.ExtensionProperty["employeeId"]}}, OnPremisesSecurityIdentifier, UserPrincipalName, GivenName, SurName, Mail, JobTitle
+```
