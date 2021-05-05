@@ -94,6 +94,26 @@ Get-AzureAdUser -all $true
 Get-AzureAdUser -filter "SurName eq 'Lynch'" |  select DisplayName, ObjectId, @{N="EmployeeId";E={$_.ExtensionProperty["employeeId"]}}, OnPremisesSecurityIdentifier, UserPrincipalName, GivenName, SurName, Mail, JobTitle
 ```
 
+### Join On-Prem AD users to Azure AD users based on SID/OnPremisesSecurityIdentifier
+```powershell
+ $OnPremUsers = Get-ADUser -filter * -properties EmployeeId `
+  | Select Name, ObjectGUID, SID, UserPrincipalName, EmployeeId
+
+$AzureUsers = Get-AzureAdUser -all $true `
+  | Select DisplayName, ObjectId, OnPremisesSecurityIdentifier, UserPrincipalName, @{N="EmployeeId";E={$_.ExtensionProperty["employeeId"]}} `
+  | Where { $_.OnPremisesSecurityIdentifier -ne $null } 
+
+$JoinParams = @{
+    Left              = $OnPremUsers
+    Right             = $AzureUsers
+    LeftJoinProperty  = 'SID'
+    RightJoinProperty = 'OnPremisesSecurityIdentifier'
+    Type              = 'AllInBoth'
+    Prefix            = 'Azure_'
+}
+Join-Object @JoinParams | Export-Csv AdUserMapping.csv -NoTypeInformation 
+```
+
 ## Remote Control
 - [PowerShell Microsoft docs](https://docs.microsoft.com/en-us/powershell/scripting/powershell-scripting?view=powershell-6)
 
