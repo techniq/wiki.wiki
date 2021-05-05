@@ -2,6 +2,13 @@
 ```powershell
 $result | ConvertTo-Csv -NoTypeInformation
 ```
+
+## Export to CSV file
+```powershell
+$result | Export-Csv filename.csv
+```
+- [Export-Csv](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/export-csv?view=powershell-7.1)
+
 ## Format as Table
 ```powershell
 $result | Format-Table
