@@ -130,3 +130,12 @@ Invoke-Command -ComputerName [NAME] -Credentials $creds { get-UICulture }
 - http://technet.microsoft.com/en-us/library/dd819505.aspx
 - http://msdn.microsoft.com/en-us/library/windows/desktop/ee706585(v=vs.85).aspx
 - http://technet.microsoft.com/en-us/magazine/ff700227.aspx
+
+## Fix install from PowerShell Gallery
+```powershell
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+Register-PSRepository -Name PSGallery -SourceLocation https://www.powershellgallery.com/api/v2/
+```
+- https://www.powershellcenter.com/2020/08/27/powershell-fix-warning-unable-to-resolve-package-source-https-www-powershellgallery-com-api-v2/
+- https://techcommunity.microsoft.com/t5/windows-powershell/trying-to-install-module-azuread-but-get-psrepository-quot/m-p/202819
+- https://stackoverflow.com/questions/43323123/warning-unable-to-find-module-repositories/48657959
