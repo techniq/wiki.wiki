@@ -32,7 +32,7 @@ Get-ADUser -filter *
 
 ### Enabled-Only
 ```powershell
-Get-ADUser -filter 'enabled -eq $true'
+Get-ADUser -filter { Enabled -eq $true }
 ```
 
 ### All properties
