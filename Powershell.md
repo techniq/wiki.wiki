@@ -60,6 +60,11 @@ Get-ADUser -filter { SID -eq "S-..." }
 Get-ADUser -filter { UserPrincipalName -eq "S-..." }
 ```
 
+### Filter by First and Last name
+```powershell
+Get-ADUser -filter { GivenName -eq "Sean" -and SurName -eq "Lynch" } 
+```
+
 ### Filter by Employee Id
 ```powershell
 Get-ADUser -filter { EmployeeID -eq 1234 } -properties * 
@@ -102,6 +107,11 @@ Connect-AzureAD
 ### Get all users
 ```powershell
 Get-AzureAdUser -all $true
+```
+
+### Filter by SID
+```powershell
+Get-AzureAdUser -filter "OnPremisesSecurityIdentifier eq 'S-...'" 
 ```
 
 ### Filter by last name
