@@ -45,6 +45,21 @@ Get-ADUser -filter * -properties *
 Get-ADUser -filter * -properties Name, GivenName, SurName, ObjectGUID, SID, UserPrincipalName, EmployeeNumber, Mail, Title, Enabled
 ```
 
+### Filter by Object Id
+```powershell
+Get-ADUser -filter { ObjectGUID -eq "..." }
+```
+
+### Filter by SID
+```powershell
+Get-ADUser -filter { SID -eq "S-..." }
+```
+
+### Filter by UserPrincipalName (username)
+```powershell
+Get-ADUser -filter { UserPrincipalName -eq "S-..." }
+```
+
 ### Filter by Employee Id
 ```powershell
 Get-ADUser -filter { EmployeeID -eq 1234 } -properties * 
