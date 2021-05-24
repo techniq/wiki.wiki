@@ -220,6 +220,7 @@
 - [nudgeable](https://gist.github.com/rikschennink/7b953848db8e7cb2951fde534812c677)
 - [RFC for adding built-in actions](https://github.com/sveltejs/rfcs/pull/24)
 - https://github.com/sw-yx/svelte-actions
+- [8-direction resize](https://svelte.dev/repl/8b974ea483c648fba362a1e9f3dbc29f?version=3.37.0)
 
 ## Examples
 
