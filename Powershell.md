@@ -145,6 +145,9 @@ Join-Object @JoinParams | Export-Csv AdUserMapping.csv -NoTypeInformation
   - https://nocolumnname.blog/2018/03/22/wait-there-are-joins-in-powershell/
   - Derived from https://github.com/RamblingCookieMonster/PowerShell/blob/master/Join-Object.ps1
 
+## Excel
+- https://github.com/dfinke/ImportExcel
+
 ## Remote Control
 - [PowerShell Microsoft docs](https://docs.microsoft.com/en-us/powershell/scripting/powershell-scripting?view=powershell-6)
 
