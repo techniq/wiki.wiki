@@ -6,6 +6,7 @@
 - [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
 - [Chart Types](https://docs.1010data.com/1010dataUsersGuide/Charting/ChartTypes.html)
 - [The Ultimate Cheat Sheet on Tableau Charts](https://towardsdatascience.com/the-ultimate-cheat-sheet-on-tableau-charts-642bca94dde5)
+- [Essential Chart Types for Data Visualization](https://chartio.com/learn/charts/essential-chart-types-for-data-visualization/)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
