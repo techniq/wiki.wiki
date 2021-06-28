@@ -4,6 +4,7 @@
 - [Data Visualization 101: How to Choose the Right Chart or Graph for Your Data](https://blog.hubspot.com/marketing/data-visualization-choosing-chart)
 - [Data Literacy Lessons](https://data-literacy.geckoboard.com/)
 - [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
+- [Chart Types](https://docs.1010data.com/1010dataUsersGuide/Charting/ChartTypes.html)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
