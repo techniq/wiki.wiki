@@ -5,6 +5,7 @@
 - [Data Literacy Lessons](https://data-literacy.geckoboard.com/)
 - [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/)
 - [Chart Types](https://docs.1010data.com/1010dataUsersGuide/Charting/ChartTypes.html)
+- [The Ultimate Cheat Sheet on Tableau Charts](https://towardsdatascience.com/the-ultimate-cheat-sheet-on-tableau-charts-642bca94dde5)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
