@@ -124,6 +124,12 @@
 ### Other
 - [The Boom of Big Infographics](http://flowingdata.com/2010/05/06/the-boom-of-big-infographics/)
 
+### Libraries
+- https://pbeshai.github.io/tidy/
+  - https://observablehq.com/@pbeshai/tidy-js-intro-demo
+- https://github.com/uwdata/arquero
+- https://github.com/d3/d3-array
+
 ## Examples
 - [Jobs Charted by State and Salary](http://flowingdata.com/2014/07/02/jobs-charted-by-state-and-salary/)
 - [Story Explorer](http://storyexplorer.namwkim.org/vis)
