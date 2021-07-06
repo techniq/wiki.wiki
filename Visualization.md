@@ -125,10 +125,16 @@
 - [The Boom of Big Infographics](http://flowingdata.com/2010/05/06/the-boom-of-big-infographics/)
 
 ### Libraries
+- https://github.com/d3/d3-array
 - https://pbeshai.github.io/tidy/
   - https://observablehq.com/@pbeshai/tidy-js-intro-demo
 - https://github.com/uwdata/arquero
-- https://github.com/d3/d3-array
+- https://github.com/TomFevrier/kiwis
+  - https://observablehq.com/@tomfevrier/kiwis
+- Pivoting
+  - https://github.com/d3/d3-array/issues/142
+  - https://observablehq.com/d/3ea8d446f5ba96fe
+  - https://observablehq.com/d/ac2a320cf2b0adc4
 
 ## Examples
 - [Jobs Charted by State and Salary](http://flowingdata.com/2014/07/02/jobs-charted-by-state-and-salary/)
