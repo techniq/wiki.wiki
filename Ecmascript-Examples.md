@@ -68,7 +68,7 @@ function get(obj, path) {
   return path.split('.').reduce((a, b) => a?.[b], obj);
 }
 
-// get({ a:1, b: {b1:11, b2: 99}}, 'b.b2') => 99
+// get({ a: 1, b: { b1: 11, b2: 99 }}, 'b.b2') => 99
 ```
 - See also: https://lodash.com/docs#get
 - https://stackoverflow.com/questions/6491463/accessing-nested-javascript-objects-and-arrays-by-string-path
