@@ -62,6 +62,17 @@ const pluckProps = filterProps(obj, prop => propNames.includes(prop));
 const omitProps =  filterProps(obj, prop => !propNames.includes(prop));
 ```
 
+### Access object value by nested path
+```js
+function get(obj, path) {
+  return path.split('.').reduce((a, b) => a?.[b], obj);
+}
+## get({ a:1, b: {b1:11, b2: 99}}, 'b.b2') => 99
+```
+- See also: https://lodash.com/docs#get
+- https://stackoverflow.com/questions/6491463/accessing-nested-javascript-objects-and-arrays-by-string-path
+- https://stackoverflow.com/questions/8051975/access-object-child-properties-using-a-dot-notation-string
+
 ## Arrays
 ### First or undefined
 ```js
