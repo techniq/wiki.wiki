@@ -26,13 +26,34 @@
 - [Random color harmonies](https://codepen.io/meodai/pen/RerqjG)
 
 ## Icons
-### Guidelines
-- [Material Design - Icons guidelines](https://material.io/guidelines/style/icons.html)
-
-### Catalog
-- [Material Design - Icons](https://material.io/icons/)
+- https://materialdesignicons.com/
+- https://www.carbondesignsystem.com/guidelines/icons/library/
+- https://primer.style/octicons/
+- https://icons.modulz.app/
+- https://icons.grommet.io/
+- https://atlaskit.atlassian.com/packages/design-system/icon
+- https://elastic.github.io/eui/#/display/icons
+- https://polaris-icons.shopify.com/
+- https://spectrum.adobe.com/page/icons/
+- https://fonts.google.com/icons?selected=Material+Icons
 
 ### Templates
 - [iOS app icon template for Affinity Designer](https://stevenwestmoreland.com/2017/07/ios-app-icon-template-for-affinity-designer.html)
 - [Bjango App Icon Templates](https://github.com/bjango/Bjango-Templates) - Design templates for Android, iOS, macOS, Apple TV (tvOS), Apple Watch (watchOS), Windows, Windows Phone and web favicons
 - [Affinity Designer- How to Create an App Icon Template](https://www.youtube.com/watch?v=fQy6VCQZnqc)
+
+## Components
+- https://material-ui.com/
+  - https://mui-treasury.com/styles/
+  - https://deprecate.mui-treasury.com/brands/peapods
+- https://vuetifyjs.com/en/
+- https://tailwindui.com/components
+- https://carbon-svelte.vercel.app/
+- https://ant.design/components/overview/
+- https://www.radix-ui.com/docs/primitives/overview/introduction
+- https://primer.style/
+- https://elastic.github.io/eui/#/
+- https://baseweb.design/components/accordion/
+- https://gestalt.pinterest.systems/layouts
+- https://svelte-atoms.web.app
+- https://github.com/stephane-vanraes/renderless-svelte
