@@ -7,3 +7,4 @@
 - https://elastic.github.io/eui/#/display/icons
 - https://polaris-icons.shopify.com/
 - https://spectrum.adobe.com/page/icons/
+- https://fonts.google.com/icons?selected=Material+Icons
