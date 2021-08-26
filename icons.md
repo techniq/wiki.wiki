@@ -6,3 +6,4 @@
 - https://atlaskit.atlassian.com/packages/design-system/icon
 - https://elastic.github.io/eui/#/display/icons
 - https://polaris-icons.shopify.com/
+- https://spectrum.adobe.com/page/icons/
