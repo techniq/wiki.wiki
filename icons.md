@@ -1,0 +1,7 @@
+- https://materialdesignicons.com/
+- https://www.carbondesignsystem.com/guidelines/icons/library/
+- https://primer.style/octicons/
+- https://icons.modulz.app/
+- https://icons.grommet.io/
+- https://atlaskit.atlassian.com/packages/design-system/icon
+- https://elastic.github.io/eui/#/display/icons
