@@ -5,3 +5,4 @@
 - https://icons.grommet.io/
 - https://atlaskit.atlassian.com/packages/design-system/icon
 - https://elastic.github.io/eui/#/display/icons
+- https://polaris-icons.shopify.com/
