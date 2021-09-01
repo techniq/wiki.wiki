@@ -37,6 +37,7 @@
 - https://spectrum.adobe.com/page/icons/
 - https://fonts.google.com/icons?selected=Material+Icons
 - https://heroicons.com/
+- https://microsoft.github.io/vscode-codicons/dist/codicon.html
 
 ### Templates
 - [iOS app icon template for Affinity Designer](https://stevenwestmoreland.com/2017/07/ios-app-icon-template-for-affinity-designer.html)
