@@ -165,6 +165,7 @@
 - [Tailwind UI dropdown menu - React vs Svelte](https://codechips.me/tailwind-ui-react-vs-svelte/)
 - [Adam Rackis twitter thread](https://twitter.com/AdamRackis/status/1319672378381697024)
 - [macOS Web: Why I moved from React to Svelte](https://www.puruvj.dev/blog/macos-react-to-svelte)
+- [How is Svelte different than React?](https://www.newline.co/@joshnuss/how-is-svelte-different-than-react--05ade631)
 
 ## Components
 - Collections
