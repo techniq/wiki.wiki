@@ -1,5 +1,6 @@
 ## General
 - [Little UI Details](https://twitter.com/i/moments/880688233641848832)
+- https://www.uidesign.tips/
 - [Pure UI](https://rauchg.com/2015/pure-ui)
 - [Design Systems - Perspectives from pros](https://www.designsystems.com/sections/getting-started/)
   - [Space, Grids, and Layouts](https://www.designsystems.com/space-grids-and-layouts/)
