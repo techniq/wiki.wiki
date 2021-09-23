@@ -58,6 +58,8 @@
 - https://elastic.github.io/eui/#/
 - https://baseweb.design/components/accordion/
 - https://gestalt.pinterest.systems/layouts
+- https://semantic-ui.com/
+  - https://react.semantic-ui.com/
 - https://svelte-atoms.web.app
 - https://github.com/stephane-vanraes/renderless-svelte
 
