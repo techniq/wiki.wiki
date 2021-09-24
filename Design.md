@@ -12,6 +12,7 @@
 - https://www.transparenttextures.com/
 - https://www.toptal.com/designers/subtlepatterns/
 - http://www.heropatterns.com/
+  - https://github.com/AndreaMinato/tailwind-heropatterns
 
 ## Color
 - [Material Design - Color](https://material.io/guidelines/style/color.html)
