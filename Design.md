@@ -87,6 +87,8 @@
 ## Animations
 - Tailwind
   - https://tail-animista.vercel.app
+  - https://updrafts.app/
+  - https://maizzle.com/
 
 ## Inspiration
 - https://www.hudsandguis.com/
