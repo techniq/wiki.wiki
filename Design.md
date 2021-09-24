@@ -47,12 +47,17 @@
 - [Affinity Designer- How to Create an App Icon Template](https://www.youtube.com/watch?v=fQy6VCQZnqc)
 
 ## Components
-- https://material-ui.com/
-  - https://mui-treasury.com/styles/
-  - https://deprecate.mui-treasury.com/brands/peapods
-- https://vuetifyjs.com/en/
-- https://tailwindui.com/components
-- https://carbon-svelte.vercel.app/
+- Tailwind
+  - https://tailwindui.com/components
+  - https://www.vechaiui.com
+  - https://razorui.com/
+- Material Design
+  - https://vuetifyjs.com/en/
+  - https://material-ui.com/
+    - https://mui-treasury.com/styles/
+    - https://deprecate.mui-treasury.com/brands/peapods
+- Carbon
+  - https://carbon-svelte.vercel.app/
 - https://ant.design/components/overview/
 - https://www.radix-ui.com/docs/primitives/overview/introduction
 - https://primer.style/
@@ -63,7 +68,7 @@
   - https://react.semantic-ui.com/
 - https://svelte-atoms.web.app
 - https://github.com/stephane-vanraes/renderless-svelte
-- https://www.vechaiui.com/button
+
 
 ## Inspiration
 - https://www.hudsandguis.com/
