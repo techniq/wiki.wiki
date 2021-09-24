@@ -18,6 +18,7 @@
 - [Material Design - Color](https://material.io/guidelines/style/color.html)
 - [My struggle with colors, part II](https://uxdesign.cc/my-struggle-with-colors-part-ii-ed71bff6302a)
 - https://tailwind.ink/
+- https://javisperez.github.io/tailwindcolorshades/
 
 ### Tools
 - https://color.adobe.com/create/color-wheel/
