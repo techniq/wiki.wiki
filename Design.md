@@ -90,5 +90,8 @@
   - https://updrafts.app/
   - https://maizzle.com/
 
+## Tailwind plugins
+- https://kamona-wd.github.io/tailwindcss-perspective/index.html
+
 ## Inspiration
 - https://www.hudsandguis.com/
