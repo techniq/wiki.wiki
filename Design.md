@@ -17,8 +17,6 @@
 ## Color
 - [Material Design - Color](https://material.io/guidelines/style/color.html)
 - [My struggle with colors, part II](https://uxdesign.cc/my-struggle-with-colors-part-ii-ed71bff6302a)
-- https://tailwind.ink/
-- https://javisperez.github.io/tailwindcolorshades/
 
 ### Tools
 - https://color.adobe.com/create/color-wheel/
@@ -28,6 +26,10 @@
 - [Chroma.js Color Scale Helper](https://gka.github.io/palettes/)
 - [Gradient steps](https://codepen.io/jasesmith/pen/rZmKQG)
 - [Random color harmonies](https://codepen.io/meodai/pen/RerqjG)
+- Tailwind
+  - https://tailwind.ink/
+  - https://javisperez.github.io/tailwindcolorshades/
+  - https://gradient-designer.csspost.com/
 
 ## Icons
 - https://materialdesignicons.com/
