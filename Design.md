@@ -7,6 +7,8 @@
 
 ## Fonts
 - [Canva’s Ultimate Guide to Font Pairing](https://designschool.canva.com/blog/the-ultimate-guide-to-font-pairing/)
+- Tailwind
+  - https://tailwind-typography-playground.vercel.app/
 
 ## Backgrounds
 - https://www.transparenttextures.com/
@@ -26,10 +28,13 @@
 - [Chroma.js Color Scale Helper](https://gka.github.io/palettes/)
 - [Gradient steps](https://codepen.io/jasesmith/pen/rZmKQG)
 - [Random color harmonies](https://codepen.io/meodai/pen/RerqjG)
+- https://grayscale.design/
 - Tailwind
   - https://tailwind.ink/
   - https://javisperez.github.io/tailwindcolorshades/
   - https://gradient-designer.csspost.com/
+  - https://hypercolor.dev/
+  - https://tailwindcomponents.com/gradient-generator/
 
 ## Icons
 - https://materialdesignicons.com/
@@ -56,6 +61,7 @@
   - https://tailwindui.com/components
   - https://www.vechaiui.com
   - https://razorui.com/
+  - https://tailwindcomponents.com/
 - Material Design
   - https://vuetifyjs.com/en/
   - https://material-ui.com/
@@ -74,6 +80,13 @@
 - https://svelte-atoms.web.app
 - https://github.com/stephane-vanraes/renderless-svelte
 
+## Designers
+- Tailwind
+  - https://windframe.devwares.com/
+
+## Animations
+- Tailwind
+  - https://tail-animista.vercel.app
 
 ## Inspiration
 - https://www.hudsandguis.com/
