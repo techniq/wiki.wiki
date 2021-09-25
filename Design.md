@@ -91,24 +91,25 @@
 - https://svelte-atoms.web.app
 - https://github.com/stephane-vanraes/renderless-svelte
 
-## Designers
-- Tailwind
-  - https://windframe.devwares.com/
-
 ## Animations
 - Tailwind
   - https://tail-animista.vercel.app
   - https://updrafts.app/
   - https://maizzle.com/
 
-## Tailwind plugins
-- https://kamona-wd.github.io/tailwindcss-perspective/index.html
-
 ## Layouts
 - Tailwind
   - https://tailblocks.cc/
   - https://treact.owaiskhan.me/
   - https://blocks.wickedtemplates.com/
+
+## Tailwind plugins
+- https://kamona-wd.github.io/tailwindcss-perspective/index.html
+
+## Designers
+- Tailwind
+  - https://windframe.devwares.com/
+  - https://devdojo.com/tails/app
 
 ## Inspiration
 - https://www.hudsandguis.com/
