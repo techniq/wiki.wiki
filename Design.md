@@ -62,6 +62,8 @@
   - https://www.vechaiui.com
   - https://razorui.com/
   - https://tailwindcomponents.com/
+  - https://www.vue-tailwind.com/
+  - https://tailwind-elements.com/
 - Material Design
   - https://vuetifyjs.com/en/
   - https://material-ui.com/
