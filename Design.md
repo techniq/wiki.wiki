@@ -72,6 +72,7 @@
   - https://daisyui.com/components/alert
   - https://kitwind.io/products/kometa/components
   - https://mambaui.com/
+  - https://a17t.miles.land/
 - Material Design
   - https://vuetifyjs.com/en/
   - https://material-ui.com/
