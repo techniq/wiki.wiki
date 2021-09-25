@@ -64,6 +64,14 @@
   - https://tailwindcomponents.com/
   - https://www.vue-tailwind.com/
   - https://tailwind-elements.com/
+  - https://merakiui.com/
+  - https://tailwind-cards.netlify.app/
+  - https://tailwindtemplates.io/
+  - https://kutty.netlify.app/
+  - https://lofiui.co/
+  - https://daisyui.com/components/alert
+  - https://kitwind.io/products/kometa/components
+  - https://mambaui.com/
 - Material Design
   - https://vuetifyjs.com/en/
   - https://material-ui.com/
@@ -94,6 +102,12 @@
 
 ## Tailwind plugins
 - https://kamona-wd.github.io/tailwindcss-perspective/index.html
+
+## Layouts
+- Tailwind
+  - https://tailblocks.cc/
+  - https://treact.owaiskhan.me/
+  - https://blocks.wickedtemplates.com/
 
 ## Inspiration
 - https://www.hudsandguis.com/
