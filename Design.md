@@ -73,6 +73,7 @@
   - https://kitwind.io/products/kometa/components
   - https://mambaui.com/
   - https://a17t.miles.land/
+  - https://www.tailwind-kit.com/
 - Material Design
   - https://vuetifyjs.com/en/
   - https://material-ui.com/
