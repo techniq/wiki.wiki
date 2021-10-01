@@ -121,9 +121,16 @@ query {
 - https://github.com/Dotnet-Boxed/Templates
   - https://elanderson.net/2018/07/asp-net-core-with-graphql-using-net-boxed/
 
-## Node.js
+## Node.js / Javascript
 - https://github.com/acarl005/join-monster - A GraphQL to SQL query execution layer for query planning and batch data fetching
 - https://github.com/mwilliamson/node-graphjoiner
+- https://www.prisma.io/graphql
+- https://hasura.io/
+
+## Cloud
+- https://hasura.io/
+- https://dgraph.io/
+- https://fauna.com/
 
 ## DataSets
 - [GitHub GraphQL API v4](https://developer.github.com/v4/)
