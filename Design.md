@@ -81,6 +81,7 @@
     - https://deprecate.mui-treasury.com/brands/peapods
 - Carbon
   - https://carbon-svelte.vercel.app/
+- https://chakra-ui.com/
 - https://ant.design/components/overview/
 - https://www.radix-ui.com/docs/primitives/overview/introduction
 - https://primer.style/
