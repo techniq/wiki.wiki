@@ -56,6 +56,8 @@
 - https://docs.scaphold.io/aggregations/advanced/
 - https://docs.scaphold.io/tutorials/aggregations-in-graphql/
 - https://github.com/prisma/prisma/issues/1312
+- https://hasura.io/docs/latest/graphql/core/databases/postgres/queries/aggregation-queries.html
+- https://dgraph.io/docs/graphql/queries/aggregate
 
 
 ## Introspection
