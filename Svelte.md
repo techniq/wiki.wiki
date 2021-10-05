@@ -12,6 +12,7 @@
 - [Lazy Loading Images in Svelte](https://dev.to/collardeau/lazy-loading-images-in-svelte-1mk6)
 - [Tips for writing great Svelte tests](https://dev.to/d_ir/tips-for-writing-great-svelte-tests-447h)
 - [Micro Svelte compiler (naive clone)](https://github.com/joshnuss/micro-svelte-compiler)
+- [Svelte Reactivity Gotchas + Solutions](https://dev.to/isaachagoel/svelte-reactivity-gotchas-solutions-if-you-re-using-svelte-in-production-you-should-read-this-3oj3)
 
 ## Videos
 - [Rich Harris - Rethinking reactivity](https://www.youtube.com/watch?v=AdNJ3fydeao)
