@@ -95,6 +95,7 @@
   - https://react.semantic-ui.com/
 - https://svelte-atoms.web.app
 - https://github.com/stephane-vanraes/renderless-svelte
+- https://docs.svelteit.dev/
 
 ## Animations
 - Tailwind
