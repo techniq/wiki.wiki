@@ -167,3 +167,25 @@ Console.WriteLine(message);
 - https://github.com/NovaShang/DotNetFuncTools
 - [Approaches for throttling asynchronous methods in C#](https://blog.briandrupieski.com/throttling-asynchronous-methods-in-csharp)
 - https://github.com/Dasync/AsyncEnumerable
+
+## Convert `ImmutableId` to `objectGuid`
+
+```c#
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+public class Program
+{
+  public static void Main()
+  {
+    var encodedObjectId = "...base64..."; // ends with "=="
+    var encodeAsBytes = System.Convert.FromBase64String(encodedObjectId);
+    var oidAsGuid = new Guid(encodeAsBytes).ToString();
+    Console.WriteLine(oidAsGuid);
+  }
+}
+```
+
+### related
+- https://www.easy365manager.com/how-to-convert-immutableid-to-objectguid-and-back/
