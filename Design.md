@@ -41,6 +41,7 @@
 
 ## Icons
 - https://materialdesignicons.com/
+- https://feathericons.com/
 - https://www.carbondesignsystem.com/guidelines/icons/library/
 - https://primer.style/octicons/
 - https://icons.modulz.app/
@@ -53,6 +54,7 @@
 - https://heroicons.com/
 - https://microsoft.github.io/vscode-codicons/dist/codicon.html
 - https://iconoir.com/
+- https://streamlinehq.com/
 
 ### Templates
 - [iOS app icon template for Affinity Designer](https://stevenwestmoreland.com/2017/07/ios-app-icon-template-for-affinity-designer.html)
