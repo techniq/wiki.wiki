@@ -43,3 +43,4 @@ http://jwt.io/
 - [10 Things You Should Know about Tokens](https://auth0.com/blog/ten-things-you-should-know-about-tokens-and-cookies/)
 - [What the heck is JWT anyway?](https://dev.to/siwalik/what-the-heck-is-jwt-anyway--47hg)
 - [Creating And Validating JWT Tokens In ASP.NET Core](https://dotnetcoretutorials.com/2020/01/15/creating-and-validating-jwt-tokens-in-asp-net-core/)
+- [Implementing JWT Authentication in ASP.NET Core 5](https://www.codemag.com/Article/2105051/Implementing-JWT-Authentication-in-ASP.NET-Core-5)
