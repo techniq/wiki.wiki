@@ -45,3 +45,10 @@ http://jwt.io/
 - [Creating And Validating JWT Tokens In ASP.NET Core](https://dotnetcoretutorials.com/2020/01/15/creating-and-validating-jwt-tokens-in-asp-net-core/)
 - [Implementing JWT Authentication in ASP.NET Core 5](https://www.codemag.com/Article/2105051/Implementing-JWT-Authentication-in-ASP.NET-Core-5)
 - [Make secure .NET Microservices and Web Applications](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/secure-net-microservices-web-applications/)
+
+## PKCE
+- https://github.com/auth0/spa-pkce
+- https://github.com/aaronpk/pkce-vanilla-js
+- https://github.com/auth0/auth0-spa-js
+- https://github.com/BitySA/oauth2-auth-code-pkce
+- https://github.com/scottbrady91/AspNetCore.Pkce
