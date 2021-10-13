@@ -52,3 +52,4 @@ http://jwt.io/
 - https://github.com/auth0/auth0-spa-js
 - https://github.com/BitySA/oauth2-auth-code-pkce
 - https://github.com/scottbrady91/AspNetCore.Pkce
+- https://github.com/openid/AppAuth-JS
