@@ -1,10 +1,5 @@
-## Test
-- https://www.ssllabs.com/
-- https://httpsecurityreport.com/
-- https://mozilla.github.io/server-side-tls/ssl-config-generator/
-
 ## Obtaining a certificate
-- Generate CSR
+- Generate Certificate Signing Request (CSR)
   - `openssl req -nodes -newkey rsa:2048 -keyout www_example_com.key -out www_example_com.csr`
 - Upload CSR to Certificate Authority (CA).  Ex. GoDaddy
 - Go through verification process and download certificates as .zip
@@ -211,3 +206,8 @@ Reference
 - https://www.troyhunt.com/new-pluralsight-course-what-every-developer-must-know-about-https/
 - [Dissecting an SSL certificate](https://jvns.ca/blog/2017/01/31/whats-tls/)
 - https://www.madboa.com/geek/openssl/
+
+## Testing tools
+- https://www.ssllabs.com/
+- https://httpsecurityreport.com/
+- https://mozilla.github.io/server-side-tls/ssl-config-generator/
