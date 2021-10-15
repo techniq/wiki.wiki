@@ -552,3 +552,30 @@ console.log(uuid());
 - https://www.reindex.io/blog/you-might-not-need-underscore/
 - https://surma.github.io/underdash/
 - https://github.com/denysdovhan/wtfjs
+
+## Snippets
+```js
+/**
+ * Outline all focusable elements
+ *  see: https://stackoverflow.com/questions/1599660/which-html-elements-can-receive-focus
+ */
+// TODO: Do not highlight if parent is non-focusable
+
+for (var el of document.querySelectorAll(`
+    a[href]:not([tabindex='-1']),
+    area[href]:not([tabindex='-1']),
+    input:not([disabled]):not([tabindex='-1']),
+    select:not([disabled]):not([tabindex='-1']),
+    textarea:not([disabled]):not([tabindex='-1']),
+    button:not([disabled]):not([tabindex='-1']),
+    iframe:not([tabindex='-1']),
+    [tabindex]:not([tabindex='-1']),
+    [contentEditable=true]:not([tabindex='-1'])
+`)) {
+  el.style.outline = '1px solid hsl(0 100% 50% / 50%)'
+}
+```
+
+```js
+JSON.parse(atob(localStorage['access_token'].split('.')[1]))
+```
