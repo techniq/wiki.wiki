@@ -98,6 +98,7 @@
 - https://svelte-atoms.web.app
 - https://github.com/stephane-vanraes/renderless-svelte
 - https://docs.svelteit.dev/
+- https://quasar.dev/
 
 ## Animations
 - Tailwind
