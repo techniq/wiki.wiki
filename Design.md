@@ -32,6 +32,7 @@
 - [Gradient steps](https://codepen.io/jasesmith/pen/rZmKQG)
 - [Random color harmonies](https://codepen.io/meodai/pen/RerqjG)
 - https://grayscale.design/
+- https://colormixer.web.app/
 - Tailwind
   - https://tailwind.ink/
   - https://javisperez.github.io/tailwindcolorshades/
