@@ -44,6 +44,7 @@
 - [ ] PixelSnap
 - [ ] ItsyCal
 - [ ] Spectacle
+- [ ] Amphetamine
 - [ ] Fig
 
 
