@@ -46,6 +46,7 @@
 - [ ] PrusaSlicer
 - [ ] Cura
 - [ ] Circut
+- [ ] Blender
 
 
 ## Utilities
