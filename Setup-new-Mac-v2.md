@@ -1,6 +1,7 @@
 ## General 
 - [ ] Google Chrome
 - [ ] MacPass
+  - [ ] Backup / Restore
 - [ ] GlobalProtect
 - [ ] IPSec VPNs
 - [ ] Falcon
@@ -13,6 +14,14 @@
 
 ## Development
 - [ ] VSCode
+- [ ] git
+  - [ ] gitflow
+- [ ] node / npm
+- [ ] dotnet
+- [ ] zsh
+  - [ ] ~.zshrc
+  - oh-my-zsh
+- [ ] homebrew
 - [ ] TablePlus
   - [ ] Backup / Restore connections
 - [ ] Azure Data Studio
