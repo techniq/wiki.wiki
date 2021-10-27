@@ -6,10 +6,10 @@
 - [x] IPSec VPNs
 - [ ] Falcon
 - MS Office
-  - [ ] Outlook
-  - [ ] Excel
-  - [ ] Word
-  - [ ] Powerpoint
+  - [x] Outlook
+  - [x] Excel
+  - [x] Word
+  - [x] Powerpoint
 - [ ] Google Drive
 
 ## Development
