@@ -23,6 +23,7 @@
   - oh-my-zsh
 - [ ] homebrew
 - [x] TablePlus
+  - [ ] License
   - [ ] Backup / Restore connections
 - [ ] Azure Data Studio
 - [ ] Insomnia
@@ -51,7 +52,9 @@
 
 ## Utilities
 - [ ] CleanShotX
+  - [ ] License
 - [ ] PixelSnap
+  - [ ] License
 - [ ] ItsyCal
 - [ ] Spectacle
 - [ ] Amphetamine
