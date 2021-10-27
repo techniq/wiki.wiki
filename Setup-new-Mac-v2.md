@@ -30,13 +30,13 @@
 
 
 ## Meetings
-- [ ] Microsoft Teams
+- [x] Microsoft Teams
 - [ ] Zoom
 - [ ] GoToMeeting
 
 ## Remote
 - [ ] Citrix Workspace
-- [ ] Remote Desktop
+- [x] Remote Desktop
   - [ ] Backup/Store connections
 
 ## Design
@@ -51,13 +51,13 @@
 
 
 ## Utilities
-- [ ] CleanShotX
-  - [ ] License
-- [ ] PixelSnap
-  - [ ] License
-- [ ] ItsyCal
+- [x] CleanShotX
+  - [x] License
+- [x] PixelSnap
+  - [x] License
 - [ ] Spectacle
 - [ ] Amphetamine
+- [ ] ItsyCal
 - [ ] Fig
 
 
