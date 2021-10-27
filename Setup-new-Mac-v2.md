@@ -1,9 +1,9 @@
 ## General 
-- [ ] Google Chrome
-- [ ] MacPass
-  - [ ] Backup / Restore
+- [x] Google Chrome
+- [x] MacPass
+  - [x] Backup / Restore
 - [ ] GlobalProtect
-- [ ] IPSec VPNs
+- [x] IPSec VPNs
 - [ ] Falcon
 - MS Office
   - [ ] Outlook
