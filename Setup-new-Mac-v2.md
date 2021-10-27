@@ -13,16 +13,16 @@
 - [ ] Google Drive
 
 ## Development
-- [ ] VSCode
-- [ ] git
+- [x] VSCode
+- [x] git
   - [ ] gitflow
 - [ ] node / npm
-- [ ] dotnet
+- [x] dotnet
 - [ ] zsh
   - [ ] ~.zshrc
   - oh-my-zsh
 - [ ] homebrew
-- [ ] TablePlus
+- [x] TablePlus
   - [ ] Backup / Restore connections
 - [ ] Azure Data Studio
 - [ ] Insomnia
