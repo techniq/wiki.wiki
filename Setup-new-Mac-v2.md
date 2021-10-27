@@ -16,7 +16,7 @@
 - [x] VSCode
 - [x] git
   - [ ] gitflow
-- [ ] node / npm
+- [x] node / npm
 - [x] dotnet
 - [ ] zsh
   - [ ] ~.zshrc
