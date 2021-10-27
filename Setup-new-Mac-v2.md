@@ -2,7 +2,7 @@
 - [x] Google Chrome
 - [x] MacPass
   - [x] Backup / Restore
-- [ ] GlobalProtect
+- [x] GlobalProtect
 - [x] IPSec VPNs
 - [ ] Falcon
 - MS Office
@@ -26,7 +26,7 @@
   - [ ] License
   - [ ] Backup / Restore connections
 - [ ] Azure Data Studio
-- [ ] Insomnia
+- [x] Insomnia
 
 
 ## Meetings
