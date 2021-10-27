@@ -21,7 +21,7 @@
 - [ ] zsh
   - [ ] ~.zshrc
   - oh-my-zsh
-- [ ] homebrew
+- [x] homebrew
 - [x] TablePlus
   - [ ] License
   - [ ] Backup / Restore connections
