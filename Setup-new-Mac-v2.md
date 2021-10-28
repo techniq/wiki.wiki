@@ -25,7 +25,7 @@
 - [x] homebrew
 - [x] TablePlus
   - [ ] License
-  - [ ] Backup / Restore connections
+  - [x] Backup / Restore connections
 - [ ] Azure Data Studio
 - [x] Insomnia
 
