@@ -64,3 +64,4 @@
 ## Files
 - [ ] Documents
 - [ ] Desktop
+- [ ] `~/.microsoft/usersecrets`
