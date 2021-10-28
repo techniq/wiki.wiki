@@ -65,3 +65,7 @@
 - [ ] Documents
 - [ ] Desktop
 - [ ] `~/.microsoft/usersecrets`
+
+## Settings
+- [Enable key repeat](https://vimforvscode.com/enable-key-repeat-vim)
+  - `defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false` 
