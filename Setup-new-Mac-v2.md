@@ -28,7 +28,7 @@
   - [x] Backup / Restore connections
 - [ ] Azure Data Studio
 - [x] Insomnia
-
+  - [ ] Backup / Restore queries
 
 ## Meetings
 - [x] Microsoft Teams
