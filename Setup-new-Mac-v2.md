@@ -19,8 +19,9 @@
 - [x] node / npm
 - [x] dotnet
 - [ ] zsh
+  - [x] [oh-my-zsh](https://ohmyz.sh/#install)
+    - `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
   - [ ] ~.zshrc
-  - oh-my-zsh
 - [x] homebrew
 - [x] TablePlus
   - [ ] License
