@@ -71,3 +71,6 @@
 - [x] [Enable key repeat](https://vimforvscode.com/enable-key-repeat-vim)
   - `defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false`
 - [ ] Wireless networks / passwords
+  - `/Library/Preferences/SystemConfiguration/com.apple.airport.preferences.plist`
+- [ ] Keychains
+  - [ ] System > AirPort network password
