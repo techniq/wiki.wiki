@@ -24,7 +24,7 @@
   - [ ] ~.zshrc
 - [x] homebrew
 - [x] TablePlus
-  - [ ] License
+  - [x] License
   - [x] Backup / Restore connections
 - [ ] Azure Data Studio
 - [x] Insomnia
@@ -65,8 +65,9 @@
 ## Files
 - [ ] Documents
 - [ ] Desktop
-- [ ] `~/.microsoft/usersecrets`
+- [x] `~/.microsoft/usersecrets`
 
 ## Settings
-- [Enable key repeat](https://vimforvscode.com/enable-key-repeat-vim)
-  - `defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false` 
+- [x] [Enable key repeat](https://vimforvscode.com/enable-key-repeat-vim)
+  - `defaults write com.microsoft.VSCode ApplePressAndHoldEnabled -bool false`
+- [ ] Wireless networks / passwords
