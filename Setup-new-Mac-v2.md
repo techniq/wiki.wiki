@@ -18,6 +18,7 @@
   - [ ] gitflow
 - [x] node / npm
 - [x] dotnet
+  - [x] Backup/restore `~/.nuget/NuGet/NuGet.Config` for private Github packages, etc
 - [ ] zsh
   - [x] [oh-my-zsh](https://ohmyz.sh/#install)
     - `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
