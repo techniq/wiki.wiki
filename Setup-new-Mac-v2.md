@@ -36,9 +36,9 @@
 - [ ] GoToMeeting
 
 ## Remote
-- [ ] Citrix Workspace
+- [x] [Citrix Workspace](https://www.citrix.com/downloads/workspace-app/mac/workspace-app-for-mac-latest.html)
 - [x] Remote Desktop
-  - [ ] Backup/Store connections
+  - [x] Backup/Store connections
 
 ## Design
 - [ ] Affinity Photo
