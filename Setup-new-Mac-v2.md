@@ -75,3 +75,6 @@
   - `/Library/Preferences/SystemConfiguration/com.apple.airport.preferences.plist`
 - [ ] Keychains
   - [ ] System > AirPort network password
+
+## Trade in old machine
+- [What to do before you sell, give away, or trade in your Mac](https://support.apple.com/en-us/HT201065)
