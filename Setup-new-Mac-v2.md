@@ -15,7 +15,7 @@
 ## Development
 - [x] VSCode
 - [x] git
-  - [ ] gitflow
+  - [x] gitflow
 - [x] node / npm
 - [x] dotnet
   - [x] Backup/restore `~/.nuget/NuGet/NuGet.Config` for private Github packages, etc
