@@ -65,6 +65,8 @@
 
 ## Files
 - [ ] Documents
+  - [ ] Development
+    - Cleanup `node_modules` using `npx npkill` - https://github.com/voidcosmos/npkill#readme
 - [ ] Desktop
 - [x] `~/.microsoft/usersecrets`
 
