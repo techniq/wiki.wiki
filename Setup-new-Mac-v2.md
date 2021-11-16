@@ -19,6 +19,7 @@
 - [x] node / npm
 - [x] dotnet
   - [x] Backup/restore `~/.nuget/NuGet/NuGet.Config` for private Github packages, etc
+  - [x] [Fix](https://stackoverflow.com/questions/53300480/unable-to-configure-https-endpoint-no-server-certificate-was-specified-and-the/57301251#57301251) `Unable to configure HTTPS endpoint. No server certificate was specified, and the default developer certificate could not be found`
 - [ ] zsh
   - [x] [oh-my-zsh](https://ohmyz.sh/#install)
     - `sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"`
