@@ -63,6 +63,10 @@
 - [Bjango App Icon Templates](https://github.com/bjango/Bjango-Templates) - Design templates for Android, iOS, macOS, Apple TV (tvOS), Apple Watch (watchOS), Windows, Windows Phone and web favicons
 - [Affinity Designer- How to Create an App Icon Template](https://www.youtube.com/watch?v=fQy6VCQZnqc)
 
+### Tools
+- https://icon.kitchen/
+
+
 ## Components
 - Tailwind
   - https://tailwindui.com/components
