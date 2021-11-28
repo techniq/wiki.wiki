@@ -39,6 +39,7 @@
   - https://gradient-designer.csspost.com/
   - https://hypercolor.dev/
   - https://tailwindcomponents.com/gradient-generator/
+- https://palette.rocks/
 
 ## Icons
 - https://materialdesignicons.com/
