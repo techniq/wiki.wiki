@@ -108,6 +108,7 @@
 - https://docs.svelteit.dev/
 - https://quasar.dev/
 - https://react-spectrum.adobe.com/react-spectrum/
+- https://kahi-ui.nbn.dev/
 
 ## Animations
 - Tailwind
