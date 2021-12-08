@@ -130,5 +130,10 @@
   - https://windframe.devwares.com/
   - https://devdojo.com/tails/app
 
+## Trace images to SVG
+- https://vectormagic.com (paid but online previews)
+- https://www.vectorizer.io (paid but with online previews)
+- https://github.com/jankovicsandras/imagetracerjs
+
 ## Inspiration
 - https://www.hudsandguis.com/
