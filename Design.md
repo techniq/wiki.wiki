@@ -87,6 +87,7 @@
   - https://mambaui.com/
   - https://a17t.miles.land/
   - https://www.tailwind-kit.com/
+  - https://hyperui.dev/
 - Material Design
   - https://vuetifyjs.com/en/
   - https://material-ui.com/
