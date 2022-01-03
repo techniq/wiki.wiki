@@ -178,6 +178,7 @@
   - https://svelte-atoms.web.app/
   - https://illright.github.io/attractions/
   - https://github.com/stephane-vanraes/renderless-svelte
+  - https://github.com/material-svelte/material-svelte
 
 - [IntersectionObserver](https://github.com/sveltejs/svelte/blob/master/site/src/components/IntersectionObserver.svelte) ([also](https://css-tricks.com/getting-acquainted-with-svelte-the-new-framework-on-the-block/))
 - [Scoller](https://github.com/sveltejs/svelte-scroller)
