@@ -148,6 +148,18 @@ Join-Object @JoinParams | Export-Csv AdUserMapping.csv -NoTypeInformation
 ## Excel
 - https://github.com/dfinke/ImportExcel
 
+## Windows Scheduled Tasks
+### List all scheduled tasks
+```powershell
+Get-ScheduledTask -TaskPath "\Foo\*"
+```
+- Note: Permissions might require running as administrator to see all tasks
+
+### Show last run details about each task
+```powershell
+Get-ScheduledTask -TaskPath "\Foo\*" | Get-ScheduledTaskInfo | Select TaskName, LastTaskResult, LastRunTime, NextRunTime
+```
+
 ## Remote Control
 - [PowerShell Microsoft docs](https://docs.microsoft.com/en-us/powershell/scripting/powershell-scripting?view=powershell-6)
 
