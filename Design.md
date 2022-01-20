@@ -40,6 +40,7 @@
   - https://hypercolor.dev/
   - https://tailwindcomponents.com/gradient-generator/
 - https://palette.rocks/
+- https://colorhunt.co/
 
 ## Icons
 - https://materialdesignicons.com/
