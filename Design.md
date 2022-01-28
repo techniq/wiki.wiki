@@ -114,6 +114,8 @@
 - https://quasar.dev/
 - https://react-spectrum.adobe.com/react-spectrum/
 - https://kahi-ui.nbn.dev/
+- https://fluent-svelte.vercel.app
+- https://nextui.org/
 
 ## Animations
 - Tailwind
