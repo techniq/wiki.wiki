@@ -9,6 +9,8 @@
 - [Canva’s Ultimate Guide to Font Pairing](https://designschool.canva.com/blog/the-ultimate-guide-to-font-pairing/)
 - Tailwind
   - https://tailwind-typography-playground.vercel.app/
+- https://www.fontspace.com/
+- https://fonts.google.com/
 
 ## Backgrounds
 - https://www.transparenttextures.com/
