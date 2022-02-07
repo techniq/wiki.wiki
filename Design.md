@@ -118,6 +118,7 @@
 - https://kahi-ui.nbn.dev/
 - https://fluent-svelte.vercel.app
 - https://nextui.org/
+- https://open-ui.org/
 
 ## Animations
 - Tailwind
