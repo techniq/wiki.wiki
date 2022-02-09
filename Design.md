@@ -23,6 +23,7 @@
 
 ## SVG
 - https://freesvg.org/
+- https://shapes.framer.website/
 
 ## Color
 - [Material Design - Color](https://material.io/guidelines/style/color.html)
