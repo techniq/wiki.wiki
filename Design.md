@@ -120,6 +120,7 @@
 - https://fluent-svelte.vercel.app
 - https://nextui.org/
 - https://open-ui.org/
+- https://ionicframework.com/docs/components
 
 ## Animations
 - Tailwind
