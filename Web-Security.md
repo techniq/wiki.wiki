@@ -25,6 +25,7 @@
 - [Become an Auth Boss. Learn about different authentication methodologies on the web.](https://github.com/teesloane/Auth-Boss)
 - [Which OpenID Connect/OAuth 2.0 Flow is the right One?](https://leastprivilege.com/2016/01/17/which-openid-connectoauth-2-o-flow-is-the-right-one/)
 - [A look at the many ways APIs can authorize access](https://dev.to/grantwinney/a-look-at-the-many-ways-apis-can-authorize-access-3g81)
+- [Authentication with Next.js - The do's and don'ts, and why next-auth is your friend [ part 1 of 2 ]](https://www.reddit.com/r/nextjs/comments/svr3zy/authentication_with_nextjs_the_dos_and_donts_and/)
 
 ### Kerberos
 - [Kerberos explained in pictures](https://dev.to/danlebrero/kerberos-explained-in-pictures)
