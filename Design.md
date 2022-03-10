@@ -65,6 +65,7 @@
 - https://iconoir.com/
 - https://streamlinehq.com/
 - https://game-icons.net/
+- https://css.gg/
 
 ### Templates
 - [iOS app icon template for Affinity Designer](https://stevenwestmoreland.com/2017/07/ios-app-icon-template-for-affinity-designer.html)
