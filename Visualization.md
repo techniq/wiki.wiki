@@ -79,6 +79,13 @@
 - [20 Awesome Sources of Free Data](https://www-searchenginejournal-com.cdn.ampproject.org/v/s/www.searchenginejournal.com/free-data-sources/302601/amp/?amp_js_v=0.1#referrer=https%3A%2F%2Fwww.google.com&amp_tf=From%20%251%24s&ampshare=https%3A%2F%2Fwww.searchenginejournal.com%2Ffree-data-sources%2F302601%2F)
 - [Education Demographic and Geographic Estimates](https://data-nces.opendata.arcgis.com/)
 - https://catalog.data.gov/dataset
+- Baseball
+  - https://statsapi.mlb.com/
+  - https://rapidapi.com/collection/baseball-api
+  - https://betterprogramming.pub/using-the-mlb-stats-api-to-get-daily-data-88f48266656c
+  - https://appac.github.io/mlb-data-api-docs/
+  - https://sportsdata.io/developers/api-documentation/mlb
+  - https://www.baseball-reference.com/
 
 ### Color
 - [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
