@@ -17,6 +17,8 @@
 - https://www.toptal.com/designers/subtlepatterns/
 - http://www.heropatterns.com/
   - https://github.com/AndreaMinato/tailwind-heropatterns
+- https://www.svgbackgrounds.com/
+- https://www.svgeez.com/
 
 ## Images
 - https://unsplash.com/
