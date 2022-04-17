@@ -19,6 +19,7 @@
   - https://github.com/AndreaMinato/tailwind-heropatterns
 - https://www.svgbackgrounds.com/
 - https://www.svgeez.com/
+- https://projects.verou.me/css3patterns/
 
 ## Images
 - https://unsplash.com/
