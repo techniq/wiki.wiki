@@ -87,6 +87,7 @@
   - https://sportsdata.io/developers/api-documentation/mlb
   - https://www.baseball-reference.com/
 - https://www.openintro.org/data/index.php
+- https://observablehq.com/@observablehq/curated-datasets
 
 ### Color
 - [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
