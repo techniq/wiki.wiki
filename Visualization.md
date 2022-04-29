@@ -105,6 +105,7 @@
 - [Mastering Multi-hued Color Scales with Chroma.js](https://www.vis4.net/blog/2013/09/mastering-multi-hued-color-scales/)
 - [Color Advice for Data Visualization with D3.js](https://medium.com/@Elijah_Meeks/color-advice-for-data-visualization-with-d3-js-33b5adc41c90)
 - [Your Friendly Guide to Colors in Data Visualisation](https://blog.datawrapper.de/colorguide/)
+- https://learnui.design/tools/data-color-picker.html#palette
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
