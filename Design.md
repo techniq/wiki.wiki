@@ -50,6 +50,7 @@
   - https://tailwindcomponents.com/gradient-generator/
 - https://palette.rocks/
 - https://colorhunt.co/
+- https://learnui.design/tools/data-color-picker.html
 
 ## Icons
 - https://materialdesignicons.com/
