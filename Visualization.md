@@ -93,6 +93,7 @@
 - https://www.ncbi.nlm.nih.gov
 - https://observablehq.com/@randomfractals/data-table-viewer
 - https://www.kaggle.com/datasets/crawford/80-cereals
+- https://vincentarelbundock.github.io/Rdatasets/articles/data.html
 
 ### Color
 - [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
