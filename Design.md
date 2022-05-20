@@ -51,6 +51,7 @@
 - https://palette.rocks/
 - https://colorhunt.co/
 - https://learnui.design/tools/data-color-picker.html
+- https://leonardocolor.io/#
 
 ## Icons
 - https://materialdesignicons.com/
