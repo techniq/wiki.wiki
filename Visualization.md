@@ -10,6 +10,7 @@
 - [Tableau Chart Types](https://www.educba.com/tableau-chart-types/)
 - [Chart Types](https://help.worldapp.com/display/FHC/Chart+Types)
 - [Stacked Area Graphs Are Not Your Friend](https://everydayanalytics.ca/2014/08/stacked-area-graphs-are-not-your-friend.html)
+  - https://leeoniya.github.io/uPlot/demos/stacked-series.html
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
