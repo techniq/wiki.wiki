@@ -20,6 +20,12 @@
 - https://www.svgbackgrounds.com/
 - https://www.svgeez.com/
 - https://projects.verou.me/css3patterns/
+- fffuel.co
+  - https://fffuel.co/mmmotif/
+  - https://fffuel.co/nnnoise/
+  - https://fffuel.co/ffflux/
+  - https://fffuel.co/gggrain/
+  - https://fffuel.co/uuunion/
 
 ## Images
 - https://unsplash.com/
@@ -28,6 +34,7 @@
 - https://freesvg.org/
 - https://shapes.framer.website/
 - https://getillustrations.com/illustration-packs/freebie
+- https://fffuel.co/nnneon/
 
 ## Color
 - [Material Design - Color](https://material.io/guidelines/style/color.html)
