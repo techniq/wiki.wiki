@@ -27,6 +27,7 @@
 ## SVG
 - https://freesvg.org/
 - https://shapes.framer.website/
+- https://getillustrations.com/illustration-packs/freebie
 
 ## Color
 - [Material Design - Color](https://material.io/guidelines/style/color.html)
