@@ -53,6 +53,7 @@
 - https://colorhunt.co/
 - https://learnui.design/tools/data-color-picker.html
 - https://leonardocolor.io/#
+- https://fffuel.co/
 
 ## Icons
 - https://materialdesignicons.com/
