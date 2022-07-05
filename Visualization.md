@@ -71,10 +71,11 @@
 - https://datausa.io/
 - https://www.census.gov/data.html
   - [Working with the Census API](https://beta.observablehq.com/@mbostock/working-with-the-census-api)
+  - https://www.census.gov/data/datasets/2016/demo/popest/counties-detail.html
+  - https://www.census.gov/data/datasets/time-series/demo/popest/2010s-counties-total.html
 - http://flowingdata.com/category/statistics/data-sources/
 - https://factfinder.census.gov/faces/nav/jsf/pages/index.xhtml
 - https://github.com/censusreporter/census-api
-- https://www.census.gov/data/datasets/2016/demo/popest/counties-detail.html
 - https://github.com/vega/vega-datasets
 - [Microsoft Research Open Data](https://msropendata.com/)
 - [NASA's Open Data Portal](https://data.nasa.gov/)
