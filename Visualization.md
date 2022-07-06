@@ -113,6 +113,7 @@
 - [Color Advice for Data Visualization with D3.js](https://medium.com/@Elijah_Meeks/color-advice-for-data-visualization-with-d3-js-33b5adc41c90)
 - [Your Friendly Guide to Colors in Data Visualisation](https://blog.datawrapper.de/colorguide/)
 - https://learnui.design/tools/data-color-picker.html#palette
+- [How to pick the least wrong colors](https://matthewstrom.com/writing/how-to-pick-the-least-wrong-colors/)
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
