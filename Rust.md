@@ -10,5 +10,11 @@
 - [Rust Macros](https://imfeld.dev/notes/rust_macros)
 - [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
 
+## GraphQL
+- Async GraphQL with Rust
+  - [Part One](https://konkle.us/async-graphql-rust-1-introduction/)
+  - [Part Two](https://konkle.us/async-graphql-with-rust-part-two/)
+  - [Part Three](https://konkle.us/async-graphql-with-rust-part-three/)
+
 ## IoT
 - [Compiling Rust for the Arduino Nano Every](https://snowgoons.ro/posts/2020-11-11-compiling-rust-for-arduino-nano-every-part-one/)
