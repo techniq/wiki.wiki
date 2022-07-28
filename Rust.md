@@ -28,3 +28,11 @@
   - https://github.com/esp-rs/esp8266-hal
   - https://github.com/esp-rs/esp-hal
   - https://github.com/esp-rs/esp-wifi
+- MQTT
+  - https://github.com/eclipse/paho.mqtt.rust
+  - https://docs.rs/paho-mqtt/latest/paho_mqtt/
+  - https://docs.rs/mosquitto-client/latest/mosquitto_client/
+  - https://www.reddit.com/r/rust/comments/g2c75e/which_mqtt_rust_library_do_you_recommend/
+  - https://github.com/00imvj00/mqttrs
+  - https://github.com/bytebeamio/rumqtt
+  - https://www.emqx.com/en/blog/how-to-use-mqtt-in-rust
