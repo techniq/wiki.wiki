@@ -1,6 +1,7 @@
 ## Official docs
 - [The Rust Programming Language book](https://doc.rust-lang.org/book/)
 - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+- [Rust Cookbook](https://rust-lang-nursery.github.io/rust-cookbook/)
 - https://github.com/rust-lang/rustlings/
 
 ## Notes
