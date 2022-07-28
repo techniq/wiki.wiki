@@ -18,3 +18,12 @@
 
 ## IoT
 - [Compiling Rust for the Arduino Nano Every](https://snowgoons.ro/posts/2020-11-11-compiling-rust-for-arduino-nano-every-part-one/)
+- RP2040 / Raspberry Pi Pico
+  - https://github.com/rp-rs/rp-hal
+  - [Rust Runs on Everything, Including the Raspberry Pi Pico | Adventures in Embedded Rust Programming](https://www.youtube.com/watch?v=Yi0WRF5WPFw)
+- ESP 8266 / 32
+  - https://github.com/esp-rs
+  - https://mabez.dev/blog/posts/esp-rust-ecosystem/
+  - https://github.com/esp-rs/esp8266-hal
+  - https://github.com/esp-rs/esp-hal
+  - https://github.com/esp-rs/esp-wifi
