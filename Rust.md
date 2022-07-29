@@ -10,6 +10,7 @@
 - [Rust Error Handling](https://imfeld.dev/notes/rust_error_handling)
 - [Rust Macros](https://imfeld.dev/notes/rust_macros)
 - [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
+- [Collection macros](https://stackoverflow.com/questions/27582739/how-do-i-create-a-hashmap-literal)
 
 ## GraphQL
 - Async GraphQL with Rust
