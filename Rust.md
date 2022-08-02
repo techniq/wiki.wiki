@@ -20,6 +20,7 @@
 - [https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/](https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/)
 
 ## IoT
+- [A Freestanding Rust Binary](https://os.phil-opp.com/freestanding-rust-binary/)
 - [Compiling Rust for the Arduino Nano Every](https://snowgoons.ro/posts/2020-11-11-compiling-rust-for-arduino-nano-every-part-one/)
 - ATmega328p
   - [How to run Rust on Arduino Uno](https://dev.to/creativcoder/how-to-run-rust-on-arduino-uno-40c0)
