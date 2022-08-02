@@ -33,7 +33,7 @@
 - RP2040 / Raspberry Pi Pico
   - https://github.com/rp-rs/rp-hal
   - [Rust Runs on Everything, Including the Raspberry Pi Pico | Adventures in Embedded Rust Programming](https://www.youtube.com/watch?v=Yi0WRF5WPFw)
-- ESP 8266 / 32
+- [ESP 8266 / 32](https://www.espressif.com/en/products/modules)
   - https://github.com/esp-rs
   - https://mabez.dev/blog/posts/esp-rust-ecosystem/
   - https://github.com/esp-rs/esp8266-hal
