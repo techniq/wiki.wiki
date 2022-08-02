@@ -21,10 +21,11 @@
 
 ## IoT
 - [A Freestanding Rust Binary](https://os.phil-opp.com/freestanding-rust-binary/)
-- [Compiling Rust for the Arduino Nano Every](https://snowgoons.ro/posts/2020-11-11-compiling-rust-for-arduino-nano-every-part-one/)
 - ATmega328p
+  - [Compiling Rust for the Arduino Nano Every](https://snowgoons.ro/posts/2020-11-11-compiling-rust-for-arduino-nano-every-part-one/)
   - [How to run Rust on Arduino Uno](https://dev.to/creativcoder/how-to-run-rust-on-arduino-uno-40c0)
-  - [mega328p](https://github.com/avr-rust/blink)
+  - https://github.com/avr-rust/ruduino
+  - https://github.com/avr-rust/blink
   - https://docs.rs/avrd/0.1.2/avrd/
     - https://docs.rs/avrd/0.1.2/avrd/atmega328/index.html
 - RP2040 / Raspberry Pi Pico
