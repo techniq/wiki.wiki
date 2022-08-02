@@ -17,6 +17,7 @@
   - [Part One](https://konkle.us/async-graphql-rust-1-introduction/)
   - [Part Two](https://konkle.us/async-graphql-with-rust-part-two/)
   - [Part Three](https://konkle.us/async-graphql-with-rust-part-three/)
+- [https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/](https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/)
 
 ## IoT
 - [Compiling Rust for the Arduino Nano Every](https://snowgoons.ro/posts/2020-11-11-compiling-rust-for-arduino-nano-every-part-one/)
