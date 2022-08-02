@@ -29,6 +29,7 @@
   - https://github.com/avr-rust/blink
   - https://docs.rs/avrd/0.1.2/avrd/
     - https://docs.rs/avrd/0.1.2/avrd/atmega328/index.html
+  - https://github.com/Rahix/avr-hal
 - RP2040 / Raspberry Pi Pico
   - https://github.com/rp-rs/rp-hal
   - [Rust Runs on Everything, Including the Raspberry Pi Pico | Adventures in Embedded Rust Programming](https://www.youtube.com/watch?v=Yi0WRF5WPFw)
