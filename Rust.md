@@ -11,6 +11,8 @@
 - [Rust Macros](https://imfeld.dev/notes/rust_macros)
 - [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
 - [Collection macros](https://stackoverflow.com/questions/27582739/how-do-i-create-a-hashmap-literal)
+- [Smart pointers: The secret to write clean Rust code](https://kerkour.com/rust-avoid-lifetimes)
+  - Lifetime annotations, Smart pointers (Rc, Arc)
 
 ## Web
 - [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
