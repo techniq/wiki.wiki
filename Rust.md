@@ -13,6 +13,9 @@
 - [Collection macros](https://stackoverflow.com/questions/27582739/how-do-i-create-a-hashmap-literal)
 - [Smart pointers: The secret to write clean Rust code](https://kerkour.com/rust-avoid-lifetimes)
   - Lifetime annotations, Smart pointers (Rc, Arc)
+- Async
+  - [Async Rust: Cooperative vs Preemptive scheduling](https://kerkour.com/cooperative-vs-preemptive-scheduling)
+  - [Async Rust: What is a runtime? Here is how tokio works under the hood](https://kerkour.com/rust-async-await-what-is-a-runtime)
 
 ## Web
 - [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
