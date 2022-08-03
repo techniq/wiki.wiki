@@ -64,3 +64,9 @@
   - https://github.com/00imvj00/mqttrs
   - https://github.com/bytebeamio/rumqtt
   - https://www.emqx.com/en/blog/how-to-use-mqtt-in-rust
+
+## Cargo
+- https://github.com/watchexec/cargo-watch
+- https://github.com/kbknapp/cargo-outdated
+- https://github.com/rustsec/rustsec
+  - cargo-audit
