@@ -24,6 +24,7 @@
 - Why not Rust
   - https://matklad.github.io/2020/09/20/why-not-rust.html
   - https://kerkour.com/why-not-rust
+  - [What a better Rust would look like](https://kerkour.com/what-a-better-rust-would-look-like)
 
 ## Web
 - [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
