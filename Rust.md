@@ -24,6 +24,7 @@
 - [What is the difference between iter and into_iter?](https://stackoverflow.com/questions/34733811/what-is-the-difference-between-iter-and-into-iter)
 - [The simplest guide to error handling in Rust](https://kerkour.com/rust-error-handling)
 - [Bugs that the Rust compiler catches for you](https://kerkour.com/bugs-rust-compiler-helps-prevent)
+- [Testing and building your Rust project with GitHub Actions](https://kerkour.com/rust-github-actions-ci-cd)
 - Why not Rust
   - https://matklad.github.io/2020/09/20/why-not-rust.html
   - https://kerkour.com/why-not-rust
