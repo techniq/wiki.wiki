@@ -55,6 +55,7 @@
   - https://github.com/esp-rs/esp-wifi
   - [Rust on ESP32](https://kerkour.com/rust-on-esp32)
   - [How to compile Rust and LLVM for ESP32 on a Raspberry Pi (aarch64)](https://kerkour.com/compile-rust-for-esp32-xtensa-on-raspberry-pi-aarch64)
+  - https://github.com/ivmarkov/rust-esp32-std-demo
 - STM32
   - [Rust on an STM32 microcontroller](https://medium.com/digitalfrontiers/rust-on-a-stm32-microcontroller-90fac16f6342)
   - [Rust on STM32: Getting started](https://jonathanklimt.de/electronics/programming/embedded-rust/rust-on-stm32-2/)
