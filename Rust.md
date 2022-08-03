@@ -3,6 +3,7 @@
 - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
 - [Rust Cookbook](https://rust-lang-nursery.github.io/rust-cookbook/)
 - https://github.com/rust-lang/rustlings/
+- [The Rust Performance Book](https://nnethercote.github.io/perf-book/)
 
 ## Notes
 - [Rust Modules](https://imfeld.dev/notes/rust_modules)
