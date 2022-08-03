@@ -88,6 +88,7 @@
   - https://www.emqx.com/en/blog/how-to-use-mqtt-in-rust
 
 ## Cargo
+- https://github.com/rust-lang/rust-clippy - linter (built in)
 - https://github.com/watchexec/cargo-watch
 - https://github.com/kbknapp/cargo-outdated
 - https://github.com/rustsec/rustsec
