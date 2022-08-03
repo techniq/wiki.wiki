@@ -40,6 +40,11 @@
   - https://github.com/esp-rs/esp8266-hal
   - https://github.com/esp-rs/esp-hal
   - https://github.com/esp-rs/esp-wifi
+- STM32
+  - [Rust on an STM32 microcontroller](https://medium.com/digitalfrontiers/rust-on-a-stm32-microcontroller-90fac16f6342)
+  - [Rust on STM32: Getting started](https://jonathanklimt.de/electronics/programming/embedded-rust/rust-on-stm32-2/)
+  - https://docs.rs/stm32-hal2/latest/stm32_hal2/
+  - https://github.com/stm32-rs/stm32-rs
 - MQTT
   - https://github.com/eclipse/paho.mqtt.rust
   - https://docs.rs/paho-mqtt/latest/paho_mqtt/
