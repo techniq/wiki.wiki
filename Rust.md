@@ -90,3 +90,4 @@
 - [A fast port scanner in 100 lines of Rust](https://kerkour.com/rust-fast-port-scanner)
 - [Default environment variables in Rust](https://kerkour.com/rust-default-environment-variables)
 - [4 ways to read a file in Rust](https://kerkour.com/rust-read-file)
+- [Background jobs in Rust](https://kerkour.com/rust-background-jobs)
