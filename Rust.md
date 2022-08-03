@@ -13,13 +13,19 @@
 - [Collection macros](https://stackoverflow.com/questions/27582739/how-do-i-create-a-hashmap-literal)
 
 ## GraphQL
-- Async GraphQL with Rust
-  - [Part One](https://konkle.us/async-graphql-rust-1-introduction/)
-  - [Part Two](https://konkle.us/async-graphql-with-rust-part-two/)
-  - [Part Three](https://konkle.us/async-graphql-with-rust-part-three/)
-- [https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/](https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/)
-- [How to Build Powerful GraphQL Servers with Rust](https://www.freecodecamp.org/news/building-powerful-graphql-servers-with-rust/)
-  - Juniper, Diesel, and Actix
+- async-graphql
+  - [Async-graphql Book](https://async-graphql.github.io/async-graphql/en/index.html)
+  - Async GraphQL with Rust
+    - async-graphql, tokio, warp, SeaORM, Oso (auth)
+    - [Part One](https://konkle.us/async-graphql-rust-1-introduction/)
+    - [Part Two](https://konkle.us/async-graphql-with-rust-part-two/)
+    - [Part Three](https://konkle.us/async-graphql-with-rust-part-three/)
+- juniper
+  - [How to create a GraphQL server in Rust](https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/)
+    - tokio, warp, tokio-postgres
+  - [How to Build Powerful GraphQL Servers with Rust](https://www.freecodecamp.org/news/building-powerful-graphql-servers-with-rust/)
+    - diesel, actix-web
+
 
 ## Embedded / IoT
 - [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
