@@ -9,7 +9,9 @@
 - [Rust Resources](https://imfeld.dev/notes/rust_resources)
 - [Rust Error Handling](https://imfeld.dev/notes/rust_error_handling)
 - [Rust Macros](https://imfeld.dev/notes/rust_macros)
-- [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
+- Binary size
+  - [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
+  - [Optimizing the size of your Rust binaries](https://kerkour.com/optimize-rust-binary-size)
 - [Collection macros](https://stackoverflow.com/questions/27582739/how-do-i-create-a-hashmap-literal)
 - Lifecycle
   - [Smart pointers: The secret to write clean Rust code](https://kerkour.com/rust-avoid-lifetimes)
@@ -88,6 +90,7 @@
 - https://github.com/kbknapp/cargo-outdated
 - https://github.com/rustsec/rustsec
   - cargo-audit
+- https://github.com/RazrFalcon/cargo-bloat - Find out what takes most of the space in your executable
 
 ## Crates
 - [clap](https://crates.io/crates/clap) (command line argument parser)
