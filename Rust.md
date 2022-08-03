@@ -11,8 +11,10 @@
 - [Rust Macros](https://imfeld.dev/notes/rust_macros)
 - [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
 - [Collection macros](https://stackoverflow.com/questions/27582739/how-do-i-create-a-hashmap-literal)
-- [Smart pointers: The secret to write clean Rust code](https://kerkour.com/rust-avoid-lifetimes)
-  - Lifetime annotations, Smart pointers (Rc, Arc)
+- Lifecycle
+  - [Smart pointers: The secret to write clean Rust code](https://kerkour.com/rust-avoid-lifetimes)
+    - Lifetime annotations, Smart pointers (Rc, Arc)
+    - https://kerkour.com/life-is-short-rust-borrow-checker
 - Async
   - [Async Rust: Cooperative vs Preemptive scheduling](https://kerkour.com/cooperative-vs-preemptive-scheduling)
   - [Async Rust: What is a runtime? Here is how tokio works under the hood](https://kerkour.com/rust-async-await-what-is-a-runtime)
@@ -21,7 +23,6 @@
 - [The simplest guide to error handling in Rust](https://kerkour.com/rust-error-handling)
 - Why not Rust
   - https://matklad.github.io/2020/09/20/why-not-rust.html
-  - https://kerkour.com/life-is-short-rust-borrow-checker
   - https://kerkour.com/why-not-rust
 
 ## Web
