@@ -12,6 +12,9 @@
 - [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
 - [Collection macros](https://stackoverflow.com/questions/27582739/how-do-i-create-a-hashmap-literal)
 
+## Web
+- [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
+
 ## GraphQL
 - async-graphql
   - [Async-graphql Book](https://async-graphql.github.io/async-graphql/en/index.html)
