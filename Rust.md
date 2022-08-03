@@ -53,6 +53,7 @@
   - https://github.com/esp-rs/esp8266-hal
   - https://github.com/esp-rs/esp-hal
   - https://github.com/esp-rs/esp-wifi
+  - [How to compile Rust and LLVM for ESP32 on a Raspberry Pi (aarch64)](https://kerkour.com/compile-rust-for-esp32-xtensa-on-raspberry-pi-aarch64)
 - STM32
   - [Rust on an STM32 microcontroller](https://medium.com/digitalfrontiers/rust-on-a-stm32-microcontroller-90fac16f6342)
   - [Rust on STM32: Getting started](https://jonathanklimt.de/electronics/programming/embedded-rust/rust-on-stm32-2/)
