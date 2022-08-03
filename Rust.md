@@ -19,7 +19,8 @@
   - [Part Three](https://konkle.us/async-graphql-with-rust-part-three/)
 - [https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/](https://blog.logrocket.com/how-to-create-a-graphql-server-in-rust/)
 
-## IoT
+## Embedded / IoT
+- [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
 - [A Freestanding Rust Binary](https://os.phil-opp.com/freestanding-rust-binary/)
 - ATmega328p
   - [The AVR-Rust Guidebook](https://book.avr-rust.com/)
