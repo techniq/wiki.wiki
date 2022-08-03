@@ -82,3 +82,4 @@
 
 ## Examples
 - [A fast port scanner in 100 lines of Rust](https://kerkour.com/rust-fast-port-scanner)
+- [Default environment variables in Rust](https://kerkour.com/rust-default-environment-variables)
