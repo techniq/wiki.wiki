@@ -21,6 +21,7 @@
 - [The 9 indispensable features to learn for the new Rust programmer](https://kerkour.com/indispensable-rust-features-to-learn)
 - [What is the difference between iter and into_iter?](https://stackoverflow.com/questions/34733811/what-is-the-difference-between-iter-and-into-iter)
 - [The simplest guide to error handling in Rust](https://kerkour.com/rust-error-handling)
+- [Bugs that the Rust compiler catches for you](https://kerkour.com/bugs-rust-compiler-helps-prevent)
 - Why not Rust
   - https://matklad.github.io/2020/09/20/why-not-rust.html
   - https://kerkour.com/why-not-rust
