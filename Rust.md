@@ -70,3 +70,8 @@
 - https://github.com/kbknapp/cargo-outdated
 - https://github.com/rustsec/rustsec
   - cargo-audit
+
+## Crates
+- clap (command line argument parser)
+  - https://docs.rs/clap/latest/clap/
+  - https://github.com/clap-rs/clap
