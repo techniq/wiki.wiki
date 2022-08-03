@@ -75,3 +75,6 @@
 - clap (command line argument parser)
   - https://docs.rs/clap/latest/clap/
   - https://github.com/clap-rs/clap
+
+## Examples
+- [A fast port scanner in 100 lines of Rust](https://kerkour.com/rust-fast-port-scanner)
