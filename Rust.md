@@ -77,9 +77,8 @@
   - cargo-audit
 
 ## Crates
-- clap (command line argument parser)
-  - https://docs.rs/clap/latest/clap/
-  - https://github.com/clap-rs/clap
+- [clap](https://crates.io/crates/clap) (command line argument parser)
+- [hotwatch](https://crates.io/crates/hotwatch) - watching and handling file changes
 
 ## Examples
 - [A fast port scanner in 100 lines of Rust](https://kerkour.com/rust-fast-port-scanner)
