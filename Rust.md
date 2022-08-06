@@ -64,6 +64,7 @@
   - https://github.com/Rahix/avr-hal
 - RP2040 / Raspberry Pi Pico
   - https://github.com/rp-rs/rp-hal
+  - https://github.com/rp-rs/pio-rs
   - [Rust Runs on Everything, Including the Raspberry Pi Pico | Adventures in Embedded Rust Programming](https://www.youtube.com/watch?v=Yi0WRF5WPFw)
 - [ESP 8266 / 32](https://www.espressif.com/en/products/modules)
   - https://github.com/esp-rs
