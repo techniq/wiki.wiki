@@ -115,6 +115,7 @@
 ## Crates
 - [clap](https://crates.io/crates/clap) (command line argument parser)
 - [hotwatch](https://crates.io/crates/hotwatch) - watching and handling file changes
+- [itertools](https://docs.rs/itertools/latest/itertools/)
 
 ## Examples
 - [A fast port scanner in 100 lines of Rust](https://kerkour.com/rust-fast-port-scanner)
