@@ -82,6 +82,8 @@
   - [Rust on STM32: Getting started](https://jonathanklimt.de/electronics/programming/embedded-rust/rust-on-stm32-2/)
   - https://docs.rs/stm32-hal2/latest/stm32_hal2/
   - https://github.com/stm32-rs/stm32-rs
+- nRF52840
+  - [Getting Started with the nRF52840 in Rust](https://nitschinger.at/Getting-Started-with-the-nRF52840-in-Rust/)
 - MQTT
   - https://github.com/eclipse/paho.mqtt.rust
   - https://docs.rs/paho-mqtt/latest/paho_mqtt/
@@ -90,6 +92,11 @@
   - https://github.com/00imvj00/mqttrs
   - https://github.com/bytebeamio/rumqtt
   - https://www.emqx.com/en/blog/how-to-use-mqtt-in-rust
+- devices
+  - ssd1327 (Waveshare 1.5inch OLED)
+    - https://www.waveshare.com/wiki/1.5inch_OLED_Module
+    - [Writing an embedded display driver in Rust](https://nitschinger.at/Writing-an-embedded-display-driver-in-Rust/)
+    - https://github.com/daschl/ssd1327
 
 ## Cargo
 - https://github.com/rust-lang/rust-clippy - linter (built in)
