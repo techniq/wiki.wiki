@@ -136,6 +136,7 @@
 - https://nextui.org/
 - https://open-ui.org/
 - https://ionicframework.com/docs/components
+- https://flowbite.com/#components
 
 ## Animations
 - Tailwind
