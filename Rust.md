@@ -68,6 +68,8 @@
   - https://github.com/rp-rs/rp2040-project-template
   - `rustup target install thumbv6m-none-eabi`
   - [Rust Runs on Everything, Including the Raspberry Pi Pico | Adventures in Embedded Rust Programming](https://www.youtube.com/watch?v=Yi0WRF5WPFw)
+  - [pinout](https://pico.pinout.xyz/)
+  - [datasheet](https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf)
 - [ESP 8266 / 32](https://www.espressif.com/en/products/modules)
   - https://github.com/esp-rs
   - https://mabez.dev/blog/posts/esp-rust-ecosystem/
@@ -93,6 +95,10 @@
   - https://github.com/bytebeamio/rumqtt
   - https://www.emqx.com/en/blog/how-to-use-mqtt-in-rust
 - devices
+  - ssd1306
+    - https://github.com/rp-rs/rp-hal/blob/main/boards/rp-pico/examples/pico_i2c_oled_display_ssd1306.rs
+    - https://docs.rs/ssd1306/latest/ssd1306/
+    - https://github.com/jamwaffles/ssd1306
   - ssd1327 (Waveshare 1.5inch OLED)
     - https://www.waveshare.com/wiki/1.5inch_OLED_Module
     - [Writing an embedded display driver in Rust](https://nitschinger.at/Writing-an-embedded-display-driver-in-Rust/)
