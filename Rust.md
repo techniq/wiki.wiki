@@ -110,6 +110,9 @@
   - https://github.com/NiklasEi/bevy_asset_loader
   - https://github.com/StarArawn/bevy_ecs_tilemap
   - https://github.com/Trouv/bevy_ecs_ldtk
+  - https://github.com/iyesgames/iyes_loopless
+    - https://github.com/bevyengine/rfcs/pull/45
+  - https://rapier.rs/
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
   - https://www.kenney.nl/assets
