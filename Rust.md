@@ -111,6 +111,7 @@
 - https://github.com/rustsec/rustsec
   - cargo-audit
 - https://github.com/RazrFalcon/cargo-bloat - Find out what takes most of the space in your executable
+- https://github.com/killercup/cargo-edit - Add `rm`, `upgrade`, and `set-version`
 
 ## Crates
 - [clap](https://crates.io/crates/clap) (command line argument parser)
