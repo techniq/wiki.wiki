@@ -108,8 +108,9 @@
 ## Games
 - https://bevyengine.org/
   - https://github.com/Trouv/bevy_ecs_ldtk
-- Tools
+- Tools / Assets
   - https://ldtk.io/ - 2d level editor
+  - https://www.kenney.nl/assets
 
 ## Cargo
 - https://github.com/rust-lang/rust-clippy - linter (built in)
