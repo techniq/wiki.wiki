@@ -107,6 +107,8 @@
 
 ## Games
 - https://bevyengine.org/
+  - https://github.com/NiklasEi/bevy_asset_loader
+  - https://github.com/StarArawn/bevy_ecs_tilemap
   - https://github.com/Trouv/bevy_ecs_ldtk
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
