@@ -5,7 +5,7 @@
 - https://github.com/rust-lang/rustlings/
 - [The Rust Performance Book](https://nnethercote.github.io/perf-book/)
 
-## Notes
+## Articles
 - [Rust Modules](https://imfeld.dev/notes/rust_modules)
 - [Rust Resources](https://imfeld.dev/notes/rust_resources)
 - [Rust Error Handling](https://imfeld.dev/notes/rust_error_handling)
@@ -30,6 +30,7 @@
   - https://matklad.github.io/2020/09/20/why-not-rust.html
   - https://kerkour.com/why-not-rust
   - [What a better Rust would look like](https://kerkour.com/what-a-better-rust-would-look-like)
+- https://www.rustadventure.dev/
 
 ## Web
 - [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
@@ -103,6 +104,12 @@
     - https://www.waveshare.com/wiki/1.5inch_OLED_Module
     - [Writing an embedded display driver in Rust](https://nitschinger.at/Writing-an-embedded-display-driver-in-Rust/)
     - https://github.com/daschl/ssd1327
+
+## Games
+- https://bevyengine.org/
+
+- Tools
+  - https://ldtk.io/ - 2d level editor
 
 ## Cargo
 - https://github.com/rust-lang/rust-clippy - linter (built in)
