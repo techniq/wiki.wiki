@@ -33,6 +33,9 @@
 - https://www.rustadventure.dev/
 - [Introduction to Rust generics [1/2]: Traits](https://kerkour.com/rust-generics-traits)
 - [Introduction to Rust generics [2/2]: Trait Objects (Static vs Dynamic dispatch)](https://kerkour.com/rust-generics-trait-objects)
+- [Bugs that the Rust compiler catches for you](https://kerkour.com/bugs-rust-compiler-helps-prevent)
+- [What a better Rust would look like](https://kerkour.com/what-a-better-rust-would-look-like)
+- [Rust's fearless concurrency in practice](https://kerkour.com/rust-fearless-concurrency)
 
 ## Web
 - [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
