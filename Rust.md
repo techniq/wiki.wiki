@@ -37,6 +37,7 @@
 - [What a better Rust would look like](https://kerkour.com/what-a-better-rust-would-look-like)
 - [Rust's fearless concurrency in practice](https://kerkour.com/rust-fearless-concurrency)
 - [Cross-compilation in Rust](https://kerkour.com/rust-cross-compilation)
+- [Functional Programming in Rust](https://kerkour.com/rust-functional-programming)
 
 ## Web
 - [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
