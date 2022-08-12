@@ -36,6 +36,7 @@
 - [Bugs that the Rust compiler catches for you](https://kerkour.com/bugs-rust-compiler-helps-prevent)
 - [What a better Rust would look like](https://kerkour.com/what-a-better-rust-would-look-like)
 - [Rust's fearless concurrency in practice](https://kerkour.com/rust-fearless-concurrency)
+- [Cross-compilation in Rust](https://kerkour.com/rust-cross-compilation)
 
 ## Web
 - [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
