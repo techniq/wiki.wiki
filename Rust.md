@@ -31,6 +31,7 @@
   - https://kerkour.com/why-not-rust
   - [What a better Rust would look like](https://kerkour.com/what-a-better-rust-would-look-like)
 - https://www.rustadventure.dev/
+- [Introduction to Rust generics [2/2]: Trait Objects (Static vs Dynamic dispatch)](https://kerkour.com/rust-generics-trait-objects)
 
 ## Web
 - [Which Rust web framework to choose in 2022 (with code examples)](https://kerkour.com/rust-web-framework-2022)
