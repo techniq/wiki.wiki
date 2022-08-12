@@ -8,8 +8,10 @@
 ## Articles
 - [Rust Modules](https://imfeld.dev/notes/rust_modules)
 - [Rust Resources](https://imfeld.dev/notes/rust_resources)
-- [Rust Error Handling](https://imfeld.dev/notes/rust_error_handling)
 - [Rust Macros](https://imfeld.dev/notes/rust_macros)
+- Error Handling
+  - [Rust Error Handling](https://imfeld.dev/notes/rust_error_handling)
+  - [The simplest guide to error handling in Rust](https://kerkour.com/rust-error-handling)
 - Binary size
   - [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
   - [Optimizing the size of your Rust binaries](https://kerkour.com/optimize-rust-binary-size)
@@ -23,7 +25,6 @@
   - [Async Rust: What is a runtime? Here is how tokio works under the hood](https://kerkour.com/rust-async-await-what-is-a-runtime)
 - [The 9 indispensable features to learn for the new Rust programmer](https://kerkour.com/indispensable-rust-features-to-learn)
 - [What is the difference between iter and into_iter?](https://stackoverflow.com/questions/34733811/what-is-the-difference-between-iter-and-into-iter)
-- [The simplest guide to error handling in Rust](https://kerkour.com/rust-error-handling)
 - [Bugs that the Rust compiler catches for you](https://kerkour.com/bugs-rust-compiler-helps-prevent)
 - [Testing and building your Rust project with GitHub Actions](https://kerkour.com/rust-github-actions-ci-cd)
 - Why not Rust
