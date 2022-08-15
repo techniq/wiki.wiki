@@ -118,20 +118,27 @@
 ## Games
 - https://bevyengine.org/
   - [Unofficial Bevy Cheat Book](https://bevy-cheatbook.github.io/)
+  - https://github.com/NiklasEi/bevy_game_template
+  - https://github.com/NiklasEi/bevy_kira_audio
   - https://github.com/NiklasEi/bevy_asset_loader
   - https://github.com/StarArawn/bevy_ecs_tilemap
   - https://github.com/Trouv/bevy_ecs_ldtk
   - https://github.com/iyesgames/iyes_loopless
     - https://github.com/bevyengine/rfcs/pull/45
   - https://rapier.rs/
-  - [Bevy Minesweeper](https://dev.to/qongzi/bevy-minesweeper-introduction-4l7f)
-  - https://github.com/NiklasEi/bevy_game_template
-  - [Making Games in Rust - Part 1 - Bevy and ECS](https://dev.to/sbelzile/rust-platformer-part-1-bevy-and-ecs-2pci)
-    - https://github.com/belzile/platformer
-  - [Creating a Snake Clone in Rust, with Bevy](https://mbuffett.com/posts/bevy-snake-tutorial/)
+  - https://github.com/jakobhellermann/bevy-inspector-egui
+  - Tutorials
+    - [Bevy Minesweeper](https://dev.to/qongzi/bevy-minesweeper-introduction-4l7f)
+    - [Making Games in Rust - Part 1 - Bevy and ECS](https://dev.to/sbelzile/rust-platformer-part-1-bevy-and-ecs-2pci)
+      - https://github.com/belzile/platformer
+    - [Creating a Snake Clone in Rust, with Bevy](https://mbuffett.com/posts/bevy-snake-tutorial/)
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
   - https://www.kenney.nl/assets
+  - https://itch.io/game-assets
+  - https://game-icons.net/
+    - https://cheekyinkling.itch.io/shikashis-fantasy-icons-pack
+  - https://freesound.org/browse/
 
 ## Cargo
 - https://github.com/rust-lang/rust-clippy - linter (built in)
