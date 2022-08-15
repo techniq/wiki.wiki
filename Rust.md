@@ -132,6 +132,7 @@
     - [Making Games in Rust - Part 1 - Bevy and ECS](https://dev.to/sbelzile/rust-platformer-part-1-bevy-and-ecs-2pci)
       - https://github.com/belzile/platformer
     - [Creating a Snake Clone in Rust, with Bevy](https://mbuffett.com/posts/bevy-snake-tutorial/)
+    - [How to supercharge your web with 3D capabilities by using Rust and Bevy](https://www.barrage.net/blog/technology/how-to-supercharge-your-web-with-3d-capabilities-by)
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
   - https://www.kenney.nl/assets
