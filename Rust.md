@@ -124,6 +124,7 @@
   - https://rapier.rs/
   - [Bevy Minesweeper](https://dev.to/qongzi/bevy-minesweeper-introduction-4l7f)
   - https://github.com/NiklasEi/bevy_game_template
+  - [Making Games in Rust - Part 1 - Bevy and ECS](https://dev.to/sbelzile/rust-platformer-part-1-bevy-and-ecs-2pci)
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
   - https://www.kenney.nl/assets
