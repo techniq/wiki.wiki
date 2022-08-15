@@ -115,6 +115,7 @@
 
 ## Games
 - https://bevyengine.org/
+  - [Unofficial Bevy Cheat Book](https://bevy-cheatbook.github.io/)
   - https://github.com/NiklasEi/bevy_asset_loader
   - https://github.com/StarArawn/bevy_ecs_tilemap
   - https://github.com/Trouv/bevy_ecs_ldtk
@@ -122,6 +123,7 @@
     - https://github.com/bevyengine/rfcs/pull/45
   - https://rapier.rs/
   - [Bevy Minesweeper](https://dev.to/qongzi/bevy-minesweeper-introduction-4l7f)
+  - https://github.com/NiklasEi/bevy_game_template
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
   - https://www.kenney.nl/assets
