@@ -121,6 +121,7 @@
   - https://github.com/iyesgames/iyes_loopless
     - https://github.com/bevyengine/rfcs/pull/45
   - https://rapier.rs/
+  - [Bevy Minesweeper](https://dev.to/qongzi/bevy-minesweeper-introduction-4l7f)
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
   - https://www.kenney.nl/assets
