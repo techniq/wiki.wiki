@@ -139,6 +139,7 @@
   - https://game-icons.net/
     - https://cheekyinkling.itch.io/shikashis-fantasy-icons-pack
   - https://freesound.org/browse/
+  - https://opengameart.org/
 
 ## Cargo
 - https://github.com/rust-lang/rust-clippy - linter (built in)
