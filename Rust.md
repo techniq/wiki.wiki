@@ -65,6 +65,8 @@
 ## Embedded / IoT
 - [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
 - [A Freestanding Rust Binary](https://os.phil-opp.com/freestanding-rust-binary/)
+- Articles
+  - [Run Rust on your embedded device from VSCode in one click](https://ferrous-systems.com/blog/run-rust-on-your-embedded-device-from-vscode/)
 - ATmega328p
   - [The AVR-Rust Guidebook](https://book.avr-rust.com/)
   - [Compiling Rust for the Arduino Nano Every](https://snowgoons.ro/posts/2020-11-11-compiling-rust-for-arduino-nano-every-part-one/)
@@ -118,6 +120,7 @@
     - https://github.com/daschl/ssd1327
 - Useful crates
   - defmt
+    - https://defmt.ferrous-systems.com/
     - https://ferrous-systems.com/blog/defmt/
   - probe-run
     - https://ferrous-systems.com/blog/probe-run/
@@ -157,6 +160,9 @@
   - cargo-audit
 - https://github.com/RazrFalcon/cargo-bloat - Find out what takes most of the space in your executable
 - https://github.com/killercup/cargo-edit - Add `rm`, `upgrade`, and `set-version`
+- https://crates.io/crates/cargo-binutils
+  - `cargo size`
+- https://crates.io/crates/cargo-bloat
 
 ## Crates
 - [clap](https://crates.io/crates/clap) (command line argument parser)
