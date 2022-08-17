@@ -15,6 +15,7 @@
 - Binary size
   - [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
   - [Optimizing the size of your Rust binaries](https://kerkour.com/optimize-rust-binary-size)
+  - https://ferrous-systems.com/blog/defmt/#binary-size
 - [Collection macros](https://stackoverflow.com/questions/27582739/how-do-i-create-a-hashmap-literal)
 - Lifecycle
   - [Smart pointers: The secret to write clean Rust code](https://kerkour.com/rust-avoid-lifetimes)
