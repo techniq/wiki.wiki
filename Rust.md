@@ -152,6 +152,7 @@
   - https://freesound.org/browse/
   - https://opengameart.org/
   - https://jfxr.frozenfractal.com/
+  - https://mixkit.co/free-sound-effects/
 
 ## Cargo
 - https://github.com/rust-lang/rust-clippy - linter (built in)
