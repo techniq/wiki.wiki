@@ -98,6 +98,7 @@
   - https://github.com/stm32-rs/stm32-rs
 - nRF52840
   - [Getting Started with the nRF52840 in Rust](https://nitschinger.at/Getting-Started-with-the-nRF52840-in-Rust/)
+  - https://github.com/nrf-rs/nrf-hal
 - MQTT
   - https://github.com/eclipse/paho.mqtt.rust
   - https://docs.rs/paho-mqtt/latest/paho_mqtt/
@@ -115,6 +116,11 @@
     - https://www.waveshare.com/wiki/1.5inch_OLED_Module
     - [Writing an embedded display driver in Rust](https://nitschinger.at/Writing-an-embedded-display-driver-in-Rust/)
     - https://github.com/daschl/ssd1327
+- Useful crates
+  - defmt
+    - https://ferrous-systems.com/blog/defmt/
+  - probe-run
+    - https://ferrous-systems.com/blog/probe-run/
 
 ## Games
 - https://bevyengine.org/
