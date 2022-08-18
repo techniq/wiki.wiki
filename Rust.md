@@ -143,6 +143,12 @@
       - https://github.com/belzile/platformer
     - [Creating a Snake Clone in Rust, with Bevy](https://mbuffett.com/posts/bevy-snake-tutorial/)
     - [How to supercharge your web with 3D capabilities by using Rust and Bevy](https://www.barrage.net/blog/technology/how-to-supercharge-your-web-with-3d-capabilities-by)
+  - Examples
+    - https://github.com/rust-adventure/2048
+    - https://github.com/rust-adventure/bevy-snake
+    - https://github.com/rust-adventure/bevy-examples
+    - https://github.com/rust-adventure/block-breaker
+    - https://github.com/rust-adventure/2d-platformer-sandbox-youtube-series
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
   - https://www.kenney.nl/assets
