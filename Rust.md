@@ -151,6 +151,7 @@
     - https://github.com/rust-adventure/2d-platformer-sandbox-youtube-series
 - Tools / Assets
   - https://ldtk.io/ - 2d level editor
+  - https://gmtk.itch.io/platformer-toolkit
   - https://www.kenney.nl/assets
   - https://itch.io/game-assets
   - https://game-icons.net/
