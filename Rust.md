@@ -5,6 +5,7 @@
 - https://github.com/rust-lang/rustlings/
   - [Rustlings 5.0.0 - Part 1/2 - Rust Programming Exercises](https://www.youtube.com/watch?v=aVZf2-QXbwE&t=67s)
   - [Rustlings 5.0.0 - Part 2/2 - Rust Programming Exercises](https://www.youtube.com/watch?v=yqfr2jVsLOg)
+  - [Learning Rust by Working Through the Rustlings Exercises](https://egghead.io/courses/learning-rust-by-solving-the-rustlings-exercises-a722)
 - [The Rust Performance Book](https://nnethercote.github.io/perf-book/)
 
 ## Articles
