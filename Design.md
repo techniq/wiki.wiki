@@ -139,6 +139,7 @@
 - https://open-ui.org/
 - https://ionicframework.com/docs/components
 - https://flowbite.com/#components
+- https://www.skeleton.dev/
 
 ## Animations
 - Tailwind
