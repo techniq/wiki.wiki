@@ -94,6 +94,7 @@
 
 
 ## Components
+- https://component.gallery/
 - Tailwind
   - https://tailwindui.com/components
   - https://www.vechaiui.com
