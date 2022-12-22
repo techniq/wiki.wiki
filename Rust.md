@@ -2,7 +2,8 @@
 - [The Rust Programming Language book](https://doc.rust-lang.org/book/)
 - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
 - [Rust Cookbook](https://rust-lang-nursery.github.io/rust-cookbook/)
-- https://github.com/rust-lang/rustlings/
+- [Rustlings](https://github.com/rust-lang/rustlings/)
+  - [Learn Rust with Rustlings 5.2.1](https://www.youtube.com/watch?v=G3Vr-yswlaU)
   - [Rustlings 5.0.0 - Part 1/2 - Rust Programming Exercises](https://www.youtube.com/watch?v=aVZf2-QXbwE&t=67s)
   - [Rustlings 5.0.0 - Part 2/2 - Rust Programming Exercises](https://www.youtube.com/watch?v=yqfr2jVsLOg)
   - [Learning Rust by Working Through the Rustlings Exercises](https://egghead.io/courses/learning-rust-by-solving-the-rustlings-exercises-a722)
