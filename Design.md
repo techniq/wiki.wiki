@@ -97,6 +97,7 @@
 - https://component.gallery/
 - Tailwind
   - https://tailwindui.com/components
+  - https://preline.co/
   - https://www.vechaiui.com
   - https://razorui.com/
   - https://tailwindcomponents.com/
