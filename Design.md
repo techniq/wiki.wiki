@@ -142,6 +142,7 @@
 - https://ionicframework.com/docs/components
 - https://flowbite.com/#components
 - https://www.skeleton.dev/
+- https://ui.mantine.dev/
 
 ## Animations
 - Tailwind
