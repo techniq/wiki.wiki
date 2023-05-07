@@ -143,6 +143,7 @@
 - https://flowbite.com/#components
 - https://www.skeleton.dev/
 - https://ui.mantine.dev/
+- https://www.radix-svelte.com/
 
 ## Animations
 - Tailwind
