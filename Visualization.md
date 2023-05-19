@@ -98,6 +98,37 @@
 - https://www.kaggle.com/datasets/crawford/80-cereals
 - https://vincentarelbundock.github.io/Rdatasets/articles/data.html
 
+#### Geo
+- https://observablehq.com/@observablehq/us-geographic-data
+- [vega-datasets](https://github.com/vega/vega-datasets)
+- https://www.zillow.com/research/data/
+- https://github.com/mhkeller/layercake/tree/main/src/_data
+- Cartographic Boundary Files
+  - [Diagram](https://www2.census.gov/geo/pdfs/reference/geodiagram.pdf)
+  - https://www.census.gov/geographies/mapping-files.html
+  - https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html
+  - https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
+  - https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html
+  - https://github.com/topojson/us-atlas/blob/master/prepublish 
+  - https://mapshaper.org/
+  - [How to turn your data into TopoJSON for mapping with D3](https://github.com/jsoma/d3-topojson-data-guide/blob/master/README.md)
+  - https://www.baruch.cuny.edu/confluence/display/geoportal/ESRI+USA+Data
+  - https://github.com/gweissman86/three_digit_zips
+  - https://www.statsilk.com/maps/convert-esri-shapefile-map-geojson-format
+  - Hospital Referral Region (HRR)
+    - https://observablehq.com/@flixpar/region-selection-choropleth
+    - https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-geographic-comparisons/medicare-geographic-variation-by-hospital-referral-region
+    - https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-geographic-comparisons
+  - School districts
+    - https://nces.ed.gov/programs/edge/Geographic/DistrictBoundaries
+    - https://nces.ed.gov/programs/edge/geographic/schoollocations
+    - https://www.census.gov/programs-surveys/sdrp/updates/school-district-boundaries.html
+- [The World Bank](https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries)
+- [ArcGIS Hub](https://hub.arcgis.com/search?collection=Dataset)
+- https://simplemaps.com/data/world-cities
+- https://observablehq.com/@visionscarto/geo
+- https://observablehq.com/@mbostock/ancestry-by-u-s-county
+
 ### Color
 - [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
 - https://carto.com/carto-colors/
