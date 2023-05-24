@@ -1,0 +1,12 @@
+- Web app manifest
+  - articles
+    - https://developer.mozilla.org/en-US/docs/Web/Manifest
+    - https://web.dev/add-manifest/
+    - [Safari Web Content Guide - Configuring Web Applications](https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html)
+  - [theme_color](https://developer.mozilla.org/en-US/docs/Web/Manifest/theme_color)
+    - `Safari on iOS` supports as of `15`, but [using](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta/name/theme-color) the `<meta name="theme-color" content="#4285f4" />` seems to work better in practice
+  - [icons](https://developer.mozilla.org/en-US/docs/Web/Manifest/icons)
+    - `Safari on iOS` supports as of [15.4](https://webkit.org/blog/12445/new-webkit-features-in-safari-15-4/#web-apps) as long as you omit `purpose` or set `"purpose": "any"`.  Will still prefer `<link rel="apple-touch-icon" href="/custom_icon.png">` if set
+  - Safe area
+    - Set `<meta name="viewport" content="viewport-fit=cover" />`
+    - [Read](https://developer.mozilla.org/en-US/docs/Web/CSS/env) via `env(safe-area-inset-bottom)`, etc
