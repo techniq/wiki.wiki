@@ -144,6 +144,8 @@
 - https://www.skeleton.dev/
 - https://ui.mantine.dev/
 - https://www.radix-svelte.com/
+- https://ui.shadcn.com/
+  - https://www.shadcn-svelte.com/
 
 ## Animations
 - Tailwind
