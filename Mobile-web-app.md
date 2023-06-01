@@ -12,6 +12,7 @@
   - Safe area
     - Set `<meta name="viewport" content="viewport-fit=cover" />`
     - [Read](https://developer.mozilla.org/en-US/docs/Web/CSS/env) via `env(safe-area-inset-bottom)`, etc
+  - [<head> properties](https://gist.github.com/hal0gen/5852bd9db240c477f20c)
 
 ## Disable zooming when focusing inputs
 ```html
@@ -68,7 +69,7 @@ Use
 or using tailwind
 
 `tailwind.config.cjs`
-```json
+```js
 {
   future: {
     hoverOnlyWhenSupported: true
