@@ -146,6 +146,7 @@
 - https://www.radix-svelte.com/
 - https://ui.shadcn.com/
   - https://www.shadcn-svelte.com/
+- https://grail-ui.vercel.app/
 
 ## Animations
 - Tailwind
