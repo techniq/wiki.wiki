@@ -1,4 +1,4 @@
-- Web app manifest
+## Web app manifest
   - articles
     - https://developer.mozilla.org/en-US/docs/Web/Manifest
     - https://web.dev/add-manifest/
@@ -13,6 +13,25 @@
     - Set `<meta name="viewport" content="viewport-fit=cover" />`
     - [Read](https://developer.mozilla.org/en-US/docs/Web/CSS/env) via `env(safe-area-inset-bottom)`, etc
 
+## Disable zooming when focusing inputs
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+```
+
+## Disable touch zooming
+```css
+body {
+  touch-action: pan-x pan-y;
+}
+```
+
+## Remove flash of gray on tap
+```css
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+```
+
 ## Detect if app is running standalone
 ```js
 isInWebAppiOS = (window.navigator.standalone === true);
@@ -21,3 +40,34 @@ isInWebAppChrome = (window.matchMedia('(display-mode: standalone)').matches);
 - https://stackoverflow.com/questions/21125337/how-to-detect-if-web-app-running-standalone-on-chrome-mobile
 - https://developer.mozilla.org/en-US/docs/Web/CSS/@media/display-mode
 - https://developer.mozilla.org/en-US/docs/Web/API/Navigator
+
+## Remove hover on mobile
+
+Instead of
+```css
+button:hover {
+  background-color: red;
+}
+```
+
+Use
+```css
+@media (hover: hover) and (pointer: fine) {
+  button:hover {
+    background-color: red;
+  }
+}
+```
+
+or using tailwind
+
+`tailwind.config.cjs`
+```json
+{
+  future: {
+    hoverOnlyWhenSupported: true
+  }
+}
+```
+- https://css-tricks.com/solving-sticky-hover-states-with-media-hover-hover/
+- https://github.com/tailwindlabs/tailwindcss/pull/8394
