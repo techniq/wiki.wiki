@@ -12,3 +12,12 @@
   - Safe area
     - Set `<meta name="viewport" content="viewport-fit=cover" />`
     - [Read](https://developer.mozilla.org/en-US/docs/Web/CSS/env) via `env(safe-area-inset-bottom)`, etc
+
+## Detect if app is running standalone
+```js
+isInWebAppiOS = (window.navigator.standalone === true);
+isInWebAppChrome = (window.matchMedia('(display-mode: standalone)').matches);
+```
+- https://stackoverflow.com/questions/21125337/how-to-detect-if-web-app-running-standalone-on-chrome-mobile
+- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/display-mode
+- https://developer.mozilla.org/en-US/docs/Web/API/Navigator
