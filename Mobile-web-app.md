@@ -18,6 +18,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
 ```
 
+## Fix "Untitled" in iOS back button
+(untested)
+```html
+<meta name="apple-mobile-web-app-title" content="This Is My Web App">
+```
+
 ## Disable touch zooming
 ```css
 body {
@@ -71,3 +77,4 @@ or using tailwind
 ```
 - https://css-tricks.com/solving-sticky-hover-states-with-media-hover-hover/
 - https://github.com/tailwindlabs/tailwindcss/pull/8394
+
