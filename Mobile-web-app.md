@@ -9,15 +9,22 @@
     - `Safari on iOS` supports as of [15.4](https://webkit.org/blog/12445/new-webkit-features-in-safari-15-4/#web-apps) as long as you omit `purpose` or set `"purpose": "any"`.  Will still prefer `<link rel="apple-touch-icon" href="/custom_icon.png">` if set
       - Recommended as `180x180` or `192x192`
     - Chrome [recommends](https://web.dev/add-manifest/#icons) `192x192` and `512x512`, as well as an SVG
-  - Safe area
-    - Set `<meta name="viewport" content="viewport-fit=cover" />`
-    - [Read](https://developer.mozilla.org/en-US/docs/Web/CSS/env) via `env(safe-area-inset-bottom)`, etc
-  - [<head> properties](https://gist.github.com/hal0gen/5852bd9db240c477f20c)
 
 ## Disable zooming when focusing inputs
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
 ```
+
+## Safe area
+```html
+`<meta name="viewport" content="viewport-fit=cover" />`
+```
+```css
+div {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+```
+- https://github.com/mvllow/tailwindcss-safe-area
 
 ## Fix "Untitled" in iOS back button
 (untested)
@@ -79,3 +86,29 @@ or using tailwind
 - https://css-tricks.com/solving-sticky-hover-states-with-media-hover-hover/
 - https://github.com/tailwindlabs/tailwindcss/pull/8394
 
+
+## Additional head properties
+```html
+<!-- Allow web app to be run in full-screen mode - iOS. -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<!-- Allow web app to be run in full-screen mode - Android. -->
+<meta name="mobile-web-app-capable" content="yes">
+
+<!-- Make the app title different than the page title - iOS. -->
+<meta name="apple-mobile-web-app-title" content="Mobile web app title">
+
+<!-- Configure the status bar - iOS. -->
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+<!-- Disable automatic phone number detection. -->
+<meta name="format-detection" content="telephone=no">
+
+<!-- Android dock color -->
+<meta name="theme-color" content="#fff">
+
+<!-- Windows dock color -->
+<meta name="msapplication-TileColor" content="#fff">
+```
+
+- https://gist.github.com/hal0gen/5852bd9db240c477f20c
