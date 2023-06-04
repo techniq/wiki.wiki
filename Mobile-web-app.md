@@ -9,6 +9,7 @@
     - `Safari on iOS` supports as of [15.4](https://webkit.org/blog/12445/new-webkit-features-in-safari-15-4/#web-apps) as long as you omit `purpose` or set `"purpose": "any"`.  Will still prefer `<link rel="apple-touch-icon" href="/custom_icon.png">` if set
       - Recommended as `180x180` or `192x192`
     - Chrome [recommends](https://web.dev/add-manifest/#icons) `192x192` and `512x512`, as well as an SVG
+    - https://www.pwabuilder.com/imageGenerator
 
 ## Disable zooming when focusing inputs
 ```html
@@ -114,3 +115,6 @@ or using tailwind
 ```
 
 - https://gist.github.com/hal0gen/5852bd9db240c477f20c
+
+## Resources
+- https://www.pwabuilder.com
