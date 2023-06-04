@@ -118,3 +118,4 @@ or using tailwind
 
 ## Resources
 - https://www.pwabuilder.com
+- https://tomitm.github.io/appmanifest/
