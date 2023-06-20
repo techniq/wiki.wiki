@@ -50,10 +50,28 @@ body {
 ```
 
 ## Detect if app is running standalone
+### Javascript
 ```js
 isInWebAppiOS = (window.navigator.standalone === true);
 isInWebAppChrome = (window.matchMedia('(display-mode: standalone)').matches);
 ```
+
+### CSS
+```css
+@media all and (display-mode: standalone) {
+  body {
+    border: 5px solid black;
+  }
+}
+```
+
+
+### Tailwind
+
+```html
+<div class="[@media(display-mode:standalone)]:block" />
+```
+
 - https://stackoverflow.com/questions/21125337/how-to-detect-if-web-app-running-standalone-on-chrome-mobile
 - https://developer.mozilla.org/en-US/docs/Web/CSS/@media/display-mode
 - https://developer.mozilla.org/en-US/docs/Web/API/Navigator
