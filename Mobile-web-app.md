@@ -10,6 +10,7 @@
       - Recommended as `180x180` or `192x192`
     - Chrome [recommends](https://web.dev/add-manifest/#icons) `192x192` and `512x512`, as well as an SVG
     - https://www.pwabuilder.com/imageGenerator
+    - [How to Favicon in 2021](https://www.leereamsnyder.com/blog/favicons-in-2021)
 
 ## Disable zooming when focusing inputs
 ```html
