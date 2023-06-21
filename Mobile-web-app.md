@@ -21,7 +21,7 @@
 
 ## Safe area
 ```html
-`<meta name="viewport" content="viewport-fit=cover" />`
+<meta name="viewport" content="viewport-fit=cover" />
 ```
 ```css
 div {
