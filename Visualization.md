@@ -97,6 +97,7 @@
 - https://observablehq.com/@randomfractals/data-table-viewer
 - https://www.kaggle.com/datasets/crawford/80-cereals
 - https://vincentarelbundock.github.io/Rdatasets/articles/data.html
+- https://data.giss.nasa.gov/
 
 #### Geo
 - https://observablehq.com/@observablehq/us-geographic-data
