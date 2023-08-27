@@ -62,6 +62,7 @@
 - https://leonardocolor.io/#
 - https://fffuel.co/
 - https://realtimecolors.com/
+- https://www.tints.dev/
 
 ## Icons
 - https://materialdesignicons.com/
