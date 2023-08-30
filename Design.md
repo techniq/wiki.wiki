@@ -5,6 +5,32 @@
 - [Design Systems - Perspectives from pros](https://www.designsystems.com/sections/getting-started/)
   - [Space, Grids, and Layouts](https://www.designsystems.com/space-grids-and-layouts/)
 
+## Color
+- [Material Design - Color](https://material.io/guidelines/style/color.html)
+- [My struggle with colors, part II](https://uxdesign.cc/my-struggle-with-colors-part-ii-ed71bff6302a)
+- https://color.adobe.com/create/color-wheel/
+- https://coolors.co/
+- http://paletton.com/
+- [Viz Palette](https://projects.susielu.com/viz-palette)
+- [Chroma.js Color Scale Helper](https://gka.github.io/palettes/)
+- [Gradient steps](https://codepen.io/jasesmith/pen/rZmKQG)
+- [Random color harmonies](https://codepen.io/meodai/pen/RerqjG)
+- https://grayscale.design/
+- https://colormixer.web.app/
+- Tailwind
+  - https://tailwind.ink/
+  - https://javisperez.github.io/tailwindcolorshades/
+  - https://gradient-designer.csspost.com/
+  - https://hypercolor.dev/
+  - https://tailwindcomponents.com/gradient-generator/
+- https://palette.rocks/
+- https://colorhunt.co/
+- https://learnui.design/tools/data-color-picker.html
+- https://leonardocolor.io/#
+- https://fffuel.co/
+- https://realtimecolors.com/
+- https://www.tints.dev/
+
 ## Fonts
 - [Canva’s Ultimate Guide to Font Pairing](https://designschool.canva.com/blog/the-ultimate-guide-to-font-pairing/)
 - Tailwind
@@ -35,34 +61,6 @@
 - https://shapes.framer.website/
 - https://getillustrations.com/illustration-packs/freebie
 - https://fffuel.co/nnneon/
-
-## Color
-- [Material Design - Color](https://material.io/guidelines/style/color.html)
-- [My struggle with colors, part II](https://uxdesign.cc/my-struggle-with-colors-part-ii-ed71bff6302a)
-
-### Tools
-- https://color.adobe.com/create/color-wheel/
-- https://coolors.co/
-- http://paletton.com/
-- [Viz Palette](https://projects.susielu.com/viz-palette)
-- [Chroma.js Color Scale Helper](https://gka.github.io/palettes/)
-- [Gradient steps](https://codepen.io/jasesmith/pen/rZmKQG)
-- [Random color harmonies](https://codepen.io/meodai/pen/RerqjG)
-- https://grayscale.design/
-- https://colormixer.web.app/
-- Tailwind
-  - https://tailwind.ink/
-  - https://javisperez.github.io/tailwindcolorshades/
-  - https://gradient-designer.csspost.com/
-  - https://hypercolor.dev/
-  - https://tailwindcomponents.com/gradient-generator/
-- https://palette.rocks/
-- https://colorhunt.co/
-- https://learnui.design/tools/data-color-picker.html
-- https://leonardocolor.io/#
-- https://fffuel.co/
-- https://realtimecolors.com/
-- https://www.tints.dev/
 
 ## Icons
 - https://materialdesignicons.com/
