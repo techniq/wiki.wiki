@@ -30,6 +30,7 @@
 - https://fffuel.co/
 - https://realtimecolors.com/
 - https://www.tints.dev/
+- https://m2.material.io/inline-tools/color/
 
 ## Fonts
 - [Canva’s Ultimate Guide to Font Pairing](https://designschool.canva.com/blog/the-ultimate-guide-to-font-pairing/)
