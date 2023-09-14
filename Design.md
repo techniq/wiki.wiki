@@ -149,6 +149,7 @@
   - https://www.shadcn-svelte.com/
 - https://grail-ui.vercel.app/
 - https://atlassian.design/components
+- https://peopleplus-components.pages.dev/
 
 ## Animations
 - Tailwind
