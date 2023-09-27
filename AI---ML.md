@@ -1,7 +1,7 @@
 
 
 ## Text to speach
-- XTTS - Good voices, supports cloning
+- [XTTS](https://huggingface.co/coqui/XTTS-v1) - Good voices, supports cloning
 
 
 ## Sources
