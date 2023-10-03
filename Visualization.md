@@ -1,5 +1,6 @@
 ## Articles
 - https://www.d3indepth.com/
+- [Introducing d3-scale](https://medium.com/@mbostock/introducing-d3-scale-61980c51545f)
 - http://flowingdata.com/
 - [Data Visualization 101](https://medium.com/@simranj3/data-visualization-101-5be767ad92b0)
 - [Data Visualization 101: How to Choose the Right Chart or Graph for Your Data](https://blog.hubspot.com/marketing/data-visualization-choosing-chart)
