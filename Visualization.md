@@ -15,6 +15,7 @@
   - [Interactive Charts with D3.js](https://2019.wattenberger.com/blog/d3-interactive-charts)
   - [How to learn D3.js](https://2019.wattenberger.com/blog/d3)
   - [React + D3.JS](https://2019.wattenberger.com/blog/react-and-d3)
+  - [Fullstack D3 videos](https://www.newline.co/fullstack-d3)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
