@@ -11,6 +11,10 @@
 - [Chart Types](https://help.worldapp.com/display/FHC/Chart+Types)
 - [Stacked Area Graphs Are Not Your Friend](https://everydayanalytics.ca/2014/08/stacked-area-graphs-are-not-your-friend.html)
   - https://leeoniya.github.io/uPlot/demos/stacked-series.html
+- Amelia Wattenberger
+  - [Interactive Charts with D3.js](https://2019.wattenberger.com/blog/d3-interactive-charts)
+  - [How to learn D3.js](https://2019.wattenberger.com/blog/d3)
+  - [React + D3.JS](https://2019.wattenberger.com/blog/react-and-d3)
 
 ### Tips
 - [Useless Data Comparisons](http://flowingdata.com/2017/08/15/useless-points-of-comparison/)
