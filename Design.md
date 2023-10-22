@@ -158,6 +158,7 @@
   - https://tail-animista.vercel.app
   - https://updrafts.app/
   - https://maizzle.com/
+  - https://animation.ibelick.com/
 
 ## Layouts
 - Tailwind
