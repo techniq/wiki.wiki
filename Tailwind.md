@@ -8,25 +8,6 @@
 </div>
 ```
 
-## `scrollbar-none` util
-
-```js
-const plugin = require('tailwindcss/plugin');
-
-plugin(function ({ addUtilities }) {
-  // Hide scrollbar
-  addUtilities({
-    '.scrollbar-none': {
-      '-ms-overflow-style': 'none',
-      'scrollbar-width': 'none',
-      '&::-webkit-scrollbar': {
-        display: 'none',
-      },
-    },
-  });
-});
-```
-
 ## Convenient grid using [RAM](https://web.dev/patterns/layout/repeat-auto-minmax) (repeat, auto, minmax)
 
 ```js
@@ -75,4 +56,23 @@ plugin(function ({ addBase, theme }) {
     ':root': extractColorVars(theme('colors')),
   });
 })
+```
+
+## `scrollbar-none` util
+
+```js
+const plugin = require('tailwindcss/plugin');
+
+plugin(function ({ addUtilities }) {
+  // Hide scrollbar
+  addUtilities({
+    '.scrollbar-none': {
+      '-ms-overflow-style': 'none',
+      'scrollbar-width': 'none',
+      '&::-webkit-scrollbar': {
+        display: 'none',
+      },
+    },
+  });
+});
 ```
