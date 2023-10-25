@@ -48,7 +48,13 @@ plugin(function ({ addComponents }) {
 });
 ```
 
-## Expose color palette as CSS variables (--color-{HUE}-{SHADE})
+## Reference theme color as css variable
+
+```html
+<div class="[--color:theme(colors.red.500)]" />
+```
+
+## Expose theme color palette as CSS variables (--color-{HUE}-{SHADE})
 
 ```js
 plugin(function ({ addBase, theme }) {
