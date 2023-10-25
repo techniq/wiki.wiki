@@ -138,3 +138,4 @@ or using tailwind
 ## Resources
 - https://www.pwabuilder.com
 - https://tomitm.github.io/appmanifest/
+- [How To Prevent Scrolling The Page On iOS Safari 15](https://pqina.nl/blog/how-to-prevent-scrolling-the-page-on-ios-safari/)
