@@ -7,6 +7,15 @@
   <div />
 </div>
 ```
+or
+```html
+<div class="grid place-items-center [&>*]:[grid-area:1/1]">
+  <div />
+  <div />
+  <div />
+</div>
+```
+See also: `grid-stack` in [Svelte UX](https://github.com/techniq/svelte-ux/blob/master/src/lib/plugins/tailwind.cjs)
 
 ## Convenient grid using [RAM](https://web.dev/patterns/layout/repeat-auto-minmax) (repeat, auto, minmax)
 
