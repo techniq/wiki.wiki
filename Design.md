@@ -186,3 +186,4 @@
 - https://www.hudsandguis.com/
 - [Ultimate list of curated design inspiration websites](https://www.julienthibeaut.xyz/blog/ultimate-list-of-curated-design-inspiration-websites)
 - https://minimal.gallery/
+- https://github.com/swyxio/spark-joy
