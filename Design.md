@@ -84,6 +84,7 @@
 - https://css.gg/
 - https://lucide.dev/
 - https://tabler-icons.io/i/
+- https://simpleicons.org/
 
 ### Templates
 - [iOS app icon template for Affinity Designer](https://stevenwestmoreland.com/2017/07/ios-app-icon-template-for-affinity-designer.html)
