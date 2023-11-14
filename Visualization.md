@@ -154,6 +154,7 @@
 - https://learnui.design/tools/data-color-picker.html#palette
 - [How to pick the least wrong colors](https://matthewstrom.com/writing/how-to-pick-the-least-wrong-colors/)
 - https://colorbrewer2.org/#type=diverging&scheme=RdYlGn&n=5
+- https://observablehq.com/@neocartocnrs/dicopal-library
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
