@@ -37,6 +37,7 @@
   - [OKLCH in CSS: why we moved from RGB and HSL](https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl)
   - https://observablehq.com/@fil/oklab-color-space
   - https://culorijs.org/
+  - Daisy UI default as of [4.0](https://daisyui.com/docs/changelog/#400-2023-11-12)
 
 ## Fonts
 - [Canva’s Ultimate Guide to Font Pairing](https://designschool.canva.com/blog/the-ultimate-guide-to-font-pairing/)
