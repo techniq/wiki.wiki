@@ -22,6 +22,8 @@
 - [Introduction to GeoJSON](https://imfeld.dev/writing/introduction_to_geojson)
 - [Loading Geographic Data in a Format You Can Actually Use](https://imfeld.dev/writing/loading_geographic_data_in_a_format_you_can_actually_use)
 - [Administrative and Statistical Regions in Geospatial Analysis](https://imfeld.dev/writing/administrative_and_statistical_regions_in_geospatial_analysis)
+- [Hands-On Data Visualization](https://handsondataviz.org/)
+  - [Chapter 13 Transform Your Map Data](https://handsondataviz.org/transform.html)
 
 
 ## Datasets
