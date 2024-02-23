@@ -66,3 +66,22 @@
 - https://www.geonames.org/
   - https://download.geonames.org/export/dump/
   - https://www.npmjs.com/package/cities-with-1000
+- [ ] [Zip codes](https://observablehq.com/@pbogden/zip-codes)
+  - https://pbogden.github.io/single/data/zips.json
+  - [[USA ZIP Code Boundaries](https://www.arcgis.com/home/item.html?id=d6f7ee6129e241cc9b6f75978e47128b#)](https://www.arcgis.com/home/item.html?id=d6f7ee6129e241cc9b6f75978e47128b)
+
+### Boundaries
+- Country
+- Region
+- State
+- County
+- Zip code
+  - [USA ZIP Code Boundaries](https://www.arcgis.com/home/item.html?id=d6f7ee6129e241cc9b6f75978e47128b#)
+  - https://simple.wikipedia.org/wiki/List_of_ZIP_Code_prefixes
+  - https://faq.usps.com/s/article/ZIP-Code-The-Basics
+  - https://en.wikipedia.org/wiki/ZIP_Code
+- [Core-Based Statistical Area (Metro area)](https://www.census.gov/geographies/reference-files/time-series/demo/metro-micro/delineation-files.html)
+  - [example](https://observablehq.com/@swoloszynski/us-metro-areas-topology)
+  - [example 2](https://observablehq.com/d/3f1f9c36deecc03b)
+- [Hospital Referral Region (HRR)](https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-geographic-comparisons/medicare-geographic-variation-by-hospital-referral-region)
+    - [example](https://observablehq.com/@flixpar/region-selection-choropleth)
