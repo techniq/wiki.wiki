@@ -15,6 +15,9 @@
 - KML
   - Google Earth / Maps
 
+### Convert
+- https://mapshaper.org/
+
 ## Articles
 - [Introduction to GeoJSON](https://imfeld.dev/writing/introduction_to_geojson)
 - [Loading Geographic Data in a Format You Can Actually Use](https://imfeld.dev/writing/loading_geographic_data_in_a_format_you_can_actually_use)
