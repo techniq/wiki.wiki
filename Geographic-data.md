@@ -7,17 +7,20 @@
   - [Spec](https://github.com/topojson/topojson-specification)
   - Sources
     - [U.S. Atlas TopoJSON](https://github.com/topojson/us-atlas) ([jsdelivr example](https://cdn.jsdelivr.net/npm/us-atlas@3/counties-albers-10m.json)) converted from [Census Bureau’s](http://www.census.gov/)[cartographic boundary shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html) (2017 edition).  Unprojected and albers projected
-- [Shapefiles](https://en.wikipedia.org/wiki/Shapefile)
+- [Shapefiles](https://en.wikipedia.org/wiki/Shapefile) (SHP)
   - Sources
     - https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries
     - https://hub.arcgis.com/search?collection=Dataset
     - https://www.census.gov/geographies/mapping-files.html
     - https://www.statsilk.com/maps/download-free-shapefile-maps
-- KML
+- KML / KMZ
   - Google Earth / Maps
+- GPX / GML
+- DXF / DGN
 
 ### Convert
 - https://mapshaper.org/
+- https://mygeodata.cloud/converter/
 
 ## Articles
 - [Introduction to GeoJSON](https://imfeld.dev/writing/introduction_to_geojson)
