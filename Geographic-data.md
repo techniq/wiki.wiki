@@ -12,6 +12,7 @@
     - https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries
     - https://hub.arcgis.com/search?collection=Dataset
     - https://www.census.gov/geographies/mapping-files.html
+    - https://www.statsilk.com/maps/download-free-shapefile-maps
 - KML
   - Google Earth / Maps
 
