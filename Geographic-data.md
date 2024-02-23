@@ -68,9 +68,8 @@
 - https://www.geonames.org/
   - https://download.geonames.org/export/dump/
   - https://www.npmjs.com/package/cities-with-1000
-- [ ] [Zip codes](https://observablehq.com/@pbogden/zip-codes)
-  - https://pbogden.github.io/single/data/zips.json
-  - [[USA ZIP Code Boundaries](https://www.arcgis.com/home/item.html?id=d6f7ee6129e241cc9b6f75978e47128b#)](https://www.arcgis.com/home/item.html?id=d6f7ee6129e241cc9b6f75978e47128b)
+
+- https://www.statsilk.com/open-data/sources-global-open-data-national-regional-and-city-levels-links-public-databases
 
 ### Boundaries
 - Country
@@ -79,6 +78,8 @@
 - County
 - Zip code
   - [USA ZIP Code Boundaries](https://www.arcgis.com/home/item.html?id=d6f7ee6129e241cc9b6f75978e47128b#)
+  - https://observablehq.com/@pbogden/zip-codes
+    - https://pbogden.github.io/single/data/zips.json
   - https://simple.wikipedia.org/wiki/List_of_ZIP_Code_prefixes
   - https://faq.usps.com/s/article/ZIP-Code-The-Basics
   - https://en.wikipedia.org/wiki/ZIP_Code
