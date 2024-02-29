@@ -64,7 +64,7 @@
     - https://www.census.gov/programs-surveys/sdrp/updates/school-district-boundaries.html
 - [The World Bank](https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries)
 - [ArcGIS Hub](https://hub.arcgis.com/search?collection=Dataset)
-- https://simplemaps.com/data/world-cities
+
 - https://observablehq.com/@visionscarto/geo
 - https://observablehq.com/@mbostock/ancestry-by-u-s-county
 - https://github.com/Jonty/airline-route-data
@@ -92,3 +92,14 @@
   - [example 2](https://observablehq.com/d/3f1f9c36deecc03b)
 - [Hospital Referral Region (HRR)](https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-geographic-comparisons/medicare-geographic-variation-by-hospital-referral-region)
     - [example](https://observablehq.com/@flixpar/region-selection-choropleth)
+  - https://simplemaps.com/data/us-zips
+
+### City names
+- US
+  - https://github.com/plotly/datasets/blob/master/us-cities-top-1k.csv/ (1k)
+  - https://simplemaps.com/data/us-cities (30k - 109k)
+- World
+  - https://simplemaps.com/data/world-cities (43k - 4.4M)
+
+### Collections
+- https://github.com/plotly/datasets
