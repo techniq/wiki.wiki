@@ -101,5 +101,15 @@
 - World
   - https://simplemaps.com/data/world-cities (43k - 4.4M)
 
+### Roads, Interstates, and Highways
+- https://catalog.data.gov/dataset?res_format=HTML&_metadata_type_limit=0&q=%22Federal+Highways%22
+- https://catalog.data.gov/dataset/gps-roads/resource/b6ec6509-f91f-4a67-b031-3719a8e95050
+- https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Transportation/MapServer/3
+- http://www.mattdzugan.com/highways/
+  - https://github.com/mattdzugan/Control-Cities
+  - https://observablehq.com/@ambassadors/mapping-the-cities-of-us-highway-signs
+- https://gist.github.com/sujinleeme/a63b64ade1609f9641e29b7d7479dd6b
+
 ### Collections
 - https://github.com/plotly/datasets
+- https://eric.clst.org/tech/usgeojson/
