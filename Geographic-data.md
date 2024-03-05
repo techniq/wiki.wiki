@@ -116,3 +116,7 @@
 ### Collections
 - https://github.com/plotly/datasets
 - https://eric.clst.org/tech/usgeojson/
+
+## Other
+- Earthquakes
+  - https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php
