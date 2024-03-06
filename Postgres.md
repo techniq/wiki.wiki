@@ -59,3 +59,37 @@ order by 2, 1, 3, privorder;
 SELECT has_table_privilege('table_name', 'select'); /* current user */
 SELECT has_table_privilege('user_name', 'table_name', 'select');
 ```
+
+## JSON
+
+### Expand elements within nested collection
+```sql
+SELECT
+  l ->> 'id' AS item_id,
+  count(*)
+FROM
+  events e,
+  jsonb_array_elements(e.data #> '{nested,someList}') AS l
+GROUP BY l ->> 'id'
+```
+
+### Aggregate elements within nested collection
+```sql
+SELECT
+  org,
+  SUM(item_count) FILTER (WHERE item_id = 'catA') AS catA,
+  SUM(item_count) FILTER (WHERE item_id = 'catB') AS catB
+FROM (
+  SELECT
+    group,
+    t ->> 'id' AS item_id,
+    COUNT(*) AS item_count
+  FROM
+    events AS e,
+    jsonb_array_elements(e.data #> '{nested,someList}') AS l
+  GROUP BY
+    group,
+    l ->> 'id'
+) _
+GROUP BY org
+```
