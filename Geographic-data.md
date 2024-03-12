@@ -67,8 +67,6 @@
 
 - https://observablehq.com/@visionscarto/geo
 - https://observablehq.com/@mbostock/ancestry-by-u-s-county
-- https://github.com/Jonty/airline-route-data
-  - https://observablehq.com/@benoldenburg/global-airline-routes
 - https://www.geonames.org/
   - https://download.geonames.org/export/dump/
   - https://www.npmjs.com/package/cities-with-1000
