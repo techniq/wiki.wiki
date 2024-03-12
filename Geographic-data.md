@@ -120,5 +120,6 @@
 ## Other
 - Earthquakes
   - https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php
-- Airplane
+- Airline
   - [Global airline routes data](https://github.com/Jonty/airline-route-data)
+    - https://observablehq.com/@benoldenburg/global-airline-routes
