@@ -22,6 +22,14 @@
 - https://mapshaper.org/
 - https://mygeodata.cloud/converter/
 
+## Geocoding (address lat/long)
+- https://www.geocod.io/
+- https://docs.mapbox.com/api/search/geocoding/
+- https://developers.google.com/maps/documentation/geocoding
+- https://radar.com/
+- https://aws.amazon.com/pm/location/
+- https://www.here.com/platform/geocoding
+
 ## Articles
 - [Introduction to GeoJSON](https://imfeld.dev/writing/introduction_to_geojson)
 - [Loading Geographic Data in a Format You Can Actually Use](https://imfeld.dev/writing/loading_geographic_data_in_a_format_you_can_actually_use)
