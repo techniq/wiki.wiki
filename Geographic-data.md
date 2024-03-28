@@ -102,6 +102,7 @@
 - Climate Divisions (NOAA)
   - https://www.ncei.noaa.gov/access/monitoring/reference-maps/conus-climate-divisions
   - https://observablehq.com/@ktrudeau/find-your-climate-division
+  - [Köppen-Geiger Climate Zones](https://observablehq.com/d/c53692a3dda5253e)
 
 ### City names
 - US
