@@ -103,6 +103,7 @@
   - https://www.ncei.noaa.gov/access/monitoring/reference-maps/conus-climate-divisions
   - https://observablehq.com/@ktrudeau/find-your-climate-division
   - [Köppen-Geiger Climate Zones](https://observablehq.com/d/c53692a3dda5253e)
+  - [Climate Change triggered transition in the US](https://observablehq.com/@designyk/climate-change-triggered-transition-in-the-us)
 
 ### City names
 - US
