@@ -70,6 +70,7 @@
     - https://nces.ed.gov/programs/edge/Geographic/DistrictBoundaries
     - https://nces.ed.gov/programs/edge/geographic/schoollocations
     - https://www.census.gov/programs-surveys/sdrp/updates/school-district-boundaries.html
+    - https://observablehq.com/@krwarner/force-directed-school-district-map
 - [The World Bank](https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries)
 - [ArcGIS Hub](https://hub.arcgis.com/search?collection=Dataset)
 
