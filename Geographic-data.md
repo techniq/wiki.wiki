@@ -13,6 +13,7 @@
     - https://hub.arcgis.com/search?collection=Dataset
     - https://www.census.gov/geographies/mapping-files.html
     - https://www.statsilk.com/maps/download-free-shapefile-maps
+    - https://www.naturalearthdata.com/downloads/
 - KML / KMZ
   - Google Earth / Maps
 - GPX / GML
