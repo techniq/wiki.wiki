@@ -161,6 +161,7 @@
 - https://peopleplus-components.pages.dev/
 - https://lunarui.dev
 - https://ark-ui.com/
+- https://reshaped.so/
 
 ## Animations
 - Tailwind
