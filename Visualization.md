@@ -105,6 +105,7 @@
 - https://www.kaggle.com/datasets/crawford/80-cereals
 - https://vincentarelbundock.github.io/Rdatasets/articles/data.html
 - https://data.giss.nasa.gov/
+- https://observablehq.com/@observablehq/sample-datasets
 
 #### Geo
 - https://observablehq.com/@observablehq/us-geographic-data
