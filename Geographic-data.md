@@ -7,6 +7,8 @@
   - [Spec](https://github.com/topojson/topojson-specification)
   - Sources
     - [U.S. Atlas TopoJSON](https://github.com/topojson/us-atlas) ([jsdelivr example](https://cdn.jsdelivr.net/npm/us-atlas@3/counties-albers-10m.json)) converted from [Census Bureau’s](http://www.census.gov/)[cartographic boundary shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html) (2017 edition).  Unprojected and albers projected
+    - [World Atlas TopoJSON](https://github.com/topojson/world-atlas)
+      - [Visionscarto revision](https://github.com/visionscarto/world-atlas) ([explanation](https://observablehq.com/@visionscarto/world-atlas-topojson))
 - [Shapefiles](https://en.wikipedia.org/wiki/Shapefile) (SHP)
   - Sources
     - https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries
