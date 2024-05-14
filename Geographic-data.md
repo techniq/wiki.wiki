@@ -82,8 +82,8 @@
 - https://www.geonames.org/
   - https://download.geonames.org/export/dump/
   - https://www.npmjs.com/package/cities-with-1000
-
 - https://www.statsilk.com/open-data/sources-global-open-data-national-regional-and-city-levels-links-public-databases
+- https://www.maptiler.com/countries/
 
 ### Boundaries
 - Country
@@ -140,3 +140,6 @@
 - Airline
   - [Global airline routes data](https://github.com/Jonty/airline-route-data)
     - https://observablehq.com/@benoldenburg/global-airline-routes
+
+## Tiles
+- https://data.maptiler.com/downloads/dataset/osm/
