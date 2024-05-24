@@ -20,6 +20,11 @@ https://docs.aviator.co/aviator-cli
 - `av stack branch` Create a new branch off of the current branch
 - `av stack branch-commit -b <BRANCHNAME>` Create a new branch and commit the currently staged files (see --help on this one for more options)
 - `av stack switch` - stack-aware TUI for switching branches, like `gt checkout`
+- move branch (like `gt move <NEW_PARENT_BRNCH>`)
+  - go to the branch you want to move
+  - `git rebase <NEW_PARENT_BRANCH>`
+  - `av stack sync --parent <NEW_PARENT_BRANCH>`
+
 
 ## Other
 
