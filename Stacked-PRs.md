@@ -25,6 +25,17 @@ https://docs.aviator.co/aviator-cli
   - `git rebase <NEW_PARENT_BRANCH>`
   - `av stack sync --parent <NEW_PARENT_BRANCH>`
 
+### Useful aliases
+```
+alias avpr='av pr create'
+alias avb='av stack branch'
+alias avbc='av stack branch-commit'
+alias avc='av commit'
+alias avs='av stack'
+alias avco='av stack switch'
+alias avsync='av stack sync --prune'
+alias avsub='av stack submit'
+```
 
 ## Other
 
