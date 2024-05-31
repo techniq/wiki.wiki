@@ -139,6 +139,12 @@
 - https://observablehq.com/@mbostock/ancestry-by-u-s-county
 
 ### Color
+- Guides
+  - [What to consider when choosing colors for data visualization](https://academy.datawrapper.de/article/140-what-to-consider-when-choosing-colors-for-data-visualization)
+  - [8 rules for using color effectively in data visualizations](https://www.y42.com/blog/color-rules-data-visualization)
+  - [Emphasize what you want readers to see with color](https://blog.datawrapper.de/emphasize-with-color-in-data-visualizations/)
+  - [Crafting data colors and staying on brand](https://observablehq.com/blog/crafting-data-colors)
+  - [Urban Institute Data Visualization Style Guide](https://urbaninstitute.github.io/graphics-styleguide/)
 - [4 Tools to Pick Your Chart Colors](http://flowingdata.com/2017/10/24/4-tools-to-pick-your-chart-colors/)
 - https://carto.com/carto-colors/
 - [i want hue](http://tools.medialab.sciences-po.fr/iwanthue/)
@@ -156,6 +162,7 @@
 - [How to pick the least wrong colors](https://matthewstrom.com/writing/how-to-pick-the-least-wrong-colors/)
 - https://colorbrewer2.org/#type=diverging&scheme=RdYlGn&n=5
 - https://observablehq.com/@neocartocnrs/dicopal-library
+
 
 ### Animation
 - [Creating Usability with Motion: The UX in Motion Manifesto](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc)
