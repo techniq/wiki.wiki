@@ -63,7 +63,7 @@
     - https://www.census.gov/geographies/reference-files/time-series/demo/metro-micro/delineation-files.html
     - https://observablehq.com/@swoloszynski/us-metro-areas-topology
     - https://observablehq.com/d/3f1f9c36deecc03b
-  - Hospital Referral Region (HRR)
+  - Hospital Referral Region (HRR) / Hospital Service Area (HSA)
     - https://observablehq.com/@flixpar/region-selection-choropleth
     - https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-geographic-comparisons/medicare-geographic-variation-by-hospital-referral-region
     - https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-geographic-comparisons
