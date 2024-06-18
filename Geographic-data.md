@@ -9,6 +9,7 @@
     - [U.S. Atlas TopoJSON](https://github.com/topojson/us-atlas) ([jsdelivr example](https://cdn.jsdelivr.net/npm/us-atlas@3/counties-albers-10m.json)) converted from [Census Bureau’s](http://www.census.gov/)[cartographic boundary shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html) (2017 edition).  Unprojected and albers projected
     - [World Atlas TopoJSON](https://github.com/topojson/world-atlas)
       - [Visionscarto revision](https://github.com/visionscarto/world-atlas) ([explanation](https://observablehq.com/@visionscarto/world-atlas-topojson))
+    - https://github.com/nvkelso/natural-earth-vector/tree/master/geojson
 - [Shapefiles](https://en.wikipedia.org/wiki/Shapefile) (SHP)
   - Sources
     - https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries
@@ -16,6 +17,7 @@
     - https://www.census.gov/geographies/mapping-files.html
     - https://www.statsilk.com/maps/download-free-shapefile-maps
     - https://www.naturalearthdata.com/downloads/
+      - https://github.com/nvkelso/natural-earth-vector
 - KML / KMZ
   - Google Earth / Maps
 - GPX / GML
