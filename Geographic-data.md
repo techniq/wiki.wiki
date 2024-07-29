@@ -26,6 +26,7 @@
 ### Convert
 - https://mapshaper.org/
 - https://mygeodata.cloud/converter/
+- https://github.com/calvinmetcalf/shapefile-js
 
 ## Geocoding (address lat/long)
 - https://www.geocod.io/
