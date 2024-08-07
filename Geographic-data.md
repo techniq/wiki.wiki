@@ -11,6 +11,8 @@
         - [Visionscarto revision](https://github.com/visionscarto/world-atlas) ([explanation](https://observablehq.com/@visionscarto/world-atlas-topojson))
     - US
       - [U.S. Atlas TopoJSON](https://github.com/topojson/us-atlas) ([jsdelivr example](https://cdn.jsdelivr.net/npm/us-atlas@3/counties-albers-10m.json)) converted from [Census Bureau’s](http://www.census.gov/)[cartographic boundary shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html) (2017 edition).  Unprojected and albers projected
+    - UK
+      - https://github.com/gicentre/data/tree/main/uk
     - Germany
       - https://github.com/AliceWi/TopoJSON-Germany
     - France
