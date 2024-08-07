@@ -6,9 +6,11 @@
   - Extension of GeoJSON that encodes topology. Rather than representing geometries discretely, geometries in TopoJSON files are stitched together from shared line segments called arcs.
   - [Spec](https://github.com/topojson/topojson-specification)
   - Sources
-    - [U.S. Atlas TopoJSON](https://github.com/topojson/us-atlas) ([jsdelivr example](https://cdn.jsdelivr.net/npm/us-atlas@3/counties-albers-10m.json)) converted from [Census Bureau’s](http://www.census.gov/)[cartographic boundary shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html) (2017 edition).  Unprojected and albers projected
-    - [World Atlas TopoJSON](https://github.com/topojson/world-atlas)
-      - [Visionscarto revision](https://github.com/visionscarto/world-atlas) ([explanation](https://observablehq.com/@visionscarto/world-atlas-topojson))
+    - World
+      - [World Atlas TopoJSON](https://github.com/topojson/world-atlas)
+        - [Visionscarto revision](https://github.com/visionscarto/world-atlas) ([explanation](https://observablehq.com/@visionscarto/world-atlas-topojson))
+    - US
+      - [U.S. Atlas TopoJSON](https://github.com/topojson/us-atlas) ([jsdelivr example](https://cdn.jsdelivr.net/npm/us-atlas@3/counties-albers-10m.json)) converted from [Census Bureau’s](http://www.census.gov/)[cartographic boundary shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html) (2017 edition).  Unprojected and albers projected
     - https://github.com/nvkelso/natural-earth-vector/tree/master/geojson
 - [Shapefiles](https://en.wikipedia.org/wiki/Shapefile) (SHP)
   - Sources
