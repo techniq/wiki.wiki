@@ -106,6 +106,7 @@
 - https://vincentarelbundock.github.io/Rdatasets/articles/data.html
 - https://data.giss.nasa.gov/
 - https://observablehq.com/@observablehq/sample-datasets
+- https://www.gapminder.org/data/
 
 #### Geo
 - https://observablehq.com/@observablehq/us-geographic-data
