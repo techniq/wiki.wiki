@@ -163,6 +163,7 @@
 - https://ark-ui.com/
 - https://reshaped.so/
 - https://vercel.com/geist/introduction
+- https://primevue.org/
 
 ## Aria
 - https://www.w3.org/WAI/ARIA/apg/patterns/
