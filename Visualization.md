@@ -107,6 +107,7 @@
 - https://data.giss.nasa.gov/
 - https://observablehq.com/@observablehq/sample-datasets
 - https://www.gapminder.org/data/
+- https://projects.fivethirtyeight.com/polls/
 
 #### Geo
 - https://observablehq.com/@observablehq/us-geographic-data
