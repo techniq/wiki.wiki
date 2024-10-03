@@ -24,6 +24,8 @@
     - Belgium
       - https://github.com/bmesuere/belgium-topojson
     - https://github.com/nvkelso/natural-earth-vector/tree/master/geojson
+    - Latin America (Peru / Ecuador)
+      - https://github.com/ccalobeto/latam-atlas
 - [Shapefiles](https://en.wikipedia.org/wiki/Shapefile) (SHP)
   - Sources
     - https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries
