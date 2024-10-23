@@ -6,6 +6,8 @@
   - Extension of GeoJSON that encodes topology. Rather than representing geometries discretely, geometries in TopoJSON files are stitched together from shared line segments called arcs.
   - [Spec](https://github.com/topojson/topojson-specification)
   - Sources
+    - World / all
+      - [Highcharts - Map Collection](https://code.highcharts.com/mapdata/) (TopoJSON and GeoJSON)
     - World
       - [World Atlas TopoJSON](https://github.com/topojson/world-atlas)
         - [Visionscarto revision](https://github.com/visionscarto/world-atlas) ([explanation](https://observablehq.com/@visionscarto/world-atlas-topojson))
