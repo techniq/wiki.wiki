@@ -109,6 +109,7 @@
 - https://www.gapminder.org/data/
 - https://projects.fivethirtyeight.com/polls/
 - https://ec.europa.eu/eurostat
+- https://public.opendatasoft.com/
 
 #### Geo
 - https://observablehq.com/@observablehq/us-geographic-data
