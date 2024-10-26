@@ -97,6 +97,7 @@
     - https://observablehq.com/@krwarner/force-directed-school-district-map
 - [The World Bank](https://datacatalog.worldbank.org/search/dataset/0038272/World-Bank-Official-Boundaries)
 - [ArcGIS Hub](https://hub.arcgis.com/search?collection=Dataset)
+- https://public.opendatasoft.com/
 
 - https://observablehq.com/@visionscarto/geo
 - https://observablehq.com/@mbostock/ancestry-by-u-s-county
