@@ -4,6 +4,8 @@
 
 ## MIP
 
+> "mip installs packages", similar to `pip`
+
 - https://github.com/micropython/micropython-lib
   - https://github.com/micropython/micropython-lib/tree/master/micropython
 - https://docs.micropython.org/en/latest/reference/packages.html
