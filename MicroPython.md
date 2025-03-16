@@ -2,6 +2,12 @@
 - Docs: https://docs.micropython.org/en/latest/
 - Firmwares: https://micropython.org/download/
 
+## MIP
+
+- https://github.com/micropython/micropython-lib
+  - https://github.com/micropython/micropython-lib/tree/master/micropython
+- https://docs.micropython.org/en/latest/reference/packages.html
+
 ## REPL
 ```sh
 screen /dev/tty.usbmodem* 115200
