@@ -1,0 +1,17 @@
+## Docs
+- https://docs.micropython.org/en/latest/
+
+## REPL
+```sh
+screen /dev/tty.usbmodem* 115200
+```
+exit using: `ctrl+a, ctrl+\`
+
+## Build firmware
+- https://github.com/mattytrentini/mpbuild
+
+## Raspberry Pico
+- https://www.raspberrypi.com/products/raspberry-pi-pico/
+- https://docs.micropython.org/en/latest/rp2/quickref.html
+- firmware: https://micropython.org/download/RPI_PICO/
+- https://github.com/raspberrypi/picotool
