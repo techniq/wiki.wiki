@@ -12,6 +12,7 @@
 - https://micropython.org/pi/v2/index.json
 - https://docs.micropython.org/en/latest/library/index.html
 - https://github.com/orgs/micropython/discussions/12185
+- https://mim.oliverrobson.tech/
 
 ## REPL
 ```sh
