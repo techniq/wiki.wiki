@@ -38,3 +38,9 @@ exit using: `ctrl+a, ctrl+\`
 - https://github.com/raspberrypi/picotool
 - Videos
   - https://www.youtube.com/watch?v=O6lkYTfcMEg
+
+## Devices
+
+### SSD1306
+- https://github.com/peterhinch/micropython-font-to-py
+- https://github.com/easytarget/microPyEZfonts
