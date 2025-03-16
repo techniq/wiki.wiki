@@ -1,5 +1,6 @@
-## Docs
-- https://docs.micropython.org/en/latest/
+## Reference
+- Docs: https://docs.micropython.org/en/latest/
+- Firmwares: https://micropython.org/download/
 
 ## REPL
 ```sh
