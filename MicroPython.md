@@ -14,6 +14,14 @@
 - https://github.com/orgs/micropython/discussions/12185
 - https://mim.oliverrobson.tech/
 
+## `mpremote`
+- https://docs.micropython.org/en/latest/reference/mpremote.html
+- https://pipx.pypa.io/stable/
+
+```sh
+mpremote connect /dev/tty.usbmodem* mip install package-name
+```
+
 ## REPL
 ```sh
 screen /dev/tty.usbmodem* 115200
