@@ -16,3 +16,5 @@ exit using: `ctrl+a, ctrl+\`
 - https://docs.micropython.org/en/latest/rp2/quickref.html
 - firmware: https://micropython.org/download/RPI_PICO/
 - https://github.com/raspberrypi/picotool
+- Videos
+  - https://www.youtube.com/watch?v=O6lkYTfcMEg
