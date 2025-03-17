@@ -35,6 +35,7 @@ exit using: `ctrl+a, ctrl+\`
 - [Product Page](https://www.raspberrypi.com/products/raspberry-pi-pico/)
 - [Datasheet](https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf)
 - https://github.com/raspberrypi/picotool
+- [External power discussion](https://www.reddit.com/r/raspberrypipico/comments/op74gm/question_about_powering_pi_pico/)
 - MicroPython
   - [Quick reference](https://docs.micropython.org/en/latest/rp2/quickref.html)
   - [Firmware](https://micropython.org/download/RPI_PICO/)
