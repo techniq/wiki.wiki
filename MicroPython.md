@@ -44,3 +44,9 @@ exit using: `ctrl+a, ctrl+\`
 ### SSD1306
 - https://github.com/peterhinch/micropython-font-to-py
 - https://github.com/easytarget/microPyEZfonts
+- https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf
+
+### SSD1327
+- https://www.waveshare.com/wiki/1.5inch_OLED_Module
+- https://github.com/jmcclin2/upssd1327
+- https://github.com/mcauser/micropython-ssd1327
