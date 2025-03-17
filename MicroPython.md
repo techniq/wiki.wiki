@@ -32,7 +32,8 @@ exit using: `ctrl+a, ctrl+\`
 - https://github.com/mattytrentini/mpbuild
 
 ## Raspberry Pico
-- https://www.raspberrypi.com/products/raspberry-pi-pico/
+- [Product Page](https://www.raspberrypi.com/products/raspberry-pi-pico/)
+- [Datasheet](https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf)
 - https://docs.micropython.org/en/latest/rp2/quickref.html
 - firmware: https://micropython.org/download/RPI_PICO/
 - https://github.com/raspberrypi/picotool
