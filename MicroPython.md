@@ -49,6 +49,10 @@ exit using: `ctrl+a, ctrl+\`
 - https://github.com/easytarget/microPyEZfonts
 - https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf
 - https://github.com/peterhinch/micropython-nano-gui
+- https://www.amazon.com/dp/B00O2LLT30
+
+### SSD1351
+- https://www.amazon.com/dp/B07DB5YFGW
 
 ### SSD1327
 - https://www.waveshare.com/wiki/1.5inch_OLED_Module
