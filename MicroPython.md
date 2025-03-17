@@ -37,7 +37,7 @@ exit using: `ctrl+a, ctrl+\`
 - https://github.com/raspberrypi/picotool
 - MicroPython
   - [Quick reference](https://docs.micropython.org/en/latest/rp2/quickref.html)
-  - [firmware](https://micropython.org/download/RPI_PICO/)
+  - [Firmware](https://micropython.org/download/RPI_PICO/)
 - Videos
   - https://www.youtube.com/watch?v=O6lkYTfcMEg
 
