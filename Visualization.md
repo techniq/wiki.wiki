@@ -110,6 +110,7 @@
 - https://projects.fivethirtyeight.com/polls/
 - https://ec.europa.eu/eurostat
 - https://public.opendatasoft.com/
+- https://www.data-is-plural.com/archive/
 
 #### Geo
 - https://observablehq.com/@observablehq/us-geographic-data
