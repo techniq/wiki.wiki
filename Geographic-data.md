@@ -135,6 +135,10 @@
   - https://observablehq.com/@iashishsingh/find-us-congressional-district
   - https://observablehq.com/@krwarner/force-directed-congressional-district-map
   - https://www.amcharts.com/demos/us-congressional-districts/
+- Timezones
+  - https://github.com/evansiroky/timezone-boundary-builder
+    - [releases](https://github.com/evansiroky/timezone-boundary-builder/releases)
+  - https://geocode.earth/data/boundary/timezone/
 
 ### City names
 - US
