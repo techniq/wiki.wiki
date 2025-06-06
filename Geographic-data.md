@@ -166,3 +166,8 @@
 
 ## Tiles
 - https://data.maptiler.com/downloads/dataset/osm/
+
+## Unorganized
+- https://whosonfirst.org/
+- https://geocode.earth/data
+- https://geocode.earth/data/whosonfirst
