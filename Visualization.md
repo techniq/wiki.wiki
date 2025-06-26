@@ -226,7 +226,8 @@
 - [Roger Federer - 20 Years 20 Titles](https://www.srf.ch/static/srf-data/data/2018/federer/#/en)
 - [Data Viz Done Right](http://www.datavizdoneright.com)
 - [Nadieh Bremer Pinterist](https://www.pinterest.com/nadiehbremer/)
-- [People Map of the US](https://pudding.cool/2019/05/people-map/)
+- https://pudding.cool/
+  - [People Map of the US](https://pudding.cool/2019/05/people-map/)
 - [Where are the Highway signs taking us?](http://www.mattdzugan.com/highways/)
   - https://observablehq.com/@ambassadors/mapping-the-cities-of-us-highway-signs
   - https://github.com/mattdzugan/Control-Cities/tree/56d7d0578603e9ac2ad1536c843661e997ca4a84
