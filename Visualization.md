@@ -227,6 +227,7 @@
 - [Data Viz Done Right](http://www.datavizdoneright.com)
 - [Nadieh Bremer Pinterist](https://www.pinterest.com/nadiehbremer/)
 - [The Pudding](https://pudding.cool/)
+  - [A Map of Places in the US with the Same Name](https://pudding.cool/2023/03/same-name/)
   - [People Map of the US](https://pudding.cool/2019/05/people-map/)
 - [Where are the Highway signs taking us?](http://www.mattdzugan.com/highways/)
   - https://observablehq.com/@ambassadors/mapping-the-cities-of-us-highway-signs
