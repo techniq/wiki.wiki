@@ -229,6 +229,7 @@
 - [The Pudding](https://pudding.cool/)
   - [A Map of Places in the US with the Same Name](https://pudding.cool/2023/03/same-name/)
   - [People Map of the US](https://pudding.cool/2019/05/people-map/)
+  - [Heat records](https://pudding.cool/projects/heat-records/)
 - [Where are the Highway signs taking us?](http://www.mattdzugan.com/highways/)
   - https://observablehq.com/@ambassadors/mapping-the-cities-of-us-highway-signs
   - https://github.com/mattdzugan/Control-Cities/tree/56d7d0578603e9ac2ad1536c843661e997ca4a84
