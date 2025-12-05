@@ -111,6 +111,7 @@
 - https://ec.europa.eu/eurostat
 - https://public.opendatasoft.com/
 - https://www.data-is-plural.com/archive/
+- https://grouplens.org/datasets/movielens/
 
 #### Geo
 - https://observablehq.com/@observablehq/us-geographic-data
